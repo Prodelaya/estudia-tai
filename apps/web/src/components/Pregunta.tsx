@@ -32,7 +32,8 @@ export function Pregunta({ q, elegida, corregida, onElegir, cabecera, mostrarCon
         {cabecera && <span className="eyebrow">{cabecera}</span>}
         {q.etiqueta && <span className="chip">{q.etiqueta}</span>}
         {!q.etiqueta && q.tipo && <span className="chip">{TIPO[q.tipo]}</span>}
-        {q.texto === 'reformulado' && <span className="chip warn" title="Texto reconstruido, no literal del examen">Reformulada</span>}
+        {q.estilo === 'supuesto' && <span className="chip" title="Pregunta nueva escrita al estilo del supuesto práctico">Estilo supuesto</span>}
+        {q.texto === 'reformulado' && q.tipo !== 'variante' && q.tipo !== 'nueva' && <span className="chip warn" title="Texto reconstruido, no literal del examen">Reformulada</span>}
         {q.anulada && <span className="chip ko">Anulada</span>}
         {q.obsoleta && <span className="chip warn">Normativa cambiada</span>}
         {corregida && <span className={`chip ${tono}`}>{clave}</span>}

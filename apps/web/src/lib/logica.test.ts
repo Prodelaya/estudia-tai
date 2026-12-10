@@ -4,7 +4,7 @@ import { ColaEscrituras, type Almacen, type Escritura } from './cola';
 import { ErrorHttp, NoAutenticado } from './api';
 import { borrarExamen, esMio, guardarExamen, leerExamen, marcarEntregado, restante } from './examenGuardado';
 import { sumarRespuesta } from './progreso';
-import { etiquetaHistorica, nombreExamen, pesoTema } from './datos';
+import { esDeSupuesto, etiquetaHistorica, nombreExamen, pesoTema } from './datos';
 import { MARGEN_RETENCION_MS, motivoRepaso } from './repaso';
 import { programar } from './srs';
 import type { Letra, ParteExamen, PreguntaExamen, ResumenPregunta } from './tipos';
@@ -365,5 +365,13 @@ describe('repetición espaciada', () => {
     expect(d.intervalo).toBe(0);
     expect(d.vence).toBe(120);
     expect(d.facilidad).toBeGreaterThanOrEqual(1.3);
+  });
+});
+
+describe('esDeSupuesto', () => {
+  it('cuenta las de estilo supuesto y las que traen enunciado', () => {
+    expect(esDeSupuesto({ estilo: 'supuesto', ctx: 'Caso' })).toBe(true);
+    expect(esDeSupuesto({ ctx: 'Supuesto 2017' })).toBe(true);
+    expect(esDeSupuesto({ ctx: null })).toBe(false);
   });
 });

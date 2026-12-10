@@ -2,7 +2,7 @@ import { useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { Markdown } from '../components/Markdown';
 import { SesionPractica, SesionTarjetas } from '../components/Sesiones';
-import { datos, desdeTema, idProgreso } from '../lib/datos';
+import { datos, desdeTema, esDeSupuesto, idProgreso } from '../lib/datos';
 import { useProgreso } from '../lib/progreso';
 import { contestada } from '../lib/repaso';
 import { hoy } from '../lib/srs';
@@ -89,7 +89,8 @@ function Tarjetas({ c }: { c: ContenidoTema }) {
   );
 }
 
-type Filtro = 'todas' | 'historica' | 'variante' | 'nueva';
+type Filtro = 'todas' | 'historica' | 'variante' | 'nueva' | 'supuesto';
+const pasaFiltro = (p: PreguntaTema, f: Filtro) => f === 'todas' || (f === 'supuesto' ? esDeSupuesto(p) : p.tipo === f);
 type Seleccion = 'todas' | 'sin-ver' | 'falladas';
 
 function TestTema({ c }: { c: ContenidoTema }) {
@@ -101,9 +102,9 @@ function TestTema({ c }: { c: ContenidoTema }) {
   const [sesion, setSesion] = useState<PreguntaTema[] | null>(null);
 
   const epigrafes = useMemo(() => [...new Set(c.preguntas.map(p => p.epigrafe).filter(Boolean) as string[])], [c]);
-  const cuenta = (t: Filtro) => c.preguntas.filter(p => t === 'todas' || p.tipo === t).length;
+  const cuenta = (t: Filtro) => c.preguntas.filter(p => pasaFiltro(p, t)).length;
   const candidatas = c.preguntas.filter(p =>
-    (filtro === 'todas' || p.tipo === filtro)
+    pasaFiltro(p, filtro)
     && (!epigrafe || p.epigrafe === epigrafe)
     && (seleccion === 'todas' || (seleccion === 'sin-ver' ? !contestada(porPregunta.get(idProgreso(p))) : porPregunta.get(idProgreso(p))?.ultima === 0)));
 
@@ -117,6 +118,7 @@ function TestTema({ c }: { c: ContenidoTema }) {
             <option value="historica">Salieron en examen ({cuenta('historica')})</option>
             <option value="variante">Variantes ({cuenta('variante')})</option>
             <option value="nueva">Posibles nuevas ({cuenta('nueva')})</option>
+            {cuenta('supuesto') > 0 && <option value="supuesto">De supuesto ({cuenta('supuesto')})</option>}
           </select>
         </label>
         <label className="chk">Cuáles
