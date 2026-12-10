@@ -14,6 +14,7 @@ Peso en el examen: unas **3 preguntas de test** por convocatoria (2,9 esperadas,
 - **Potencia de carga**: USB Power Delivery (2017). Hoy la respuesta sería 240 W.
 - **Protocolos**: IPP para impresión (2025), Bluetooth para teclados y ratones (2008), ISO 9660 para CD-ROM (2007).
 - Las preguntas son cortas y de memoria. No hay supuestos ni cálculos largos, salvo algún RAID sencillo.
+- **Novedad de 2026, videoconferencia**: aún sin preguntas reales. Lo previsible es asociar un elemento con su función (AEC, *beamforming*, PTZ, MCU frente a SFU) o elegir el equipo adecuado para una sala en el supuesto.
 
 ## Conectividad: buses e interfaces externas
 
@@ -541,6 +542,42 @@ Parámetros:
 - Tarjeta de sonido: conversor **ADC** (entrada) y **DAC** (salida). Calidad CD: 44,1 kHz, 16 bits, estéreo.
 - **Capturadora**: digitaliza señal HDMI o analógica.
 
+## Videoconferencia
+
+El BOE de 2026 añade a este tema los **elementos de videoconferencia**. Todavía no ha salido en ningún examen de TAI: lo que sigue es lo que razonablemente pueden preguntar, con el foco en el hardware (es un tema de periféricos) y lo justo de protocolos y códecs.
+
+### Elementos de un sistema de videoconferencia
+
+| Elemento | Qué hay que saber |
+|---|---|
+| **Cámara** | Resolución (720p, 1080p, 4K) y fotogramas por segundo (30 o 60 fps), campo de visión (FOV; gran angular para salas), enfoque automático. Las cámaras **PTZ** (*pan-tilt-zoom*) giran, se inclinan y hacen zoom; algunas encuadran solas a quien habla (*auto-framing*, seguimiento del orador) |
+| **Micrófono** | Omnidireccional (capta todo el entorno; mesas de reunión) o **direccional** (cardioide: capta lo que tiene delante y rechaza el ruido lateral). Los **arrays** de micrófonos usan ***beamforming*** para orientarse hacia quien habla. Los de techo liberan la mesa |
+| **Altavoz** | En sala, altavoz de conferencia o barra; en el puesto, **auriculares con micrófono** (*headset*), que evitan el eco |
+| **Procesado de audio** | **Cancelación acústica de eco (AEC)**: impide que el micrófono recoja lo que suena por el altavoz y lo devuelva a los demás. **Supresión de ruido** y **control automático de ganancia** (AGC) |
+| **Pantallas** | Monitor o pantalla de sala; doble pantalla para ver a la vez a los participantes y el contenido compartido. Pantallas interactivas (pizarra digital) |
+| **Códec o equipo de sala** | El dispositivo que **codifica y descodifica** audio y vídeo. Hoy suele ser una **barra de videoconferencia todo en uno** (cámara, micrófonos y altavoces) o un miniPC de sala (Microsoft Teams Rooms, Zoom Rooms) con una consola táctil en la mesa |
+| **Compartir contenido** | Por cable (HDMI, USB-C con DisplayPort Alt Mode) o inalámbrico (Miracast, AirPlay, Google Cast o el sistema propio del fabricante) |
+
+**Conexión al ordenador**: las cámaras y los micrófonos USB funcionan sin controlador gracias a las clases estándar **UVC** (*USB Video Class*) y **UAC** (*USB Audio Class*). Una barra de videoconferencia suele conectarse por un único cable USB al portátil (modo *BYOD*, «trae tu propio dispositivo»). Los auriculares inalámbricos usan **Bluetooth** (el perfil HFP para llamadas, con menos calidad que A2DP, que es solo de reproducción) o un receptor USB propio con menos latencia.
+
+### Calidad: latencia, ancho de banda y códecs
+
+- **Latencia**: la ITU-T **G.114** recomienda no superar unos **150 ms** en un sentido para una conversación natural. El *jitter* (variación del retardo) se absorbe con un búfer y la **pérdida de paquetes** se nota como cortes. Por eso el tráfico de voz y vídeo se prioriza con **QoS** (marcado DSCP) y va por **UDP** (RTP), no por TCP.
+- **Ancho de banda orientativo** por participante: unos 1,5 a 3 Mbit/s para 1080p y menos de 1 Mbit/s para 720p, según el códec.
+- **Códecs de vídeo**: **H.264** (AVC, el más compatible), **H.265** (HEVC; mitad de ancho de banda para la misma calidad, con patentes), **VP8** y **VP9** (Google, libres) y **AV1** (Alliance for Open Media, libre y el más eficiente).
+- **Códecs de audio**: **Opus** (libre, el de WebRTC), G.711 (telefonía clásica, 64 kbit/s, banda estrecha), G.722 (banda ancha o «voz HD») y AAC.
+
+### Protocolos y arquitectura
+
+- **H.323** (ITU-T): la familia clásica de videoconferencia sobre IP, con *gatekeeper*. Su antecesor para RDSI es el **H.320**.
+- **SIP** (IETF, RFC 3261): señalización para establecer, modificar y terminar sesiones. Es la base de la telefonía IP; el medio viaja por **RTP**, cifrado con **SRTP**.
+- **WebRTC** (W3C e IETF): videoconferencia **en el navegador, sin instalar nada**. Usa ICE, STUN y TURN para atravesar el NAT, DTLS-SRTP para cifrar y los códecs Opus y VP8, VP9 o H.264. Es la base de Jitsi, Google Meet y de los clientes web de Teams o Zoom.
+- **MCU** (*multipoint control unit*): recibe los flujos de todos, los **descodifica y mezcla** en una sola imagen y envía un único flujo a cada participante. Consume mucho servidor, pero poco en el cliente.
+- **SFU** (*selective forwarding unit*): **reenvía** los flujos sin mezclarlos; cada cliente recibe varios y los compone. Es lo habitual hoy (Jitsi, Zoom, Teams), a menudo con **simulcast** (cada emisor envía varias calidades).
+- Plataformas: Microsoft Teams, Zoom, Cisco Webex, Google Meet y la libre **Jitsi Meet**. La Administración General del Estado ofrece servicios comunes de videoconferencia a través de la Secretaría General de Administración Digital.
+
+**Seguridad**: cifrado de extremo a extremo cuando está disponible, salas con contraseña o sala de espera, no publicar los enlaces, y cuidado con lo que se comparte en pantalla.
+
 ## Trampas y respuestas desactualizadas
 
 - **USB PD (2017)**: la respuesta oficial era **100 W**. Hoy, con USB PD 3.1 EPR, el máximo es **240 W**. Si sale hoy, elige 240 W salvo que la pregunta cite una versión antigua.
@@ -563,3 +600,6 @@ Parámetros:
 - **Blu-ray y HD-DVD usan el mismo láser azul-violeta (405 nm)**. La diferencia de capacidad viene de la óptica y del espesor de la capa protectora.
 - **RAID 0 no tiene redundancia**: la "R" no se cumple. RAID 5 solo aguanta un disco.
 - **Bluetooth**: 1 maestro y 7 esclavos activos por piconet (255 aparcados en las versiones clásicas).
+- **MCU frente a SFU**: la MCU **mezcla** (mucho servidor, un flujo por cliente); la SFU **reenvía** sin mezclar (lo habitual hoy).
+- **Cancelación de eco ≠ supresión de ruido**: la AEC quita lo que sale del propio altavoz; la supresión de ruido, el ruido ambiente.
+- **H.323 es de la ITU-T; SIP, del IETF**. WebRTC no necesita instalar cliente.
