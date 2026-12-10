@@ -40,6 +40,8 @@ export interface PreguntaExamen {
   fiab?: Clave;
   dudosa?: boolean;
   nota_clave?: string;
+  /** En los simulacros de práctica: id de la pregunta original (de un examen real o del banco del tema). */
+  de?: string;
 }
 
 /**

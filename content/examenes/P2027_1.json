@@ -1,0 +1,2090 @@
+{
+ "id": "P2027_1",
+ "anio": 2027,
+ "convocatoria": "Práctica con el formato de la convocatoria de 2026 · no es un examen oficial",
+ "fuente_clave": "claude",
+ "formato": "2027",
+ "nota_formato": "Simulacro de práctica. Test: 80 + 5 preguntas reales de exámenes anteriores, repartidas según el peso estimado de cada tema con el programa de 2026 (las del tema 34, nuevo, son de Claude). Supuesto: caso nuevo escrito por Claude con preguntas de los bloques II y III; el BOE no fija el reparto entre bloques.",
+ "partes": {
+  "ej1": {
+   "titulo": "Primera parte (test)",
+   "valor": 0.625,
+   "contexto": "",
+   "preguntas": [
+    {
+     "id": "P2027_1-ej1-01",
+     "n": 1,
+     "reserva": false,
+     "q": "De acuerdo con la Constitución española, ¿cuál de los siguientes derechos debe ser desarrollado mediante ley orgánica?:",
+     "op": {
+      "a": "El derecho a la propiedad privada.",
+      "b": "El derecho de huelga de los trabajadores para la defensa de sus intereses.",
+      "c": "El derecho a la protección de la salud.",
+      "d": "El derecho a disfrutar de un medio ambiente adecuado para el desarrollo de la persona."
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 1,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2007-ej1-ej1-04",
+     "nota_clave": "*Pregunta real: OEP 2007, n.º 4.*\n\n**b)** El art. 81.1 reserva a ley orgánica el desarrollo de los derechos fundamentales y libertades públicas, que el TC identifica con la Sección 1.ª (arts. 15-29). La huelga es el art. 28.2. La propiedad (33) está en la Sección 2.ª; la salud (43) y el medio ambiente (45) son principios rectores."
+    },
+    {
+     "id": "P2027_1-ej1-02",
+     "n": 2,
+     "reserva": false,
+     "q": "¿Cuál de los siguientes derechos recogidos en el Capítulo Segundo del Título I de la Constitución Española NO forma parte de los Derechos Fundamentales y Libertades Públicas (Artículos 15 a 29)?",
+     "op": {
+      "a": "Derecho a sindicarse libremente.",
+      "b": "Derecho a la propiedad privada.",
+      "c": "Derecho a la producción y creación literaria, artística, científica y técnica.",
+      "d": "Derecho a elegir libremente su residencia."
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 1,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2024-ej1-01",
+     "nota_clave": "*Pregunta real: OEP 2024, n.º 1.*\n\n**b)** La propiedad privada y la herencia están en el art. 33, en la **Sección 2.ª** del Capítulo II (arts. 30 a 38). Sindicarse (art. 28.1), la producción y creación literaria, artística, científica y técnica (art. 20.1.b) y elegir residencia (art. 19) están en la Sección 1.ª (arts. 15 a 29)."
+    },
+    {
+     "id": "P2027_1-ej1-03",
+     "n": 3,
+     "reserva": false,
+     "q": "Según el artículo 68 de la CE, ¿cuál es la circunscripción electoral en nuestro sistema electoral?",
+     "op": {
+      "a": "La provincia.",
+      "b": "El municipio.",
+      "c": "La Comunidad Autónoma.",
+      "d": "Distrito Municipal."
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 2,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2022-ej1-03",
+     "nota_clave": "*Pregunta real: OEP 2022, n.º 3.*"
+    },
+    {
+     "id": "P2027_1-ej1-04",
+     "n": 4,
+     "reserva": false,
+     "q": "Señale cuál de las siguientes competencias, NO pertenecen al Tribunal Constitucional:",
+     "op": {
+      "a": "Recurso previo de inconstitucionalidad.",
+      "b": "Recurso contra disposiciones reglamentarias.",
+      "c": "Recurso de amparo.",
+      "d": "Impugnaciones del artículo 161 de la Constitución."
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 2,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2017-ej1-ej1-07",
+     "nota_clave": "*Pregunta real: OEP 2017, n.º 7.*"
+    },
+    {
+     "id": "P2027_1-ej1-05",
+     "n": 5,
+     "reserva": false,
+     "q": "¿Qué es lo que caracteriza a un decreto-ley?",
+     "op": {
+      "a": "No puede afectar al ordenamiento de las instituciones básicas del Estado.",
+      "b": "Es dictado por las Cortes Generales en casos de urgente necesidad.",
+      "c": "Es dictado por el Presidente del Gobierno en casos de extraordinaria y urgente necesidad.",
+      "d": "Es dictado por el Gobierno por encargo de las Cortes Generales."
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 3,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2015-ej1-I-II-07",
+     "nota_clave": "*Pregunta real: OEP 2015, n.º 7.*"
+    },
+    {
+     "id": "P2027_1-ej1-06",
+     "n": 6,
+     "reserva": false,
+     "q": "Señale hasta cuándo continuará en sus funciones el Gobierno cesante:",
+     "op": {
+      "a": "La toma de posesión del nuevo Gobierno.",
+      "b": "Que lo determine la ley.",
+      "c": "Que se constituyan las nuevas Cámaras.",
+      "d": "Que transcurran 30 días, una vez celebradas las elecciones generales."
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 3,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2008-ej1-I-II-03",
+     "nota_clave": "*Pregunta real: OEP 2008, n.º 3.*"
+    },
+    {
+     "id": "P2027_1-ej1-07",
+     "n": 7,
+     "reserva": false,
+     "q": "Indique la afirmación correcta. De acuerdo con el Estatuto Básico del Empleado Público, los funcionarios públicos tienen derecho a obtener permiso:",
+     "op": {
+      "a": "Por traslado de domicilio sin cambio de residencia, dos días.",
+      "b": "Para la realización de exámenes prenatales y técnicas de preparación al parto por las funcionarias embarazadas.",
+      "c": "Por asuntos particulares, ocho días.",
+      "d": "De paternidad por el nacimiento, acogimiento o adopción de un hijo, que tendrá una duración de seis meses."
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 4,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2007-ej1-ej1-23",
+     "nota_clave": "*Pregunta real: OEP 2007, n.º 23.*"
+    },
+    {
+     "id": "P2027_1-ej1-08",
+     "n": 8,
+     "reserva": false,
+     "q": "Según establece el artículo 78 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, señale cuál de los siguientes NO es uno de los principios de provisión de puestos de trabajo del personal funcionario de carrera:",
+     "op": {
+      "a": "Mérito.",
+      "b": "Conocimiento.",
+      "c": "Igualdad.",
+      "d": "Publicidad."
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 4,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2025-ej1-08",
+     "nota_clave": "*Pregunta real: Mayo 2026, n.º 8.*"
+    },
+    {
+     "id": "P2027_1-ej1-09",
+     "n": 9,
+     "reserva": false,
+     "q": "Entre las prestaciones de la acción protectora que menciona el artículo 8.1 del Real Decreto Legislativo 1/2013 por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, se encuentran:",
+     "op": {
+      "a": "el subsidio mínimo.",
+      "b": "la asistencia social y prestación farmacológica.",
+      "c": "el subsidio profesional y compensación por gastos de transporte.",
+      "d": "la recuperación profesional."
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 5,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2015-ej1-I-II-09",
+     "nota_clave": "*Pregunta real: OEP 2015, n.º 9.*"
+    },
+    {
+     "id": "P2027_1-ej1-10",
+     "n": 10,
+     "reserva": false,
+     "q": "Con carácter general el documento nacional de identidad tendrá un período de validez, a contar desde la fecha de la expedición o de cada una de sus renovaciones, de:",
+     "op": {
+      "a": "Dos años cuando el solicitante no haya cumplido los cinco años de edad.",
+      "b": "Cuatro años, cuando el titular haya cumplido los cinco años de edad y no haya alcanzado los treinta al momento de la expedición o renovación.",
+      "c": "Nueve años, cuando el titular haya cumplido los treinta y no haya alcanzado los setenta.",
+      "d": "Permanente cuando el titular haya cumplido los sesenta años."
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 6,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2022-ej1-11",
+     "nota_clave": "*Pregunta real: OEP 2022, n.º 11.*"
+    },
+    {
+     "id": "P2027_1-ej1-11",
+     "n": 11,
+     "reserva": false,
+     "q": "De acuerdo con el artículo 4 de la Ley 6/2020, de 11 de noviembre, reguladora de determinados aspectos de los servicios electrónicos de confianza, el periodo de vigencia de los certificados cualificados:",
+     "op": {
+      "a": "No será superior a 5 años.",
+      "b": "No será superior a 3 años.",
+      "c": "Es ilimitado.",
+      "d": "No será superior a 6 años."
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 6,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2022-ej1-12",
+     "nota_clave": "*Pregunta real: OEP 2022, n.º 12.*"
+    },
+    {
+     "id": "P2027_1-ej1-12",
+     "n": 12,
+     "reserva": false,
+     "q": "¿Qué principio relativo al tratamiento de datos personales definido en el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE (Reglamento general de protección de datos) se refiere a que los datos serán adecuados, pertinentes y limitados a lo necesario en relación con los fines para los que son tratados?",
+     "op": {
+      "a": "Limitación de la finalidad.",
+      "b": "Exactitud.",
+      "c": "Minimización de datos.",
+      "d": "Adecuación de datos."
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 7,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2024-ej1-15",
+     "nota_clave": "*Pregunta real: OEP 2024, n.º 15.*"
+    },
+    {
+     "id": "P2027_1-ej1-13",
+     "n": 13,
+     "reserva": false,
+     "q": "Señale la respuesta INCORRECTA sobre el uso obligatorio de firma requerida a los interesados por parte de las Administraciones Públicas que recoge el artículo 11 de Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas:",
+     "op": {
+      "a": "Conocer el estado de la tramitación.",
+      "b": "Desistir de acciones.",
+      "c": "Presentar declaraciones responsables o comunicaciones.",
+      "d": "Formular solicitudes."
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 8,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2024-ej1-10",
+     "nota_clave": "*Pregunta real: OEP 2024, n.º 10.*"
+    },
+    {
+     "id": "P2027_1-ej1-14",
+     "n": 14,
+     "reserva": false,
+     "q": "Según el artículo 2 del Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos, el principio de personalización y proactividad se entiende como la capacidad de las Administraciones Públicas para:",
+     "op": {
+      "a": "Proporcionar servicios precumplimentados y anticiparse a las posibles necesidades del usuario final, partiendo del conocimiento adquirido de este último.",
+      "b": "Personalizar la imagen y el diseño de la sede electrónica según las preferencias de cada interesado.",
+      "c": "Compartir datos y posibilitar el intercambio personalizado de información.",
+      "d": "Verificar la identidad del usuario mediante múltiples factores de autenticación personalizados en función del riesgo del trámite."
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 8,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2025-ej1-22",
+     "nota_clave": "*Pregunta real: Mayo 2026, n.º 22.*"
+    },
+    {
+     "id": "P2027_1-ej1-15",
+     "n": 15,
+     "reserva": false,
+     "q": "Señale la respuesta correcta respecto a las notificaciones según la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas:",
+     "op": {
+      "a": "Toda notificación deberá ser cursada dentro del plazo de quince días a partir de la fecha en que el acto haya sido dictado.",
+      "b": "Cuando los interesados en un procedimiento sean desconocidos, se ignore el lugar de la notificación o bien, intentada ésta, no se hubiese podido practicar, la notificación se hará por medio de un anuncio publicado en el BOE.",
+      "c": "Las notificaciones se practicarán preferentemente en papel y, en todo caso, cuando el interesado resulte obligado a recibirlas por esta vía.",
+      "d": "Cuando la notificación se practique en el domicilio del interesado, de no hallarse presente éste en el momento de entregarse la notificación, podrá hacerse cargo de ella cualquier persona mayor de dieciséis años que se encuentre en el domicilio y haga constar su identidad."
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 8,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2024-ej1-16",
+     "nota_clave": "*Pregunta real: OEP 2024, n.º 16.*"
+    },
+    {
+     "id": "P2027_1-ej1-16",
+     "n": 16,
+     "reserva": false,
+     "q": "Marque la respuesta correcta relacionada con el nodo eIDAS español:",
+     "op": {
+      "a": "Para las Administraciones Públicas, la integración con el nodo eIDAS español se realiza a través de @Firma.",
+      "b": "Permite el reconocimiento de identidades en soportes físicos emitidas por otros países.",
+      "c": "Facilita la aceptación del DNI electrónico en servicios de Administración Electrónica de otras administraciones integrantes de la OCDE.",
+      "d": "Utiliza un sistema de intercambio de mensajes conforme al estándar SAML 2.0."
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 9,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2024-ej1-18",
+     "nota_clave": "*Pregunta real: OEP 2024, n.º 18.*"
+    },
+    {
+     "id": "P2027_1-ej1-17",
+     "n": 17,
+     "reserva": false,
+     "q": "Ordene de menor a mayor según la capacidad de almacenamiento:",
+     "op": {
+      "a": "Petabyte, Exabyte, Yottabyte, Zettabyte.",
+      "b": "Petabyte, Exabyte, Zettabyte, Yottabyte.",
+      "c": "Exabyte, Petabyte, Zettabyte, Yottabyte.",
+      "d": "Exabyte, Zettabyte, Yottabyte, Petabyte."
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 10,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2015-ej1-I-II-24",
+     "nota_clave": "*Pregunta real: OEP 2015, n.º 24.*\n\nEl orden de los prefijos es kilo, mega, giga, tera, **peta, exa, zetta, yotta** (b). Cada paso multiplica por 1.000 (o por 1.024 en binario).\n\n- a) Pone yotta antes que zetta.\n- c) Pone exa antes que peta.\n- d) Coloca el petabyte, el menor, al final."
+    },
+    {
+     "id": "P2027_1-ej1-18",
+     "n": 18,
+     "reserva": false,
+     "q": "Indique de entre los siguientes números cuál es el menor:",
+     "op": {
+      "a": "2A0 en sistema hexadecimal.",
+      "b": "1226 en sistema octal.",
+      "c": "690 en sistema decimal.",
+      "d": "1010110100 en sistema binario."
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 10,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2016-ej1-I-II-23",
+     "nota_clave": "*Pregunta real: OEP 2016, n.º 23.*\n\nSe pasan todos a decimal:\n\n- a) 2A0₁₆ = 2·256 + 10·16 = **672**.\n- b) 1226₈ = 512 + 128 + 16 + 6 = **662**.\n- c) **690**.\n- d) 1010110100₂ = 512 + 128 + 32 + 16 + 4 = **692**.\n\nEl menor es **662**, el octal (b)."
+    },
+    {
+     "id": "P2027_1-ej1-19",
+     "n": 19,
+     "reserva": false,
+     "q": "Indique cuál es la velocidad de transmisión de datos del estándar de interconexión de dispositivos USB 3.1 Gen 2:",
+     "op": {
+      "a": "480Mbps",
+      "b": "480Gbps",
+      "c": "10 Gbps",
+      "d": "100 Mbps"
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 11,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2015-ej1-I-II-30",
+     "nota_clave": "*Pregunta real: OEP 2015, n.º 30.*\n\n**USB 3.1 Gen 2** (hoy USB 3.2 Gen 2, «USB 10Gbps») da **10 Gbit/s** (c). 480 Mbit/s es USB 2.0; 480 Gbps no existe; 100 Mbps no corresponde a ninguna versión USB."
+    },
+    {
+     "id": "P2027_1-ej1-20",
+     "n": 20,
+     "reserva": false,
+     "q": "¿Cómo se denomina a los escáneres que son de gran tamaño y permiten escaneos por modelos de color CYMK o RGB, y que debido principalmente a su gran resolución óptica son muy utilizados en estudios de diseño gráfico o artístico?",
+     "op": {
+      "a": "de cama plana.",
+      "b": "de mano.",
+      "c": "de impacto.",
+      "d": "de tambor."
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 11,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2015-ej1-I-II-27",
+     "nota_clave": "*Pregunta real: OEP 2015, n.º 27.*\n\nLos **escáneres de tambor** (d) montan el original en un cilindro giratorio y usan fotomultiplicadores (PMT). Dan la **máxima resolución óptica** y rango dinámico, por eso se usan en preimpresión, diseño gráfico y arte. Los de cama plana y de mano dan menos calidad; «de impacto» es un tipo de impresora, no de escáner."
+    },
+    {
+     "id": "P2027_1-ej1-21",
+     "n": 21,
+     "reserva": false,
+     "q": "¿Cuál de las siguientes es una tecnología de almacenamiento en disco mediante bus serie?",
+     "op": {
+      "a": "SATA",
+      "b": "ATA",
+      "c": "SCSI",
+      "d": "DLT"
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 11,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2022-ej1-27",
+     "nota_clave": "*Pregunta real: OEP 2022, n.º 27.*\n\n**SATA** (*Serial ATA*) es el bus serie de discos (a). ATA (PATA/IDE) y SCSI clásico son buses **paralelos**; DLT es una tecnología de **cinta** magnética, no un bus."
+    },
+    {
+     "id": "P2027_1-ej1-22",
+     "n": 22,
+     "reserva": false,
+     "q": "¿Cuál de las siguientes extensiones de ficheros pertenece a un fichero de tipo hoja de cálculo?",
+     "op": {
+      "a": "odt",
+      "b": "doc",
+      "c": "ods",
+      "d": "rtf"
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 12,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2016-ej1-I-II-40",
+     "nota_clave": "*Pregunta real: OEP 2016, n.º 40.*\n\n**.ods** es la hoja de cálculo de OpenDocument (ISO/IEC 26300). **.odt** es el texto de OpenDocument, **.doc** el texto de Word 97-2003 y **.rtf** el texto enriquecido."
+    },
+    {
+     "id": "P2027_1-ej1-23",
+     "n": 23,
+     "reserva": false,
+     "q": "¿Qué formato de fichero es de gráficos vectoriales?",
+     "op": {
+      "a": "SVG",
+      "b": "EXIF",
+      "c": "HEIF",
+      "d": "JPEG"
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 12,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2017-ej1-ej1-28",
+     "nota_clave": "*Pregunta real: OEP 2017, n.º 28.*\n\n**SVG** (Scalable Vector Graphics) es el formato vectorial del W3C, basado en XML: escala sin perder calidad.\n\n**EXIF** son metadatos de las fotos, **HEIF** es un contenedor de imágenes de mapa de bits (base de HEIC) y **JPEG** es mapa de bits."
+    },
+    {
+     "id": "P2027_1-ej1-24",
+     "n": 24,
+     "reserva": false,
+     "q": "Indique cuál de los siguientes algoritmos utilizan urnas para depositar en ellas los registros en el proceso de ordenación:",
+     "op": {
+      "a": "Radix sort",
+      "b": "Fusión",
+      "c": "Burbuja",
+      "d": "Quicksort"
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 12,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2015-ej1-I-II-34",
+     "nota_clave": "*Pregunta real: OEP 2015, n.º 34.*\n\n**Radix sort** (por residuos) reparte los registros en **urnas** o cubetas, una por valor de dígito (10 en base 10), y los recoge en orden en cada pasada, dígito a dígito.\n\nFusión (mergesort), burbuja y quicksort ordenan por comparaciones."
+    },
+    {
+     "id": "P2027_1-ej1-25",
+     "n": 25,
+     "reserva": false,
+     "q": "Relacionado con la gestión de memoria, la técnica de paginación puede provocar:",
+     "op": {
+      "a": "La tabla de páginas se quede sin memoria provocando un error de Memory Exception.",
+      "b": "Fragmentación interna.",
+      "c": "Fragmentación externa.",
+      "d": "Fragmentación interna y externa a la vez."
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 13,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2015-ej1-I-II-41",
+     "nota_clave": "*Pregunta real: OEP 2015, n.º 41.*\n\n**b)** La **paginación** produce **fragmentación interna**: las páginas son de tamaño fijo y la última página de un proceso suele quedar a medio llenar. No hay fragmentación externa porque cualquier marco libre sirve.\n\n- a) No es un efecto propio de la paginación.\n- c) La fragmentación externa es típica de la **segmentación** y de las particiones variables.\n- d) La paginación no produce las dos."
+    },
+    {
+     "id": "P2027_1-ej1-26",
+     "n": 26,
+     "reserva": false,
+     "q": "¿Cuál de las versiones siguientes es la más reciente del sistema operativo macOS?",
+     "op": {
+      "a": "macOS Sierra",
+      "b": "macOS Monterey",
+      "c": "macOS Big Sur",
+      "d": "macOS Ventura"
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 13,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2022-ej1-31",
+     "nota_clave": "*Pregunta real: OEP 2022, n.º 31.*\n\n**d)** De las cuatro, la más reciente es **Ventura** (macOS 13, 2022). Orden: Sierra (10.12, 2016) → Big Sur (11, 2020) → Monterey (12, 2021) → Ventura (13, 2022).\n\nDespués vinieron Sonoma (14, 2023), Sequoia (15, 2024) y, con la nueva numeración por año, macOS 26 Tahoe (2025) y siguientes. Entre estas cuatro opciones la respuesta sigue siendo Ventura, pero si te preguntan \"la más reciente\" hoy, revisa la tabla de versiones de la lección."
+    },
+    {
+     "id": "P2027_1-ej1-27",
+     "n": 27,
+     "reserva": false,
+     "q": "En UNIX una llamada fork(), señale la FALSA:",
+     "op": {
+      "a": "Retorna al proceso padre el PID del proceso creado.",
+      "b": "Crea un nuevo proceso hijo.",
+      "c": "Crea un nuevo proceso copia de sí mismo.",
+      "d": "Devuelve al proceso hijo el ID del proceso padre."
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 13,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2017-ej1-ej1-30",
+     "nota_clave": "*Pregunta real: OEP 2017, n.º 30.*\n\n**d)** Es la FALSA: fork() **devuelve 0 al hijo**, no el ID del padre. Si el hijo quiere el PID de su padre llama a getppid().\n\n- a) Verdadera: al padre le devuelve el PID del hijo (y -1 si falla).\n- b) y c) Verdaderas: crea un proceso hijo que es copia del que llama."
+    },
+    {
+     "id": "P2027_1-ej1-28",
+     "n": 28,
+     "reserva": false,
+     "q": "Las bases de datos relacionales ofrecen propiedades ACID. Dicho acrónimo se refiere a:",
+     "op": {
+      "a": "Atomicidad, Consistencia, Aislamiento y Durabilidad.",
+      "b": "Atomicidad, Coherencia, Integridad y Distribución.",
+      "c": "Disponibilidad, Coherencia, Intensidad y Durabilidad.",
+      "d": "Atomicidad, Consistencia, Aislamiento y Disponibilidad."
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 14,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2022-ej1-33",
+     "nota_clave": "*Pregunta real: OEP 2022, n.º 33.*\n\n**a)** ACID = **Atomicidad, Consistencia, Aislamiento (Isolation) y Durabilidad**. La trampa de la d) es «Disponibilidad», que es la A del teorema **CAP**, no de ACID. «Coherencia», «Integridad», «Distribución» o «Intensidad» son inventos."
+    },
+    {
+     "id": "P2027_1-ej1-29",
+     "n": 29,
+     "reserva": false,
+     "q": "¿Qué es el lenguaje OQL en el contexto de las bases de datos orientadas a objetos?",
+     "op": {
+      "a": "OQL no es un lenguaje en el contexto de las bases de datos orientadas a objetos.",
+      "b": "Un lenguaje de definición de datos.",
+      "c": "Un lenguaje de consulta de datos.",
+      "d": "Un lenguaje de manipulación de datos."
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 14,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2024-ej1-30",
+     "nota_clave": "*Pregunta real: OEP 2024, n.º 30.*\n\n**c)** (clave oficial provisional). **OQL** (*Object Query Language*, estándar ODMG) es un **lenguaje de consulta** declarativo con sintaxis parecida a SQL (`SELECT ... FROM ... WHERE`). La definición de esquemas corresponde a **ODL**, y las actualizaciones se hacen con métodos del lenguaje anfitrión, no con OQL."
+    },
+    {
+     "id": "P2027_1-ej1-30",
+     "n": 30,
+     "reserva": false,
+     "q": "El aprendizaje supervisado se caracteriza por:",
+     "op": {
+      "a": "Entrenar con datos etiquetados, que incluyen la salida esperada",
+      "b": "Entrenar sin ninguna etiqueta",
+      "c": "Aprender por recompensas que da un entorno",
+      "d": "No necesitar datos de entrenamiento"
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 34,
+     "obsoleta": false,
+     "clave": "claude",
+     "de": "t34-n-005",
+     "nota_clave": "*Pregunta de práctica de Claude: el tema 34 es nuevo y no tiene preguntas reales.*\n\n**Supervisado** = datos **etiquetados** (entrada y salida correcta). Sus tareas son la clasificación y la regresión. Sin etiquetas es no supervisado; con recompensas, por refuerzo."
+    },
+    {
+     "id": "P2027_1-ej1-31",
+     "n": 31,
+     "reserva": false,
+     "q": "Un sistema de IA que decide quién accede a una prestación pública o que filtra candidatos en un proceso de selección es, según el reglamento europeo:",
+     "op": {
+      "a": "De riesgo mínimo",
+      "b": "Una práctica prohibida",
+      "c": "De riesgo limitado",
+      "d": "De alto riesgo"
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 34,
+     "obsoleta": false,
+     "clave": "claude",
+     "de": "t34-n-038",
+     "nota_clave": "*Pregunta de práctica de Claude: el tema 34 es nuevo y no tiene preguntas reales.*\n\nEl **anexo III** incluye como **alto riesgo** el empleo, la educación, el acceso a servicios y **prestaciones públicas**, el crédito, la justicia y la migración. Se permiten, pero con requisitos estrictos."
+    },
+    {
+     "id": "P2027_1-ej1-32",
+     "n": 32,
+     "reserva": false,
+     "q": "¿Cuál de las siguientes características es propia de OLAP y no de OLTP?",
+     "op": {
+      "a": "Diseño normalizado en tercera forma normal",
+      "b": "Gran número de INSERT y UPDATE concurrentes",
+      "c": "Tiempo de respuesta de milisegundos por transacción",
+      "d": "Datos históricos, agregados y desnormalizados para el análisis"
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 34,
+     "obsoleta": false,
+     "clave": "claude",
+     "de": "t34-n-076",
+     "nota_clave": "*Pregunta de práctica de Claude: el tema 34 es nuevo y no tiene preguntas reales.*\n\n**OLAP**: datos **históricos e integrados**, **desnormalizados** (estrella), consultas de **solo lectura** que agregan millones de filas y cargas por lotes. Las otras opciones describen OLTP."
+    },
+    {
+     "id": "P2027_1-ej1-33",
+     "n": 33,
+     "reserva": false,
+     "q": "Un atributo representado con una elipse discontinua en un diagrama entidad-relación significa que es un atributo:",
+     "op": {
+      "a": "Clave primaria.",
+      "b": "Compuesto.",
+      "c": "Multivaluado.",
+      "d": "Derivado."
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 15,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2025-ej1-39",
+     "nota_clave": "*Pregunta real: Mayo 2026, n.º 39.*\n\n**d)** En notación de Chen, la elipse **discontinua** representa un atributo **derivado** (se calcula a partir de otros, como la edad a partir de la fecha de nacimiento).\n\n- a) El identificador se marca con el nombre subrayado.\n- b) El compuesto tiene elipses que cuelgan de él.\n- c) El multivaluado se dibuja con elipse doble."
+    },
+    {
+     "id": "P2027_1-ej1-34",
+     "n": 34,
+     "reserva": false,
+     "q": "En la teoría de la normalización se utiliza el concepto de dependencia funcional, ¿cuál de las siguientes NO es una de sus características?",
+     "op": {
+      "a": "Son propiedades inherentes al contenido semántico de los datos, que se han de cumplir para cualquier extensión del esquema de relación.",
+      "b": "Se tratan de restricciones de integridad que permiten conocer qué interrelaciones existen entre los atributos del mundo real.",
+      "c": "Todas las restricciones de integridad se pueden representar mediante estas dependencias.",
+      "d": "Son invariantes en el tiempo."
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 15,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2017-ej1-ej1-42",
+     "nota_clave": "*Pregunta real: OEP 2017, n.º 42.*\n\n**c)** NO es cierto que **todas** las restricciones de integridad se representen con dependencias funcionales: hay dependencias multivaluadas, de reunión, de dominio, reglas de negocio, etc.\n\na), b) y d) sí son características: son propiedades semánticas que se cumplen para cualquier extensión, reflejan interrelaciones del mundo real y son invariantes en el tiempo."
+    },
+    {
+     "id": "P2027_1-ej1-35",
+     "n": 35,
+     "reserva": false,
+     "q": "En los modelos entidad relación que se usan para modelar conceptualmente un esquema relacional:",
+     "op": {
+      "a": "Se produce dependencia por existencia cuando una entidad fuerte no puede existir sin otra entidad débil.",
+      "b": "Se produce dependencia por identificación cuando las ocurrencias de la entidad fuerte no se pueden identificar solo mediante sus propios atributos, si no que se tiene que añadir la clave de la ocurrencia de otra entidad débil.",
+      "c": "La cardinalidad es el número de entidades con la cual otra entidad se puede asociar mediante una relación binaria.",
+      "d": "El grado es el número de valores que puede tomar el atributo de una entidad."
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 15,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2016-ej1-III-03",
+     "nota_clave": "*Pregunta real: OEP 2016, n.º 53.*\n\n**c)** La cardinalidad indica con cuántas ocurrencias de la otra entidad se puede asociar una entidad en una relación binaria.\n\n- a) y b) Están invertidas: es la entidad **débil** la que depende (en existencia o en identificación) de la **fuerte**, no al revés.\n- d) El grado de una relación es el número de entidades que participan, no el número de valores de un atributo."
+    },
+    {
+     "id": "P2027_1-ej1-36",
+     "n": 36,
+     "reserva": false,
+     "q": "La función gotoxy del lenguaje C se encuentra disponible en la librería:",
+     "op": {
+      "a": "stdio.h",
+      "b": "stdlib.h",
+      "c": "conio.h",
+      "d": "ctype.h"
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 16,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2015-ej1-III-37",
+     "nota_clave": "*Pregunta real: OEP 2015, n.º 87.*\n\n`gotoxy` (posicionar el cursor) está en **`conio.h`**, cabecera **no estándar** de los compiladores Borland para MS-DOS (junto a `getch` y `clrscr`). `stdio.h` es E/S, `stdlib.h` memoria y utilidades, `ctype.h` clasificación de caracteres."
+    },
+    {
+     "id": "P2027_1-ej1-37",
+     "n": 37,
+     "reserva": false,
+     "q": "Indique cuál de las siguientes afirmaciones es FALSA en relación con la instrucción switch en JAVA:",
+     "op": {
+      "a": "switch nos permite repetir la ejecución de una serie de instrucciones mientras que se cumpla la expresión condicional o aparezca una sentencia break.",
+      "b": "switch es equivalente a programar usando sentencias if anidadas.",
+      "c": "La sentencia break asociada al último case (o default) no es necesaria.",
+      "d": "La expresión asociada a la instrucción switch debe generar valores tipo char, byte, short o int."
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 16,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2016-ej1-III-27",
+     "nota_clave": "*Pregunta real: OEP 2016, n.º 77.*\n\nFalsa la a): `switch` es una **selección múltiple**, no un bucle: no repite nada. b) y c) son ciertas: equivale a `if-else` anidados y el `break` del último `case`/`default` sobra. Ojo con la d): era la definición clásica, pero **ya en 2016 era incompleta** (Java 5 admite `enum` y envoltorios; Java 7, `String`; Java 21, patrones). Hoy también sería falsa; la oficial es la a)."
+    },
+    {
+     "id": "P2027_1-ej1-38",
+     "n": 38,
+     "reserva": false,
+     "q": "En lenguaje C, dentro de un programa, los comentarios se introducen entre los caracteres:",
+     "op": {
+      "a": "# y # .",
+      "b": "/* y */ .",
+      "c": "(* y *) .",
+      "d": "{ y } ."
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 16,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2007-ej1-ej1-61",
+     "nota_clave": "*Pregunta real: OEP 2007, n.º 61.*\n\nEn C el comentario de bloque va entre **`/*` y `*/`**; desde C99 también vale `//` para una línea. `(* *)` y `{ }` son comentarios de **Pascal**; `#` comenta en shell, Python o Perl (en C marca directivas del preprocesador)."
+    },
+    {
+     "id": "P2027_1-ej1-39",
+     "n": 39,
+     "reserva": false,
+     "q": "En una base de datos en la que se almacena información de clientes a través de la tabla Clientes, existen, entre otras, las siguientes columnas: \"id\", \"Nombre\", \"Apellido1\", etc. ¿Cuál de las siguientes sentencias SQL devuelve el número de nombres (sólo Nombre, sin incluir apellidos) diferentes que hay en la tabla?",
+     "op": {
+      "a": "SELECT DISTINCT(Nombre) FROM Clientes",
+      "b": "SELECT SUM(UNIQUE(Nombre)) FROM Clientes",
+      "c": "SELECT COUNT(DISTINCT(Nombre)) FROM Clientes",
+      "d": "SELECT SUM(DISTINCT(Nombre)) FROM Clientes"
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 17,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2017-ej1-ej1-47",
+     "nota_clave": "*Pregunta real: OEP 2017, n.º 47.*\n\n**`COUNT(DISTINCT Nombre)`** cuenta los valores distintos no nulos (c). a) lista los nombres distintos, no los cuenta. b) UNIQUE no es función. d) SUM sobre texto no tiene sentido."
+    },
+    {
+     "id": "P2027_1-ej1-40",
+     "n": 40,
+     "reserva": false,
+     "q": "De acuerdo al estándar ANSI SQL, ¿cuál de las siguientes opciones es equivalente a la operación JOIN?",
+     "op": {
+      "a": "LEFT JOIN",
+      "b": "FULL JOIN",
+      "c": "INNER JOIN",
+      "d": "OUTER JOIN"
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 17,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2016-ej1-III-16",
+     "nota_clave": "*Pregunta real: OEP 2016, n.º 66.*\n\n`JOIN` a secas equivale a **INNER JOIN**: la palabra INNER es opcional. LEFT, FULL y OUTER JOIN son combinaciones externas."
+    },
+    {
+     "id": "P2027_1-ej1-41",
+     "n": 41,
+     "reserva": false,
+     "q": "Referente a los comandos DML del lenguaje SQL, señale la respuesta correcta:",
+     "op": {
+      "a": "DML es acrónimo de Data Manager Language.",
+      "b": "Permiten crear nuevas bases de datos, añadiendo y eliminando elementos.",
+      "c": "El comando TRUNCATE es un comando DML.",
+      "d": "El comando SELECT es un comando DML."
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 17,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2024-ej1-37",
+     "nota_clave": "*Pregunta real: OEP 2024, n.º 37.*\n\nd) Correcta: **SELECT es DML** (si no aparece DQL). a) Falsa: es *Data Manipulation Language*. b) Crear bases de datos es DDL. c) TRUNCATE es DDL."
+    },
+    {
+     "id": "P2027_1-ej1-42",
+     "n": 42,
+     "reserva": false,
+     "q": "Respecto de la herencia en la programación orientada a objetos, ¿cuál de las siguientes afirmaciones es incorrecta?",
+     "op": {
+      "a": "Por medio de la herencia unos objetos obtienen las características de otros ya existentes.",
+      "b": "Con la herencia se consigue una mayor reutilización del código.",
+      "c": "Tanto C++ como Java permiten la herencia múltiple.",
+      "d": "La herencia permite que existan clases que nunca sean instanciadas directamente."
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 18,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2008-ej1-III-25",
+     "nota_clave": "*Pregunta real: OEP 2008, n.º 75.*\n\nEs incorrecto que **Java** permita herencia múltiple de clases: solo **C++** la tiene (Java la suple con interfaces).\n\nLo demás es cierto: se obtienen características de clases existentes, se reutiliza código y permite clases abstractas que nunca se instancian."
+    },
+    {
+     "id": "P2027_1-ej1-43",
+     "n": 43,
+     "reserva": false,
+     "q": "En el contexto de la programación orientada a objetos, ¿qué entendemos por superclase?",
+     "op": {
+      "a": "Una clase padre de la que pueden derivar una serie de subclases.",
+      "b": "Una clase padre en la que se definen todas las variantes de métodos y atributos de sus clases heredadas, denominadas subclases.",
+      "c": "Una clase que deriva de otra completando los métodos que deja sin definir.",
+      "d": "Una clase resultado de fusión de dos o más clases padres."
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 18,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2017-ej1-ej1-50",
+     "nota_clave": "*Pregunta real: OEP 2017, n.º 50.*\n\n**Superclase**: clase padre de la que pueden derivar subclases.\n\n- No define «todas las variantes» de sus hijas: cada subclase añade o redefine lo suyo.\n- Una clase que deriva de otra y completa sus métodos es una **subclase** (concreta).\n- La fusión de varias clases padre describe la herencia múltiple, no la superclase."
+    },
+    {
+     "id": "P2027_1-ej1-44",
+     "n": 44,
+     "reserva": false,
+     "q": "¿Cuál de las siguientes afirmaciones NO es correcta con respecto a la herencia en Programación Orientada a Objetos (OO)?",
+     "op": {
+      "a": "La clase que hereda contará con los atributos y métodos de la clase de la que hereda y podrá añadir otros nuevos.",
+      "b": "La clase que hereda contará con los atributos y métodos de la que la que hereda y podrá modificar los métodos heredados.",
+      "c": "La herencia entre dos clases puede ser múltiple, aunque no todos los lenguajes orientados a objetos ofrecen esta posibilidad.",
+      "d": "La herencia entre dos clases puede ser múltiple y todo lenguaje orientado a objetos debe ofrecer esta posibilidad."
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 18,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2015-ej1-III-28",
+     "nota_clave": "*Pregunta real: OEP 2015, n.º 78.*\n\nEs falsa la que dice que **todo lenguaje OO debe** ofrecer herencia múltiple: Java y C# solo tienen herencia simple de clases.\n\nLas demás son ciertas: la subclase hereda atributos y métodos, puede añadir otros y modificar (sobrescribir) los heredados, y la herencia múltiple existe (C++, Python) aunque no todos la ofrecen."
+    },
+    {
+     "id": "P2027_1-ej1-45",
+     "n": 45,
+     "reserva": false,
+     "q": "Señale la respuesta INCORRECTA referente al objeto POCO en .NET:",
+     "op": {
+      "a": "Es una estructura de datos de .NET que solo contiene propiedades o campos públicos.",
+      "b": "Es el acrónimo de Plain Old CLR Object.",
+      "c": "No hereda de otra clase o implementa una interfaz.",
+      "d": "Podrá contener miembros como: métodos. eventos y delegados."
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 19,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2022-ej1-49",
+     "nota_clave": "*Pregunta real: OEP 2022, n.º 49.*\n\nUn **POCO** (Plain Old CLR Object) solo contiene **propiedades o campos públicos** y no hereda de clases ni implementa interfaces de un framework. Según Microsoft, **no** debe contener otros miembros como métodos, eventos o delegados: por eso esa afirmación es la incorrecta.\n\nEs el equivalente .NET del POJO de Java."
+    },
+    {
+     "id": "P2027_1-ej1-46",
+     "n": 46,
+     "reserva": false,
+     "q": "¿Cuál es el componente encargado de compilar el código intermedio a código máquina en tiempo de ejecución en la arquitectura Java EE/Jakarta EE?",
+     "op": {
+      "a": "El Garbage Collector.",
+      "b": "El bytecode.",
+      "c": "El JIT (Just-In-Time Compiler).",
+      "d": "El SDK (Software Development Kit)."
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 19,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2025-ej1-47",
+     "nota_clave": "*Pregunta real: Mayo 2026, n.º 47.*\n\nEl **JIT (Just-In-Time)** compila a código máquina, durante la ejecución, el bytecode de los métodos más usados.\n\n- El *Garbage Collector* libera memoria.\n- El *bytecode* es el código intermedio, no quien lo compila.\n- El *SDK/JDK* es el kit de desarrollo."
+    },
+    {
+     "id": "P2027_1-ej1-47",
+     "n": 47,
+     "reserva": false,
+     "q": "¿Qué afirmación es correcta en relación con el protocolo SOAP?",
+     "op": {
+      "a": "Es un protocolo de comunicación basado en HTML.",
+      "b": "Especifica el formato del mensaje de la comunicación entre ordenadores.",
+      "c": "Se utiliza para intercambio de información ente ordenadores con el mismo sistema operativo.",
+      "d": "Define los protocolos de transporte utilizados en el envío del mensaje."
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 20,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2008-ej1-III-33",
+     "nota_clave": "*Pregunta real: OEP 2008, n.º 83.*\n\n**b)** SOAP especifica el **formato de los mensajes** XML (sobre, cabecera, cuerpo) que intercambian las aplicaciones.\n\n- a) Se basa en **XML**, no en HTML.\n- c) Precisamente sirve para comunicar sistemas **heterogéneos**.\n- d) No define el transporte: viaja sobre HTTP, SMTP, JMS, etc."
+    },
+    {
+     "id": "P2027_1-ej1-48",
+     "n": 48,
+     "reserva": false,
+     "q": "Respecto de la arquitectura de aplicaciones con tres capas, ¿cuál de las siguientes afirmaciones es correcta?",
+     "op": {
+      "a": "Las funciones de la aplicación se dividen en lógica de presentación y en lógica de negocio.",
+      "b": "Este modelo implica que cada capa vaya alojada en un servidor diferente.",
+      "c": "Cuando se actualiza una capa siempre es necesario recompilar el resto de capas.",
+      "d": "La capa de la lógica de negocio es la responsable de tratar los datos."
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 20,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2008-ej1-III-36",
+     "nota_clave": "*Pregunta real: OEP 2008, n.º 86.*\n\n**d)** La **lógica de negocio** procesa y trata los datos (reglas, cálculos, validaciones) antes de presentarlos o persistirlos.\n\n- a) Son **tres** lógicas: presentación, negocio y datos.\n- b) Las capas son lógicas: no exigen un servidor por capa.\n- c) Al cambiar una capa no hay que recompilar las demás si no cambia su interfaz."
+    },
+    {
+     "id": "P2027_1-ej1-49",
+     "n": 49,
+     "reserva": false,
+     "q": "Sobre la declaración de variables en el lenguaje de programación PHP:",
+     "op": {
+      "a": "Los nombres de las variables pueden comenzar por cualquier carácter, incluidos números y guion bajo.",
+      "b": "Las variables comienzan con el símbolo $.",
+      "c": "Es necesario declarar las variables y establecer el tipo de datos que lo almacenará antes de usarlas.",
+      "d": "Para declarar una variable de ámbito global, hay que anteponer la palabra #define."
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 21,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2016-ej1-III-07",
+     "nota_clave": "*Pregunta real: OEP 2016, n.º 57.*\n\n**b)** Toda variable PHP empieza por `$`, seguida de una letra o guion bajo (nunca un número). PHP es de tipado dinámico: no se declara el tipo. Las globales se usan con `global $x` o `$GLOBALS`; `#define` es del preprocesador de C."
+    },
+    {
+     "id": "P2027_1-ej1-50",
+     "n": 50,
+     "reserva": false,
+     "q": "¿Cuál de los siguientes NO es un concepto directamente relacionado con la Web Semántica?",
+     "op": {
+      "a": "RDF",
+      "b": "SPARQL",
+      "c": "OWL",
+      "d": "WebM"
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 21,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2017-ej1-ej1-69",
+     "nota_clave": "*Pregunta real: OEP 2017, n.º 69.*\n\n**d)** WebM es un formato de vídeo. RDF (modelo de tripletas), SPARQL (consulta de RDF) y OWL (ontologías) forman la pila de la Web Semántica del W3C."
+    },
+    {
+     "id": "P2027_1-ej1-51",
+     "n": 51,
+     "reserva": false,
+     "q": "¿Qué evento de HTML utilizaría para producir un efecto al situar el puntero del ratón sobre un elemento?",
+     "op": {
+      "a": "onclick.",
+      "b": "onmouseover.",
+      "c": "onmousedown.",
+      "d": "onmouseout."
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 21,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2024-ej1-49",
+     "nota_clave": "*Pregunta real: OEP 2024, n.º 49.*\n\n**b)** `onmouseover` salta cuando el puntero entra sobre el elemento. **a)** `onclick` es un clic; **c)** `onmousedown`, pulsar el botón; **d)** `onmouseout`, salir del elemento."
+    },
+    {
+     "id": "P2027_1-ej1-52",
+     "n": 52,
+     "reserva": false,
+     "q": "El grupo de métodos basados en evaluadores expertos que inspeccionan o examinan aspectos relacionados con la usabilidad de una interfaz de usuario se conoce como:",
+     "op": {
+      "a": "Evaluación heurística.",
+      "b": "Test de usabilidad.",
+      "c": "Lay-Out de la Interfaz.",
+      "d": "Evaluación diagnóstica."
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 22,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2007-ej1-ej1-55",
+     "nota_clave": "*Pregunta real: OEP 2007, n.º 55.*\n\n**a)** La **evaluación heurística** es el método en que **expertos** revisan la interfaz frente a principios reconocidos (por ejemplo, las 10 heurísticas de Nielsen), sin usuarios.\n\n- b) El test de usabilidad se hace **con usuarios**.\n- c) y d) No son grupos de métodos de evaluación."
+    },
+    {
+     "id": "P2027_1-ej1-53",
+     "n": 53,
+     "reserva": false,
+     "q": "¿A cuál de los principios descritos en la WCAG 2.0 está vinculada la pauta 3.3. Entrada de datos asistida?",
+     "op": {
+      "a": "Robusto",
+      "b": "Operable",
+      "c": "Perceptible",
+      "d": "Comprensible"
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 22,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2016-ej1-III-47",
+     "nota_clave": "*Pregunta real: OEP 2016, n.º 97.*\n\n**d)** La pauta 3.3 **Entrada de datos asistida** (ayudar a evitar y corregir errores) pertenece al principio **Comprensible**, como todas las pautas 3.x."
+    },
+    {
+     "id": "P2027_1-ej1-54",
+     "n": 54,
+     "reserva": false,
+     "q": "En un Diagrama de Flujo de Datos o DFD se denomina proceso primitivo a:",
+     "op": {
+      "a": "A cualquiera de los procesos que aparecen en el nivel 1 de descomposición.",
+      "b": "Al proceso principal del Diagrama de Contexto a descomponer.",
+      "c": "Aquel proceso que no necesita descomposición.",
+      "d": "Aquel proceso que coordina y sincroniza las actividades de otros procesos."
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 23,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2017-ej1-ej1-39",
+     "nota_clave": "*Pregunta real: OEP 2017, n.º 39.*\n\n**c)** Un **proceso primitivo** es el que **no necesita más descomposición**; se describe con una especificación de proceso.\n\n- a) Los procesos del nivel 1 son subsistemas, normalmente todavía descomponibles.\n- b) El proceso único del diagrama de contexto representa todo el sistema.\n- d) Coordinar y sincronizar otros procesos es la definición de **proceso de control**."
+    },
+    {
+     "id": "P2027_1-ej1-55",
+     "n": 55,
+     "reserva": false,
+     "q": "Entre los productos existentes para la gestión de integración continua de software (entrega continua desde el código hasta el despliegue) se encuentra:",
+     "op": {
+      "a": "Magnolia",
+      "b": "Bamboo",
+      "c": "DevExpress",
+      "d": "InterSystems Ensemble"
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 23,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2017-ej1-ej1-R02",
+     "nota_clave": "*Pregunta real: OEP 2017, reserva n.º 2.*\n\n**b)** **Bamboo** es el servidor de integración y entrega continua de Atlassian.\n\n- a) Magnolia es un gestor de contenidos (CMS).\n- c) DevExpress vende componentes de interfaz de usuario para .NET y JavaScript.\n- d) InterSystems Ensemble es una plataforma de integración de aplicaciones (sustituida por IRIS)."
+    },
+    {
+     "id": "P2027_1-ej1-56",
+     "n": 56,
+     "reserva": false,
+     "q": "Las herramientas Middle CASE se usan para:",
+     "op": {
+      "a": "Automatizar tareas en el análisis y diseño de aplicaciones.",
+      "b": "Ayudar en las fases de planificación y análisis de requisitos.",
+      "c": "Automatizar la generación de código y crear programas de detección de errores.",
+      "d": "Depurar programas y realizar planes de pruebas."
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 23,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2008-ej1-III-R01",
+     "nota_clave": "*Pregunta real: OEP 2008, reserva n.º 1.*\n\n**a)** Las **Middle CASE** (M-CASE) automatizan tareas de **análisis y diseño** (DFD, E/R, UML).\n\n- b) Planificación y análisis de requisitos: **Upper CASE**.\n- c) y d) Generación de código, depuración y pruebas: **Lower CASE**."
+    },
+    {
+     "id": "P2027_1-ej1-57",
+     "n": 57,
+     "reserva": false,
+     "q": "De los siguientes comandos Linux, ¿cuál permite cambiar el sistema al nivel de ejecución 3?",
+     "op": {
+      "a": "rlevel 3",
+      "b": "inittab 3",
+      "c": "switch_root 3",
+      "d": "init 3"
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 24,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2017-ej1-ej1-77",
+     "nota_clave": "*Pregunta real: OEP 2017, n.º 77.*\n\n**d)** `init 3` (o `telinit 3`) pasa al **nivel de ejecución 3** (multiusuario con red, modo texto). `rlevel` no existe, `inittab` es el fichero de configuración del antiguo SysV init (no un comando) y `switch_root` cambia la raíz del sistema durante el arranque. Con systemd el equivalente es `systemctl isolate multi-user.target`."
+    },
+    {
+     "id": "P2027_1-ej1-58",
+     "n": 58,
+     "reserva": false,
+     "q": "Señale cómo se denomina la implementación libre del protocolo de archivos compartidos de Microsoft Windows, renombrado recientemente a CIFS, para sistemas de tipo UNIX de forma que se vean como servidores o actúen como clientes en redes de Windows:",
+     "op": {
+      "a": "Samba.",
+      "b": "LDAP.",
+      "c": "Active Directory.",
+      "d": "Kerberos."
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 24,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2008-ej1-I-II-42",
+     "nota_clave": "*Pregunta real: OEP 2008, n.º 42.*\n\n**a)** **Samba** es la implementación libre de SMB/CIFS para sistemas tipo Unix, que les permite actuar como servidores o clientes en redes Windows. LDAP (b) es un protocolo de directorio, Active Directory (c) es el servicio de directorio de Microsoft y Kerberos (d) un protocolo de autenticación."
+    },
+    {
+     "id": "P2027_1-ej1-59",
+     "n": 59,
+     "reserva": false,
+     "q": "El comando pwd en UNIX sirve para:",
+     "op": {
+      "a": "Mostrar el directorio de trabajo actual.",
+      "b": "Cambiar la contraseña/password de un usuario.",
+      "c": "Mostrar las últimas líneas de un fichero.",
+      "d": "Mostrar las variables de entorno de un programa."
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 24,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2015-ej1-I-II-48",
+     "nota_clave": "*Pregunta real: OEP 2015, n.º 48.*\n\n**a)** `pwd` (*print working directory*) muestra el **directorio de trabajo actual**. Cambiar la contraseña es `passwd` (b), las últimas líneas de un fichero se ven con `tail` (c) y las variables de entorno con `env` o `printenv` (d)."
+    },
+    {
+     "id": "P2027_1-ej1-60",
+     "n": 60,
+     "reserva": false,
+     "q": "De entre los siguientes, ¿qué nivel de RAID utiliza el denominado \"disk mirroring\" como mecanismo de tolerancia a fallos?",
+     "op": {
+      "a": "RAID 0",
+      "b": "RAID 1",
+      "c": "RAID 5",
+      "d": "RAID 6"
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 25,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2015-ej1-I-II-28",
+     "nota_clave": "*Pregunta real: OEP 2015, n.º 28.*"
+    },
+    {
+     "id": "P2027_1-ej1-61",
+     "n": 61,
+     "reserva": false,
+     "q": "En sistemas de almacenamiento virtualizado, ¿cuál de las siguientes es una diferencia entre un snapshot y una copia de seguridad?",
+     "op": {
+      "a": "El snapshot garantiza la conservación permanente de los datos de un sistema, mientras que la copia de seguridad es temporal.",
+      "b": "El snapshot sustituye completamente a la copia de seguridad cuando existe redundancia en el almacenamiento.",
+      "c": "El snapshot replica los datos en un sistema independiente, mientras que la copia de seguridad se mantiene en el mismo sistema.",
+      "d": "Un snapshot es una captura del estado completo de un sistema o conjunto de datos en un momento específico, mientras que un backup consiste en crear una réplica exacta de los datos originales con el propósito de restaurarlos en caso de pérdida, daño o error."
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 25,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2025-ej1-63",
+     "nota_clave": "*Pregunta real: Mayo 2026, n.º 63.*"
+    },
+    {
+     "id": "P2027_1-ej1-62",
+     "n": 62,
+     "reserva": false,
+     "q": "De entre las siguientes, ¿cuál es una plataforma de contenedores?",
+     "op": {
+      "a": "OpenShift",
+      "b": "Bickbucket",
+      "c": "AMQ",
+      "d": "MDM"
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 26,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2017-ej1-ej1-73",
+     "nota_clave": "*Pregunta real: OEP 2017, n.º 73.*"
+    },
+    {
+     "id": "P2027_1-ej1-63",
+     "n": 63,
+     "reserva": false,
+     "q": "Señale la respuesta correcta respecto a las arquitecturas de microservicios:",
+     "op": {
+      "a": "Tienen nombres únicos (como direcciones URL) que se usan para resolver su ubicación.",
+      "b": "Deben ser escritos en lenguajes de programación específicos.",
+      "c": "Interactúan con otros microservicios por medio de protocolos cerrados.",
+      "d": "Service Fabric es la plataforma de microservicios de Apache."
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 26,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2017-ej1-ej1-58",
+     "nota_clave": "*Pregunta real: OEP 2017, n.º 58.*"
+    },
+    {
+     "id": "P2027_1-ej1-64",
+     "n": 64,
+     "reserva": false,
+     "q": "De entre los siguientes, ¿cuál es un protocolo de gestión de redes?",
+     "op": {
+      "a": "OCSP",
+      "b": "SNMP",
+      "c": "SMTP",
+      "d": "RFID"
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 27,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2017-ej1-ej1-81",
+     "nota_clave": "*Pregunta real: OEP 2017, n.º 81.*"
+    },
+    {
+     "id": "P2027_1-ej1-65",
+     "n": 65,
+     "reserva": false,
+     "q": "Un Centro de Atención al Usuario se encarga directamente, en relación a los usuarios, de:",
+     "op": {
+      "a": "Realizarles sus copias de seguridad.",
+      "b": "Instalarles aplicaciones.",
+      "c": "Gestionar sus incidencias.",
+      "d": "Inventariar sus recursos."
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 28,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2007-ej1-ej1-77",
+     "nota_clave": "*Pregunta real: OEP 2007, n.º 77.*\n\n**c) Gestionar sus incidencias.** El **CAU** (Centro de Atención a Usuarios) o *Service Desk* es el **punto único de contacto** que registra, clasifica, resuelve o escala las incidencias y peticiones de los usuarios.\n\nLas copias de seguridad, la instalación de aplicaciones o el inventario pueden hacerlos otras áreas; no son la función directa del CAU."
+    },
+    {
+     "id": "P2027_1-ej1-66",
+     "n": 66,
+     "reserva": false,
+     "q": "¿Cuál de las siguientes es una herramienta de ticketing para la gestión de incidentes de seguridad en las entidades del ámbito de aplicación del Esquema Nacional de Seguridad?",
+     "op": {
+      "a": "ATENEA.",
+      "b": "MONICA.",
+      "c": "LUCIA.",
+      "d": "INES."
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 28,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2024-ej1-67",
+     "nota_clave": "*Pregunta real: OEP 2024, n.º 67.*\n\n**c) LUCIA:** herramienta de *ticketing* para la **gestión de ciberincidentes** en las entidades del ámbito del ENS, que mejora la coordinación con el CCN-CERT.\n\n- a) ATENEA: plataforma de **retos** de seguridad (CTF).\n- b) MÓNICA: gestión de **eventos** e información de seguridad (SIEM).\n- d) INÉS: **informe nacional del estado de seguridad** de las entidades del ENS."
+    },
+    {
+     "id": "P2027_1-ej1-67",
+     "n": 67,
+     "reserva": false,
+     "q": "De acuerdo con el CCN-CERT, solo se autorizan los métodos de Key Exchange que proporcionen una fortaleza de seguridad de, al menos:",
+     "op": {
+      "a": "192 bits.",
+      "b": "128 bits.",
+      "c": "112 bits.",
+      "d": "256 bits."
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 28,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2025-ej1-R02",
+     "nota_clave": "*Pregunta real: Mayo 2026, reserva n.º 2.*\n\n**c) 112 bits.** Según las recomendaciones criptográficas del CCN-CERT para el ENS, solo se autorizan métodos de intercambio de claves con una fortaleza de al menos **112 bits** (equivale a RSA o Diffie-Hellman de 2048 bits o a curva elíptica de 224 bits).\n\nEs el **mínimo**, no lo recomendado a largo plazo: para larga duración se aconsejan 128 bits o más (RSA de 3072 bits, curvas de 256). 128, 192 y 256 bits corresponden a AES-128, AES-192 y AES-256."
+    },
+    {
+     "id": "P2027_1-ej1-68",
+     "n": 68,
+     "reserva": false,
+     "q": "¿Cuál de los siguientes organismos está especializado en telecomunicaciones de la Organización de las Naciones Unidas (ONU), encargado de regular las telecomunicaciones a nivel internacional entre las distintas administraciones y empresas operadoras?",
+     "op": {
+      "a": "ICANN",
+      "b": "ITU",
+      "c": "IEEE",
+      "d": "TIA"
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 29,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2022-ej1-75",
+     "nota_clave": "*Pregunta real: OEP 2022, n.º 75.*\n\n**b) ITU (UIT):** es la agencia especializada de la **ONU** para las telecomunicaciones (Ginebra, 1865), con los sectores ITU-T (normas), ITU-R (radio y espectro) e ITU-D (desarrollo).\n\n- a) ICANN gestiona nombres de dominio y direcciones IP: es una entidad privada sin ánimo de lucro, no de la ONU.\n- c) IEEE es una asociación profesional que hace normas como 802.\n- d) TIA es una asociación de la industria de EE. UU. (normas de cableado TIA-568)."
+    },
+    {
+     "id": "P2027_1-ej1-69",
+     "n": 69,
+     "reserva": false,
+     "q": "¿Cuál de estos equipos de interconexión trabaja a nivel de red (nivel 3 del modelo OSI)?",
+     "op": {
+      "a": "Enrutadores (Routers).",
+      "b": "Puentes (Bridges).",
+      "c": "Conmutadores (Switches).",
+      "d": "Concentradores (Hubs)."
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 29,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2022-ej1-71",
+     "nota_clave": "*Pregunta real: OEP 2022, n.º 71.*\n\n**a)** El **router** (encaminador) trabaja en el **nivel 3 (red)**: encamina paquetes por dirección IP y separa dominios de difusión.\n\n- b) y c) Puentes y conmutadores trabajan en el **nivel 2** (direcciones MAC). Un switch de capa 3 sí encamina, pero la opción habla de conmutadores en general.\n- d) El concentrador (hub) trabaja en el **nivel 1** (físico)."
+    },
+    {
+     "id": "P2027_1-ej1-70",
+     "n": 70,
+     "reserva": false,
+     "q": "Indique qué afirmación es incorrecta respecto a los sistemas inalámbricos WI-FI:",
+     "op": {
+      "a": "Su velocidad nominal es menor que la de Bluetooth.",
+      "b": "El protocolo IEEE 802.11g es compatible con el IEEE 802.11b.",
+      "c": "Puede operar en los modos ad-hoc e infraestructura.",
+      "d": "El protocolo 802.11b utiliza técnicas de espectro ensanchado para transmitir la señal."
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 29,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2007-ej1-ej1-99",
+     "nota_clave": "*Pregunta real: OEP 2007, n.º 99.*\n\n**a) es la INCORRECTA:** Wi-Fi tiene una velocidad nominal **mayor** que Bluetooth (54 Mbps en 802.11g frente a 1-3 Mbps de Bluetooth clásico en 2007).\n\nLas demás son ciertas: b) 802.11g es compatible con 802.11b (misma banda de 2,4 GHz); c) Wi-Fi admite los modos ad hoc e infraestructura; d) 802.11b usa espectro ensanchado por secuencia directa (DSSS)."
+    },
+    {
+     "id": "P2027_1-ej1-71",
+     "n": 71,
+     "reserva": false,
+     "q": "El campo que desaparece en la cabecera estándar de la versión 6 del protocolo TCP/IP con respecto a la versión 4 es el campo:",
+     "op": {
+      "a": "fragmento, que pasa a ser un tipo de cabecera de extensión.",
+      "b": "etiqueta de flujo, que pasa a ser un tipo de cabecera de extensión.",
+      "c": "longitud de carga útil, que pasa a ser un tipo de cabecera de extensión.",
+      "d": "límite de saltos, que pasa a ser un tipo de cabecera de extensión."
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 30,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2017-ej1-ej1-89",
+     "nota_clave": "*Pregunta real: OEP 2017, n.º 89.*\n\n**a)** Los campos de **fragmentación** de IPv4 (identificación, flags y desplazamiento) desaparecen de la cabecera fija de IPv6 y pasan a la **cabecera de extensión de fragmentación**; además, en IPv6 solo fragmenta el origen. Etiqueta de flujo (b), longitud de carga útil (c) y límite de saltos (d) siguen en la cabecera fija."
+    },
+    {
+     "id": "P2027_1-ej1-72",
+     "n": 72,
+     "reserva": false,
+     "q": "Dada la red 10.0.0.0/8, se necesitan crear 600 subredes. ¿Cuál es la máscara de subred mínima que satisface este requisito?",
+     "op": {
+      "a": "/17",
+      "b": "/18",
+      "c": "/16",
+      "d": "/19"
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 30,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2025-ej1-73",
+     "nota_clave": "*Pregunta real: Mayo 2026, n.º 73.*\n\n**b)** 600 subredes: 2^9 = 512 no basta y 2^10 = 1.024 sí, así que hacen falta **10 bits de subred**. Desde una /8: 8 + 10 = **/18**. /17 (a) solo da 2^9 = 512 subredes; /16 (c) 256; /19 (d) da 2.048, pero no es la **mínima** máscara que cumple."
+    },
+    {
+     "id": "P2027_1-ej1-73",
+     "n": 73,
+     "reserva": false,
+     "q": "Dentro del modelo de referencia OSI, ¿qué capa tiene como función principal la negociación de la sintaxis de transferencia y la aplicación de transformaciones de datos tales como el cifrado y la compresión?",
+     "op": {
+      "a": "Capa de sesión.",
+      "b": "Capa de presentación.",
+      "c": "Capa de aplicación.",
+      "d": "Capa de transporte."
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 30,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2025-ej1-71",
+     "nota_clave": "*Pregunta real: Mayo 2026, n.º 71.*\n\n**b)** La **capa de presentación** (6) se ocupa de la **sintaxis** de los datos: negocia la sintaxis de transferencia y aplica transformaciones como la **codificación, el cifrado y la compresión**. La de sesión (a) gestiona el diálogo y la sincronización; la de aplicación (c) da servicio a los programas de usuario; la de transporte (d) ofrece comunicación extremo a extremo fiable."
+    },
+    {
+     "id": "P2027_1-ej1-74",
+     "n": 74,
+     "reserva": false,
+     "q": "Para obtener la dirección física (MAC) de un dispositivo, el comando a utilizar es:",
+     "op": {
+      "a": "ipconfig /all (en Unix).",
+      "b": "getmac_addrss (en Unix).",
+      "c": "ifconfig (en Windows).",
+      "d": "getmac (en Windows)."
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 30,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2017-ej1-ej1-87",
+     "nota_clave": "*Pregunta real: OEP 2017, n.º 87.*\n\n**d)** **getmac** (Windows) lista las direcciones MAC de las interfaces. a) ipconfig /all es de **Windows**, no de Unix; b) getmac_addrss no existe; c) ifconfig es de **Unix/Linux**, no de Windows (allí sería ipconfig)."
+    },
+    {
+     "id": "P2027_1-ej1-75",
+     "n": 75,
+     "reserva": false,
+     "q": "¿Cuál es una de las principales ventajas técnicas de TLS 1.3 respecto a TLS 1.2?",
+     "op": {
+      "a": "Aumenta el número de pasos de verificación en el handshake para asegurar que la clave sea más larga.",
+      "b": "Elimina el uso de certificados digitales, basándose únicamente en contraseñas de un solo uso (OTP).",
+      "c": "Obliga a que el cliente y el servidor se encuentren en la misma subred física.",
+      "d": "Permite completar el handshake en un solo viaje de ida y vuelta (1-RTT), reduciendo la latencia."
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 31,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2025-ej1-75",
+     "nota_clave": "*Pregunta real: Mayo 2026, n.º 75.*"
+    },
+    {
+     "id": "P2027_1-ej1-76",
+     "n": 76,
+     "reserva": false,
+     "q": "En una interacción cliente-servidor mediante HTTP, ¿qué clase de códigos de estado indican que se ha producido un error por parte del cliente?",
+     "op": {
+      "a": "Códigos 2xx",
+      "b": "Códigos 3xx",
+      "c": "Códigos 4xx",
+      "d": "Códigos 5xx"
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 31,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2025-ej1-76",
+     "nota_clave": "*Pregunta real: Mayo 2026, n.º 76.*"
+    },
+    {
+     "id": "P2027_1-ej1-77",
+     "n": 77,
+     "reserva": false,
+     "q": "En la Ley Orgánica 15/1999 de Protección de Datos de carácter personal, señale cuál de las siguientes infracciones de la ley esta considerada como muy grave:",
+     "op": {
+      "a": "El impedimento o la obstaculización del ejercicio de los derechos de acceso y oposición y la negativa a facilitar la información que sea solicitada.",
+      "b": "Mantener los ficheros, locales, programas o equipos que contengan datos de carácter personal sin las debidas condiciones de seguridad que por vía reglamentaria se determinen.",
+      "c": "La obstrucción al ejercicio de la función inspectora.",
+      "d": "La comunicación o cesión de los datos de carácter personal, fuera de los casos en que estén permitidas."
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 32,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2008-ej1-I-II-16",
+     "nota_clave": "*Pregunta real: OEP 2008, n.º 16.*"
+    },
+    {
+     "id": "P2027_1-ej1-78",
+     "n": 78,
+     "reserva": false,
+     "q": "Entre los riesgos de las redes inalámbricas, el \"eavesdropping\" sucede cuando un individuo no autorizado:",
+     "op": {
+      "a": "inyecta peticiones masivas de asociación a los AP (Access Point o puntos de acceso) dejándolos incapacitados para responder a las peticiones de los clientes legítimos.",
+      "b": "se coloca en medio de la comunicación inalámbrica entre emisor y receptor, suplantando a una de las partes y haciendo creer a la otra que está hablando con el comunicante legítimo.",
+      "c": "utiliza alguna herramienta (normalmente antenas de gran alcance) para capturar de forma pasiva el tráfico inalámbrico.",
+      "d": "suplanta una dirección MAC autorizada para lograr el acceso a un AP que tenga configurada una lista de direcciones MAC permitidas."
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 32,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2017-ej1-ej1-95",
+     "nota_clave": "*Pregunta real: OEP 2017, n.º 95.*"
+    },
+    {
+     "id": "P2027_1-ej1-79",
+     "n": 79,
+     "reserva": false,
+     "q": "¿Cuánta carga útil puede almacenar un jumboframe?",
+     "op": {
+      "a": "7.000 bytes.",
+      "b": "1.500 bytes.",
+      "c": "9.000 bytes.",
+      "d": "10.000 bytes."
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 33,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2024-ej1-57",
+     "nota_clave": "*Pregunta real: OEP 2024, n.º 57.*"
+    },
+    {
+     "id": "P2027_1-ej1-80",
+     "n": 80,
+     "reserva": false,
+     "q": "En referencia a los dispositivos utilizados en la interconexión, se define hub como:",
+     "op": {
+      "a": "Un dispositivo utilizado para concentrar y organizar el cableado en una red de área local.",
+      "b": "Tipo de dispositivo utilizado para enlazar LAN’s separadas y proveer un filtrado de paquetes entre ellas.",
+      "c": "Un programa o dispositivo de comunicaciones que transfiere datos entre redes que tienen funciones similares pero implantaciones diferentes.",
+      "d": "Un nodo en una red informática que sirve de punto de acceso a otra red."
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 33,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2007-ej1-ej1-92",
+     "nota_clave": "*Pregunta real: OEP 2007, n.º 92.*"
+    },
+    {
+     "id": "P2027_1-ej1-81",
+     "n": 1,
+     "reserva": true,
+     "q": "El protocolo NTP (Network Time Protocol) tiene asignado el puerto:",
+     "op": {
+      "a": "123",
+      "b": "137",
+      "c": "139",
+      "d": "143"
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 30,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2017-ej1-ej1-93",
+     "nota_clave": "*Pregunta real: OEP 2017, n.º 93.*\n\n**a)** NTP usa el puerto **123/UDP**. 137 y 139 son de NetBIOS (nombres y sesión) y 143 es IMAP."
+    },
+    {
+     "id": "P2027_1-ej1-82",
+     "n": 2,
+     "reserva": true,
+     "q": "En un DTD nos encontramos con un elemento definido como: <!ELEMENT libro (titulo, autor+, precio?, materia*)>. De esta definición se pueden inferir algunas afirmaciones, señale la INCORRECTA:",
+     "op": {
+      "a": "Todo libro deberá tener al menos una materia.",
+      "b": "Todo libro podrá o no tener un precio.",
+      "c": "Todo libro deberá tener al menos un autor.",
+      "d": "Todo libro tendrá necesariamente un título."
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 21,
+     "obsoleta": false,
+     "clave": "oficial-provisional",
+     "de": "LI2015-ej1-III-46",
+     "nota_clave": "*Pregunta real: OEP 2015, n.º 96.*\n\n**a)** `materia*` significa **cero o más**, así que un libro puede no tener materia. `titulo` (sin símbolo) es obligatorio una vez, `autor+` una o más veces y `precio?` cero o una."
+    },
+    {
+     "id": "P2027_1-ej1-83",
+     "n": 3,
+     "reserva": true,
+     "q": "Indique cuál de las siguientes afirmaciones sobre los distintos niveles de Diagramas de Flujos de Datos (DFD) es cierta, el DFD de más alto nivel (Nivel 0):",
+     "op": {
+      "a": "es conocido como diagrama 0.",
+      "b": "solo puede incluir una entidad externa.",
+      "c": "solo puede incluir un flujo de datos que representa procedencia y destino de la información.",
+      "d": "solo incluye un proceso que corresponde al sistema en estudio."
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 23,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2016-ej1-III-01",
+     "nota_clave": "*Pregunta real: OEP 2016, n.º 51.*\n\n**d)** El DFD de nivel 0 o **diagrama de contexto** tiene **un único proceso**, que representa todo el sistema en estudio, con las entidades externas y sus flujos.\n\n- a) En muchas obras el \"diagrama 0\" es el primer nivel de descomposición (nivel 1), no el de contexto: es el distractor.\n- b) Puede haber varias entidades externas.\n- c) Puede haber varios flujos de datos."
+    },
+    {
+     "id": "P2027_1-ej1-84",
+     "n": 4,
+     "reserva": true,
+     "q": "En seguridad de la información y las comunicaciones, se define integridad como:",
+     "op": {
+      "a": "Aseguramiento de que la información es accesible solamente para aquellas personas que está autorizadas.",
+      "b": "Garantía de que los usuarios autorizados tienen acceso a la información cuando lo solicitan.",
+      "c": "Garantía de que la información y sus métodos de proceso son exactos y completos y de que la información no ha sido modificada indebidamente.",
+      "d": "Garantía de que el emisor de una información está identificado de manera única e inequívoca."
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 28,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2007-ej1-ej1-80",
+     "nota_clave": "*Pregunta real: OEP 2007, n.º 80.*\n\n**c)** **Integridad**: garantía de que la información y sus métodos de proceso son **exactos y completos** y de que no se ha modificado indebidamente.\n\n- a) Es la **confidencialidad**.\n- b) Es la **disponibilidad**.\n- d) Es la **autenticidad** (identificación inequívoca del emisor)."
+    },
+    {
+     "id": "P2027_1-ej1-85",
+     "n": 5,
+     "reserva": true,
+     "q": "Según la nueva especificación de la interface USB, denominada USB-PD (Power Delivery), la potencia MÁXIMA que es capaz de alcanzar es:",
+     "op": {
+      "a": "18W",
+      "b": "36W",
+      "c": "60W",
+      "d": "100W"
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 11,
+     "obsoleta": false,
+     "clave": "oficial",
+     "de": "LI2017-ej1-ej1-24",
+     "nota_clave": "*Pregunta real: OEP 2017, n.º 24.*\n\nClave oficial d) **100 W** (20 V × 5 A), el máximo de USB PD 2.0/3.0 en 2017. **Desactualizada**: USB PD 3.1 (mayo de 2021) añadió el modo EPR, con hasta **48 V × 5 A = 240 W** y cable EPR. Si sale hoy sin citar versión, la respuesta es 240 W. 18, 36 y 60 W son perfiles intermedios (60 W = 20 V × 3 A, el máximo sin cable e-marker)."
+    }
+   ]
+  },
+  "b23": {
+   "titulo": "Supuesto práctico bloques II y III",
+   "valor": 2.5,
+   "fuente_clave": "claude",
+   "contexto": "El Ministerio de Vivienda pone en marcha REHABITA, un sistema para tramitar las ayudas a la rehabilitación energética de viviendas. La ciudadanía presentará las solicitudes en la sede electrónica y las comunidades autónomas consultarán su estado mediante servicios REST.\nEl backend se desarrollará con Java 21, Spring Boot 3 y Maven, sobre PostgreSQL 16; el frontend, con HTML5, CSS3 y JavaScript (ECMAScript 2023). El código se gestionará con Git en un GitLab corporativo, con integración continua. Las solicitudes y certificados energéticos se intercambiarán en JSON y XML. La dirección dispondrá de un cuadro de mando con los indicadores del programa.\nParte del modelo de datos propuesto:\nSOLICITANTE (nif PK, nombre, email, telefono)\nVIVIENDA (ref_catastral PK, direccion, municipio, anio_construccion)\nSOLICITUD (id PK, nif FK→SOLICITANTE, ref_catastral FK→VIVIENDA, fecha, estado, importe_solicitado)\nCERTIFICADO (id PK, ref_catastral FK→VIVIENDA, letra, consumo_kwh, fecha_emision)\nUsted forma parte del equipo técnico del proyecto.",
+   "preguntas": [
+    {
+     "id": "P2027_1-b23-01",
+     "n": 1,
+     "reserva": false,
+     "q": "Las solicitudes llegan a la cola de validación y se procesan por orden de presentación. ¿Qué estructura de datos debe usar el servicio de validación?",
+     "op": {
+      "a": "Una pila (LIFO)",
+      "b": "Un árbol AVL",
+      "c": "Un grafo dirigido acíclico",
+      "d": "Una cola (FIFO)"
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 12,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "Por orden de llegada es **FIFO**: una **cola**."
+    },
+    {
+     "id": "P2027_1-b23-02",
+     "n": 2,
+     "reserva": false,
+     "q": "La API devuelve el estado de una solicitud en JSON. ¿Cuál de los siguientes fragmentos es JSON válido?",
+     "op": {
+      "a": "{id: 1520, estado: 'EN_TRAMITE'}",
+      "b": "{\"id\": 1520, \"estado\": \"EN_TRAMITE\",}",
+      "c": "{\"id\": 1520, \"estado\": \"EN_TRAMITE\", \"importe\": 12500.5}",
+      "d": "<id>1520</id><estado>EN_TRAMITE</estado>"
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 12,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "En **JSON** las claves y las cadenas van entre **comillas dobles** y no se admite coma final. La última opción es XML."
+    },
+    {
+     "id": "P2027_1-b23-03",
+     "n": 3,
+     "reserva": false,
+     "q": "Al conceder una ayuda, el sistema cambia el estado de la solicitud y registra el compromiso de gasto. Si falla el segundo paso, el primero no debe quedar aplicado. ¿Qué propiedad lo garantiza?",
+     "op": {
+      "a": "Durabilidad",
+      "b": "Aislamiento",
+      "c": "Atomicidad",
+      "d": "Independencia lógica"
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 14,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "La **atomicidad** hace que la transacción se aplique entera o nada."
+    },
+    {
+     "id": "P2027_1-b23-04",
+     "n": 4,
+     "reserva": false,
+     "q": "Dos técnicos actualizan a la vez el importe de la misma solicitud y uno de los cambios se pierde. ¿Qué instrucción de PostgreSQL evita el problema bloqueando la fila al leerla?",
+     "op": {
+      "a": "SELECT ... WITH NOLOCK",
+      "b": "SELECT ... FOR UPDATE",
+      "c": "LOCK DATABASE",
+      "d": "SET AUTOCOMMIT ON"
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 14,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "**FOR UPDATE** bloquea las filas leídas hasta el fin de la transacción y evita la **actualización perdida**. WITH (NOLOCK) es de SQL Server y hace lo contrario."
+    },
+    {
+     "id": "P2027_1-b23-05",
+     "n": 5,
+     "reserva": false,
+     "q": "El campo consumo_kwh debe admitir valores con decimales, pero el equipo quiere evitar errores de redondeo en los importes de la ayuda. ¿Qué tipo de PostgreSQL es el adecuado para importe_solicitado?",
+     "op": {
+      "a": "NUMERIC(12,2)",
+      "b": "REAL",
+      "c": "DOUBLE PRECISION",
+      "d": "FLOAT(24)"
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 10,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "**NUMERIC/DECIMAL** guarda los decimales de forma exacta. REAL y DOUBLE PRECISION son coma flotante IEEE 754 y pueden redondear."
+    },
+    {
+     "id": "P2027_1-b23-06",
+     "n": 6,
+     "reserva": false,
+     "q": "La dirección pide un indicador «% de solicitudes resueltas en plazo» con meta del 85 % y semáforo en el cuadro de mando. Esto es:",
+     "op": {
+      "a": "Una dimensión",
+      "b": "Una tabla de hechos",
+      "c": "Un KPI",
+      "d": "Un cubo MOLAP"
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 34,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "Una métrica ligada a un **objetivo**, con **meta** y umbrales, es un **KPI**."
+    },
+    {
+     "id": "P2027_1-b23-07",
+     "n": 7,
+     "reserva": false,
+     "q": "En el modelo de datos, la relación entre SOLICITANTE y SOLICITUD es:",
+     "op": {
+      "a": "1:N, porque un solicitante puede presentar varias solicitudes y cada solicitud es de un solicitante",
+      "b": "N:M, porque necesita una tabla intermedia",
+      "c": "1:1",
+      "d": "Reflexiva"
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 15,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "SOLICITUD lleva la clave foránea nif: cada solicitud tiene **un** solicitante y un solicitante puede tener **muchas** solicitudes: **1:N**."
+    },
+    {
+     "id": "P2027_1-b23-08",
+     "n": 8,
+     "reserva": false,
+     "q": "Se propone añadir a SOLICITUD la columna municipio, copiada de VIVIENDA. ¿Qué forma normal se incumpliría?",
+     "op": {
+      "a": "La tercera forma normal, porque municipio depende transitivamente de la clave a través de ref_catastral",
+      "b": "La primera forma normal",
+      "c": "La segunda forma normal, porque la clave es compuesta",
+      "d": "Ninguna"
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 15,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "En SOLICITUD, id → ref_catastral → municipio: una **dependencia transitiva** de un atributo no clave, que incumple la **3FN**. La clave es simple, así que la 2FN no está en juego."
+    },
+    {
+     "id": "P2027_1-b23-09",
+     "n": 9,
+     "reserva": false,
+     "q": "Un método Java recibe la lista de solicitudes y devuelve solo las aprobadas. ¿Qué expresión con la API Stream es correcta?",
+     "op": {
+      "a": "solicitudes.stream().map(s -> s.getEstado() == Estado.APROBADA).toList()",
+      "b": "solicitudes.filter(s -> s.getEstado() == Estado.APROBADA)",
+      "c": "solicitudes.stream().reduce(Estado.APROBADA)",
+      "d": "solicitudes.stream().filter(s -> s.getEstado() == Estado.APROBADA).toList()"
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 16,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "**filter** conserva los elementos que cumplen el predicado; **map** los transformaría en booleanos. `toList()` existe en Stream desde Java 16."
+    },
+    {
+     "id": "P2027_1-b23-10",
+     "n": 10,
+     "reserva": false,
+     "q": "En Java 21, ¿qué ventaja aportan los hilos virtuales (virtual threads) al servicio REST, que pasa mucho tiempo esperando a la base de datos?",
+     "op": {
+      "a": "Permiten atender muchas peticiones bloqueantes concurrentes con muy poco coste por hilo",
+      "b": "Hacen que las consultas SQL sean más rápidas",
+      "c": "Sustituyen al recolector de basura",
+      "d": "Ejecutan el código en la GPU"
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 16,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "Los **hilos virtuales** (Project Loom, finales en Java 21) son ligeros y gestionados por la JVM: ideales para cargas con mucha **E/S bloqueante**."
+    },
+    {
+     "id": "P2027_1-b23-11",
+     "n": 11,
+     "reserva": false,
+     "q": "¿Qué consulta obtiene el número de solicitudes por municipio, solo de los municipios con más de 100?",
+     "op": {
+      "a": "SELECT v.municipio, COUNT(*) FROM SOLICITUD s JOIN VIVIENDA v ON s.ref_catastral = v.ref_catastral WHERE COUNT(*) > 100 GROUP BY v.municipio",
+      "b": "SELECT v.municipio, COUNT(*) FROM SOLICITUD s JOIN VIVIENDA v ON s.ref_catastral = v.ref_catastral GROUP BY v.municipio HAVING COUNT(*) > 100",
+      "c": "SELECT municipio, COUNT(*) FROM VIVIENDA GROUP BY municipio HAVING COUNT(*) > 100",
+      "d": "SELECT v.municipio, SUM(*) FROM SOLICITUD s, VIVIENDA v GROUP BY v.municipio > 100"
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 17,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "El filtro sobre un agregado va en **HAVING**, no en WHERE. La tercera cuenta viviendas, no solicitudes."
+    },
+    {
+     "id": "P2027_1-b23-12",
+     "n": 12,
+     "reserva": false,
+     "q": "Se quiere listar todas las viviendas, tengan o no certificado, con la letra del certificado cuando exista. ¿Qué tipo de combinación hace falta?",
+     "op": {
+      "a": "VIVIENDA INNER JOIN CERTIFICADO",
+      "b": "VIVIENDA CROSS JOIN CERTIFICADO",
+      "c": "VIVIENDA NATURAL JOIN SOLICITUD",
+      "d": "VIVIENDA LEFT JOIN CERTIFICADO"
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 17,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "**LEFT JOIN** conserva todas las filas de la tabla de la izquierda y pone NULL donde no hay coincidencia. INNER JOIN descartaría las viviendas sin certificado."
+    },
+    {
+     "id": "P2027_1-b23-13",
+     "n": 13,
+     "reserva": false,
+     "q": "Cada vez que cambia el estado de una solicitud debe registrarse en una tabla de auditoría, sin depender de la aplicación. ¿Qué objeto de base de datos se usa?",
+     "op": {
+      "a": "Un disparador (trigger) AFTER UPDATE",
+      "b": "Una vista materializada",
+      "c": "Un índice parcial",
+      "d": "Una secuencia"
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 17,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "Un **trigger AFTER UPDATE** se ejecuta automáticamente tras cada modificación y puede insertar en la tabla de auditoría."
+    },
+    {
+     "id": "P2027_1-b23-14",
+     "n": 14,
+     "reserva": false,
+     "q": "Las solicitudes pasan por los estados presentada, en trámite, requerida, concedida y denegada, con transiciones permitidas entre ellos. ¿Qué diagrama UML lo representa mejor?",
+     "op": {
+      "a": "Diagrama de casos de uso",
+      "b": "Diagrama de máquina de estados",
+      "c": "Diagrama de despliegue",
+      "d": "Diagrama de paquetes"
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 18,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "Los estados de un objeto y sus transiciones se modelan con un **diagrama de máquina de estados**."
+    },
+    {
+     "id": "P2027_1-b23-15",
+     "n": 15,
+     "reserva": false,
+     "q": "El cálculo del importe de la ayuda cambia según el tipo de actuación (envolvente, instalaciones o renovables) y se quiere poder añadir tipos nuevos sin modificar el código existente. ¿Qué patrón de diseño encaja?",
+     "op": {
+      "a": "Strategy",
+      "b": "Singleton",
+      "c": "Observer",
+      "d": "Facade"
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 18,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "**Strategy** encapsula cada algoritmo de cálculo en una clase intercambiable (principio abierto/cerrado). Singleton garantiza una única instancia; Observer notifica cambios."
+    },
+    {
+     "id": "P2027_1-b23-16",
+     "n": 16,
+     "reserva": false,
+     "q": "En Spring Boot, ¿qué anotación declara una clase que atiende peticiones REST y devuelve los objetos serializados en JSON?",
+     "op": {
+      "a": "@Repository",
+      "b": "@RestController",
+      "c": "@Entity",
+      "d": "@Transactional"
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 19,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "**@RestController** combina @Controller y @ResponseBody. @Repository es de acceso a datos, @Entity de JPA y @Transactional delimita transacciones."
+    },
+    {
+     "id": "P2027_1-b23-17",
+     "n": 17,
+     "reserva": false,
+     "q": "La entidad Solicitud se mapea a la tabla SOLICITUD con Jakarta Persistence. ¿Qué anotación marca su clave primaria?",
+     "op": {
+      "a": "@PrimaryKey",
+      "b": "@Key",
+      "c": "@Column(primary = true)",
+      "d": "@Id"
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 19,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "En **JPA** la clave primaria se marca con **@Id**, normalmente junto a @GeneratedValue."
+    },
+    {
+     "id": "P2027_1-b23-18",
+     "n": 18,
+     "reserva": false,
+     "q": "Las comunidades autónomas consultan el estado con GET /solicitudes/{id}. Si la solicitud no existe, ¿qué código HTTP debe devolver el servicio?",
+     "op": {
+      "a": "200 OK con cuerpo vacío",
+      "b": "500 Internal Server Error",
+      "c": "301 Moved Permanently",
+      "d": "404 Not Found"
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 20,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "Recurso inexistente: **404**. Un 500 indicaría un error del servidor."
+    },
+    {
+     "id": "P2027_1-b23-19",
+     "n": 19,
+     "reserva": false,
+     "q": "El formulario de solicitud debe validar en el navegador que el correo tiene un formato correcto, sin JavaScript. ¿Qué elemento HTML5 lo permite?",
+     "op": {
+      "a": "<input type=\"email\" required>",
+      "b": "<input type=\"text\" validate=\"email\">",
+      "c": "<email required>",
+      "d": "<input type=\"mail\">"
+     },
+     "ok": "a",
+     "anulada": false,
+     "tema": 21,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "HTML5 define **type=\"email\"**, que el navegador valida, y el atributo **required**."
+    },
+    {
+     "id": "P2027_1-b23-20",
+     "n": 20,
+     "reserva": false,
+     "q": "El pipeline de GitLab debe compilar y probar en cada push y desplegar solo desde la rama main. ¿En qué fichero se define?",
+     "op": {
+      "a": "Jenkinsfile",
+      "b": ".gitlab-ci.yml",
+      "c": "pom.xml",
+      "d": ".github/workflows/ci.yml"
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 23,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "GitLab CI/CD lee **.gitlab-ci.yml** en la raíz del repositorio. Jenkinsfile es de Jenkins y .github/workflows, de GitHub Actions."
+    },
+    {
+     "id": "P2027_1-b23-21",
+     "n": 1,
+     "reserva": true,
+     "q": "Se quiere que la tabla de solicitudes se vea en dos columnas en pantallas anchas y en una en móviles. ¿Qué regla CSS es correcta?",
+     "op": {
+      "a": "@screen mobile { .tabla { columns: 1; } }",
+      "b": "@media mobile and (width < 600) { .tabla { display: one; } }",
+      "c": "@media (max-width: 600px) { .tabla { grid-template-columns: 1fr; } }",
+      "d": "@responsive (600px) { .tabla { grid: 1; } }"
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 21,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "Las **media queries** usan `@media` con condiciones como `max-width`; `grid-template-columns: 1fr` deja una sola columna."
+    },
+    {
+     "id": "P2027_1-b23-22",
+     "n": 2,
+     "reserva": true,
+     "q": "¿Qué sentencia crea un índice para acelerar las búsquedas de solicitudes por nif?",
+     "op": {
+      "a": "ALTER TABLE SOLICITUD ADD INDEX nif;",
+      "b": "CREATE KEY idx_sol_nif FOR SOLICITUD(nif);",
+      "c": "INDEX SOLICITUD ON nif;",
+      "d": "CREATE INDEX idx_sol_nif ON SOLICITUD (nif);"
+     },
+     "ok": "d",
+     "anulada": false,
+     "tema": 17,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "La sintaxis estándar es **CREATE INDEX nombre ON tabla (columnas)**."
+    },
+    {
+     "id": "P2027_1-b23-23",
+     "n": 3,
+     "reserva": true,
+     "q": "Las referencias catastrales tienen 20 caracteres. Para comprobar rápidamente si una ya tiene solicitud, el servicio carga en memoria todas las existentes. ¿Qué estructura da búsquedas en tiempo medio constante?",
+     "op": {
+      "a": "Un ArrayList recorrido secuencialmente",
+      "b": "Un HashSet",
+      "c": "Una LinkedList ordenada",
+      "d": "Una pila"
+     },
+     "ok": "b",
+     "anulada": false,
+     "tema": 12,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "Un **HashSet** (tabla hash) busca en **O(1)** de media; un ArrayList recorrido es O(n)."
+    },
+    {
+     "id": "P2027_1-b23-24",
+     "n": 4,
+     "reserva": true,
+     "q": "Para que los informes no carguen la base de datos principal, se crea una réplica de solo lectura que recibe los cambios del primario. Es:",
+     "op": {
+      "a": "Fragmentación vertical",
+      "b": "Normalización",
+      "c": "Replicación primario-réplica",
+      "d": "Un clúster sin redundancia"
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 14,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "La **replicación** primario-réplica separa las lecturas analíticas de las escrituras."
+    },
+    {
+     "id": "P2027_1-b23-25",
+     "n": 5,
+     "reserva": true,
+     "q": "El buscador de solicitudes construye la consulta concatenando el texto que escribe el usuario. ¿Qué vulnerabilidad se introduce y cómo se evita?",
+     "op": {
+      "a": "XSS; se evita con HTTPS",
+      "b": "CSRF; se evita cifrando la base de datos",
+      "c": "Inyección SQL; se evita con consultas parametrizadas (PreparedStatement)",
+      "d": "Desbordamiento de búfer; se evita con más memoria"
+     },
+     "ok": "c",
+     "anulada": false,
+     "tema": 22,
+     "obsoleta": false,
+     "clave": "claude",
+     "nota_clave": "Concatenar la entrada en SQL permite **inyección SQL**. La defensa principal son las **consultas parametrizadas**."
+    }
+   ]
+  }
+ }
+}
