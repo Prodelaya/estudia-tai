@@ -385,6 +385,28 @@ Prácticas habituales no obligatorias en la Guía: historias de usuario, puntos 
 - **Escalado**: SAFe, LeSS, Nexus, Scrum@Scale.
 - **DevOps**: cultura que une desarrollo y operaciones. Automatiza integración, pruebas y despliegue. **DevSecOps** integra la seguridad en todo el ciclo ("shift left").
 
+### 4.6. Enfoques clásicos frente a ágiles
+
+El BOE de 2026 pide expresamente los «enfoques clásicos y ágiles». La pregunta típica será de comparación o de elección de enfoque para un proyecto concreto.
+
+| | **Clásico (predictivo, dirigido por el plan)** | **Ágil (adaptativo, iterativo)** |
+|---|---|---|
+| Requisitos | Se fijan **al principio** y se congelan; los cambios pasan por un control formal | **Evolucionan**; el cambio se acepta incluso tarde |
+| Planificación | Detallada de antemano: alcance fijo, se estiman plazo y coste | Por iteraciones cortas; plazo y coste fijos, **alcance variable** (triángulo invertido) |
+| Entregas | Una al final (o pocas) | **Frecuentes**, de software que funciona (incrementos) |
+| Documentación | Extensa y formal en cada fase (Métrica v3) | La necesaria; prima el software y la conversación |
+| Cliente | Interviene sobre todo al principio (requisitos) y al final (aceptación) | Colabora de forma continua (Product Owner) |
+| Medida del progreso | Fases e hitos cumplidos, documentos aprobados | **Software funcionando** |
+| Riesgo | Se descubre tarde (en las pruebas) | Se detecta pronto por la retroalimentación |
+| Pruebas | Fase propia tras la codificación | Continuas e integradas (TDD, integración continua) |
+| Equipo | Roles especializados y jerarquía | Pequeño, multifuncional y **autoorganizado** |
+
+**Cuándo conviene cada uno**: el clásico encaja con requisitos estables y bien conocidos, contratos de alcance cerrado, sistemas críticos o muy regulados y equipos distribuidos con poca relación con el cliente. El ágil encaja con requisitos inciertos o cambiantes, necesidad de valor temprano y un cliente disponible.
+
+**Enfoques híbridos**: lo habitual en la Administración. El marco de contratación y la planificación global son predictivos (pliegos, hitos y Métrica v3 como referencia documental) y la construcción se hace por *sprints*. Ejemplos: «Water-Scrum-Fall», o el PMBOK (7.ª edición), que contempla enfoques predictivos, adaptativos e híbridos. La norma **ISO/IEC/IEEE 12207** define los procesos del ciclo de vida del software sin imponer ningún modelo.
+
+**Trampa**: «ágil» no significa «sin planificación» ni «sin documentación». Se planifica en cada iteración y se documenta lo que aporta valor.
+
 ## 5. Pruebas del software
 
 ### 5.1. Conceptos básicos
@@ -853,6 +875,32 @@ desplegar:
 
 Las etapas (*stages*) se ejecutan en orden. Los jobs de una misma etapa, en paralelo. Los ejecuta un **GitLab Runner**.
 
+### 7.5. Prácticas de la integración continua
+
+El BOE de 2026 menciona expresamente la **integración continua**. Las prácticas clásicas (Martin Fowler, 2006, que recoge las de XP):
+
+- Un **único repositorio** con todo lo necesario para construir (código, scripts, configuración).
+- **Construcción automatizada** con un solo comando (Maven, Gradle, npm).
+- **Construcción autoverificable**: la build ejecuta las pruebas automáticas y falla si alguna falla.
+- **Todos integran en la rama principal al menos una vez al día**. Ramas cortas o *trunk-based development*.
+- **Cada commit dispara una build** en un servidor de integración, no solo en el equipo del desarrollador.
+- **Arreglar de inmediato una build rota**: es la prioridad del equipo («detener la línea»).
+- **Build rápida**: el objetivo es unos **10 minutos**. Las pruebas lentas se separan en etapas posteriores del pipeline.
+- **Probar en un clon del entorno de producción**.
+- **Visibilidad**: todo el equipo ve el estado de la build y el último **artefacto** generado.
+- **Despliegue automatizado**.
+
+**Etapas típicas de un pipeline**: obtener el código → compilar → pruebas unitarias → análisis estático y de calidad (**SonarQube**, *linters*) → análisis de seguridad (SAST, dependencias o SCA, secretos) → empaquetar el **artefacto** (JAR, imagen de contenedor) y publicarlo en un **repositorio de artefactos** (Nexus, Artifactory, el registro de contenedores) → pruebas de integración y de aceptación → despliegue en preproducción → despliegue en producción.
+
+**Conceptos relacionados**:
+
+- **Build once, deploy many**: se construye **un solo artefacto** y se promociona el mismo por los entornos; solo cambia la configuración.
+- **Feature flags** (*feature toggles*): permiten integrar código no terminado desactivado, sin ramas largas.
+- **Estrategias de despliegue**: **blue-green** (dos entornos idénticos; se conmuta el tráfico y se vuelve atrás al instante), **canary** (se despliega a un porcentaje pequeño de usuarios y se amplía si va bien) y **rolling** (se sustituyen las instancias poco a poco).
+- **Infraestructura como código** (Terraform, Ansible) para crear los entornos de forma reproducible.
+- **Métricas DORA** de rendimiento de entrega: frecuencia de despliegue, tiempo de espera de los cambios (*lead time*), tasa de fallo de los cambios y tiempo de recuperación.
+- **Shift left**: adelantar las pruebas y la seguridad al principio del ciclo.
+
 ## Trampas y respuestas desactualizadas
 
 - **Team Foundation Server (2018)**: era la respuesta correcta como "plataforma de control de versiones de Microsoft". Desde 2019 se llama **Azure DevOps Server**. Si sale hoy, cualquiera de los dos nombres vale; Visual SourceSafe está descatalogado.
@@ -878,3 +926,6 @@ Las etapas (*stages*) se ejecutan en orden. Los jobs de una misma etapa, en para
 - **Scrum 2020**: ya no habla de "roles" ni de "Development Team", sino de responsabilidades y "Developers". El Scrum Master es "líder que sirve". El Daily Scrum es para los Developers. Una pregunta basada en la guía de 2017 puede usar la terminología antigua.
 - **GitLab CI**: las palabras clave `only` y `except` están en desuso. Se usa `rules`.
 - **Herramientas inventadas** como distractor: SonarCode, SonarCuality, SonarSrc (2022), NBGITE (2016), `git -t`, `git start`, `.gituntrack`, `svn download`.
+- **Entrega continua ≠ despliegue continuo**: en la entrega, el paso a producción es manual; en el despliegue continuo, automático.
+- **Integración continua no es una herramienta**: es una práctica (integrar a diario con build y pruebas automáticas). Jenkins o GitHub Actions son solo el medio.
+- **Ágil no es «sin plan ni documentación»**: se planifica por iteraciones y se documenta lo que aporta valor.

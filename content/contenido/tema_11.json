@@ -2932,6 +2932,351 @@
    "explicacion": "**RAID no es copia de seguridad**: protege de fallos de disco, pero un borrado, un ransomware o una corrupción lógica se replican al instante en el espejo. Hace falta además un backup.",
    "epigrafe": "Almacenamiento",
    "dificultad": 2
+  },
+  {
+   "id": "t11-n-026",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "En una sala de reuniones con videoconferencia, la función que impide que el micrófono recoja el sonido de los altavoces y los participantes remotos oigan su propia voz es:",
+   "ctx": null,
+   "op": {
+    "a": "La supresión de ruido",
+    "b": "El control automático de ganancia",
+    "c": "La cancelación acústica de eco (AEC)",
+    "d": "El beamforming"
+   },
+   "ok": "c",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La **AEC** resta del micrófono la señal que sale del propio altavoz. La **supresión de ruido** elimina el ruido ambiente y el **AGC** iguala el volumen.",
+   "epigrafe": "Videoconferencia",
+   "dificultad": 1
+  },
+  {
+   "id": "t11-n-027",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Un array de micrófonos que orienta electrónicamente su captación hacia la persona que habla utiliza la técnica de:",
+   "ctx": null,
+   "op": {
+    "a": "Auto-framing",
+    "b": "Beamforming",
+    "c": "Simulcast",
+    "d": "Multiplexación por división de frecuencia"
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El ***beamforming*** combina las señales de varios micrófonos para «apuntar» hacia una dirección. El *auto-framing* es de la cámara: encuadra automáticamente a los participantes.",
+   "epigrafe": "Videoconferencia",
+   "dificultad": 2
+  },
+  {
+   "id": "t11-n-028",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Una cámara PTZ es aquella que:",
+   "ctx": null,
+   "op": {
+    "a": "Puede girar, inclinarse y hacer zoom de forma remota",
+    "b": "Solo funciona por PoE",
+    "c": "Graba en formato PTZ comprimido",
+    "d": "No necesita controlador porque usa UVC"
+   },
+   "ok": "a",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**PTZ** = *pan-tilt-zoom*: giro horizontal, inclinación y zoom, controlados a distancia o de forma automática (seguimiento del orador).",
+   "epigrafe": "Videoconferencia",
+   "dificultad": 1
+  },
+  {
+   "id": "t11-n-029",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Para una mesa de reuniones en la que deben captarse voces de todas las direcciones, el micrófono más adecuado es:",
+   "ctx": null,
+   "op": {
+    "a": "Omnidireccional (o un array de micrófonos de mesa o techo)",
+    "b": "Cardioide de mano",
+    "c": "Hipercardioide de cañón",
+    "d": "Un micrófono de contacto"
+   },
+   "ok": "a",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El **omnidireccional** capta en todas direcciones. El **cardioide** capta sobre todo lo que tiene delante y conviene en un puesto individual para rechazar el ruido lateral.",
+   "epigrafe": "Videoconferencia",
+   "dificultad": 2
+  },
+  {
+   "id": "t11-n-030",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Una cámara web USB funciona en Windows, Linux y macOS sin instalar controladores del fabricante porque implementa la clase estándar:",
+   "ctx": null,
+   "op": {
+    "a": "HID (Human Interface Device)",
+    "b": "MSC (Mass Storage Class)",
+    "c": "CDC (Communications Device Class)",
+    "d": "UVC (USB Video Class)"
+   },
+   "ok": "d",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**UVC** es la clase USB estándar de vídeo; **UAC**, la de audio. HID es para teclados y ratones, y MSC para almacenamiento.",
+   "epigrafe": "Videoconferencia",
+   "dificultad": 2
+  },
+  {
+   "id": "t11-n-031",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Una barra de videoconferencia «todo en uno» integra normalmente:",
+   "ctx": null,
+   "op": {
+    "a": "Solo una pantalla táctil",
+    "b": "Un router y un cortafuegos",
+    "c": "Cámara, micrófonos y altavoces en un único dispositivo",
+    "d": "Un servidor MCU para cien participantes"
+   },
+   "ok": "c",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La **barra** reúne cámara gran angular, array de micrófonos y altavoces; se conecta al portátil por USB (modo BYOD) o lleva un sistema propio de sala.",
+   "epigrafe": "Videoconferencia",
+   "dificultad": 1
+  },
+  {
+   "id": "t11-n-032",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Según la recomendación ITU-T G.114, para que una conversación sea natural la latencia en un sentido no debería superar aproximadamente:",
+   "ctx": null,
+   "op": {
+    "a": "15 ms",
+    "b": "150 ms",
+    "c": "1,5 s",
+    "d": "500 ms"
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La **G.114** fija unos **150 ms** en un sentido como límite para una interacción natural. Por encima de 400 ms la conversación se hace difícil.",
+   "epigrafe": "Videoconferencia",
+   "dificultad": 2
+  },
+  {
+   "id": "t11-n-033",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Por qué el audio y el vídeo de una videoconferencia se transportan normalmente sobre UDP (RTP) y no sobre TCP?",
+   "ctx": null,
+   "op": {
+    "a": "Porque UDP cifra los datos y TCP no",
+    "b": "Porque retransmitir paquetes perdidos añade retardo, y en tiempo real es preferible perder un paquete a recibirlo tarde",
+    "c": "Porque TCP no admite más de dos participantes",
+    "d": "Porque UDP garantiza la entrega ordenada"
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "En tiempo real un paquete que llega tarde no sirve. **RTP sobre UDP** evita las retransmisiones y el bloqueo de TCP; el búfer de *jitter* absorbe las variaciones.",
+   "epigrafe": "Videoconferencia",
+   "dificultad": 2
+  },
+  {
+   "id": "t11-n-034",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "En una videoconferencia multipunto, una MCU se diferencia de una SFU en que la MCU:",
+   "ctx": null,
+   "op": {
+    "a": "Descodifica y mezcla los flujos de todos los participantes y envía uno solo a cada uno",
+    "b": "Reenvía los flujos sin procesarlos",
+    "c": "Solo funciona entre dos participantes",
+    "d": "No necesita servidor"
+   },
+   "ok": "a",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La **MCU** mezcla (mucho cálculo en el servidor, poco en el cliente). La **SFU** solo **reenvía** los flujos seleccionados y cada cliente los compone; es lo habitual hoy.",
+   "epigrafe": "Videoconferencia",
+   "dificultad": 2
+  },
+  {
+   "id": "t11-n-035",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "La tecnología que permite hacer videoconferencias directamente desde el navegador, sin instalar ningún programa, es:",
+   "ctx": null,
+   "op": {
+    "a": "H.320",
+    "b": "SNMP",
+    "c": "RDSI",
+    "d": "WebRTC"
+   },
+   "ok": "d",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**WebRTC** (W3C e IETF) da audio, vídeo y datos en tiempo real en el navegador. Usa ICE, STUN y TURN para el NAT, cifra con DTLS-SRTP y usa Opus y VP8, VP9 o H.264.",
+   "epigrafe": "Videoconferencia",
+   "dificultad": 2
+  },
+  {
+   "id": "t11-n-036",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué organismo define el protocolo de señalización SIP?",
+   "ctx": null,
+   "op": {
+    "a": "La ITU-T",
+    "b": "El W3C",
+    "c": "El IETF",
+    "d": "El IEEE"
+   },
+   "ok": "c",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**SIP** es del **IETF** (RFC 3261). **H.323** y **H.320** son de la **ITU-T**.",
+   "epigrafe": "Videoconferencia",
+   "dificultad": 2
+  },
+  {
+   "id": "t11-n-037",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuál de los siguientes es un códec de vídeo libre de regalías desarrollado por la Alliance for Open Media?",
+   "ctx": null,
+   "op": {
+    "a": "H.265 (HEVC)",
+    "b": "G.722",
+    "c": "AV1",
+    "d": "Opus"
+   },
+   "ok": "c",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**AV1** es libre y más eficiente que VP9 y H.265. **H.265** tiene patentes. **G.722** y **Opus** son códecs de **audio**.",
+   "epigrafe": "Videoconferencia",
+   "dificultad": 2
+  },
+  {
+   "id": "t11-n-038",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "El códec de audio obligatorio en WebRTC, libre y adaptable de voz a música, es:",
+   "ctx": null,
+   "op": {
+    "a": "G.711",
+    "b": "Opus",
+    "c": "MP3",
+    "d": "AAC-LD"
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**Opus** (IETF, RFC 6716) es el de WebRTC. G.711 es el de la telefonía clásica, de banda estrecha a 64 kbit/s.",
+   "epigrafe": "Videoconferencia",
+   "dificultad": 2
+  },
+  {
+   "id": "t11-n-039",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Un empleado nota que, al usar sus auriculares Bluetooth en una videollamada, el sonido empeora mucho frente a cuando escucha música. La causa más probable es que:",
+   "ctx": null,
+   "op": {
+    "a": "Al activarse el micrófono se usa el perfil HFP, de menor calidad que A2DP",
+    "b": "El ordenador ha cambiado a USB 2.0",
+    "c": "La cámara usa UVC",
+    "d": "El códec de vídeo es AV1"
+   },
+   "ok": "a",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A2DP** es para reproducir audio de calidad, pero solo en un sentido. Para usar el micrófono se pasa a **HFP** (manos libres), bidireccional y de menor calidad. Los receptores USB propios evitan el problema.",
+   "epigrafe": "Videoconferencia",
+   "dificultad": 2
+  },
+  {
+   "id": "t11-n-040",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "En una SFU, el mecanismo por el que cada emisor envía su vídeo en varias calidades para que el servidor reenvíe a cada receptor la que puede recibir se llama:",
+   "ctx": null,
+   "op": {
+    "a": "Multicast IP",
+    "b": "Beamforming",
+    "c": "Transcodificación en la MCU",
+    "d": "Simulcast"
+   },
+   "ok": "d",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Con **simulcast** el emisor envía, por ejemplo, 180p, 360p y 720p; la SFU elige cuál reenviar según el ancho de banda de cada receptor, sin transcodificar.",
+   "epigrafe": "Videoconferencia",
+   "dificultad": 3
   }
  ],
  "tarjetas": [
@@ -3192,6 +3537,36 @@
    "anverso": "Periféricos de entrada, salida y mixtos",
    "reverso": "Entrada: teclado, ratón, escáner, micrófono. Salida: monitor, impresora, altavoz. Mixtos: pantalla táctil, multifunción.",
    "epigrafe": "Periféricos de entrada y digitalización"
+  },
+  {
+   "id": "t11-c-044",
+   "anverso": "AEC frente a supresión de ruido",
+   "reverso": "AEC: quita el eco del propio altavoz. Supresión de ruido: quita el ruido ambiente.",
+   "epigrafe": "Videoconferencia"
+  },
+  {
+   "id": "t11-c-045",
+   "anverso": "Beamforming / PTZ / auto-framing",
+   "reverso": "Beamforming: micrófonos que apuntan a quien habla. PTZ: cámara que gira, se inclina y hace zoom. Auto-framing: encuadre automático.",
+   "epigrafe": "Videoconferencia"
+  },
+  {
+   "id": "t11-c-046",
+   "anverso": "MCU frente a SFU",
+   "reverso": "MCU: descodifica y mezcla, un flujo por cliente. SFU: reenvía sin mezclar (con simulcast); lo habitual hoy.",
+   "epigrafe": "Videoconferencia"
+  },
+  {
+   "id": "t11-c-047",
+   "anverso": "H.323 / SIP / WebRTC",
+   "reverso": "H.323: ITU-T, clásico. SIP: IETF, señalización (RFC 3261). WebRTC: en el navegador, sin instalar nada.",
+   "epigrafe": "Videoconferencia"
+  },
+  {
+   "id": "t11-c-048",
+   "anverso": "Latencia, transporte y códecs",
+   "reverso": "Máx. ~150 ms en un sentido (G.114). RTP sobre UDP. Vídeo: H.264, H.265, VP8, VP9, AV1. Audio: Opus, G.711, G.722.",
+   "epigrafe": "Videoconferencia"
   }
  ],
  "discrepancias": [
