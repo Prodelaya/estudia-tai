@@ -1,5 +1,7 @@
 # Tema 21. Aplicaciones web: HTML, CSS, XML, JavaScript y PHP
 
+> **Con el formato de 2026** (tema III.7 del BOE): unas 3,2 preguntas de test y 4,1 del supuesto de los bloques II y III; unos 12,2 puntos esperados sobre 100 (con el formato anterior, 17,3). El reparto del supuesto entre bloques es una estimación, porque el BOE no lo fija. El párrafo siguiente describe el peso histórico.
+
 Peso en el examen: unas **3,4 preguntas de test** y **6,1 preguntas del supuesto III** por convocatoria (unos 17 puntos sobre 100). Es el tema que más puntúa de todo el temario. Hay **163 preguntas históricas** entre 2005 y 2025: unas 100 de supuesto III y unas 60 de test. Se concentran en cinco bloques. **HTML5** (etiquetas nuevas, formularios y sus atributos, multimedia, APIs) suma unas 40. **JavaScript** (DOM, eventos, AJAX, fetch, fechas, trazas) unas 35. **XML** y derivados (bien formado, DTD, XPath, XQuery, XSLT, APIs Java) unas 30. **PHP** (arrays, superglobales, MySQL, Laravel) unas 22. **CSS** (selectores, especificidad, cascada, Flexbox, unidades, preprocesadores) unas 13. El resto son frameworks, JSON y desarrollo móvil. En el supuesto de 2025 cayeron 5 preguntas seguidas de este tema (HTML, XML, fetch y JavaScript nativo).
 
 ## Cómo lo preguntan

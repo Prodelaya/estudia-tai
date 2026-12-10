@@ -1,5 +1,7 @@
 # Tema 20. Cliente/servidor, multicapa y servicios web
 
+> **Con el formato de 2026** (tema III.6 del BOE): unas 2,0 preguntas de test y 0,4 del supuesto de los bloques II y III; unos 2,2 puntos esperados sobre 100 (con el formato anterior, 2,8). El reparto del supuesto entre bloques es una estimación, porque el BOE no lo fija. El párrafo siguiente describe el peso histórico.
+
 Peso en el examen: unas 2,1 preguntas de test y 0,6 de supuesto III por convocatoria (2,8 puntos esperados). Hay 44 preguntas históricas entre 2005 y 2025 (35 de test y 9 de supuesto III). Se concentran en tres bloques. Primero, servicios web SOAP (estructura del mensaje, WSDL 1.1 y 2.0, WS-Security y la familia WS-\*). Segundo, REST y HTTP (principios, códigos de estado, idempotencia). Tercero, la arquitectura cliente/servidor clásica (modelos de Gartner, dos y tres capas, escalabilidad). Desde 2015 domina SOAP/REST; lo de cliente/servidor clásico es sobre todo de 2005-2008, aunque reapareció en 2024 con los sistemas distribuidos. Los códigos HTTP y los métodos también se estudian en el tema 21.
 
 ## Cómo lo preguntan

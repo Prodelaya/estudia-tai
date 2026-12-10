@@ -1,5 +1,7 @@
 # Tema 14. SGBD relacionales, orientados a objetos y NoSQL
 
+> **Con el formato de 2026** (tema II.5 del BOE): unas 2,5 preguntas de test y 1,8 del supuesto de los bloques II y III; unos 6,0 puntos esperados sobre 100 (con el formato anterior, 1,9). El reparto del supuesto entre bloques es una estimación, porque el BOE no lo fija. El párrafo siguiente describe el peso histórico.
+
 Peso en el examen: unas 2,7 preguntas de test por convocatoria y casi ninguna en el supuesto III (0,1 de media, aunque en 2024 cayó una de niveles de aislamiento). La tendencia es al alza: en 2025 cayeron cuatro seguidas. Hay 36 preguntas históricas (2005-2025). Se concentran en cuatro bloques: transacciones y concurrencia (ACID, aislamiento, anomalías, bloqueos), reglas de Codd y arquitectura ANSI/SPARC, bases de datos orientadas a objetos (Atkinson, OID, constructores, OQL, productos) y NoSQL (tipos, productos, Cypher). El tema solapa con el 15 (modelo relacional, normalización) y el 17 (SQL).
 
 ## Cómo lo preguntan

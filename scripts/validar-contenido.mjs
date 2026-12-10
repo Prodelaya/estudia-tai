@@ -35,10 +35,32 @@ function revisarCriterio(c, donde) {
 }
 
 const temas = leer('temas.json');
+// Programa del BOE de 2026: 34 temas, por bloques. El número interno (n) se conserva; boe es la etiqueta visible.
+const TEMAS_BLOQUE = { I: 9, II: 6, III: 9, IV: 10 };
+const boes = new Set();
+for (const t of temas) {
+  const m = /^(I|II|III|IV)\.(\d+)$/.exec(t.boe ?? '');
+  if (!m) errores.push(`tema ${t.n}: falta «boe» o no tiene la forma «III.7»`);
+  else {
+    if (m[1] !== t.bloque) errores.push(`tema ${t.n}: boe ${t.boe} no es del bloque ${t.bloque}`);
+    if (Number(m[2]) < 1 || Number(m[2]) > TEMAS_BLOQUE[m[1]]) errores.push(`tema ${t.n}: el bloque ${m[1]} no tiene tema ${m[2]}`);
+    if (boes.has(t.boe)) errores.push(`tema ${t.n}: boe ${t.boe} repetido`);
+    boes.add(t.boe);
+  }
+  for (const c of ['test_2027', 'sup_2027', 'pts_2027'])
+    if (typeof t[c] !== 'number' || t[c] < 0) errores.push(`tema ${t.n}: falta «${c}» o no es un número ≥ 0`);
+  if (t.novedad !== undefined && !String(t.novedad).trim()) errores.push(`tema ${t.n}: «novedad» vacía`);
+}
+const PARTES = ['ej1', 'ej1_iv', 'b3', 'b4', 'b23'];
+const FORMATOS = ['antiguo', '2027'];
 const idsExamen = new Set();
 const indice = leer('examenes/index.json');
 for (const e of indice) {
   const ex = leer(`examenes/${e.id}.json`);
+  if (ex.formato !== undefined && !FORMATOS.includes(ex.formato)) errores.push(`${e.id}: formato «${ex.formato}» desconocido`);
+  if ('b23' in ex.partes && ex.formato !== '2027') errores.push(`${e.id}: un supuesto II+III (b23) solo existe en exámenes con formato 2027`);
+  for (const p of Object.keys(ex.partes)) if (!PARTES.includes(p)) errores.push(`${e.id}: parte «${p}» desconocida`);
+  for (const p of e.partes) if (!(p in ex.partes)) errores.push(`${e.id}: el índice cita la parte ${p}, que el examen no tiene`);
   for (const [p, parte] of Object.entries(ex.partes)) {
     for (const m of (parte.contexto ?? '').matchAll(/\[\[img:([\w.-]+)\]\]/g))
       if (!existsSync(join(RAIZ, 'img', m[1]))) errores.push(`${e.id}/${p}: falta la imagen ${m[1]}`);

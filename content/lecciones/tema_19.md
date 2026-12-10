@@ -1,5 +1,7 @@
 # Tema 19. Java EE / Jakarta EE y .NET
 
+> **Con el formato de 2026** (tema III.5 del BOE): unas 2,0 preguntas de test y 1,7 del supuesto de los bloques II y III; unos 5,6 puntos esperados sobre 100 (con el formato anterior, 7,9). El reparto del supuesto entre bloques es una estimación, porque el BOE no lo fija. El párrafo siguiente describe el peso histórico.
+
 Peso en el examen: unas **2,1 preguntas de test** y **2,6 de supuesto III** por convocatoria, en torno a 7,9 puntos de 100. Hay **73 preguntas históricas** clasificadas aquí (2007-2025, donde "2025" es el examen de mayo de 2026). La tendencia es al alza. Se concentran en cuatro zonas: plataforma .NET (CLR, JIT, ensamblados, NuGet, MAUI, Razor), C# práctico (using, async/Task, colecciones, ADO.NET), persistencia Java (JDBC, JPA, ORM) y el ecosistema Java (Spring Boot, Log4j, JAXB, JAAS, servlets). Los supuestos III de 2024 y 2025 ofrecían elegir entre backend Java o .NET, así que hay que dominar ambos.
 
 ## Cómo lo preguntan

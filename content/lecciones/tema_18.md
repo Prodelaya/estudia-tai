@@ -1,5 +1,7 @@
 # Tema 18. Orientación a objetos, patrones y UML
 
+> **Con el formato de 2026** (tema III.4 del BOE): unas 2,8 preguntas de test y 1,1 del supuesto de los bloques II y III; unos 4,6 puntos esperados sobre 100 (con el formato anterior, 6,1). El reparto del supuesto entre bloques es una estimación, porque el BOE no lo fija. El párrafo siguiente describe el peso histórico.
+
 Peso en el examen: unas **3 preguntas de test** y **1-2 preguntas del supuesto del Bloque III** por convocatoria (unos 6 puntos esperados). Hay **78 preguntas históricas** (2005-2025): 54 de test y 24 de supuesto III. Se reparten en tres bloques casi iguales. Conceptos OO y Java (herencia, polimorfismo, sobrecarga, modificadores, abstract, final, static) suman unas 35. UML (tipos de diagramas, rombo de agregación, multiplicidades, diagrama de secuencia) suma unas 22. Patrones de diseño (GoF, GRASP, MVC) suman unas 17. La tendencia reciente (2019-2025) es más patrones y más UML, y menos teoría OO de manual.
 
 ## Cómo lo preguntan

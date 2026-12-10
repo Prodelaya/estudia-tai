@@ -1,5 +1,7 @@
 # Tema 30. Modelos OSI y TCP/IP, protocolos y direccionamiento IP
 
+> **Con el formato de 2026** (tema IV.7 del BOE): unas 3,9 preguntas de test y ninguna esperada en el supuesto de los bloques II y III; unos 2,4 puntos esperados sobre 100 (con el formato anterior, 2,6). El párrafo siguiente describe el peso histórico.
+
 Es el tema con más preguntas de test de toda la oposición: se esperan unas **4,1 preguntas de test por convocatoria** y **0 del supuesto III**. Hay **127 preguntas históricas** (2005-2025): 68 de test (ej1) y 59 del supuesto IV (b4), 6 de ellas de 2025 con tema estimado. El supuesto IV no te afecta porque eliges el III, pero sus preguntas son ejercicios de subredes idénticos a los del test. Las preguntas se concentran en cuatro bloques. Primero, el cálculo de subredes y direccionamiento IPv4 (casi la mitad: hosts, broadcast, máscara, clase, rango). Segundo, IPv6 (multicast FF00::/8, campos de la cabecera, cabeceras de extensión). Tercero, las capas OSI y TCP/IP y qué protocolo va en cada una. Cuarto, protocolos concretos: ARP/RARP, TCP frente a UDP, puertos, registros DNS y protocolos de enrutamiento (RIP, OSPF).
 
 ## Cómo lo preguntan

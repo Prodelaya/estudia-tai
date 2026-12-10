@@ -4,7 +4,7 @@ import { ColaEscrituras, type Almacen, type Escritura } from './cola';
 import { ErrorHttp, NoAutenticado } from './api';
 import { borrarExamen, esMio, guardarExamen, leerExamen, marcarEntregado, restante } from './examenGuardado';
 import { sumarRespuesta } from './progreso';
-import { etiquetaHistorica } from './datos';
+import { etiquetaHistorica, nombreExamen, pesoTema } from './datos';
 import { MARGEN_RETENCION_MS, motivoRepaso } from './repaso';
 import { programar } from './srs';
 import type { Letra, ParteExamen, PreguntaExamen, ResumenPregunta } from './tipos';
@@ -339,6 +339,18 @@ describe('etiquetas de las históricas', () => {
     expect(etiquetaHistorica({ origen: { anio: 2025, parte: 'b3', n: 7 } })).toBe('Mayo 2026 · supuesto III · 7');
     expect(etiquetaHistorica({ origen: { anio: 2016, parte: 'ej1_iv', n: 1 } })).toBe('OEP 2016 · test bloque IV · 1');
     expect(etiquetaHistorica({ origen: null })).toBeUndefined();
+  });
+});
+
+describe('formato de 2026', () => {
+  it('nombra las prácticas 2027 sin depender del año del id', () => {
+    expect(nombreExamen(2027, 'P2027_3')).toBe('Práctica 2027 n.º 3');
+    expect(nombreExamen(Number('P2027_3'.slice(3, 7)), 'P2027_3')).toBe('Práctica 2027 n.º 3');
+    expect(nombreExamen(2024, 'LI_2024')).toBe('OEP 2024');
+  });
+  it('ordena por el peso 2027 si existe y, si no, por el histórico', () => {
+    expect(pesoTema({ pts: 17.3, pts_2027: 12.17 })).toBe(12.17);
+    expect(pesoTema({ pts: 2.3 })).toBe(2.3);
   });
 });
 

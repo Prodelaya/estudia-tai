@@ -1,5 +1,7 @@
 # Tema 24. Administración del sistema operativo y software de base
 
+> **Con el formato de 2026** (tema IV.1 del BOE): unas 2,6 preguntas de test y ninguna esperada en el supuesto de los bloques II y III; unos 1,6 puntos esperados sobre 100 (con el formato anterior, 1,7). El párrafo siguiente describe el peso histórico.
+
 Peso en el examen: unas **2,8 preguntas de test** por convocatoria y **0 del supuesto del Bloque III**. Como Pablo elegirá el Bloque III, este tema solo le cuenta en el test. Hay **122 preguntas históricas**: 48 de test (ej1) y 74 del supuesto del Bloque IV (b4), que no hará pero que sirven de banco de comandos. Lo que más se pregunta es Linux: comandos con su opción exacta (tar, chmod, find, grep, apt/dpkg, ps, tail, crontab), seguido de Windows (ipconfig, net, PowerShell) y del editor vi. Solapa con el tema 13 (conceptos de sistemas operativos): aquí está el "cómo se hace", allí el "qué es".
 
 ## Cómo lo preguntan

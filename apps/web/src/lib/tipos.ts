@@ -10,6 +10,16 @@ export interface Tema {
   pts: number;
   horas: number;
   palabras: number;
+  /** Número del tema en el programa del BOE de 2026, por bloques («III.7»). El número interno `n` no cambia. */
+  boe?: string;
+  /** Preguntas de test esperadas con el programa de 2026 (34 temas). */
+  test_2027?: number;
+  /** Preguntas esperadas en el supuesto II+III, con 7 de las 20 del bloque II (docs/convocatoria-2026.md). */
+  sup_2027?: number;
+  /** Puntos esperados sobre 100 con el formato de 2026. `pts` es el peso histórico (supuesto solo del bloque III). */
+  pts_2027?: number;
+  /** Qué añade el programa de 2026 a este tema, si cambió. */
+  novedad?: string;
 }
 
 /** Pregunta de un examen real (data/examenes/<id>.json). */
@@ -68,7 +78,8 @@ export interface Examen {
   anio: number;
   convocatoria: string;
   fuente_clave: Clave;
-  formato?: 'antiguo';
+  /** antiguo: estructura previa al ejercicio único. 2027: simulacro de práctica con el supuesto de bloques II+III. */
+  formato?: 'antiguo' | '2027';
   nota_formato?: string;
   fuente?: FuenteExamen;
   partes: Record<string, ParteExamen>;

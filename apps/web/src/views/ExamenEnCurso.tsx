@@ -15,8 +15,14 @@ type Item = PreguntaVista & { parte: string; n: number; reserva: boolean };
 /** Tiempo de la última convocatoria para el ejercicio completo (test + supuesto). Revisar con cada convocatoria. */
 export const MINUTOS_OFICIALES = 120;
 
-/** El modo oficial solo tiene sentido en el formato actual: test y supuesto en un mismo ejercicio. */
-export const admiteModoOficial = (ex: Examen) => !ex.formato && 'ej1' in ex.partes && 'b3' in ex.partes;
+/** Supuesto que se hace en modo oficial: el de bloques II+III si el examen lo tiene; si no, el del bloque III. */
+export const supuestoOficial = (ex: Examen) => ('b23' in ex.partes ? 'b23' : 'b3' in ex.partes ? 'b3' : null);
+
+/**
+ * El modo oficial solo tiene sentido con un ejercicio único: test y supuesto juntos. Los reales con supuesto del
+ * bloque III lo mantienen, porque el tiempo y la puntuación no cambiaron en 2026; solo el contenido del supuesto.
+ */
+export const admiteModoOficial = (ex: Examen) => ex.formato !== 'antiguo' && 'ej1' in ex.partes && supuestoOficial(ex) !== null;
 
 const reloj = (ms: number) => {
   const s = Math.max(0, Math.round(ms / 1000));
@@ -57,6 +63,7 @@ function Preparar({ ex, usuario, onEmpezar }: { ex: Examen; usuario: string; onE
     else setGuardado(null);
   };
   const oficial = admiteModoOficial(ex);
+  const supuesto = supuestoOficial(ex);
   const respondidas = guardado ? Object.keys(guardado.resp).length : 0;
   const agotado = guardado ? restante(guardado) <= 0 : false;
   return (
@@ -87,8 +94,9 @@ function Preparar({ ex, usuario, onEmpezar }: { ex: Examen; usuario: string; onE
       {!guardado && oficial && (
         <div className="panel stack">
           <b>Modo oficial</b>
-          <p className="note" style={{ margin: 0 }}>Test y supuesto del bloque III juntos, {MINUTOS_OFICIALES} minutos (el tiempo de la última convocatoria) y corrección al final. Es el que mide de verdad cómo llegas.</p>
-          <div className="row"><button className="btn" onClick={() => onEmpezar({ partes: ['ej1', 'b3'], modo: 'examen', minutos: MINUTOS_OFICIALES, oficial: true })}>Empezar en modo oficial</button></div>
+          <p className="note" style={{ margin: 0 }}>Test y {supuesto === 'b23' ? 'supuesto de los bloques II y III' : 'supuesto del bloque III'} juntos, {MINUTOS_OFICIALES} minutos (el tiempo de la última convocatoria) y corrección al final. Es el que mide de verdad cómo llegas.</p>
+          {supuesto === 'b3' && <p className="note" style={{ margin: 0 }}>Este supuesto es solo del bloque III, el formato hasta 2026. En la convocatoria de 2026 el supuesto combina los bloques II y III, así que tómalo como práctica de la parte del bloque III.</p>}
+          <div className="row"><button className="btn" onClick={() => onEmpezar({ partes: ['ej1', supuesto!], modo: 'examen', minutos: MINUTOS_OFICIALES, oficial: true })}>Empezar en modo oficial</button></div>
         </div>
       )}
       {!guardado && (
