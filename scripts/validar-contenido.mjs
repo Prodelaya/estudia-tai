@@ -92,6 +92,8 @@ for (const t of temas) {
     ids.add(q.id);
     revisarPregunta(q, `${f} ${q.id}`);
     if (!['historica', 'variante', 'nueva'].includes(q.tipo)) errores.push(`${f} ${q.id}: tipo «${q.tipo}»`);
+    if (q.estilo !== undefined && q.estilo !== 'supuesto') errores.push(`${f} ${q.id}: estilo «${q.estilo}» desconocido`);
+    if (q.estilo === 'supuesto' && !q.ctx?.trim()) errores.push(`${f} ${q.id}: una pregunta de estilo supuesto necesita su enunciado en ctx`);
     if (q.ref && !idsExamen.has(q.ref)) errores.push(`${f} ${q.id}: ref ${q.ref} no existe en los exámenes`);
     if (q.ref && examen.has(q.ref)) {
       const d = diferencias(q, examen.get(q.ref));

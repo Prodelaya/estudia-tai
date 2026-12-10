@@ -111,6 +111,8 @@ export interface PreguntaTema {
   explicacion: string;
   epigrafe?: string;
   dificultad?: 1 | 2 | 3;
+  /** 'supuesto': pregunta nueva escrita al estilo del supuesto práctico (con enunciado en ctx). */
+  estilo?: 'supuesto';
 }
 
 export interface Tarjeta {
@@ -144,6 +146,7 @@ export interface PreguntaVista {
   etiqueta?: string;
   tipo?: PreguntaTema['tipo'];
   texto?: PreguntaTema['texto'];
+  estilo?: PreguntaTema['estilo'];
 }
 
 export interface EstadoSrs {

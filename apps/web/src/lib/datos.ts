@@ -39,6 +39,9 @@ export const pesoTema = (t: { pts: number; pts_2027?: number }) => t.pts_2027 ??
 /** Id con el que se guarda el progreso de una pregunta de tema. */
 export const idProgreso = (p: PreguntaTema) => p.ref ?? p.id;
 
+/** De supuesto: las históricas del supuesto y las nuevas escritas con ese estilo (llevan enunciado). */
+export const esDeSupuesto = (p: Pick<PreguntaTema, 'ctx' | 'estilo'>) => p.estilo === 'supuesto' || !!p.ctx;
+
 /**
  * Etiqueta de una histórica, igual que en el simulacro. En las enlazadas (ref), `origen` lo copia el script de
  * sincronización de la pregunta de examen, así que coincide con ella: año, parte, número y si es reserva.
