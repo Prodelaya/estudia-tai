@@ -59,7 +59,7 @@ export function Pregunta({ q, elegida, corregida, onElegir, cabecera, mostrarCon
       {corregida && (
         <div className="expl">
           {!q.ok ? <p><b>Pregunta anulada:</b> no puntúa.</p> : <p><b>Correcta: {q.ok})</b>{elegida ? (elegida === q.ok ? ' Has acertado.' : ` Marcaste ${elegida}).`) : ' La dejaste en blanco.'}</p>}
-          {q.explicacion ? <Markdown texto={q.explicacion} /> : <p className="note">Sin explicación: solo las tienen las preguntas de tus 18 temas.</p>}
+          {q.explicacion ? <Markdown texto={q.explicacion} /> : <p className="note">Sin explicación: solo las tienen las preguntas de tus temas de estudio.</p>}
           <BotonDuda q={q} />
         </div>
       )}

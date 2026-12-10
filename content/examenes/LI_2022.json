@@ -441,7 +441,7 @@
      },
      "ok": "b",
      "anulada": false,
-     "tema": null,
+     "tema": 10,
      "obsoleta": false,
      "csv": null
     },

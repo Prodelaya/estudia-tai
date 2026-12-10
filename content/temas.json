@@ -14,6 +14,20 @@
   "pts_2027": 1.59
  },
  {
+  "n": 10,
+  "titulo": "Informática básica: representación de la información y arquitectura",
+  "bloque": "II",
+  "preg_test": 2.5,
+  "preg_sup3": 0.0,
+  "pts": 1.56,
+  "horas": 6,
+  "palabras": 5496,
+  "boe": "II.1",
+  "test_2027": 2.4,
+  "sup_2027": 1.4,
+  "pts_2027": 4.98
+ },
+ {
   "n": 11,
   "titulo": "Periféricos",
   "bloque": "II",
@@ -252,5 +266,20 @@
   "test_2027": 3.9,
   "sup_2027": 0.0,
   "pts_2027": 2.42
+ },
+ {
+  "n": 34,
+  "titulo": "Inteligencia artificial, inteligencia de negocio y OLAP",
+  "bloque": "II",
+  "preg_test": 0.0,
+  "preg_sup3": 0.0,
+  "pts": 0.0,
+  "horas": 8,
+  "palabras": 3584,
+  "boe": "II.6",
+  "test_2027": 3.0,
+  "sup_2027": 1.05,
+  "pts_2027": 4.5,
+  "novedad": "Tema nuevo del BOE de 2026: IA (uso responsable, riesgos y Reglamento europeo), inteligencia de negocio, cuadros de mando y OLTP/OLAP. No hay preguntas reales; todas son de práctica."
  }
 ]

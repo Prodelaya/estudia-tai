@@ -1,0 +1,2767 @@
+{
+ "tema": 10,
+ "generado": "2026-12-10",
+ "preguntas": [
+  {
+   "id": "t10-h-001",
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-29",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 29
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Los megaflops miden:",
+   "ctx": null,
+   "op": {
+    "a": "El rendimiento de un procesador en millones de operaciones de coma flotante por segundo.",
+    "b": "El rendimiento de un procesador en miles de operaciones de coma flotante por minuto.",
+    "c": "El rendimiento de una memoria de millones de operaciones de entrada-salida por segundo.",
+    "d": "El rendimiento de un procesador en miles de operaciones por segundo."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Un **megaflop** es un millón de operaciones de **coma flotante** por segundo: mide la potencia de cálculo del procesador (a).\n\n- b) y d) cambian el orden de magnitud (miles) o la unidad de tiempo (minuto).\n- c) habla de memoria y E/S; eso se mide en IOPS, no en FLOPS.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-h-002",
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-30",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 30
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "La operación XOR sobre los decimales 6 y 5, expresados en sistema binario, da como resultado:",
+   "ctx": null,
+   "op": {
+    "a": "0011.",
+    "b": "0111.",
+    "c": "1011.",
+    "d": "1001."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "6 = **110** y 5 = **101**. XOR da 1 donde los bits son distintos: 110 ⊕ 101 = **011** (3 en decimal), que con 4 bits es **0011** (a).\n\n- b) 0111 sería 6 OR 5 (7).\n- c) y d) no salen de ninguna operación entre 6 y 5.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-h-003",
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-31",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 31
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "El programa incorporado en un microprocesador de la plaza base, que se encarga de realizar las funciones básicas de manejo y configuración de ordenador, se denomina:",
+   "ctx": null,
+   "op": {
+    "a": "Sistema Operativo.",
+    "b": "Driver de control interno.",
+    "c": "BIOS.",
+    "d": "Chipset."
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La **BIOS** (hoy UEFI) es el firmware que hace el autodiagnóstico (POST), configura el hardware básico y arranca el sistema (c). El enunciado dice que está «en el microprocesador», pero en realidad reside en una flash de la **placa base**.\n\n- a) El sistema operativo se carga desde disco después.\n- b) «Driver de control interno» no es un término real.\n- d) El chipset es hardware (los controladores de la placa), no un programa.",
+   "epigrafe": "Componentes internos de los equipos microinformáticos",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-h-004",
+   "tipo": "historica",
+   "ref": "LI2008-ej1-I-II-21",
+   "origen": {
+    "anio": 2008,
+    "parte": "ej1",
+    "n": 21
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según la arquitectura de Von Neumann, señale cuál es la unidad del ordenador que se encarga de leer las instrucciones de máquina almacenadas en Memoria principal:",
+   "ctx": null,
+   "op": {
+    "a": "Unidad Aritmético-lógica.",
+    "b": "Unidad de Control.",
+    "c": "Unidad de Entrada / Salida.",
+    "d": "Unidad de arranque."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "En Von Neumann, la **unidad de control** busca (*fetch*) las instrucciones en memoria principal, las decodifica y genera las señales de control (b).\n\n- a) La ALU ejecuta las operaciones aritméticas y lógicas, pero no lee las instrucciones.\n- c) La unidad de E/S comunica con los periféricos.\n- d) «Unidad de arranque» no existe en el modelo.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-h-005",
+   "tipo": "historica",
+   "ref": "LI2008-ej1-I-II-22",
+   "origen": {
+    "anio": 2008,
+    "parte": "ej1",
+    "n": 22
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Señale qué número en sistema octal corresponde al decimal 34:",
+   "ctx": null,
+   "op": {
+    "a": "25.",
+    "b": "14.",
+    "c": "51.",
+    "d": "42."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "34 ÷ 8 = 4, resto **2**; 4 ÷ 8 = 0, resto **4**. Se leen los restos de abajo arriba: **42₈** (d). Comprobación: 4·8 + 2 = 34.\n\n- a) 25₈ = 21.\n- b) 14₈ = 12.\n- c) 51₈ = 41.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-h-006",
+   "tipo": "historica",
+   "ref": "LI2008-ej1-I-II-27",
+   "origen": {
+    "anio": 2008,
+    "parte": "ej1",
+    "n": 27
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Señale cuál es la técnica de Entrada / Salida que requiere una mayor intervención de la Unidad Central de Proceso:",
+   "ctx": null,
+   "op": {
+    "a": "Interrupciones.",
+    "b": "Acceso Directo a Memoria por robo de ciclos.",
+    "c": "Acceso Directo a Memoria por ráfagas.",
+    "d": "Programada."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "En la **E/S programada** (*polling*) la CPU consulta el estado del dispositivo en bucle y mueve ella misma cada dato: es la que más la ocupa (d).\n\n- a) Con interrupciones la CPU solo atiende cuando el dispositivo avisa.\n- b) y c) Con DMA el controlador mueve los datos y la CPU apenas interviene, sea por robo de ciclo o por ráfagas.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-h-007",
+   "tipo": "historica",
+   "ref": "LI2008-ej1-I-II-28",
+   "origen": {
+    "anio": 2008,
+    "parte": "ej1",
+    "n": 28
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Señale la afirmación correcta. Las memorias flash:",
+   "ctx": null,
+   "op": {
+    "a": "Son de tipo volátil.",
+    "b": "Permiten que múltiples posiciones de memoria sean escritas o borradas en una misma operación de programación mediante impulsos eléctricos.",
+    "c": "Se pueden escribir un número ilimitado de veces.",
+    "d": "Constan de una serie de platos metálicos apilados girando a gran velocidad."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La memoria **flash** es una EEPROM que se programa y borra **por bloques** mediante impulsos eléctricos, es decir, muchas posiciones en una sola operación (b).\n\n- a) Es **no volátil**.\n- c) Tiene un **número limitado** de ciclos de escritura y borrado.\n- d) Los platos giratorios son de un disco duro magnético.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-h-008",
+   "tipo": "historica",
+   "ref": "LI2015-ej1-I-II-21",
+   "origen": {
+    "anio": 2015,
+    "parte": "ej1",
+    "n": 21
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "En el registro de instrucciones de la unidad central de proceso, tenemos la información referente a:",
+   "ctx": null,
+   "op": {
+    "a": "Las instrucciones que se ejecutan en lenguaje C.",
+    "b": "Las instrucciones necesarias para la carga inicial del sistema operativo.",
+    "c": "El código de las microinstrucciones generadas por el kernel.",
+    "d": "La instrucción que se está ejecutando."
+   },
+   "ok": "d",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El **registro de instrucción (IR)** guarda la **instrucción que se está ejecutando**, ya traída de memoria, para que la unidad de control la decodifique (d).\n\n- a) La CPU ejecuta código máquina, no lenguaje C.\n- b) La carga inicial del sistema es tarea del firmware (BIOS/UEFI) y del cargador de arranque.\n- c) Las microinstrucciones las genera la propia unidad de control microprogramada, no el kernel.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-h-009",
+   "tipo": "historica",
+   "ref": "LI2015-ej1-I-II-22",
+   "origen": {
+    "anio": 2015,
+    "parte": "ej1",
+    "n": 22
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "El tipo de datos de entrada de una ALU (Unidad Aritmético Lógica) son:",
+   "ctx": null,
+   "op": {
+    "a": "Acumuladores.",
+    "b": "Operandos.",
+    "c": "Interrupciones.",
+    "d": "Registros."
+   },
+   "ok": "b",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Una ALU recibe **operandos** (los datos sobre los que opera) y un código de operación, y devuelve un resultado e indicadores (b).\n\n- a) y d) El acumulador y los registros son **lugares** donde están los operandos, no el tipo de dato.\n- c) Las interrupciones son señales de control que atiende la UC.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-h-010",
+   "tipo": "historica",
+   "ref": "LI2015-ej1-I-II-23",
+   "origen": {
+    "anio": 2015,
+    "parte": "ej1",
+    "n": 23
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Cuatro nibble, como unidad de información en un ordenador, equivalen a:",
+   "ctx": null,
+   "op": {
+    "a": "4 bits.",
+    "b": "12 bits.",
+    "c": "2 bytes.",
+    "d": "16 bytes."
+   },
+   "ok": "c",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Un **nibble** son **4 bits**. Por tanto 4 nibbles = 16 bits = **2 bytes** (c).\n\n- a) 4 bits es un solo nibble.\n- b) 12 bits serían 3 nibbles.\n- d) 16 bytes confunde bits con bytes.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-h-011",
+   "tipo": "historica",
+   "ref": "LI2015-ej1-I-II-24",
+   "origen": {
+    "anio": 2015,
+    "parte": "ej1",
+    "n": 24
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Ordene de menor a mayor según la capacidad de almacenamiento:",
+   "ctx": null,
+   "op": {
+    "a": "Petabyte, Exabyte, Yottabyte, Zettabyte.",
+    "b": "Petabyte, Exabyte, Zettabyte, Yottabyte.",
+    "c": "Exabyte, Petabyte, Zettabyte, Yottabyte.",
+    "d": "Exabyte, Zettabyte, Yottabyte, Petabyte."
+   },
+   "ok": "b",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El orden de los prefijos es kilo, mega, giga, tera, **peta, exa, zetta, yotta** (b). Cada paso multiplica por 1.000 (o por 1.024 en binario).\n\n- a) Pone yotta antes que zetta.\n- c) Pone exa antes que peta.\n- d) Coloca el petabyte, el menor, al final.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-h-012",
+   "tipo": "historica",
+   "ref": "LI2015-ej1-I-II-25",
+   "origen": {
+    "anio": 2015,
+    "parte": "ej1",
+    "n": 25
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Indica con qué capacidad de almacenamiento total disponemos en un ordenador si éste cuenta con dos discos duros, uno con capacidad de 1 GB y otro de 1.024 KB:",
+   "ctx": null,
+   "op": {
+    "a": "10.241.024.102 bit",
+    "b": "1.025 MB",
+    "c": "0'5 TB",
+    "d": "2.048 MB"
+   },
+   "ok": "b",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Con la convención binaria del examen: 1 GB = 1.024 MB y 1.024 KB = 1 MB. Total: **1.025 MB** (b).\n\n- a) Es una cifra sin sentido (mezcla los dígitos).\n- c) 0,5 TB son unos 512 GB.\n- d) 2.048 MB serían dos discos de 1 GB.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-h-013",
+   "tipo": "historica",
+   "ref": "LI2016-ej1-I-II-21",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1",
+    "n": 21
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según la arquitectura de Von Neumann, la unidad del ordenador que se encarga de supervisar la transferencia de información e indica a la unidad aritmética lógica cual operación debe ejecutar es:",
+   "ctx": null,
+   "op": {
+    "a": "Unidad Aritmético-lógica.",
+    "b": "Unidad de Control.",
+    "c": "Unidad de Entrada / Salida.",
+    "d": "Unidad de arranque."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La **unidad de control** coordina el sistema: supervisa las transferencias entre memoria, registros y E/S y le indica a la ALU qué operación debe hacer (b).\n\n- a) La ALU ejecuta la operación, pero no decide cuál.\n- c) La unidad de E/S solo comunica con los periféricos.\n- d) «Unidad de arranque» no forma parte del modelo.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-h-014",
+   "tipo": "historica",
+   "ref": "LI2016-ej1-I-II-22",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1",
+    "n": 22
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Señale cuál de las siguientes es un tipo de memoria estática de acceso aleatorio (RAM):",
+   "ctx": null,
+   "op": {
+    "a": "XDR RAM",
+    "b": "FPM-RAM",
+    "c": "RDRAM",
+    "d": "NVRAM"
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La clave oficial es **NVRAM** (d), RAM no volátil. Las otras tres son memorias **dinámicas** (DRAM): XDR y RDRAM son de Rambus y FPM es una DRAM antigua de modo página rápida. Así que, por descarte, la única que no es DRAM es la NVRAM, que puede construirse con SRAM alimentada por batería.\n\nOjo: «estática» (SRAM, sin refresco) y «no volátil» (NVRAM, conserva los datos sin alimentación) no significan lo mismo. Aquí la respuesta sale por eliminación.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 3
+  },
+  {
+   "id": "t10-h-015",
+   "tipo": "historica",
+   "ref": "LI2016-ej1-I-II-23",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1",
+    "n": 23
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Indique de entre los siguientes números cuál es el menor:",
+   "ctx": null,
+   "op": {
+    "a": "2A0 en sistema hexadecimal.",
+    "b": "1226 en sistema octal.",
+    "c": "690 en sistema decimal.",
+    "d": "1010110100 en sistema binario."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Se pasan todos a decimal:\n\n- a) 2A0₁₆ = 2·256 + 10·16 = **672**.\n- b) 1226₈ = 512 + 128 + 16 + 6 = **662**.\n- c) **690**.\n- d) 1010110100₂ = 512 + 128 + 32 + 16 + 4 = **692**.\n\nEl menor es **662**, el octal (b).",
+   "epigrafe": "Representación de la información",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-h-016",
+   "tipo": "historica",
+   "ref": "LI2016-ej1-I-II-24",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1",
+    "n": 24
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Cuando se habla de un procesador de dos núcleos significa que:",
+   "ctx": null,
+   "op": {
+    "a": "Hay dos chips que están trabajando independientemente y al mismo tiempo.",
+    "b": "Cada uno accede a una partición distinta del disco duro.",
+    "c": "Cada uno accede a un bloque de memoria RAM distinto.",
+    "d": "Un núcleo ejecuta las instrucciones lógicas y el otro las instrucciones aritméticas."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Un procesador de dos núcleos tiene **dos unidades de proceso completas** que ejecutan instrucciones de forma independiente y simultánea (a). La clave oficial habla de «dos chips»; hoy lo exacto es decir dos núcleos en el mismo chip o encapsulado.\n\n- b) y c) Los núcleos **comparten** la RAM y los discos; no se los reparten.\n- d) Cada núcleo tiene su propia ALU completa: no se dividen las instrucciones lógicas y las aritméticas.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-h-017",
+   "tipo": "historica",
+   "ref": "LI2016-ej1-I-II-25",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1",
+    "n": 25
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Qué nombre recibe la memoria encargada de almacenar la configuración básica del equipo?",
+   "ctx": null,
+   "op": {
+    "a": "RAM",
+    "b": "ROM",
+    "c": "RAM-CMOS",
+    "d": "ROM-CMOS"
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La configuración básica del equipo (orden de arranque, fecha, hora y parámetros de la BIOS) se guarda en la **RAM-CMOS**, una pequeña RAM de bajo consumo que mantiene la **pila de botón** de la placa (c).\n\n- a) La RAM principal es volátil.\n- b) La ROM o flash guarda el **programa** de la BIOS, no la configuración modificable.\n- d) «ROM-CMOS» no es la denominación habitual: la memoria configurable es una RAM.",
+   "epigrafe": "Componentes internos de los equipos microinformáticos",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-h-018",
+   "tipo": "historica",
+   "ref": "LI2016-ej1-I-II-26",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1",
+    "n": 26
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Señale el valor en hexadecimal del número binario 10100101:",
+   "ctx": null,
+   "op": {
+    "a": "A5",
+    "b": "FR",
+    "c": "A3",
+    "d": "C4"
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Se agrupan los bits de 4 en 4: **1010** = A y **0101** = 5, luego **A5** (a).\n\n- b) «FR» no es hexadecimal: la R no existe en base 16.\n- c) A3 sería 1010 0011.\n- d) C4 sería 1100 0100.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-h-019",
+   "tipo": "historica",
+   "ref": "LI2016-ej1-I-II-R03",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1",
+    "n": 3,
+    "reserva": true
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "1 ExaByte (EB) se corresponde con:",
+   "ctx": null,
+   "op": {
+    "a": "1000 TB",
+    "b": "1000 PB",
+    "c": "1000 YB",
+    "d": "65536 GB"
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El exabyte sigue al petabyte: **1 EB = 1.000 PB** (b), o 1.024 en la convención binaria.\n\n- a) 1.000 TB es 1 PB.\n- c) El yottabyte es mucho **mayor** que el exabyte.\n- d) 65.536 GB son 64 TB.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-h-020",
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-19",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 19
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "El \"contador de programa\" de una CPU contiene la:",
+   "ctx": null,
+   "op": {
+    "a": "instrucción a ejecutar en código ASCII.",
+    "b": "instrucción a ejecutar en código binario.",
+    "c": "dirección de la instrucción a ejecutar.",
+    "d": "dirección en el que dejar el resultado."
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El **contador de programa (PC)** contiene la **dirección** de memoria de la siguiente instrucción que se va a ejecutar (c).\n\n- a) y b) La instrucción en sí se guarda en el **registro de instrucción**, y siempre en código máquina, nunca en ASCII.\n- d) La dirección donde dejar un resultado está en la propia instrucción o en el MAR.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-h-021",
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-20",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 20
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Respecto a los distintos tipos de memoria ROM podemos decir:",
+   "ctx": null,
+   "op": {
+    "a": "PROM: se suministran vírgenes y el usuario puede programarla cuantas veces quiera, mediante un dispositivo especial.",
+    "b": "EPROM: puede ser borrada y grabada repetidas veces, para borrarla se aplican rayos infrarrojos.",
+    "c": "EEPROM: puede ser borrada y grabada repetidas veces eléctricamente.",
+    "d": "EPPROM: puede ser borrada y grabada repetidas veces, para borrar y grabar se utiliza un dispositivo especial de ancho espectro."
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La **EEPROM** se borra y se graba **eléctricamente** muchas veces, sin sacarla del circuito (c).\n\n- a) La PROM solo se programa **una vez**.\n- b) La EPROM se borra con luz **ultravioleta**, no infrarroja.\n- d) «EPPROM» no existe.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-h-022",
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-21",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 21
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "La unidad de medida de la potencia de un microprocesador es:",
+   "ctx": null,
+   "op": {
+    "a": "Gigabyte",
+    "b": "Flops",
+    "c": "FPS",
+    "d": "FBS"
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La potencia de cálculo de un procesador se expresa en **FLOPS** (operaciones de coma flotante por segundo) (b). También se usan los MIPS.\n\n- a) El gigabyte mide capacidad.\n- c) FPS son fotogramas por segundo.\n- d) «FBS» no es una unidad.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-h-023",
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-22",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 22
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "El valor decimal del número hexadecimal 1C9 es:",
+   "ctx": null,
+   "op": {
+    "a": "477",
+    "b": "467",
+    "c": "457",
+    "d": "447"
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "1C9₁₆ = 1·16² + 12·16 + 9 = 256 + 192 + 9 = **457** (c).\n\nLas otras opciones son errores de cálculo de ±10 o ±20.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-h-024",
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-R01",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 1,
+    "reserva": true
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "En las placas base, el factor de forma MicroATX:",
+   "ctx": null,
+   "op": {
+    "a": "No existe.",
+    "b": "Tiene una limitación de tamaño mínimo de 9,6 x 9,6 pulgadas.",
+    "c": "Tiene una limitación de tamaño máximo de 12 x 9,6 pulgadas.",
+    "d": "Deriva del factor de forma ATX."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**MicroATX deriva de ATX**: es una versión reducida (máximo 9,6 × 9,6 pulgadas) que conserva los anclajes y la fuente de ATX (d).\n\n- a) Existe desde 1997.\n- b) 9,6 × 9,6 pulgadas es su tamaño **máximo**, no el mínimo.\n- c) 12 × 9,6 pulgadas es el tamaño de una placa **ATX**.",
+   "epigrafe": "Componentes internos de los equipos microinformáticos",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-h-025",
+   "tipo": "historica",
+   "ref": "LI2022-ej1-24",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 24
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "La ALU es una parte de:",
+   "ctx": null,
+   "op": {
+    "a": "La memoria.",
+    "b": "La CPU.",
+    "c": "El bus de operaciones.",
+    "d": "El multiplexor de entrada."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La **ALU** forma parte de la **CPU**, junto con la unidad de control y los registros (b).\n\n- a) La memoria almacena datos e instrucciones, pero no calcula.\n- c) y d) «Bus de operaciones» y «multiplexor de entrada» no son unidades del modelo de Von Neumann.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-h-026",
+   "tipo": "historica",
+   "ref": "LI2022-ej1-25",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 25
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Señale la respuesta correcta sobre el modelo CISC:",
+   "ctx": null,
+   "op": {
+    "a": "La microprogramación es una característica esencial.",
+    "b": "Plantea un conjunto reducido de instrucciones para reducir el número de ciclos de reloj de ejecución de cada una de ellas.",
+    "c": "Implementa las instrucciones directamente en hardware.",
+    "d": "Está muy extendido en el mercado de procesadores para smartphone y tablets por su bajo consumo y buen rendimiento."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La **microprogramación** es la característica esencial de **CISC**: cada instrucción compleja se ejecuta como una secuencia de microinstrucciones (a).\n\n- b) Un conjunto reducido de instrucciones es lo que define a **RISC**.\n- c) Implementar las instrucciones directamente en hardware (lógica cableada) es propio de RISC.\n- d) En smartphones y tabletas domina **ARM**, que es RISC.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-h-027",
+   "tipo": "historica",
+   "ref": "LI2024-ej1-19",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 19
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Qué es la taxonomía de Flynn?",
+   "ctx": null,
+   "op": {
+    "a": "Una clasificación de patrones de diseño para objetos de software, centrados en su creación, relación e interacción.",
+    "b": "Una clasificación para las computadoras con arquitectura paralela atendiendo al flujo de datos e instrucciones en un sistema.",
+    "c": "Una clasificación que pretende clarificar los diferentes tipos de tecnologías, técnicas y mecanismos que abarca el concepto abstracto de “Inteligencia Artificial”.",
+    "d": "Una clasificación de los tipos de controladores (drivers) JDBC."
+   },
+   "ok": "b",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La **taxonomía de Flynn** (1966) clasifica las computadoras **según su paralelismo**: número de flujos de instrucciones y de datos (SISD, SIMD, MISD y MIMD) (b).\n\n- a) Esa clasificación es la de los patrones de diseño GoF (creacionales, estructurales y de comportamiento).\n- c) Es una invención.\n- d) Los drivers JDBC tienen sus propios tipos (del 1 al 4).",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-h-028",
+   "tipo": "historica",
+   "ref": "LI2024-ej1-20",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 20
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Indique, de las siguientes palabras, cuál indica además un número hexadecimal válido:",
+   "ctx": null,
+   "op": {
+    "a": "EBOCA",
+    "b": "BECADAS",
+    "c": "ACCEDA",
+    "d": "CEGADA"
+   },
+   "ok": "c",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Un número hexadecimal solo admite **0–9 y A–F**. **ACCEDA** solo usa A, C, D y E (c).\n\n- a) EBOCA lleva una O, que no es un cero.\n- b) BECADAS lleva una S.\n- d) CEGADA lleva una G.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-h-029",
+   "tipo": "historica",
+   "ref": "LI2025-ej1-23",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 23
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Qué nivel de caché está integrado físicamente dentro del núcleo del procesador, es el más rápido y tiene la menor capacidad de almacenamiento?",
+   "ctx": null,
+   "op": {
+    "a": "Caché L1.",
+    "b": "Caché L2.",
+    "c": "Caché L3.",
+    "d": "Caché L4."
+   },
+   "ok": "a",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La **caché L1** está dentro de **cada núcleo**: es la más rápida y la más pequeña, de decenas de KiB y separada en instrucciones y datos (a).\n\n- b) La L2 es mayor y algo más lenta.\n- c) La L3 suele ser compartida entre núcleos y aún mayor.\n- d) La L4 es poco frecuente y está fuera de los núcleos.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-h-030",
+   "tipo": "historica",
+   "ref": "LI2025-ej1-24",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 24
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "En relación con los componentes de un ordenador, ¿cuál es la función principal del bus del sistema?",
+   "ctx": null,
+   "op": {
+    "a": "Ejecutar las instrucciones del sistema almacenadas en memoria.",
+    "b": "Suministrar energía eléctrica del sistema a todos los componentes del ordenador.",
+    "c": "Almacenar de forma permanente el sistema operativo y los datos del usuario.",
+    "d": "Transferir datos, direcciones y señales de control entre la CPU, la memoria y los periféricos."
+   },
+   "ok": "d",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El **bus del sistema** lleva **datos, direcciones y señales de control** entre la CPU, la memoria y la E/S (d).\n\n- a) Ejecutar instrucciones es tarea de la CPU.\n- b) La energía la reparte la fuente de alimentación.\n- c) Almacenar de forma permanente es tarea de los discos.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-h-031",
+   "tipo": "historica",
+   "ref": "LI2025ext-ej1-21",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 21,
+    "conv": "extraordinaria"
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Cuál es la función del registro de instrucción dentro de la unidad de control?",
+   "ctx": null,
+   "op": {
+    "a": "Almacenar la dirección de memoria de la siguiente instrucción a ejecutar.",
+    "b": "Obtener la dirección de memoria de la instrucción actual.",
+    "c": "Almacenar la instrucción que está siendo ejecutada.",
+    "d": "Obtener la dirección de memoria de la instrucción previamente leída."
+   },
+   "ok": "c",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El **registro de instrucción (IR)** almacena la instrucción que se está ejecutando, para que la unidad de control la decodifique (c).\n\n- a) La dirección de la **siguiente** instrucción está en el **contador de programa**.\n- b) y d) Ningún registro «obtiene» direcciones: las direcciones se guardan en el PC o en el MAR.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-h-032",
+   "tipo": "historica",
+   "ref": null,
+   "origen": {
+    "anio": 2018,
+    "parte": "ej1",
+    "n": 21
+   },
+   "de": null,
+   "texto": "reformulado",
+   "q": "Si a = 0 y b = 1, ¿cuál de las siguientes expresiones lógicas vale 1?",
+   "ctx": null,
+   "op": {
+    "a": "a AND b",
+    "b": "a XOR b",
+    "c": "NOT b",
+    "d": "a NOR b"
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**a XOR b** = 0 ⊕ 1 = **1**, porque los bits son distintos (b).\n\n- a) 0 AND 1 = 0.\n- c) NOT 1 = 0.\n- d) a NOR b = NOT(0 OR 1) = NOT 1 = 0.\n\nEnunciado reconstruido a partir de la pregunta de 2018; la clave es de Claude.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-h-033",
+   "tipo": "historica",
+   "ref": null,
+   "origen": {
+    "anio": 2018,
+    "parte": "ej1",
+    "n": 23
+   },
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuál de las siguientes unidades de almacenamiento representa la mayor capacidad?",
+   "ctx": null,
+   "op": {
+    "a": "Petabyte",
+    "b": "Exabyte",
+    "c": "Terabyte",
+    "d": "Zettabyte"
+   },
+   "ok": "d",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El orden es tera < peta < exa < **zetta** (< yotta). El mayor de los cuatro es el **zettabyte** (d), 10²¹ bytes.\n\nEnunciado reconstruido; la clave es de Claude.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-h-034",
+   "tipo": "historica",
+   "ref": null,
+   "origen": {
+    "anio": 2018,
+    "parte": "ej1",
+    "n": 24
+   },
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuál de los siguientes componentes NO forma parte de la placa base?",
+   "ctx": null,
+   "op": {
+    "a": "El chipset",
+    "b": "La fuente de alimentación",
+    "c": "El zócalo del procesador",
+    "d": "Las ranuras de expansión PCIe"
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La **fuente de alimentación** es un componente independiente que alimenta la placa mediante los conectores ATX de 24 pines y EPS (b).\n\nEl chipset, el zócalo y las ranuras PCIe están soldados en la placa.\n\nEnunciado reconstruido; la clave es de Claude.",
+   "epigrafe": "Componentes internos de los equipos microinformáticos",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-h-035",
+   "tipo": "historica",
+   "ref": null,
+   "origen": {
+    "anio": 2019,
+    "parte": "ej1",
+    "n": 25
+   },
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuál de las siguientes afirmaciones describe la arquitectura ARM?",
+   "ctx": null,
+   "op": {
+    "a": "Es una arquitectura CISC con instrucciones de longitud variable y unidad de control microprogramada.",
+    "b": "Es una arquitectura RISC de carga-almacenamiento, eficiente en consumo, que domina en dispositivos móviles.",
+    "c": "Es una arquitectura de 8 bits exclusiva de microcontroladores.",
+    "d": "Es la arquitectura de los procesadores x86 de Intel y AMD."
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**ARM** es **RISC**: instrucciones simples, solo *load* y *store* acceden a memoria y tiene un gran banco de registros. Su eficiencia energética la ha hecho dominante en móviles y tabletas (b). Hoy llega también a portátiles (Apple M) y servidores.\n\n- a) Describe CISC.\n- c) ARM es de 32 y 64 bits (AArch64).\n- d) x86 es otra arquitectura, CISC.\n\nEnunciado reconstruido; la clave es de Claude.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-h-036",
+   "tipo": "historica",
+   "ref": null,
+   "origen": {
+    "anio": 2019,
+    "parte": "ej1",
+    "n": 81,
+    "reserva": true
+   },
+   "de": null,
+   "texto": "reformulado",
+   "q": "En la arquitectura Harvard:",
+   "ctx": null,
+   "op": {
+    "a": "Instrucciones y datos comparten una única memoria y un único bus.",
+    "b": "La memoria de programa es siempre de solo lectura y no existe memoria de datos.",
+    "c": "Instrucciones y datos se almacenan en memorias separadas, con buses independientes.",
+    "d": "Solo puede ejecutarse un programa almacenado en una memoria externa."
+   },
+   "ok": "c",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "En **Harvard**, instrucciones y datos están en **memorias separadas con buses propios**, así que se puede leer una instrucción y un dato a la vez (c). Es típica de DSP y microcontroladores; las CPU actuales la aplican en la caché L1 (Harvard modificada).\n\n- a) Describe Von Neumann.\n- b) y d) No son características de Harvard.\n\nEnunciado reconstruido (pregunta de reserva de 2019); la clave es de Claude.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-v-001",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-001",
+   "texto": "reformulado",
+   "q": "Un superordenador de 1 exaflop realiza:",
+   "ctx": null,
+   "op": {
+    "a": "10¹² operaciones de coma flotante por segundo",
+    "b": "10¹⁵ operaciones de coma flotante por segundo",
+    "c": "10¹⁸ operaciones de coma flotante por segundo",
+    "d": "10¹⁸ instrucciones enteras por minuto"
+   },
+   "ok": "c",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**Exa = 10¹⁸**: un exaflop son 10¹⁸ operaciones de coma flotante por segundo (c). Es la escala del TOP500 desde 2022.\n\n- a) 10¹² es un teraflop.\n- b) 10¹⁵ es un petaflop.\n- d) Los FLOPS cuentan operaciones de coma flotante y por segundo, no instrucciones enteras por minuto.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-v-002",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-002",
+   "texto": "reformulado",
+   "q": "¿Cuál es el resultado de 12 AND 10, expresado en binario con 4 bits?",
+   "ctx": null,
+   "op": {
+    "a": "1110",
+    "b": "0110",
+    "c": "0010",
+    "d": "1000"
+   },
+   "ok": "d",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "12 = **1100** y 10 = **1010**. AND da 1 solo donde ambos bits son 1: **1000** (8) (d).\n\n- a) 1110 es 12 OR 10.\n- b) 0110 es 12 XOR 10.\n- c) 0010 no corresponde a ninguna de esas operaciones.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-v-003",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-003",
+   "texto": "reformulado",
+   "q": "Frente a la BIOS heredada, UEFI permite:",
+   "ctx": null,
+   "op": {
+    "a": "Arrancar desde discos con tabla de particiones GPT de más de 2 TiB y usar Secure Boot.",
+    "b": "Arrancar únicamente en modo real de 16 bits.",
+    "c": "Prescindir del firmware almacenado en la placa base.",
+    "d": "Usar solo discos con tabla MBR de un máximo de cuatro particiones primarias."
+   },
+   "ok": "a",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**UEFI** trabaja en 32 o 64 bits, arranca desde discos **GPT** (más de 2 TiB) y ofrece **Secure Boot**, que verifica la firma de los cargadores (a).\n\n- b) El modo real de 16 bits es el de la BIOS heredada.\n- c) UEFI sigue siendo firmware guardado en la flash de la placa.\n- d) Lo de MBR con cuatro primarias es la limitación de la BIOS.",
+   "epigrafe": "Componentes internos de los equipos microinformáticos",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-v-004",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-004",
+   "texto": "reformulado",
+   "q": "¿Qué se conoce como «cuello de botella de Von Neumann»?",
+   "ctx": null,
+   "op": {
+    "a": "La limitación de frecuencia que impone el calor disipado por la CPU.",
+    "b": "La competencia de instrucciones y datos por el mismo bus y la misma memoria, que limita el rendimiento.",
+    "c": "La imposibilidad de ejecutar programas almacenados en memoria.",
+    "d": "El retardo que introduce la unidad de arranque al cargar el sistema."
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "En Von Neumann, **instrucciones y datos comparten memoria y bus**, así que no pueden transferirse a la vez. Esa es la limitación (b). Las cachés y la arquitectura Harvard (o Harvard modificada) la mitigan.\n\n- a) El límite térmico es otro problema.\n- c) Al contrario: el programa almacenado es la base del modelo.\n- d) La «unidad de arranque» no existe en el modelo.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-v-005",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-005",
+   "texto": "reformulado",
+   "q": "¿A qué número decimal equivale el octal 755, usado en los permisos de Unix?",
+   "ctx": null,
+   "op": {
+    "a": "493",
+    "b": "755",
+    "c": "557",
+    "d": "484"
+   },
+   "ok": "a",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "755₈ = 7·64 + 5·8 + 5 = 448 + 40 + 5 = **493** (a). En binario es 111 101 101, que equivale a rwx r-x r-x.\n\n- b) Es el mismo número leído como decimal.\n- c) y d) Son errores de cálculo.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-v-006",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-006",
+   "texto": "reformulado",
+   "q": "En el acceso directo a memoria (DMA) en modo ráfaga:",
+   "ctx": null,
+   "op": {
+    "a": "La CPU transfiere cada byte mediante instrucciones de E/S.",
+    "b": "El controlador DMA toma el bus un ciclo cada vez, intercalado con la CPU.",
+    "c": "El controlador DMA solo usa el bus cuando la CPU no lo necesita.",
+    "d": "El controlador DMA toma el bus y transfiere un bloque completo antes de liberarlo."
+   },
+   "ok": "d",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "En **ráfaga**, el controlador DMA acapara el bus hasta terminar todo el bloque: es lo más rápido, pero la CPU queda esperando el bus (d).\n\n- a) Describe la E/S programada.\n- b) Describe el robo de ciclo.\n- c) Describe el DMA transparente.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-v-007",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-007",
+   "texto": "reformulado",
+   "q": "Respecto a la memoria flash NAND frente a la NOR, es cierto que:",
+   "ctx": null,
+   "op": {
+    "a": "La NAND permite ejecutar código directamente desde ella con acceso aleatorio por byte.",
+    "b": "La NAND es volátil y la NOR no.",
+    "c": "La NAND es más densa y barata y se usa en los SSD y las tarjetas de memoria.",
+    "d": "La NOR se borra con luz ultravioleta."
+   },
+   "ok": "c",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La **NAND** es más densa y barata: se lee y escribe por páginas y se borra por bloques, y es la de los SSD, las tarjetas SD y los pendrives (c).\n\n- a) La ejecución en el sitio (XIP) con acceso aleatorio es propia de la **NOR**, que se usa en firmware.\n- b) Las dos son no volátiles.\n- d) Lo de la luz ultravioleta es la EPROM.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-v-008",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-008",
+   "texto": "reformulado",
+   "q": "¿Qué registro de la CPU contiene la dirección de memoria a la que se va a acceder para leer o escribir?",
+   "ctx": null,
+   "op": {
+    "a": "El registro de instrucción (IR).",
+    "b": "El registro de dirección de memoria (MAR).",
+    "c": "El registro de estado.",
+    "d": "El acumulador."
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El **MAR** guarda la **dirección** del acceso a memoria; el dato leído o por escribir va en el **MDR** (o MBR) (b).\n\n- a) El IR contiene la instrucción en curso.\n- c) El registro de estado guarda los indicadores (Z, C, N, V).\n- d) El acumulador contiene operandos y resultados.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-v-009",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-009",
+   "texto": "reformulado",
+   "q": "Tras una suma en la ALU, ¿qué indicador del registro de estado se activa si el resultado es exactamente 0?",
+   "ctx": null,
+   "op": {
+    "a": "Acarreo (C)",
+    "b": "Desbordamiento (V)",
+    "c": "Signo (N)",
+    "d": "Cero (Z)"
+   },
+   "ok": "d",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El flag **Z (cero)** se activa cuando el resultado es 0 (d).\n\n- a) C indica acarreo en la aritmética sin signo.\n- b) V indica desbordamiento en complemento a 2.\n- c) N indica resultado negativo (bit de mayor peso a 1).",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-v-010",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-010",
+   "texto": "reformulado",
+   "q": "¿Cuántos dígitos hexadecimales hacen falta para representar un byte?",
+   "ctx": null,
+   "op": {
+    "a": "1",
+    "b": "2",
+    "c": "4",
+    "d": "8"
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Cada dígito hexadecimal representa **4 bits** (un nibble), así que un byte de 8 bits necesita **2 dígitos** hexadecimales, de 00 a FF (b).\n\n- c) 4 dígitos serían 16 bits.\n- d) 8 es el número de bits, no de dígitos hexadecimales.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-v-011",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-011",
+   "texto": "reformulado",
+   "q": "Según la norma IEC, ¿cuántos bytes tiene un mebibyte (MiB)?",
+   "ctx": null,
+   "op": {
+    "a": "1.000.000",
+    "b": "1.024.000",
+    "c": "1.048.576",
+    "d": "1.000.024"
+   },
+   "ok": "c",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Los prefijos **IEC** son binarios: 1 MiB = 2²⁰ = **1.048.576 bytes** (c). El megabyte del SI (MB) son 10⁶ = 1.000.000 bytes.\n\n- a) Es el MB del SI.\n- b) y d) Mezclan las dos convenciones.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-v-012",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-012",
+   "texto": "reformulado",
+   "q": "Un disco que el fabricante anuncia como de 1 TB (10¹² bytes) aparece en el sistema operativo con unos 931 «GB». ¿Por qué?",
+   "ctx": null,
+   "op": {
+    "a": "Porque el formato del sistema de ficheros ocupa casi un 7 % del disco.",
+    "b": "Porque el sistema muestra en realidad GiB (2³⁰ bytes) y 10¹² / 2³⁰ ≈ 931.",
+    "c": "Porque el fabricante redondea al alza la capacidad física.",
+    "d": "Porque se reserva espacio para la memoria virtual."
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El fabricante usa el **SI** (1 TB = 10¹² bytes), pero Windows divide entre 2³⁰ y lo rotula como «GB»: 10¹² / 1.073.741.824 ≈ **931,3 GiB** (b).\n\n- a) El formato ocupa muy poco, no un 7 %.\n- c) La capacidad anunciada es exacta en unidades del SI.\n- d) El archivo de paginación es un fichero dentro del espacio libre, no explica la diferencia.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-v-013",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-013",
+   "texto": "reformulado",
+   "q": "¿Qué tipo de unidad de control es más propia de los procesadores RISC?",
+   "ctx": null,
+   "op": {
+    "a": "Cableada (lógica fija)",
+    "b": "Microprogramada",
+    "c": "Por interrupciones",
+    "d": "Por acceso directo a memoria"
+   },
+   "ok": "a",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "En **RISC** las instrucciones son simples y de formato fijo, así que la unidad de control se implementa **cableada**, que es más rápida (a).\n\n- b) La microprogramada es característica de CISC.\n- c) y d) Son técnicas de entrada y salida, no tipos de unidad de control.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-v-014",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-014",
+   "texto": "reformulado",
+   "q": "¿Qué memoria se usa para construir la caché del procesador y por qué?",
+   "ctx": null,
+   "op": {
+    "a": "DRAM, porque es la más densa.",
+    "b": "SRAM, porque es rápida y no necesita refresco.",
+    "c": "Flash NAND, porque no es volátil.",
+    "d": "EEPROM, porque se borra eléctricamente."
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La **SRAM** almacena cada bit en un biestable de unos 6 transistores. Es **rápida y no necesita refresco**, pero es cara y poco densa, así que se reserva para la caché (b).\n\n- a) La DRAM se usa en la memoria principal y necesita refresco.\n- c) y d) Son demasiado lentas para una caché.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-v-015",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-015",
+   "texto": "reformulado",
+   "q": "¿Cuál de los siguientes números es el mayor?",
+   "ctx": null,
+   "op": {
+    "a": "FF en hexadecimal",
+    "b": "377 en octal",
+    "c": "256 en decimal",
+    "d": "11111111 en binario"
+   },
+   "ok": "c",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "FF₁₆ = 377₈ = 11111111₂ = **255**: los tres son el mismo número. El mayor es **256** en decimal (c).",
+   "epigrafe": "Representación de la información",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-v-016",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-016",
+   "texto": "reformulado",
+   "q": "La tecnología SMT (por ejemplo, Hyper-Threading de Intel) consiste en:",
+   "ctx": null,
+   "op": {
+    "a": "Integrar dos chips físicos en el mismo zócalo.",
+    "b": "Duplicar la caché L3 para cada hilo.",
+    "c": "Aumentar la frecuencia de reloj cuando hay margen térmico.",
+    "d": "Que un núcleo físico ejecute dos hilos a la vez, de modo que el sistema operativo ve dos núcleos lógicos."
+   },
+   "ok": "d",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**SMT** (multihilo simultáneo) aprovecha las unidades ociosas de un núcleo para ejecutar **dos hilos**. El sistema operativo ve **dos núcleos lógicos** por cada núcleo físico (d).\n\n- a) Eso sería un encapsulado multichip.\n- b) La L3 es compartida y no se duplica.\n- c) Describe el modo turbo.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-v-017",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-017",
+   "texto": "reformulado",
+   "q": "Si se agota la pila de botón (CR2032) de la placa base, lo más probable es que:",
+   "ctx": null,
+   "op": {
+    "a": "El equipo no encienda.",
+    "b": "Se borre el sistema operativo del disco.",
+    "c": "Se pierdan la fecha, la hora y la configuración de la BIOS o UEFI al desconectar el equipo.",
+    "d": "La memoria RAM pierda velocidad."
+   },
+   "ok": "c",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La pila alimenta la **CMOS** y el reloj en tiempo real. Sin ella, al quitar la corriente se pierden la **fecha y hora y la configuración** del firmware (c).\n\n- a) El equipo arranca, aunque puede avisar del error.\n- b) El disco no depende de la pila.\n- d) La RAM no tiene relación con la pila.",
+   "epigrafe": "Componentes internos de los equipos microinformáticos",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-v-018",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-018",
+   "texto": "reformulado",
+   "q": "¿Cuál es el valor binario del hexadecimal 3F?",
+   "ctx": null,
+   "op": {
+    "a": "0011 1111",
+    "b": "0011 1110",
+    "c": "1111 0011",
+    "d": "0011 0111"
+   },
+   "ok": "a",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Cada dígito hexadecimal son 4 bits: **3 = 0011** y **F = 1111**, luego **0011 1111** (a), que es 63 en decimal.\n\n- c) Invierte el orden de los dígitos.\n- b) y d) Son errores de conversión del dígito F.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-v-019",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-019",
+   "texto": "reformulado",
+   "q": "¿Cuántos gigabytes tiene un terabyte, según el Sistema Internacional?",
+   "ctx": null,
+   "op": {
+    "a": "100",
+    "b": "1.024",
+    "c": "1.000.000",
+    "d": "1.000"
+   },
+   "ok": "d",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "En el SI cada prefijo multiplica por 1.000: **1 TB = 1.000 GB** (d). En binario, 1 TiB = 1.024 GiB.\n\n- b) 1.024 es la equivalencia binaria (TiB y GiB).\n- c) 1.000.000 GB son 1 PB.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-v-020",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-020",
+   "texto": "reformulado",
+   "q": "Durante la fase de búsqueda (fetch) del ciclo de instrucción, ¿qué ocurre con el contador de programa?",
+   "ctx": null,
+   "op": {
+    "a": "Se pone a cero.",
+    "b": "Se incrementa para apuntar a la siguiente instrucción.",
+    "c": "Recibe el resultado de la ALU.",
+    "d": "Copia su valor en el registro de estado."
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "En la búsqueda: MAR ← PC; se lee la instrucción, que va al IR; y el **PC se incrementa** para apuntar a la siguiente (b). Un salto lo sobrescribe después.\n\n- a) Se pone a cero solo al reiniciar el procesador (o se carga el vector de reset).\n- c) y d) No forman parte de la fase de búsqueda.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-v-021",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-021",
+   "texto": "reformulado",
+   "q": "¿Qué memoria se programa una sola vez, quemando fusibles internos, y ya no puede borrarse?",
+   "ctx": null,
+   "op": {
+    "a": "EPROM",
+    "b": "EEPROM",
+    "c": "Flash",
+    "d": "PROM"
+   },
+   "ok": "d",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La **PROM** (*programmable ROM*) llega virgen y se programa **una sola vez** fundiendo fusibles (d).\n\n- a) La EPROM se borra con ultravioleta.\n- b) y c) La EEPROM y la flash se borran eléctricamente.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-v-022",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-022",
+   "texto": "reformulado",
+   "q": "Según la ley de Amdahl, si el 50 % de un programa puede paralelizarse perfectamente, ¿cuál es la aceleración máxima con infinitos núcleos?",
+   "ctx": null,
+   "op": {
+    "a": "2",
+    "b": "50",
+    "c": "Infinita",
+    "d": "0,5"
+   },
+   "ok": "a",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Aceleración = 1 / ((1 − p) + p/n). Con p = 0,5 y n infinito, queda 1 / 0,5 = **2** (a). La parte secuencial limita la mejora.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-v-023",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-023",
+   "texto": "reformulado",
+   "q": "¿Cuál es el valor decimal del hexadecimal FF?",
+   "ctx": null,
+   "op": {
+    "a": "256",
+    "b": "255",
+    "c": "128",
+    "d": "240"
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "FF₁₆ = 15·16 + 15 = **255** (b), el mayor valor de un byte sin signo.\n\n- a) 256 sería 100₁₆.\n- d) 240 sería F0₁₆.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-v-024",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-024",
+   "texto": "reformulado",
+   "q": "¿Qué factor de forma de placa base mide 17 × 17 cm y suele tener una sola ranura PCIe?",
+   "ctx": null,
+   "op": {
+    "a": "ATX",
+    "b": "MicroATX",
+    "c": "Mini-ITX",
+    "d": "E-ATX"
+   },
+   "ok": "c",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**Mini-ITX** mide 170 × 170 mm y suele traer una única ranura PCIe x16; se usa en equipos compactos (c).\n\n- a) ATX mide 305 × 244 mm.\n- b) MicroATX llega a 244 × 244 mm.\n- d) E-ATX es aún mayor que ATX.",
+   "epigrafe": "Componentes internos de los equipos microinformáticos",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-v-025",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-025",
+   "texto": "reformulado",
+   "q": "¿Cuál de las siguientes operaciones NO realiza la ALU?",
+   "ctx": null,
+   "op": {
+    "a": "Sumar dos operandos.",
+    "b": "Calcular un AND lógico.",
+    "c": "Desplazar bits a la izquierda.",
+    "d": "Decodificar la instrucción leída de memoria."
+   },
+   "ok": "d",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**Decodificar** la instrucción es tarea de la **unidad de control** (d). La ALU hace operaciones aritméticas (a), lógicas (b) y desplazamientos (c).",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-v-026",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-026",
+   "texto": "reformulado",
+   "q": "Señale la afirmación correcta sobre las arquitecturas RISC:",
+   "ctx": null,
+   "op": {
+    "a": "Usan instrucciones de longitud variable y muchos modos de direccionamiento.",
+    "b": "Solo las instrucciones de carga y almacenamiento acceden a memoria.",
+    "c": "Su unidad de control es siempre microprogramada.",
+    "d": "Tienen pocos registros para simplificar el hardware."
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "RISC es una arquitectura de **carga-almacenamiento**: solo *load* y *store* acceden a memoria y el resto opera entre registros (b).\n\n- a) La longitud variable y los muchos modos de direccionamiento son de CISC.\n- c) RISC usa unidad de control cableada.\n- d) RISC tiene **muchos** registros.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-v-027",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-027",
+   "texto": "reformulado",
+   "q": "Según la taxonomía de Flynn, una GPU o las extensiones vectoriales AVX, que aplican la misma instrucción a muchos datos, son de tipo:",
+   "ctx": null,
+   "op": {
+    "a": "SISD",
+    "b": "MISD",
+    "c": "MIMD",
+    "d": "SIMD"
+   },
+   "ok": "d",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**SIMD** significa una instrucción y múltiples datos: es el paralelismo de datos de las GPU y de las extensiones SSE, AVX y NEON (d).\n\n- a) SISD es el monoprocesador clásico.\n- b) MISD es casi teórico (sistemas redundantes).\n- c) MIMD son los multinúcleo y los clústeres, que ejecutan instrucciones distintas sobre datos distintos.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-v-028",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-028",
+   "texto": "reformulado",
+   "q": "¿Cuál de las siguientes NO es una dirección o valor hexadecimal válido?",
+   "ctx": null,
+   "op": {
+    "a": "0xCAFE",
+    "b": "0xBEEF",
+    "c": "0xDEAD",
+    "d": "0xFACIL"
+   },
+   "ok": "d",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "En hexadecimal solo valen **0–9 y A–F**. «FACIL» lleva una **I** y una **L** (d).\n\nCAFE, BEEF y DEAD solo usan letras de la A a la F.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-v-029",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-029",
+   "texto": "reformulado",
+   "q": "En una caché con política write-back:",
+   "ctx": null,
+   "op": {
+    "a": "Cada escritura se hace a la vez en la caché y en la memoria principal.",
+    "b": "Las escrituras van directamente a memoria sin pasar por la caché.",
+    "c": "El bloque modificado se escribe en memoria principal solo cuando se desaloja de la caché.",
+    "d": "La caché solo puede leerse, nunca escribirse."
+   },
+   "ok": "c",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Con **write-back**, la escritura se queda en la caché (con el bloque marcado como sucio) y llega a memoria **al desalojarse** el bloque (c). Así se ahorra tráfico en el bus.\n\n- a) Describe write-through.\n- b) y d) No son políticas de caché de datos.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-v-030",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-030",
+   "texto": "reformulado",
+   "q": "Un procesador con un bus de direcciones de 32 bits, direccionando por bytes, puede acceder como máximo a:",
+   "ctx": null,
+   "op": {
+    "a": "32 MiB",
+    "b": "4 GiB",
+    "c": "64 GiB",
+    "d": "2 GiB"
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Se pueden formar 2³² direcciones = 4.294.967.296 bytes = **4 GiB** (b). Por eso los sistemas de 32 bits no aprovechan más de 4 GB de RAM (salvo con PAE).",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-v-031",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-031",
+   "texto": "reformulado",
+   "q": "¿Qué registro de la CPU guarda los indicadores de cero, acarreo, signo y desbordamiento?",
+   "ctx": null,
+   "op": {
+    "a": "El registro de estado (flags)",
+    "b": "El contador de programa",
+    "c": "El registro de instrucción",
+    "d": "El MAR"
+   },
+   "ok": "a",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El **registro de estado** (flags o PSW) guarda los indicadores que deja la ALU: Z, C, N y V (a). Los saltos condicionales los consultan.\n\n- b) El contador de programa apunta a la siguiente instrucción.\n- c) El registro de instrucción guarda la instrucción en curso.\n- d) El MAR guarda la dirección de memoria.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-v-032",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-032",
+   "texto": "reformulado",
+   "q": "Según las leyes de De Morgan, NOT(A AND B) equivale a:",
+   "ctx": null,
+   "op": {
+    "a": "NOT A AND NOT B",
+    "b": "A OR B",
+    "c": "NOT A OR NOT B",
+    "d": "A XOR B"
+   },
+   "ok": "c",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "De Morgan: ¬(A ∧ B) = **¬A ∨ ¬B** (c), y ¬(A ∨ B) = ¬A ∧ ¬B.\n\n- a) Es la equivalencia de NOT(A OR B).",
+   "epigrafe": "Representación de la información",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-v-033",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-033",
+   "texto": "reformulado",
+   "q": "¿Qué prefijo del Sistema Internacional, adoptado en 2022, corresponde a 10³⁰?",
+   "ctx": null,
+   "op": {
+    "a": "Yotta",
+    "b": "Quetta",
+    "c": "Ronna",
+    "d": "Zetta"
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "En 2022 se añadieron **ronna (10²⁷)** y **quetta (10³⁰)** (b).\n\n- a) Yotta es 10²⁴.\n- c) Ronna es 10²⁷.\n- d) Zetta es 10²¹.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-v-034",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-034",
+   "texto": "reformulado",
+   "q": "En las placas base actuales, las funciones del antiguo northbridge (controlador de memoria y gráficos):",
+   "ctx": null,
+   "op": {
+    "a": "Se han integrado en el propio procesador.",
+    "b": "Se han trasladado a la fuente de alimentación.",
+    "c": "Las realiza la pila CMOS.",
+    "d": "Están en el southbridge, que se ha ampliado."
+   },
+   "ok": "a",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El **controlador de memoria** y el de PCIe para gráficos están hoy **dentro de la CPU**. En la placa queda un único chipset (el PCH en Intel) con las funciones del antiguo southbridge (a).",
+   "epigrafe": "Componentes internos de los equipos microinformáticos",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-v-035",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-035",
+   "texto": "reformulado",
+   "q": "RISC-V se caracteriza por ser:",
+   "ctx": null,
+   "op": {
+    "a": "Una arquitectura CISC propietaria de Intel.",
+    "b": "Una arquitectura de conjunto de instrucciones (ISA) RISC abierta y libre de licencias.",
+    "c": "Un sistema operativo para microcontroladores.",
+    "d": "Un tipo de memoria caché de quinto nivel."
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**RISC-V** es una **ISA abierta**: cualquiera puede implementarla sin pagar licencias, a diferencia de ARM o x86 (b). Se usa en microcontroladores, aceleradores y, cada vez más, en procesadores de propósito general.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-v-036",
+   "tipo": "variante",
+   "ref": null,
+   "origen": null,
+   "de": "t10-h-036",
+   "texto": "reformulado",
+   "q": "Las CPU actuales se consideran de arquitectura «Harvard modificada» porque:",
+   "ctx": null,
+   "op": {
+    "a": "Tienen una memoria principal separada para el código.",
+    "b": "No tienen caché.",
+    "c": "Usan buses paralelos para la E/S.",
+    "d": "Separan la caché L1 en instrucciones y datos, pero comparten la memoria principal."
+   },
+   "ok": "d",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La **L1 está dividida** en L1i (instrucciones) y L1d (datos), al estilo Harvard, pero la memoria principal es **única**, como en Von Neumann (d).",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-n-001",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuál de los siguientes NO es un elemento constitutivo de un sistema de información?",
+   "ctx": null,
+   "op": {
+    "a": "Las personas que lo usan y lo mantienen.",
+    "b": "Los procedimientos de uso.",
+    "c": "Los datos.",
+    "d": "El organigrama del ministerio al que pertenece."
+   },
+   "ok": "d",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Un SI se compone de **hardware, software, datos, procedimientos, personas y comunicaciones**. El organigrama describe la organización, no el sistema (d).",
+   "epigrafe": "Sistemas de información: elementos, características y funciones",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-n-002",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué tipo de sistema de información registra las operaciones del día a día de una organización, como las altas de expedientes o los cobros?",
+   "ctx": null,
+   "op": {
+    "a": "Sistema de apoyo a la decisión (DSS).",
+    "b": "Sistema de procesamiento de transacciones (TPS).",
+    "c": "Sistema de información para la dirección (EIS).",
+    "d": "Sistema experto."
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Los **TPS** trabajan en el nivel **operativo**: registran transacciones (b). Los DSS y los EIS se apoyan en esos datos para analizar y decidir.",
+   "epigrafe": "Sistemas de información: elementos, características y funciones",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-n-003",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "En la jerarquía DIKW, la información es:",
+   "ctx": null,
+   "op": {
+    "a": "Un conjunto de hechos en bruto sin contexto.",
+    "b": "La capacidad de aplicar el conocimiento con buen juicio.",
+    "c": "Datos procesados y contextualizados que tienen significado para quien los recibe.",
+    "d": "El soporte físico en que se guardan los datos."
+   },
+   "ok": "c",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Datos → **información** (datos con contexto y significado) → conocimiento → sabiduría (c).\n\n- a) Son los datos.\n- b) Es la sabiduría.",
+   "epigrafe": "Sistemas de información: elementos, características y funciones",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-n-004",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Con 8 bits en complemento a 2, ¿cuál es el rango de enteros representable?",
+   "ctx": null,
+   "op": {
+    "a": "−128 a +127",
+    "b": "−127 a +127",
+    "c": "0 a 255",
+    "d": "−127 a +128"
+   },
+   "ok": "a",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "En C2 con n bits el rango es **−2ⁿ⁻¹ a 2ⁿ⁻¹ − 1**: con 8 bits, de −128 a +127 (a). Solo hay un cero.\n\n- b) Es el rango de signo-magnitud o de complemento a 1, que tienen dos ceros.\n- c) Es el rango sin signo.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-n-005",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cómo se representa −6 en complemento a 2 con 8 bits?",
+   "ctx": null,
+   "op": {
+    "a": "10000110",
+    "b": "11111001",
+    "c": "11111010",
+    "d": "00000110"
+   },
+   "ok": "c",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "+6 = 00000110 → se invierte (C1) = 11111001 → se suma 1 = **11111010** (c).\n\n- a) Es −6 en signo-magnitud.\n- b) Es −6 en complemento a 1.\n- d) Es +6.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-n-006",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "En el formato IEEE 754 de simple precisión (32 bits), los campos de signo, exponente y mantisa ocupan:",
+   "ctx": null,
+   "op": {
+    "a": "1, 11 y 52 bits",
+    "b": "1, 8 y 23 bits",
+    "c": "1, 7 y 24 bits",
+    "d": "2, 8 y 22 bits"
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Simple precisión: **1 + 8 + 23** bits con sesgo 127 (b). La doble precisión es 1 + 11 + 52 con sesgo 1023 (a).",
+   "epigrafe": "Representación de la información",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-n-007",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "En IEEE 754, un exponente con todos los bits a 1 y una mantisa distinta de cero representa:",
+   "ctx": null,
+   "op": {
+    "a": "Cero",
+    "b": "Infinito",
+    "c": "Un número subnormal",
+    "d": "NaN (Not a Number)"
+   },
+   "ok": "d",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Exponente todo a 1: con mantisa 0 es **±infinito**; con mantisa distinta de 0 es **NaN** (d). Un exponente todo a 0 representa el cero (con mantisa 0) o los subnormales.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-n-008",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "En codificación BCD, el número decimal 59 se representa como:",
+   "ctx": null,
+   "op": {
+    "a": "0101 1001",
+    "b": "0011 1011",
+    "c": "0101 1000",
+    "d": "0011 1001"
+   },
+   "ok": "a",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "BCD codifica **cada cifra decimal en 4 bits**: 5 = 0101 y 9 = 1001 (a).\n\n- b) 0011 1011 es 59 en binario puro (00111011).",
+   "epigrafe": "Representación de la información",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-n-009",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "En un sistema little-endian, el entero de 32 bits 0x12345678 se guarda en memoria, de la dirección menor a la mayor, como:",
+   "ctx": null,
+   "op": {
+    "a": "12 34 56 78",
+    "b": "87 65 43 21",
+    "c": "78 56 34 12",
+    "d": "56 78 12 34"
+   },
+   "ok": "c",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**Little-endian** guarda primero el byte **menos significativo**: 78 56 34 12 (c). Big-endian (el orden de red) lo guardaría como 12 34 56 78 (a).",
+   "epigrafe": "Representación de la información",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-n-010",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuántos bits usa el código ASCII estándar y cuántos caracteres representa?",
+   "ctx": null,
+   "op": {
+    "a": "8 bits, 256 caracteres",
+    "b": "7 bits, 128 caracteres",
+    "c": "16 bits, 65.536 caracteres",
+    "d": "6 bits, 64 caracteres"
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El **ASCII** es de **7 bits**: 128 caracteres, de 0 a 31 de control (b). Las variantes de 8 bits (ISO-8859-1 y Windows-1252) son extensiones.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-n-011",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuántos bytes ocupa el carácter «€» (U+20AC) codificado en UTF-8?",
+   "ctx": null,
+   "op": {
+    "a": "1",
+    "b": "2",
+    "c": "4",
+    "d": "3"
+   },
+   "ok": "d",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "En UTF-8, los puntos de código de **U+0800 a U+FFFF** ocupan **3 bytes**. El € es E2 82 AC (d). La ñ (U+00F1) ocupa 2 bytes y los emojis, 4.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-n-012",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Respecto a Unicode y sus codificaciones, es correcto que:",
+   "ctx": null,
+   "op": {
+    "a": "UTF-8 es compatible con ASCII y usa de 1 a 4 bytes por carácter.",
+    "b": "UTF-8 usa siempre 2 bytes por carácter.",
+    "c": "Unicode solo admite 65.536 caracteres.",
+    "d": "UTF-32 es de longitud variable."
+   },
+   "ok": "a",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**UTF-8** usa de 1 a 4 bytes y los 128 caracteres ASCII se codifican igual (a).\n\n- c) Unicode llega a U+10FFFF (más de 1,1 millones de puntos de código).\n- d) UTF-32 usa siempre 4 bytes.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-n-013",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Al abrir un fichero aparece «EspaÃ±a» en lugar de «España». La causa más probable es que:",
+   "ctx": null,
+   "op": {
+    "a": "El fichero está en EBCDIC.",
+    "b": "El fichero está en UTF-8 y se ha leído como ISO-8859-1 (Latin-1).",
+    "c": "El fichero está en ASCII de 7 bits.",
+    "d": "El disco tiene sectores defectuosos."
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La ñ en UTF-8 son dos bytes, **C3 B1**. Leídos como Latin-1, cada uno se muestra como un carácter: «Ã» y «±» (b). Es el típico *mojibake*.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-n-014",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Un código de Hamming con distancia mínima 3 permite:",
+   "ctx": null,
+   "op": {
+    "a": "Detectar 3 errores y corregir 3.",
+    "b": "Detectar 1 error, pero no corregirlo.",
+    "c": "Corregir 2 errores.",
+    "d": "Detectar hasta 2 errores o corregir 1."
+   },
+   "ok": "d",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Con distancia d se **detectan d − 1** errores y se **corrigen ⌊(d − 1)/2⌋**. Con d = 3: detecta 2 o corrige 1 (d). La memoria ECC usa una variante SECDED (corrige 1 y detecta 2).",
+   "epigrafe": "Representación de la información",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-n-015",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Un bit de paridad permite:",
+   "ctx": null,
+   "op": {
+    "a": "Detectar un número impar de bits erróneos.",
+    "b": "Corregir cualquier error de un bit.",
+    "c": "Detectar cualquier número de errores.",
+    "d": "Comprimir los datos."
+   },
+   "ok": "a",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La paridad detecta los errores que cambian un número **impar** de bits; si cambian dos, no lo nota. **No corrige** (a).",
+   "epigrafe": "Representación de la información",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-n-016",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuál de las siguientes puertas lógicas se considera universal, porque con ella sola puede construirse cualquier función lógica?",
+   "ctx": null,
+   "op": {
+    "a": "XOR",
+    "b": "AND",
+    "c": "NAND",
+    "d": "OR"
+   },
+   "ok": "c",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**NAND** y **NOR** son puertas universales (c). Con AND, OR o XOR por sí solas no puede obtenerse un NOT.",
+   "epigrafe": "Representación de la información",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-n-017",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "En una comunicación semidúplex (half-duplex):",
+   "ctx": null,
+   "op": {
+    "a": "Solo se transmite en un sentido.",
+    "b": "Se transmite en los dos sentidos simultáneamente.",
+    "c": "Se usan siempre dos canales físicos separados.",
+    "d": "Se transmite en los dos sentidos, pero no a la vez."
+   },
+   "ok": "d",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**Semidúplex**: en los dos sentidos, alternando, como un walkie-talkie (d). Símplex es en un solo sentido (a) y dúplex, simultáneo (b).",
+   "epigrafe": "Comunicación de la información",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-n-018",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Una línea transmite a 2.400 baudios con una modulación de 16 niveles. Su velocidad binaria es:",
+   "ctx": null,
+   "op": {
+    "a": "2.400 bit/s",
+    "b": "38.400 bit/s",
+    "c": "9.600 bit/s",
+    "d": "4.800 bit/s"
+   },
+   "ok": "c",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "bit/s = baudios × log₂(niveles) = 2.400 × log₂16 = 2.400 × 4 = **9.600 bit/s** (c).",
+   "epigrafe": "Comunicación de la información",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-n-019",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Si un procesador a 2 GHz ejecuta un programa de 4·10⁹ instrucciones con un CPI medio de 1,5, el tiempo de CPU es:",
+   "ctx": null,
+   "op": {
+    "a": "3 segundos",
+    "b": "2 segundos",
+    "c": "1,5 segundos",
+    "d": "6 segundos"
+   },
+   "ok": "a",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Tiempo = instrucciones × CPI / frecuencia = 4·10⁹ × 1,5 / 2·10⁹ = **3 s** (a).",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-n-020",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "La ley de Moore establece que:",
+   "ctx": null,
+   "op": {
+    "a": "La frecuencia de reloj se duplica cada año.",
+    "b": "El número de transistores de un circuito integrado se duplica aproximadamente cada dos años.",
+    "c": "El consumo de un chip se reduce a la mitad cada 18 meses.",
+    "d": "La mejora por paralelismo está limitada por la parte secuencial."
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Moore (1965, revisada en 1975): los **transistores** se duplican aproximadamente **cada dos años** (b).\n\n- d) Es la ley de Amdahl.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-n-021",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "El principio de localidad, que justifica el uso de la memoria caché, dice que:",
+   "ctx": null,
+   "op": {
+    "a": "Los datos se guardan en el disco más cercano.",
+    "b": "Los programas tienden a reutilizar datos e instrucciones recientes y cercanos en memoria.",
+    "c": "Cada núcleo accede solo a su bloque de RAM.",
+    "d": "Las instrucciones se ejecutan siempre en orden."
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Localidad **temporal** (lo usado volverá a usarse) y **espacial** (se usará lo que está cerca) (b). Por eso una memoria pequeña y rápida acierta la mayoría de los accesos.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-n-022",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué nivel de caché suele estar compartido entre todos los núcleos de un procesador actual?",
+   "ctx": null,
+   "op": {
+    "a": "L1 de instrucciones",
+    "b": "L1 de datos",
+    "c": "L2",
+    "d": "L3"
+   },
+   "ok": "d",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La **L3** (o *last level cache*) es la que suelen compartir todos los núcleos (d). La L1 es privada de cada núcleo y la L2 normalmente también.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-n-023",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "La memoria DDR5, frente a la DDR4:",
+   "ctx": null,
+   "op": {
+    "a": "Funciona a 1,5 V y usa 240 contactos.",
+    "b": "Funciona a 1,1 V, divide cada módulo en dos subcanales de 32 bits y lleva la gestión de energía (PMIC) en el módulo.",
+    "c": "Es memoria estática que no necesita refresco.",
+    "d": "Solo se fabrica en formato SO-DIMM."
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**DDR5**: 1,1 V (DDR4 usa 1,2 V), **dos subcanales** de 32 bits por módulo, ECC en el chip y **PMIC** en el módulo. Mantiene 288 contactos (b).\n\n- a) Son los datos de la DDR3.\n- c) Sigue siendo DRAM, que necesita refresco.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-n-024",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "La memoria con ECC se usa sobre todo en servidores porque:",
+   "ctx": null,
+   "op": {
+    "a": "Es más rápida que la memoria normal.",
+    "b": "Detecta y corrige errores de bit en memoria.",
+    "c": "No necesita refresco.",
+    "d": "Consume menos energía."
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**ECC** (código corrector de errores) corrige errores de un bit y detecta los de dos, lo que evita caídas y corrupción de datos en servidores (b). Es algo más lenta, no más rápida.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-n-025",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuál es la velocidad aproximada por carril y sentido de PCI Express 5.0?",
+   "ctx": null,
+   "op": {
+    "a": "Unos 4 GB/s",
+    "b": "Unos 500 MB/s",
+    "c": "Unos 1 GB/s",
+    "d": "Unos 16 GB/s"
+   },
+   "ok": "a",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Cada versión de PCIe **duplica** la anterior: 3.0 da ~1 GB/s, 4.0 ~2 GB/s, **5.0 ~4 GB/s**, 6.0 ~8 GB/s y 7.0 ~16 GB/s por carril y sentido (a). Una x16 PCIe 5.0 ronda los 64 GB/s.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-n-026",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Una NPU (unidad de procesamiento neuronal) integrada en un procesador:",
+   "ctx": null,
+   "op": {
+    "a": "Sustituye a la unidad de control.",
+    "b": "Es un tipo de memoria caché.",
+    "c": "Es un acelerador para inferencia de IA cuyo rendimiento suele expresarse en TOPS.",
+    "d": "Gestiona las interrupciones de E/S."
+   },
+   "ok": "c",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La **NPU** acelera las operaciones de redes neuronales (multiplicación de matrices en baja precisión). Se mide en **TOPS**, billones de operaciones por segundo (c). Los «Copilot+ PC» exigen 40 TOPS o más.",
+   "epigrafe": "Arquitectura de ordenadores",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-n-027",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué hace el POST al encender el ordenador?",
+   "ctx": null,
+   "op": {
+    "a": "Cargar el sistema operativo desde la red.",
+    "b": "Comprobar los componentes básicos del hardware antes de arrancar.",
+    "c": "Formatear la partición de arranque.",
+    "d": "Actualizar el firmware de la placa."
+   },
+   "ok": "b",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El **POST** (*power-on self-test*) es el autodiagnóstico del firmware: CPU, memoria y vídeo. Avisa de los errores con pitidos o códigos (b). Después busca el dispositivo de arranque.",
+   "epigrafe": "Componentes internos de los equipos microinformáticos",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-n-028",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué función cumple el chip TPM 2.0 que exige Windows 11?",
+   "ctx": null,
+   "op": {
+    "a": "Acelerar los gráficos 3D.",
+    "b": "Ampliar la memoria RAM.",
+    "c": "Controlar los ventiladores.",
+    "d": "Generar y custodiar claves criptográficas para el cifrado de disco y el arranque medido."
+   },
+   "ok": "d",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El **TPM** (*Trusted Platform Module*) genera y protege claves (BitLocker, Windows Hello) y mide la integridad del arranque (d). Puede ser un chip discreto o firmware (fTPM o Intel PTT).",
+   "epigrafe": "Componentes internos de los equipos microinformáticos",
+   "dificultad": 2
+  },
+  {
+   "id": "t10-n-029",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "La certificación 80 PLUS de una fuente de alimentación indica:",
+   "ctx": null,
+   "op": {
+    "a": "Su eficiencia energética en la conversión de alterna a continua.",
+    "b": "Su potencia máxima en vatios.",
+    "c": "El número de conectores SATA que tiene.",
+    "d": "Que es compatible con placas de más de 80 pines."
+   },
+   "ok": "a",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**80 PLUS** certifica la **eficiencia** (al menos un 80 %, y más en los niveles Bronze, Silver, Gold, Platinum y Titanium) (a).",
+   "epigrafe": "Componentes internos de los equipos microinformáticos",
+   "dificultad": 1
+  },
+  {
+   "id": "t10-n-030",
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Con la tabla de particiones MBR de un firmware BIOS heredado, el tamaño máximo de disco que puede aprovecharse es de unos:",
+   "ctx": null,
+   "op": {
+    "a": "2 TiB",
+    "b": "512 GiB",
+    "c": "8 ZiB",
+    "d": "128 TiB"
+   },
+   "ok": "a",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**MBR** usa direcciones de 32 bits con sectores de 512 bytes: 2³² × 512 = **2 TiB** (a). Para discos mayores hace falta **GPT**, que es lo habitual con UEFI.",
+   "epigrafe": "Componentes internos de los equipos microinformáticos",
+   "dificultad": 2
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "t10-c-001",
+   "anverso": "Nibble",
+   "reverso": "4 bits = 1 dígito hexadecimal. 2 nibbles = 1 byte.",
+   "epigrafe": "Representación de la información"
+  },
+  {
+   "id": "t10-c-002",
+   "anverso": "Orden de los prefijos (SI)",
+   "reverso": "kilo, mega, giga, tera, peta, exa, zetta, yotta (10²⁴) y, desde 2022, ronna (10²⁷) y quetta (10³⁰).",
+   "epigrafe": "Representación de la información"
+  },
+  {
+   "id": "t10-c-003",
+   "anverso": "KB frente a KiB",
+   "reverso": "kB (SI) = 1.000 bytes; KiB (IEC) = 1.024 bytes. El examen suele tomar 1 KB = 1.024.",
+   "epigrafe": "Representación de la información"
+  },
+  {
+   "id": "t10-c-004",
+   "anverso": "Por qué un disco de 1 TB aparece como 931 «GB»",
+   "reverso": "10¹² bytes / 2³⁰ ≈ 931 GiB: el sistema divide por potencias de 2.",
+   "epigrafe": "Representación de la información"
+  },
+  {
+   "id": "t10-c-005",
+   "anverso": "Decimal a otra base",
+   "reverso": "Dividir sucesivamente por la base y leer los restos de abajo arriba. 34 → 42 en octal.",
+   "epigrafe": "Representación de la información"
+  },
+  {
+   "id": "t10-c-006",
+   "anverso": "Binario a hexadecimal y octal",
+   "reverso": "Agrupar desde la derecha de 4 en 4 (hexadecimal) o de 3 en 3 (octal). 1010 0101 = A5.",
+   "epigrafe": "Representación de la información"
+  },
+  {
+   "id": "t10-c-007",
+   "anverso": "Valores que conviene saber",
+   "reverso": "FF₁₆ = 377₈ = 255; 100₁₆ = 256; 2¹⁰ = 1.024; 2¹⁶ = 65.536; 2³² ≈ 4.300 millones.",
+   "epigrafe": "Representación de la información"
+  },
+  {
+   "id": "t10-c-008",
+   "anverso": "Rango en complemento a 2 con n bits",
+   "reverso": "De −2ⁿ⁻¹ a 2ⁿ⁻¹ − 1 (con 8 bits, de −128 a 127). Un solo cero.",
+   "epigrafe": "Representación de la información"
+  },
+  {
+   "id": "t10-c-009",
+   "anverso": "Negativo en complemento a 2",
+   "reverso": "Invertir los bits (C1) y sumar 1. −5 (8 bits) = 11111011.",
+   "epigrafe": "Representación de la información"
+  },
+  {
+   "id": "t10-c-010",
+   "anverso": "IEEE 754 simple y doble precisión",
+   "reverso": "Simple: 1 + 8 + 23 bits, sesgo 127. Doble: 1 + 11 + 52 bits, sesgo 1023.",
+   "epigrafe": "Representación de la información"
+  },
+  {
+   "id": "t10-c-011",
+   "anverso": "IEEE 754: valores especiales",
+   "reverso": "Exponente todo a 1: infinito (mantisa 0) o NaN (mantisa ≠ 0). Exponente todo a 0: cero o subnormal.",
+   "epigrafe": "Representación de la información"
+  },
+  {
+   "id": "t10-c-012",
+   "anverso": "Little-endian y big-endian",
+   "reverso": "Little: primero el byte menos significativo (x86). Big: primero el más significativo (orden de red).",
+   "epigrafe": "Representación de la información"
+  },
+  {
+   "id": "t10-c-013",
+   "anverso": "ASCII",
+   "reverso": "7 bits, 128 caracteres. Espacio = 32; '0' = 48; 'A' = 65 (0x41); 'a' = 97 (0x61).",
+   "epigrafe": "Representación de la información"
+  },
+  {
+   "id": "t10-c-014",
+   "anverso": "UTF-8: bytes por carácter",
+   "reverso": "1 byte (ASCII), 2 (ñ, á: U+0080 a U+07FF), 3 (€: hasta U+FFFF), 4 (emojis).",
+   "epigrafe": "Representación de la información"
+  },
+  {
+   "id": "t10-c-015",
+   "anverso": "Unicode",
+   "reverso": "Repertorio de puntos de código de U+0000 a U+10FFFF. UTF-8, UTF-16 y UTF-32 son sus codificaciones.",
+   "epigrafe": "Representación de la información"
+  },
+  {
+   "id": "t10-c-016",
+   "anverso": "Hamming: detección y corrección",
+   "reverso": "Con distancia d: detecta d − 1 errores y corrige ⌊(d − 1)/2⌋. Hamming(7,4) corrige 1 bit.",
+   "epigrafe": "Representación de la información"
+  },
+  {
+   "id": "t10-c-017",
+   "anverso": "XOR",
+   "reverso": "1 cuando los bits son distintos. 6 XOR 5 = 110 ⊕ 101 = 011. A ⊕ A = 0.",
+   "epigrafe": "Representación de la información"
+  },
+  {
+   "id": "t10-c-018",
+   "anverso": "Leyes de De Morgan",
+   "reverso": "¬(A ∧ B) = ¬A ∨ ¬B;  ¬(A ∨ B) = ¬A ∧ ¬B.",
+   "epigrafe": "Representación de la información"
+  },
+  {
+   "id": "t10-c-019",
+   "anverso": "Puertas universales",
+   "reverso": "NAND y NOR: cualquier función lógica se construye solo con una de ellas.",
+   "epigrafe": "Representación de la información"
+  },
+  {
+   "id": "t10-c-020",
+   "anverso": "Elementos de un sistema de información",
+   "reverso": "Hardware, software, datos, procedimientos, personas y comunicaciones.",
+   "epigrafe": "Sistemas de información: elementos, características y funciones"
+  },
+  {
+   "id": "t10-c-021",
+   "anverso": "TPS, MIS, DSS, EIS",
+   "reverso": "Operativo (transacciones), táctico (informes), apoyo a la decisión, dirección (cuadros de mando).",
+   "epigrafe": "Sistemas de información: elementos, características y funciones"
+  },
+  {
+   "id": "t10-c-022",
+   "anverso": "Baudio frente a bit/s",
+   "reverso": "Baudios = símbolos/s. bit/s = baudios × log₂(niveles).",
+   "epigrafe": "Comunicación de la información"
+  },
+  {
+   "id": "t10-c-023",
+   "anverso": "Von Neumann",
+   "reverso": "Programa almacenado: instrucciones y datos en la misma memoria y el mismo bus (cuello de botella). CPU = UC + ALU + registros.",
+   "epigrafe": "Arquitectura de ordenadores"
+  },
+  {
+   "id": "t10-c-024",
+   "anverso": "Harvard",
+   "reverso": "Memorias y buses separados para instrucciones y datos (DSP, microcontroladores). CPU actual: Harvard modificada (L1i y L1d).",
+   "epigrafe": "Arquitectura de ordenadores"
+  },
+  {
+   "id": "t10-c-025",
+   "anverso": "Unidad de control",
+   "reverso": "Busca, decodifica y genera las señales de control; le indica a la ALU qué operación hacer. Cableada (RISC) o microprogramada (CISC).",
+   "epigrafe": "Arquitectura de ordenadores"
+  },
+  {
+   "id": "t10-c-026",
+   "anverso": "Contador de programa frente a registro de instrucción",
+   "reverso": "PC: dirección de la siguiente instrucción. IR: la instrucción que se ejecuta.",
+   "epigrafe": "Arquitectura de ordenadores"
+  },
+  {
+   "id": "t10-c-027",
+   "anverso": "MAR y MDR",
+   "reverso": "MAR: dirección de memoria a la que se accede. MDR o MBR: dato leído o por escribir.",
+   "epigrafe": "Arquitectura de ordenadores"
+  },
+  {
+   "id": "t10-c-028",
+   "anverso": "Flags del registro de estado",
+   "reverso": "Z (cero), C (acarreo), N (signo), V (desbordamiento).",
+   "epigrafe": "Arquitectura de ordenadores"
+  },
+  {
+   "id": "t10-c-029",
+   "anverso": "CISC frente a RISC",
+   "reverso": "CISC: muchas instrucciones complejas, microprogramación (x86). RISC: pocas y simples, carga-almacenamiento, muchos registros (ARM, RISC-V).",
+   "epigrafe": "Arquitectura de ordenadores"
+  },
+  {
+   "id": "t10-c-030",
+   "anverso": "Taxonomía de Flynn",
+   "reverso": "SISD (monoprocesador), SIMD (GPU, AVX), MISD (rara), MIMD (multinúcleo, clústeres).",
+   "epigrafe": "Arquitectura de ordenadores"
+  },
+  {
+   "id": "t10-c-031",
+   "anverso": "FLOPS",
+   "reverso": "Operaciones de coma flotante por segundo: mega 10⁶, giga 10⁹, tera 10¹², peta 10¹⁵, exa 10¹⁸.",
+   "epigrafe": "Arquitectura de ordenadores"
+  },
+  {
+   "id": "t10-c-032",
+   "anverso": "Ley de Amdahl",
+   "reverso": "Aceleración = 1 / ((1 − p) + p/n). Con p = 50 %, como mucho ×2.",
+   "epigrafe": "Arquitectura de ordenadores"
+  },
+  {
+   "id": "t10-c-033",
+   "anverso": "Niveles de caché",
+   "reverso": "L1: en cada núcleo, la más rápida y pequeña (dividida en instrucciones y datos). L2: por núcleo. L3: compartida.",
+   "epigrafe": "Arquitectura de ordenadores"
+  },
+  {
+   "id": "t10-c-034",
+   "anverso": "Write-through frente a write-back",
+   "reverso": "Through: escribe a la vez en caché y memoria. Back: escribe en memoria al desalojar el bloque sucio.",
+   "epigrafe": "Arquitectura de ordenadores"
+  },
+  {
+   "id": "t10-c-035",
+   "anverso": "SRAM frente a DRAM",
+   "reverso": "SRAM: biestables, sin refresco, rápida (caché). DRAM: condensador, con refresco, densa (memoria principal).",
+   "epigrafe": "Arquitectura de ordenadores"
+  },
+  {
+   "id": "t10-c-036",
+   "anverso": "PROM, EPROM, EEPROM y flash",
+   "reverso": "PROM: una sola vez. EPROM: se borra con ultravioleta. EEPROM: eléctricamente, por bytes. Flash: eléctricamente, por bloques y con ciclos limitados.",
+   "epigrafe": "Arquitectura de ordenadores"
+  },
+  {
+   "id": "t10-c-037",
+   "anverso": "Técnicas de E/S",
+   "reverso": "Programada (la CPU hace todo; máxima intervención), por interrupciones, DMA (mínima intervención: ráfaga, robo de ciclo, transparente).",
+   "epigrafe": "Arquitectura de ordenadores"
+  },
+  {
+   "id": "t10-c-038",
+   "anverso": "Bus de direcciones",
+   "reverso": "Con n bits se direccionan 2ⁿ posiciones: 32 bits = 4 GiB.",
+   "epigrafe": "Arquitectura de ordenadores"
+  },
+  {
+   "id": "t10-c-039",
+   "anverso": "PCIe por carril y sentido",
+   "reverso": "3.0 ~1 GB/s, 4.0 ~2, 5.0 ~4, 6.0 ~8, 7.0 ~16. Cada versión duplica la anterior.",
+   "epigrafe": "Arquitectura de ordenadores"
+  },
+  {
+   "id": "t10-c-040",
+   "anverso": "ATX, MicroATX y Mini-ITX",
+   "reverso": "ATX: 12 × 9,6 pulgadas. MicroATX (deriva de ATX): máximo 9,6 × 9,6. Mini-ITX: 17 × 17 cm.",
+   "epigrafe": "Componentes internos de los equipos microinformáticos"
+  },
+  {
+   "id": "t10-c-041",
+   "anverso": "CMOS y pila",
+   "reverso": "RAM de bajo consumo alimentada por la pila CR2032: guarda la configuración del firmware y el reloj.",
+   "epigrafe": "Componentes internos de los equipos microinformáticos"
+  },
+  {
+   "id": "t10-c-042",
+   "anverso": "BIOS frente a UEFI",
+   "reverso": "UEFI: 32 o 64 bits, GPT (más de 2 TiB), Secure Boot, interfaz gráfica. BIOS: 16 bits, MBR (hasta 2 TiB).",
+   "epigrafe": "Componentes internos de los equipos microinformáticos"
+  }
+ ],
+ "discrepancias": [
+  {
+   "ref": "LI2016-ej1-I-II-22",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1",
+    "n": 22
+   },
+   "clave_oficial": "d",
+   "temario_dice": "NVRAM como «memoria estática de acceso aleatorio»",
+   "veredicto": "Vale la oficial d por descarte: XDR, FPM y RDRAM son DRAM. NVRAM significa no volátil, no estática; se explica en la pregunta."
+  }
+ ]
+}
