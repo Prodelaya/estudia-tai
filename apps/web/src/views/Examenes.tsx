@@ -4,9 +4,12 @@ import { fmt, valorar } from '../lib/correccion';
 import { useProgreso } from '../lib/progreso';
 import { useCarga } from '../lib/useCarga';
 
-export const NOMBRE_PARTE: Record<string, string> = { ej1: 'Test', b3: 'Supuesto III', b4: 'Supuesto IV', ej1_iv: 'Test bloque IV' };
-/** Pablo se examina de test + supuesto del bloque III: el resto no se ofrece como simulacro. */
-export const PARTES_SIMULACRO = ['ej1', 'b3'];
+export const NOMBRE_PARTE: Record<string, string> = { ej1: 'Test', b3: 'Supuesto III', b4: 'Supuesto IV', b23: 'Supuesto II+III', ej1_iv: 'Test bloque IV' };
+/**
+ * Pablo se examina de test + supuesto de desarrollo: el del bloque III en los exámenes reales (formato hasta 2026) y
+ * el de bloques II+III en las prácticas con el formato de 2026. El resto no se ofrece como simulacro.
+ */
+export const PARTES_SIMULACRO = ['ej1', 'b3', 'b23'];
 
 export { nombreExamen };
 
@@ -17,8 +20,9 @@ export function Examenes() {
   return (
     <div className="stack">
       <div>
-        <h1>Exámenes reales</h1>
-        <p className="lead">Completos y tal como salieron. Se corrigen con las reglas de las bases: cada error resta un tercio y las reservas sustituyen a las anuladas. Verás tu puntuación neta; la nota sobre 50 es orientativa, porque el corte lo fija la Comisión en cada convocatoria.</p>
+        <h1>Exámenes</h1>
+        <p className="lead">Los reales, completos y tal como salieron. Se corrigen con las reglas de las bases: cada error resta un tercio y las reservas sustituyen a las anuladas. Verás tu puntuación neta; la nota sobre 50 es orientativa, porque el corte lo fija la Comisión en cada convocatoria.</p>
+        <p className="note">Desde la convocatoria de 2026 (BOE-A-2026-24839) el supuesto combina los bloques II y III. Los supuestos de los exámenes reales son solo del bloque III, el formato anterior.</p>
       </div>
       <div className="list">
         {[...examenes].sort((a, b) => b.anio - a.anio || a.id.localeCompare(b.id)).map(e => {
@@ -32,6 +36,7 @@ export function Examenes() {
                 <div className="row" style={{ marginTop: 6 }}>
                   {e.partes.filter(p => PARTES_SIMULACRO.includes(p)).map(p => <span key={p} className="chip">{NOMBRE_PARTE[p] ?? p}</span>)}
                   {e.fuente_clave === 'oficial-provisional' && <span className="chip warn">Clave provisional</span>}
+                  {e.partes.includes('b23') && <span className="chip">Formato 2026 · práctica no oficial</span>}
                 </div>
                 {ultimo && (
                   <div className="note" style={{ marginTop: 6 }}>

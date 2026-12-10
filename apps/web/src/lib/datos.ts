@@ -24,11 +24,17 @@ export const datos = {
   examen: (id: string) => cargar<Examen>(`examenes/${id}.json`),
 };
 
-const FUENTE: Record<string, string> = { ej1: 'test', ej1_iv: 'test bloque IV', b3: 'supuesto III', b4: 'supuesto IV' };
+const FUENTE: Record<string, string> = { ej1: 'test', ej1_iv: 'test bloque IV', b3: 'supuesto III', b4: 'supuesto IV', b23: 'supuesto II+III' };
 
 /** Nombre del examen tal como lo conoce el opositor: la OEP 2025 se examinó en 2026. */
-export const nombreExamen = (anio: number, id: string) =>
-  id === 'LI_2025' ? 'Mayo 2026' : id === 'LI_2025ext' ? 'Extraordinario 2026' : `OEP ${anio}`;
+export const nombreExamen = (anio: number, id: string) => {
+  const practica = /^P2027_(\d+)$/.exec(id);
+  if (practica) return `Práctica 2027 n.º ${practica[1]}`;
+  return id === 'LI_2025' ? 'Mayo 2026' : id === 'LI_2025ext' ? 'Extraordinario 2026' : `OEP ${anio}`;
+};
+
+/** Peso con el que se ordenan y muestran los temas: el del formato de 2026 si está calculado. */
+export const pesoTema = (t: { pts: number; pts_2027?: number }) => t.pts_2027 ?? t.pts;
 
 /** Id con el que se guarda el progreso de una pregunta de tema. */
 export const idProgreso = (p: PreguntaTema) => p.ref ?? p.id;

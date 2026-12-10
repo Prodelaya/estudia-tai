@@ -1,5 +1,7 @@
 # Tema 17. SQL ANSI, procedimientos almacenados y disparadores
 
+> **Con el formato de 2026** (tema III.3 del BOE): unas 2,7 preguntas de test y 1,7 del supuesto de los bloques II y III; unos 6,0 puntos esperados sobre 100 (con el formato anterior, 8,3). El reparto del supuesto entre bloques es una estimación, porque el BOE no lo fija. El párrafo siguiente describe el peso histórico.
+
 Es el segundo tema que más puntúa del examen. Se esperan unas 3 preguntas de test (2,9) y otras 2-3 del supuesto del Bloque III (2,6) por convocatoria. Hay 91 preguntas históricas clasificadas aquí, de 2005 a 2025. Se concentran en cuatro zonas: clasificar sentencias en DDL, DML, DCL y TCL; escribir el CREATE TABLE o el INSERT correcto; elegir la consulta que devuelve algo concreto (GROUP BY con HAVING, JOIN, subconsultas, LIKE); y la sintaxis de CREATE TRIGGER. Procedimientos almacenados y transacciones salen menos, pero salen. Los eventos programados no han salido nunca.
 
 ## Cómo lo preguntan

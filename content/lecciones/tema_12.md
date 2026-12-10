@@ -1,5 +1,7 @@
 # Tema 12. Estructuras de datos, ficheros, algoritmos y formatos
 
+> **Con el formato de 2026** (tema II.3 del BOE): unas 2,7 preguntas de test y 2,1 del supuesto de los bloques II y III; unos 7,0 puntos esperados sobre 100 (con el formato anterior, 2,3). El reparto del supuesto entre bloques es una estimación, porque el BOE no lo fija. El párrafo siguiente describe el peso histórico.
+
 Peso esperado: unas 2,9 preguntas de test y 0,2 de supuesto III por convocatoria (unos 2,3 puntos). Hay 54 preguntas históricas clasificadas aquí (2005-2025, la "2025" es el examen de mayo de 2026). Se concentran en tres bloques: árboles (recorridos, grado, árboles equilibrados), TAD lineales (pila, cola, bicola, listas) y formatos de fichero (JPEG, PDF, JSON, CSV, códecs). Ordenación y complejidad salen casi cada año con una pregunta. La organización de ficheros solo salió entre 2005 y 2008, pero sigue en el temario.
 
 ## Cómo lo preguntan

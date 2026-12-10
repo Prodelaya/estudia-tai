@@ -1,5 +1,7 @@
 # Tema 28. Seguridad de los sistemas de información
 
+> **Con el formato de 2026** (tema IV.5 del BOE): unas 3,2 preguntas de test y ninguna esperada en el supuesto de los bloques II y III; unos 2,0 puntos esperados sobre 100 (con el formato anterior, 2,4). El párrafo siguiente describe el peso histórico.
+
 Peso en el examen: unas **3,4 preguntas de test** y **0,1 de supuesto III** por convocatoria (unos 2,4 puntos esperados). Hay **88 preguntas históricas** (2005-2025). Concentran casi todo cinco bloques: herramientas del CCN-CERT (una o dos por examen desde 2016), algoritmos simétricos y asimétricos, tipos de ataque y malware, firma digital y sus formatos, y CPD (tiers TIA-942 y Uptime). Las dimensiones de seguridad y los conceptos de MAGERIT (amenaza, vulnerabilidad, impacto, riesgo) salen con regularidad. Control remoto y gestión de incidencias casi no se preguntan, salvo ITIL y el CAU.
 
 ## Cómo lo preguntan

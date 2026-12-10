@@ -1,5 +1,7 @@
 # Tema 23. Metodologías, pruebas y control de versiones
 
+> **Con el formato de 2026** (tema III.9 del BOE): unas 3,2 preguntas de test y 1,1 del supuesto de los bloques II y III; unos 4,8 puntos esperados sobre 100 (con el formato anterior, 6,1). El reparto del supuesto entre bloques es una estimación, porque el BOE no lo fija. El BOE de 2026 añade la integración continua y los enfoques clásicos y ágiles. El párrafo siguiente describe el peso histórico.
+
 Peso en el examen: unas **3 preguntas de test** y casi **2 preguntas del supuesto del Bloque III** por convocatoria (unos 6 puntos esperados sobre 100). Hay **70 preguntas históricas** (2005-2025). Se concentran en cuatro zonas. La primera, las **pruebas** (tipos de prueba de Métrica v3, herramientas como JUnit, JMeter, Selenium o Jest). La segunda, el **control de versiones** (comandos Git y SVN, herramientas de versiones). La tercera, los **Diagramas de Flujo de Datos de Métrica v3**, muy preguntados de 2005 a 2019. La cuarta, desde 2017, la cadena **DevOps**: integración continua (Jenkins, Bamboo, GitHub Actions), calidad de código (SonarQube) y ficheros de repositorio (README, .gitignore). Scrum ha salido poco (2024), pero es materia segura del epígrafe.
 
 ## Cómo lo preguntan

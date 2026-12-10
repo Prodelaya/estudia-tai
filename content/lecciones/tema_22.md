@@ -1,5 +1,7 @@
 # Tema 22. Accesibilidad, usabilidad y seguridad en el desarrollo
 
+> **Con el formato de 2026** (tema III.8 del BOE): unas 2,3 preguntas de test y 0,9 del supuesto de los bloques II y III; unos 3,6 puntos esperados sobre 100 (con el formato anterior, 4,8). El reparto del supuesto entre bloques es una estimación, porque el BOE no lo fija. El párrafo siguiente describe el peso histórico.
+
 Peso en el examen: unas 2,4 preguntas de test y 1,3 de supuesto del Bloque III por convocatoria (unos 4,8 puntos sobre 100). Hay 56 preguntas históricas (2005-2025). Más de la mitad son de accesibilidad: WCAG (principios, pautas, niveles), RD 1112/2018 y siglas del W3C/WAI. Desde 2017 el supuesto III añade seguridad web: CSRF, cookies SameSite, CORS, inyección SQL, XSS y ARIA. La usabilidad solo se preguntó en 2005-2007. El puesto de usuario apenas sale (FileVault en 2018 y MFA en 2025).
 
 ## Cómo lo preguntan

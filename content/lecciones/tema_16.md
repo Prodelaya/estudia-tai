@@ -1,5 +1,7 @@
 # Tema 16. Lenguajes de programación
 
+> **Con el formato de 2026** (tema III.2 del BOE): unas 2,5 preguntas de test y 1,6 del supuesto de los bloques II y III; unos 5,6 puntos esperados sobre 100 (con el formato anterior, 7,7). El reparto del supuesto entre bloques es una estimación, porque el BOE no lo fija. El párrafo siguiente describe el peso histórico.
+
 Peso: unas 2,7 preguntas de test y 2,4 de supuesto III por convocatoria (unos 7,7 puntos esperados). Hay 93 preguntas históricas clasificadas aquí, de 2005 a 2025 (examen de mayo de 2026). Se concentran en tres bloques: trazas de código («¿qué imprime?»), operadores con trampa (`^`, `++`, `==` frente a `equals`, lógica booleana) y estructuras de control (sobre todo `do-while` y `switch`). En el supuesto III aparecen además preguntas de «lenguaje aplicado»: colecciones Java, `java.time`, tipos nullable de C#, diccionarios de Python y librerías de Machine Learning.
 
 ## Cómo lo preguntan

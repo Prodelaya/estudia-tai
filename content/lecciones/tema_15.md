@@ -1,5 +1,7 @@
 # Tema 15. Modelado de datos y normalización
 
+> **Con el formato de 2026** (tema III.1 del BOE): unas 2,6 preguntas de test y 0,3 del supuesto de los bloques II y III; unos 2,5 puntos esperados sobre 100 (con el formato anterior, 3,0). El reparto del supuesto entre bloques es una estimación, porque el BOE no lo fija. El párrafo siguiente describe el peso histórico.
+
 Peso: unas 2,8 preguntas de test y 0,5 de supuesto III por convocatoria (unos 3 puntos esperados). Hay 58 preguntas históricas (2005-2025), 51 de test y 7 de supuesto. Se concentran en tres zonas: formas normales y dependencias funcionales (unas 20), conceptos del modelo E/R según Métrica v3 (unas 15) y reglas de integridad y vocabulario del modelo relacional (unas 15). El resto son álgebra relacional, diseño físico y, desde 2025, modelado dimensional de Kimball. Este tema es la base del tema 17 (SQL) y de las preguntas de esquema de cualquier supuesto.
 
 ## Cómo lo preguntan

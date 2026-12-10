@@ -1,5 +1,7 @@
 # Tema 29. Comunicaciones e inalámbricas
 
+> **Con el formato de 2026** (tema IV.6 del BOE): unas 2,9 preguntas de test y ninguna esperada en el supuesto de los bloques II y III; unos 1,8 puntos esperados sobre 100 (con el formato anterior, 1,9). El párrafo siguiente describe el peso histórico.
+
 Peso en el examen: unas **3,1 preguntas de test** por convocatoria y **0 de supuesto III** (unos 1,9 puntos esperados). Hay **90 preguntas históricas** (2005-2025): 63 de test y 27 de supuesto del Bloque IV, que tú no harás pero sirven como práctica. La tendencia es ligeramente a la baja, con 2-4 preguntas de test al año. Las preguntas se concentran en cinco zonas: **Wi-Fi 802.11** (estándares, bandas, nombres comerciales, seguridad), **cableado** (categorías de par trenzado y tipos de fibra), **PoE**, **telefonía móvil** (2G a 5G, dividendo digital) y **equipos de interconexión por capa OSI**. ATM, Frame Relay y RDSI cayeron mucho hasta 2008 y hoy están obsoletos.
 
 ## Cómo lo preguntan

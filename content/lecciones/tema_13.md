@@ -1,5 +1,7 @@
 # Tema 13. Sistemas operativos
 
+> **Con el formato de 2026** (tema II.4 del BOE): unas 3,0 preguntas de test y 0,3 del supuesto de los bloques II y III; unos 2,8 puntos esperados sobre 100 (con el formato anterior, 2,0). El reparto del supuesto entre bloques es una estimación, porque el BOE no lo fija. El párrafo siguiente describe el peso histórico.
+
 Peso en el examen: unas 3,2 preguntas de test por convocatoria y ninguna esperada en el supuesto III. Vale en torno a 2 puntos sobre 100. Hay 53 preguntas históricas (2005-2025), casi todas de test; solo 3 de supuesto IV. Se concentran en tres bloques: conceptos de procesos y planificación (planificadores, Round Robin, estados, hilos, fork), Linux (directorios, permisos, UID/GID/init, distribuciones) y móviles (versiones de Android, ART, NDK, capas de personalización, iOS). Los comandos de administración están en el tema 24; aquí solo aparecen cuando se preguntaron como concepto (chmod 640).
 
 ## Cómo lo preguntan

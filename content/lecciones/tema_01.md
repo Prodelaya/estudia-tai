@@ -1,5 +1,7 @@
 # Tema 1. Constitución de 1978 y la Corona
 
+> **Con el formato de 2026** (tema I.1 del BOE): unas 2,5 preguntas de test y ninguna esperada en el supuesto de los bloques II y III; unos 1,6 puntos esperados sobre 100 (con el formato anterior, 1,7). El párrafo siguiente describe el peso histórico.
+
 Peso en el examen: unas 2,7 preguntas de test por convocatoria y ninguna en el supuesto III (1,7 puntos esperados). Hay 45 preguntas históricas clasificadas aquí (2005-2025). Casi todas son las primeras del test (nº 1 a 3). Concentran las preguntas la Corona (funciones del art. 62, refrendo del art. 64, sucesión del art. 57), qué derechos son fundamentales (arts. 15 a 29) y la suspensión y los estados excepcionales (arts. 55 y 116). Las 17 preguntas marcadas como obsoletas son de organización territorial y fuentes del Derecho: ya no forman parte del epígrafe, pero se incluyen en la autoevaluación.
 
 ## Cómo lo preguntan
