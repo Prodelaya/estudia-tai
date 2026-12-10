@@ -21,8 +21,8 @@ export function Examenes() {
     <div className="stack">
       <div>
         <h1>Exámenes</h1>
-        <p className="lead">Los reales, completos y tal como salieron. Se corrigen con las reglas de las bases: cada error resta un tercio y las reservas sustituyen a las anuladas. Verás tu puntuación neta; la nota sobre 50 es orientativa, porque el corte lo fija la Comisión en cada convocatoria.</p>
-        <p className="note">Desde la convocatoria de 2026 (BOE-A-2026-24839) el supuesto combina los bloques II y III. Los supuestos de los exámenes reales son solo del bloque III, el formato anterior.</p>
+        <p className="lead">Los reales, completos y tal como salieron, y cuatro prácticas con el formato de 2026. Todos se corrigen con las reglas de las bases: cada error resta un tercio y las reservas sustituyen a las anuladas. Verás tu puntuación neta; la nota sobre 50 es orientativa, porque el corte lo fija la Comisión en cada convocatoria.</p>
+        <p className="note">Desde la convocatoria de 2026 (BOE-A-2026-24839) el supuesto combina los bloques II y III. Los supuestos de los exámenes reales son solo del bloque III, el formato anterior. Las «Prácticas 2027» combinan un test de preguntas reales, repartidas según el peso de cada tema con el programa nuevo, y un supuesto II+III escrito por Claude.</p>
       </div>
       <div className="list">
         {[...examenes].sort((a, b) => b.anio - a.anio || a.id.localeCompare(b.id)).map(e => {
