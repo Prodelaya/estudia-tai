@@ -11,7 +11,8 @@
   "boe": "III.7",
   "test_2027": 3.2,
   "sup_2027": 4.1,
-  "pts_2027": 12.17
+  "pts_2027": 12.17,
+  "horas_foco": 11
  },
  {
   "n": 19,
@@ -25,7 +26,8 @@
   "boe": "III.5",
   "test_2027": 2.0,
   "sup_2027": 1.7,
-  "pts_2027": 5.57
+  "pts_2027": 5.57,
+  "horas_foco": 12
  },
  {
   "n": 17,
@@ -39,7 +41,8 @@
   "boe": "III.3",
   "test_2027": 2.7,
   "sup_2027": 1.7,
-  "pts_2027": 6.05
+  "pts_2027": 6.05,
+  "horas_foco": 8
  },
  {
   "n": 14,
@@ -53,7 +56,8 @@
   "boe": "II.5",
   "test_2027": 2.5,
   "sup_2027": 1.8,
-  "pts_2027": 5.97
+  "pts_2027": 5.97,
+  "horas_foco": 6
  },
  {
   "n": 12,
@@ -67,7 +71,8 @@
   "boe": "II.3",
   "test_2027": 2.7,
   "sup_2027": 2.1,
-  "pts_2027": 6.96
+  "pts_2027": 6.96,
+  "horas_foco": 7
  },
  {
   "n": 8,
@@ -82,7 +87,8 @@
   "sup_2027": 0.0,
   "pts_2027": 1.48,
   "novedad": "Guías CCN-STIC 800",
-  "palabras": 2892
+  "palabras": 2892,
+  "horas_foco": 6
  },
  {
   "n": 23,
@@ -97,7 +103,8 @@
   "test_2027": 3.2,
   "sup_2027": 1.1,
   "pts_2027": 4.84,
-  "novedad": "El BOE de 2026 añade la integración continua y los enfoques clásicos y ágiles."
+  "novedad": "El BOE de 2026 añade la integración continua y los enfoques clásicos y ágiles.",
+  "horas_foco": 6
  },
  {
   "n": 16,
@@ -111,7 +118,8 @@
   "boe": "III.2",
   "test_2027": 2.5,
   "sup_2027": 1.6,
-  "pts_2027": 5.59
+  "pts_2027": 5.59,
+  "horas_foco": 5
  },
  {
   "n": 18,
@@ -125,7 +133,8 @@
   "boe": "III.4",
   "test_2027": 2.8,
   "sup_2027": 1.1,
-  "pts_2027": 4.6
+  "pts_2027": 4.6,
+  "horas_foco": 6
  },
  {
   "n": 2,
@@ -139,7 +148,8 @@
   "test_2027": 2.2,
   "sup_2027": 0.0,
   "pts_2027": 1.36,
-  "palabras": 1902
+  "palabras": 1902,
+  "horas_foco": 4
  },
  {
   "n": 34,
@@ -154,7 +164,8 @@
   "test_2027": 3.0,
   "sup_2027": 1.05,
   "pts_2027": 4.5,
-  "novedad": "Tema nuevo del BOE de 2026: IA (uso responsable, riesgos y Reglamento europeo), inteligencia de negocio, cuadros de mando y OLTP/OLAP. No hay preguntas reales; todas son de práctica."
+  "novedad": "Tema nuevo del BOE de 2026: IA (uso responsable, riesgos y Reglamento europeo), inteligencia de negocio, cuadros de mando y OLTP/OLAP. No hay preguntas reales; todas son de práctica.",
+  "horas_foco": 6
  },
  {
   "n": 22,
@@ -168,7 +179,8 @@
   "boe": "III.8",
   "test_2027": 2.3,
   "sup_2027": 0.9,
-  "pts_2027": 3.58
+  "pts_2027": 3.58,
+  "horas_foco": 6
  },
  {
   "n": 11,
@@ -183,7 +195,8 @@
   "test_2027": 3.0,
   "sup_2027": 0.3,
   "pts_2027": 2.76,
-  "novedad": "El BOE de 2026 añade los elementos de videoconferencia."
+  "novedad": "El BOE de 2026 añade los elementos de videoconferencia.",
+  "horas_foco": 4
  },
  {
   "n": 28,
@@ -197,7 +210,8 @@
   "boe": "IV.5",
   "test_2027": 3.2,
   "sup_2027": 0.0,
-  "pts_2027": 2.01
+  "pts_2027": 2.01,
+  "horas_foco": 5
  },
  {
   "n": 10,
@@ -211,7 +225,8 @@
   "boe": "II.1",
   "test_2027": 2.4,
   "sup_2027": 1.4,
-  "pts_2027": 4.98
+  "pts_2027": 4.98,
+  "horas_foco": 5
  },
  {
   "n": 13,
@@ -225,7 +240,8 @@
   "boe": "II.4",
   "test_2027": 3.0,
   "sup_2027": 0.3,
-  "pts_2027": 2.76
+  "pts_2027": 2.76,
+  "horas_foco": 4
  },
  {
   "n": 6,
@@ -239,7 +255,8 @@
   "test_2027": 1.9,
   "sup_2027": 0.0,
   "pts_2027": 1.18,
-  "palabras": 1974
+  "palabras": 1974,
+  "horas_foco": 4
  },
  {
   "n": 20,
@@ -253,7 +270,8 @@
   "boe": "III.6",
   "test_2027": 2.0,
   "sup_2027": 0.4,
-  "pts_2027": 2.24
+  "pts_2027": 2.24,
+  "horas_foco": 4
  },
  {
   "n": 30,
@@ -267,7 +285,8 @@
   "boe": "IV.7",
   "test_2027": 3.9,
   "sup_2027": 0.0,
-  "pts_2027": 2.42
+  "pts_2027": 2.42,
+  "horas_foco": 6
  },
  {
   "n": 15,
@@ -281,7 +300,8 @@
   "boe": "III.1",
   "test_2027": 2.6,
   "sup_2027": 0.3,
-  "pts_2027": 2.49
+  "pts_2027": 2.49,
+  "horas_foco": 4
  },
  {
   "n": 1,
@@ -295,7 +315,8 @@
   "boe": "I.1",
   "test_2027": 2.5,
   "sup_2027": 0.0,
-  "pts_2027": 1.59
+  "pts_2027": 1.59,
+  "horas_foco": 3
  },
  {
   "n": 26,
@@ -310,7 +331,8 @@
   "sup_2027": 0.0,
   "pts_2027": 1.42,
   "novedad": "Modelos de servicio y de despliegue en la nube",
-  "palabras": 2046
+  "palabras": 2046,
+  "horas_foco": 3
  },
  {
   "n": 24,
@@ -324,7 +346,8 @@
   "boe": "IV.1",
   "test_2027": 2.6,
   "sup_2027": 0.0,
-  "pts_2027": 1.65
+  "pts_2027": 1.65,
+  "horas_foco": 3
  },
  {
   "n": 29,
@@ -338,7 +361,8 @@
   "boe": "IV.6",
   "test_2027": 2.9,
   "sup_2027": 0.0,
-  "pts_2027": 1.83
+  "pts_2027": 1.83,
+  "horas_foco": 3
  },
  {
   "n": 4,
@@ -352,6 +376,7 @@
   "test_2027": 1.9,
   "sup_2027": 0.0,
   "pts_2027": 1.18,
-  "palabras": 2430
+  "palabras": 2430,
+  "horas_foco": 5
  }
 ]
