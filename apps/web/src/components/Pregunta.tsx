@@ -8,6 +8,7 @@ const LETRAS: Letra[] = ['a', 'b', 'c', 'd'];
 const CLAVE: Record<Clave, [string, string]> = {
   'oficial': ['Clave oficial', 'ok'],
   'oficial-provisional': ['Clave oficial provisional', 'ok'],
+  'practica': ['Práctica no oficial', 'warn'],
   'claude': ['Resuelta por Claude', 'warn'],
   'claude-dudosa': ['Clave dudosa', 'ko'],
 };

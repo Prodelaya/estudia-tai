@@ -22,7 +22,7 @@
     "d": "Capa de transporte."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** La **capa de presentación** (6) se ocupa de la **sintaxis** de los datos: negocia la sintaxis de transferencia y aplica transformaciones como la **codificación, el cifrado y la compresión**. La de sesión (a) gestiona el diálogo y la sincronización; la de aplicación (c) da servicio a los programas de usuario; la de transporte (d) ofrece comunicación extremo a extremo fiable.",
@@ -484,7 +484,7 @@
    "clave": "claude",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "**d)** Una dirección IP es un número de 32 bits y puede escribirse en **decimal con puntos** (lo habitual), en **binario** o en **hexadecimal**: 192.168.1.10 = 11000000.10101000.00000001.00001010 = C0.A8.01.0A. Por eso ninguna de las tres primeras es la única forma válida. Clave razonada (sin plantilla oficial).",
+   "explicacion": "**d)** Una dirección IPv4 es un número de 32 bits y puede escribirse en **decimal con puntos** (lo habitual), en **binario** o en **hexadecimal**: 192.168.1.10 = 11000000.10101000.00000001.00001010 = C0.A8.01.0A. Por eso ninguna de las tres primeras es la única forma válida. Clave razonada (sin plantilla oficial).",
    "epigrafe": "3. Protocolo IPv4",
    "dificultad": 1
   },
@@ -996,7 +996,7 @@
     "d": "/19"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** 600 subredes: 2^9 = 512 no basta y 2^10 = 1.024 sí, así que hacen falta **10 bits de subred**. Desde una /8: 8 + 10 = **/18**. /17 (a) solo da 2^9 = 512 subredes; /16 (c) 256; /19 (d) da 2.048, pero no es la **mínima** máscara que cumple.",
@@ -1023,7 +1023,7 @@
     "d": "10.30.16.0 y 10.30.16.127"
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** La primera /25 de 10.30.16.0/20 empieza en 10.30.16.0 y tiene 128 direcciones: red **10.30.16.0** y broadcast **10.30.16.127** (de .0 a .127). La .1 (b, c) es el primer host, no la red, y .191 (a, b) sería el final de un bloque de 192 direcciones, que no es una /25.",
@@ -1050,7 +1050,7 @@
     "d": "8190"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** Una /20 deja 32 − 20 = 12 bits de host: 2^12 − 2 = **4.094** hosts. 254 (a) es una /24, 1.022 (b) una /22 y 8.190 (d) una /19.",
@@ -1077,7 +1077,7 @@
     "d": "10.30.28.0/24"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** 4 subredes iguales = 2 bits más: /21 → **/23** (bloques de 2 en el tercer octeto). Subredes: 10.30.24.0, 10.30.26.0, **10.30.28.0** y 10.30.30.0, todas /23. La tercera es 10.30.28.0/23. a) usa /22 (solo saldrían 2); b) es la segunda; d) usa /24 (saldrían 8).",
@@ -2158,7 +2158,7 @@
     "d": "Identificar el tipo de cabecera de extensión que sigue a la cabecera fija."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** El **Hop Limit** (8 bits) es el equivalente IPv6 del TTL de IPv4: cada router lo decrementa en 1 y, al llegar a 0, descarta el paquete y envía un ICMPv6 *Time Exceeded*. a) la prioridad/QoS va en **Traffic Class**; c) el tamaño de la carga va en **Payload Length**; d) el tipo de la siguiente cabecera va en **Next Header**.",
@@ -3459,7 +3459,7 @@
     "d": "relay dhcp 10.30.20.5"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** En Cisco IOS, **ip helper-address <IP>** en la interfaz (SVI) convierte los broadcast DHCP del cliente en unicast hacia el servidor (relay). Por defecto también reenvía otros servicios UDP (TFTP, DNS, NetBIOS...). Las otras órdenes no existen con esa sintaxis.",
@@ -3486,7 +3486,7 @@
     "d": "ip route net 10.30.20.30"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** **ip route get <IP>** muestra la ruta que el kernel usaría realmente (interfaz, siguiente salto y dirección de origen). a) ip neigh muestra la caché ARP; c) y d) no son órdenes válidas.",
@@ -3513,7 +3513,7 @@
     "d": "ping 10.30.20.30 -p 3306"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** **nc -vz host puerto** (netcat) intenta abrir una conexión TCP sin enviar datos (-z) y dice si el puerto está abierto (-v). a) curl con HTTPS contra MySQL no es una prueba limpia de capa 4; c) telnet no admite «/udp» y MySQL va por TCP; d) ping es ICMP y no tiene puertos (-p en Linux es un patrón de relleno).",
@@ -7077,6 +7077,57 @@
    "explicacion": "La capa **Internet** de TCP/IP (IP, ICMP, IGMP) equivale a la de **red** de OSI. Acceso a red = física + enlace; transporte = transporte; aplicación = sesión + presentación + aplicación.",
    "epigrafe": "2. Modelo TCP/IP",
    "dificultad": 1
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuál es la red de 192.168.10.190/26?",
+   "ctx": null,
+   "op": {
+    "a": "192.168.10.64",
+    "b": "192.168.10.128",
+    "c": "192.168.10.0",
+    "d": "192.168.10.192"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El salto es 64. El intervalo que incluye el 190 es 128–191. El 191 es broadcast.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t30-rev-n-001"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025ext-ej1-72",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 72,
+    "conv": "extraordinaria"
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "El protocolo SIP (Session Initiation Protocol) utiliza por defecto el puerto:",
+   "ctx": null,
+   "op": {
+    "a": "Solo 5060 UDP.",
+    "b": "Solo 6050 UDP.",
+    "c": "5060 tanto en TCP como en UDP.",
+    "d": "6050 tanto en TCP como en UDP."
+   },
+   "ok": "c",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · 5060 tanto en TCP como en UDP.\n\nSIP utiliza por defecto 5060 por UDP o TCP. Para señalización segura sobre TLS la referencia es 5061.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t30-rev-h-134"
   }
  ],
  "tarjetas": [
@@ -7337,6 +7388,12 @@
    "anverso": "NTP",
    "reverso": "UDP 123. Estrato 0 = reloj de referencia; 1 = servidor conectado a él; máximo 15 (16 = no sincronizado). NTS (RFC 8915) lo autentica.",
    "epigrafe": "11. NTP y otros servicios de soporte"
+  },
+  {
+   "id": "t30-rev-c-001",
+   "anverso": "¿Cuál es la red de 192.168.10.190/26?",
+   "reverso": "192.168.10.128. El salto es 64. El intervalo que incluye el 190 es 128–191. El 191 es broadcast.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [

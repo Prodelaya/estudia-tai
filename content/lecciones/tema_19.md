@@ -272,7 +272,7 @@ Distractores reales: **JAXR** (registros XML tipo UDDI, eliminado), **JAX-RS** (
 
 Componentes de Tomcat (fichero `conf/server.xml`): Server, Service, Connector (HTTP en 8080, AJP), Engine, Host, Context. **Catalina** es el contenedor de servlets y **Coyote** el conector HTTP. **Jasper** compila los JSP.
 
-Un **LifecycleListener** (`org.apache.catalina.LifecycleListener`) recibe los eventos del ciclo de vida de un componente de Tomcat (arranque, parada). **[Salió 2025 reserva]** Tiene un único método `lifecycleEvent(LifecycleEvent event)`. Se registra con un elemento `<Listener>` anidado en el elemento **`<Server>`** de `server.xml` (respuesta oficial de 2025: "implementar un LifecycleListener y registrarlo en el elemento <server> del fichero server.xml"); también puede declararse en `<Service>`, `<Engine>`, `<Host>` o en `context.xml` para un contexto.
+Un **LifecycleListener** (`org.apache.catalina.LifecycleListener`) recibe los eventos del ciclo de vida de un componente de Tomcat (arranque, parada). **[Salió 2025 reserva]** Tiene un único método `lifecycleEvent(LifecycleEvent event)`. Se registra con un elemento `<Listener>` anidado en el elemento **`<Server>`** de `server.xml` (la reserva 2 del supuesto I del modelo A de 2025 fue anulada en la definitiva); también puede declararse en `<Service>`, `<Engine>`, `<Host>` o en `context.xml` para un contexto.
 
 ```xml
 <Server port="8005" shutdown="SHUTDOWN">
@@ -1452,5 +1452,19 @@ xUnit, NUnit y MSTest son los frameworks de pruebas unitarias. Moq y NSubstitute
 - **Nombres inventados**: Mockete, Ruby Hibernation, track4j, logTrack, G#, Cloos, AppServer, Page_PrePage, Operation (ADO.NET), String2Date, Trash busher.
 - **async Task en C# (2025 b3 9).** La plantilla provisional dio "a) Thread int DevolverDato()", que no es C# válido; la definitiva lo corrigió a **b) `async Task DevolverDato()`**. Trampas de las otras opciones: `Thread` no es un modificador ni un tipo de retorno asíncrono, `async Thread<int>` no existe (lo asíncrono devuelve `Task`, `Task<T>` o `ValueTask`) y `await` se usa dentro del cuerpo, nunca en la firma.
 - **Ensamblados (2025).** La opción correcta fue "solo se cargan en memoria si son necesarios": el CLR carga los ensamblados bajo demanda, no todos al arrancar.
-- **LifecycleListener (2025 reserva).** Se registra en `server.xml` dentro de `<Server>` (elemento `<Listener>`), no en `web.xml`: no es un listener de Servlet.
+- **LifecycleListener (2025, reserva anulada).** Se registra en `server.xml` dentro de `<Server>` (elemento `<Listener>`), no en `web.xml`: no es un listener de Servlet.
 - **Distractores cruzados entre lenguajes**: `import` (Java) frente a `using` (C#), `executeQuery` (JDBC) frente a `ExecuteReader` (ADO.NET), `mysqli_query` (PHP), `To_date` (Oracle SQL), `Console.Read` frente a `ReadLine`.
+
+## Práctica de examen y ampliación
+
+**Petición de alumnos.** En Spring, `@RestController` combina controlador y respuesta serializada. `@GetMapping("/alumnos")` y `repositorio.findAll()` permiten devolver la lista. `mvn spring-boot:run` usa el plugin y `pom.xml` define el proyecto y su versión. JPA o Jakarta Persistence es especificación, Hibernate puede implementarla. JDBC accede a datos, JAXB enlaza objetos y XML, StAX lee XML por eventos a demanda. MicroProfile reúne especificaciones para microservicios. En interfaces distingue Razor, plantillas web, y MAUI, interfaz multiplataforma.
+
+**Equivalencia en C#.** `int?` admite nulo. `async Task` representa una operación sin valor de retorno y `Task<T>` con resultado. `await context.Usuarios.Where(u => u.Apellido1.Contains(texto)).ToListAsync()` compone el filtro y después materializa. `using` libera un recurso IDisposable incluso ante excepción. CLR es el entorno de ejecución y JIT compila código intermedio a nativo. `LogInformation` registra información ordinaria. En SDK 10 usa `dotnet package add Microsoft.EntityFrameworkCore`. En SDK 9 y anteriores se emplea `dotnet add package Microsoft.EntityFrameworkCore`. [Referencia de Microsoft](https://learn.microsoft.com/es-es/dotnet/core/tools/dotnet-add-package).
+
+## Caso resuelto · Del controlador a la persistencia
+
+**Pregunta.** Un servicio Java recibe una petición y devuelve un alumno en JSON. Se va a portar a .NET. ¿Qué piezas buscarías para exponer el recurso, acceder a la base y gestionar dependencias?
+
+**Razonamiento.** En Spring, @RestController permite devolver el objeto en el cuerpo y un convertidor lo serializa. JPA define la API de persistencia y Maven puede gestionar dependencias. En .NET encajan un controlador de ASP.NET Core, Entity Framework Core y NuGet respectivamente.
+
+**Si cambia el enunciado.** Si lo que pide el enunciado es una interfaz nativa multiplataforma, busca .NET MAUI. Si pregunta por la ejecución de código administrado, el CLR. Cada herramienta resuelve una capa distinta.

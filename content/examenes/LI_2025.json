@@ -1,13 +1,13 @@
 {
  "id": "LI_2025",
  "anio": 2025,
- "convocatoria": "OEP 2025 · examen del 23/05/2026 · modelo A (plantilla actualizada)",
- "fuente_clave": "oficial-provisional",
+ "convocatoria": "OEP 2025 · examen del 23/05/2026 · modelo A (plantilla definitiva)",
+ "fuente_clave": "oficial",
  "fuente": {
   "cuestionario": "INAP: cuestionario modelo A (OEP 2025, 23/05/2026)",
-  "plantilla": "INAP: Plantilla_respuestas_TAI-L-A_act.pdf",
+  "plantilla": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PlantillarespuestasDefTAI-L-A_G4WN8WY1M8_154AB89SD658.pdf",
   "modelo": "A",
-  "version_plantilla": "actualizada tras la revisión"
+  "version_plantilla": "definitiva"
  },
  "partes": {
   "ej1": {
@@ -368,8 +368,8 @@
       "c": "Los registros telemáticos realizarán y anotarán entradas y salidas de escritos y comunicaciones en días inhábiles, aunque no compute a efectos de los plazos.",
       "d": "En lo que respecta a registros telemáticos referentes a trámites cuya instrucción y resolución corresponda a órganos cuya competencia esté territorialmente delimitada a una comunidad autónoma, provincia o municipio, serán días inhábiles los así declarados en el ámbito territorial correspondiente."
      },
-     "ok": "c",
-     "anulada": false,
+     "ok": null,
+     "anulada": true,
      "tema": 8,
      "obsoleta": true,
      "csv": 20,
@@ -1941,8 +1941,8 @@
       "c": "Implementar un LifecycleListener y registrarlo en el elemento <server> del fichero \"server.xml\".",
       "d": "Definir en Tomcat una Valve personalizada en el elemento <Server> con el método de limpieza."
      },
-     "ok": "c",
-     "anulada": false,
+     "ok": null,
+     "anulada": true,
      "tema": 19,
      "obsoleta": false,
      "csv": 22,

@@ -1,0 +1,1414 @@
+{
+ "tema": 8,
+ "generado": "2026-12-13",
+ "preguntas": [
+  {
+   "tipo": "historica",
+   "ref": "LI2025-ej1-22",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 22
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según el artículo 2 del Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos, el principio de personalización y proactividad se entiende como la capacidad de las Administraciones Públicas para:",
+   "ctx": null,
+   "op": {
+    "a": "Proporcionar servicios precumplimentados y anticiparse a las posibles necesidades del usuario final, partiendo del conocimiento adquirido de este último.",
+    "b": "Personalizar la imagen y el diseño de la sede electrónica según las preferencias de cada interesado.",
+    "c": "Compartir datos y posibilitar el intercambio personalizado de información.",
+    "d": "Verificar la identidad del usuario mediante múltiples factores de autenticación personalizados en función del riesgo del trámite."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · Proporcionar servicios precumplimentados y anticiparse a las posibles necesidades del usuario final, partiendo del conocimiento adquirido de este último.\n\nEl art. 2 del RD 203/2021 relaciona la anticipación y la precarga con el conocimiento del usuario.",
+   "epigrafe": "El mapa de normas",
+   "dificultad": 2,
+   "id": "t8-rev-h-001"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-26",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 26
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Indique la respuesta correcta en relación con los registros telemáticos:",
+   "ctx": null,
+   "op": {
+    "a": "Su creación se efectúa mediante Real Decreto del Consejo de Ministros.",
+    "b": "Realizan funciones de expedición de copias selladas.",
+    "c": "La presentación de solicitudes tendrá carácter voluntario para los interesados, excepto en los supuestos contemplados en una norma con rango de ley.",
+    "d": "La recepción de solicitudes se podrá realizar únicamente los días no festivos."
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": true,
+   "explicacion": "**C** · La presentación de solicitudes tendrá carácter voluntario para los interesados, excepto en los supuestos contemplados en una norma con rango de ley.\n\nHoy las personas jurídicas están obligadas. El art. 68.4 toma la fecha de subsanación. La voluntariedad que describían los registros antiguos tenía excepciones.",
+   "epigrafe": "Personas, firma y representación",
+   "dificultad": 2,
+   "id": "t8-rev-h-002"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2024-ej1-10",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 10
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Señale la respuesta INCORRECTA sobre el uso obligatorio de firma requerida a los interesados por parte de las Administraciones Públicas que recoge el artículo 11 de Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas:",
+   "ctx": null,
+   "op": {
+    "a": "Conocer el estado de la tramitación.",
+    "b": "Desistir de acciones.",
+    "c": "Presentar declaraciones responsables o comunicaciones.",
+    "d": "Formular solicitudes."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · Conocer el estado de la tramitación.\n\nEl art. 11 LPAC obliga a firmar las otras tres, además de solicitudes, declaraciones responsables y comunicaciones.",
+   "epigrafe": "Personas, firma y representación",
+   "dificultad": 2,
+   "id": "t8-rev-h-003"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2015-ej1-I-II-19",
+   "origen": {
+    "anio": 2015,
+    "parte": "ej1",
+    "n": 19
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Cuál de los siguientes datos NO es obligatorio que figure en la realización de una inscripción en el Registro Electrónico de Apoderamientos?",
+   "ctx": null,
+   "op": {
+    "a": "Nombre y apellidos, denominación o razón social y NIF del poderdante.",
+    "b": "Periodo de vigencia de los trámites objeto de apoderamiento.",
+    "c": "Fecha de otorgamiento.",
+    "d": "Número de referencia del alta y fecha de alta en el Registro."
+   },
+   "ok": "b",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · Periodo de vigencia de los trámites objeto de apoderamiento.\n\nSe registra la vigencia del poder. La duración de cada trámite es otra cosa. Cabe prorrogar antes de su vencimiento.",
+   "epigrafe": "Personas, firma y representación",
+   "dificultad": 2,
+   "id": "t8-rev-h-004"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025ext-ej1-18",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 18,
+    "conv": "extraordinaria"
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según establece el Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos, indique qué afirmación es correcta sobre el funcionamiento del Registro de Funcionarios Habilitados:",
+   "ctx": null,
+   "op": {
+    "a": "Deberá ser plenamente interoperable con los registros u otros sistemas equivalentes que se creen por las comunidades autónomas y las entidades locales a los efectos de comprobar la validez de las habilitaciones de los funcionarios habilitados.",
+    "b": "Deberá ser plenamente interoperable con los registros u otros sistemas equivalentes de las Administraciones Públicas de los países que integran la Unión Europea a los efectos de comprobar la validez de las habilitaciones de los funcionarios habilitados.",
+    "c": "Deberá ser plenamente interoperable con el Sistema de Interconexión de Registros (SIR) a los efectos de comprobar la validez de las habilitaciones de los funcionarios habilitados.",
+    "d": "Deberá ser plenamente interoperable con la Plataforma de Intermediación de Datos (PID) a los efectos de comprobar la validez de las habilitaciones de los funcionarios habilitados."
+   },
+   "ok": "a",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · Deberá ser plenamente interoperable con los registros u otros sistemas equivalentes que se creen por las comunidades autónomas y las entidades locales a los efectos de comprobar la validez de las habilitaciones de los funcionarios habilitados.\n\nLos registros de funcionarios habilitados y sus sistemas equivalentes deben poder interoperar entre Administraciones.",
+   "epigrafe": "Personas, firma y representación",
+   "dificultad": 2,
+   "id": "t8-rev-h-005"
+  },
+  {
+   "tipo": "historica",
+   "ref": null,
+   "origen": {
+    "anio": 2019,
+    "parte": "ej1",
+    "n": 20
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Conforme al artículo 30 de la Ley 39/2015, de Procedimiento Administrativo Común de las Administraciones Públicas, el cómputo de plazos señalados en días, siempre que por Ley o en el Derecho de la Unión Europea no se exprese otro cómputo, se entienden como:",
+   "ctx": null,
+   "op": {
+    "a": "Días hábiles, contados a partir del día siguiente a aquel que tenga la notificación o publicación del acto de que se trate.",
+    "b": "Días hábiles, contados a partir del mismo día a aquel que tenga la notificación o publicación del acto de que se trate.",
+    "c": "Días naturales, contados a partir del día siguiente a aquel que tenga la notificación o publicación del acto de que se trate.",
+    "d": "Días naturales, contados a partir del mismo día a aquel que tenga la notificación o publicación del acto de que se trate."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · Días hábiles, contados a partir del día siguiente a aquel que tenga la notificación o publicación del acto de que se trate.\n\nPor regla general se empieza al día siguiente y se excluyen sábados, domingos y festivos. Si una notificación llega un jueves, los dos primeros días hábiles serán viernes y lunes, salvo festivo.",
+   "epigrafe": "Los relojes del procedimiento",
+   "dificultad": 2,
+   "id": "t8-rev-h-006"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025-ej1-20",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 20
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "De conformidad con el artículo 18 del Real Decreto 209/2003, de 21 de febrero, por el que se regulan los registros y las notificaciones telemáticas, así como la utilización de medios telemáticos para la sustitución de la aportación de certificados por los ciudadanos, indique la sentencia INCORRECTA:",
+   "ctx": null,
+   "op": {
+    "a": "En los registros telemáticos serán considerados días inhábiles los así declarados para todo el territorio nacional en el calendario anual de días inhábiles.",
+    "b": "La entrada de las solicitudes, escritos y comunicaciones recibidas en un día inhábil para el registro telemático se entenderá efectuada en la primera hora del primer día hábil siguiente.",
+    "c": "Los registros telemáticos realizarán y anotarán entradas y salidas de escritos y comunicaciones en días inhábiles, aunque no compute a efectos de los plazos.",
+    "d": "En lo que respecta a registros telemáticos referentes a trámites cuya instrucción y resolución corresponda a órganos cuya competencia esté territorialmente delimitada a una comunidad autónoma, provincia o municipio, serán días inhábiles los así declarados en el ámbito territorial correspondiente."
+   },
+   "ok": null,
+   "clave": "oficial",
+   "anulada": true,
+   "obsoleta": true,
+   "explicacion": "Anulada en la plantilla definitiva de la OEP 2025, modelo A. No hay opción válida para puntuar.",
+   "epigrafe": "Los relojes del procedimiento",
+   "dificultad": 2,
+   "id": "t8-rev-h-007"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-87",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 87
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "En los casos en los que la notificación realizada utilizando medios telemáticos se entienda practicada a todos los efectos legales, se entenderá que ha sido rechazada cuando, existiendo constancia de la recepción de la notificación en la dirección electrónica, transcurrieran, salvo que de oficio o a instancia del interesado se compruebe la imposibilidad técnica o material del acceso:",
+   "ctx": null,
+   "op": {
+    "a": "10 días naturales sin que se acceda a su contenido.",
+    "b": "10 días hábiles sin que se acceda a su contenido.",
+    "c": "15 días hábiles sin que se acceda a su contenido.",
+    "d": "15 días naturales sin que se acceda a su contenido."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": true,
+   "explicacion": "**A** · 10 días naturales sin que se acceda a su contenido.\n\nArt. 43.2. Los diez días para cursar desde que se dictó el acto son un plazo diferente.",
+   "epigrafe": "Notificación y aviso",
+   "dificultad": 2,
+   "id": "t8-rev-h-008"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2016-ej1-I-II-R01",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1",
+    "n": 1,
+    "reserva": true
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según la Ley 39/2015, cuando la notificación por medios electrónicos sea de carácter obligatorio, se entenderá rechazada cuando hayan transcurrido (desde la puesta a disposición de la notificación sin que se acceda a su contenido):",
+   "ctx": null,
+   "op": {
+    "a": "10 días naturales.",
+    "b": "15 días naturales.",
+    "c": "10 días hábiles.",
+    "d": "15 días hábiles."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · 10 días naturales.\n\nArt. 43.2. Los diez días para cursar desde que se dictó el acto son un plazo diferente.",
+   "epigrafe": "Notificación y aviso",
+   "dificultad": 2,
+   "id": "t8-rev-h-009"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2024-ej1-16",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 16
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Señale la respuesta correcta respecto a las notificaciones según la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas:",
+   "ctx": null,
+   "op": {
+    "a": "Toda notificación deberá ser cursada dentro del plazo de quince días a partir de la fecha en que el acto haya sido dictado.",
+    "b": "Cuando los interesados en un procedimiento sean desconocidos, se ignore el lugar de la notificación o bien, intentada ésta, no se hubiese podido practicar, la notificación se hará por medio de un anuncio publicado en el BOE.",
+    "c": "Las notificaciones se practicarán preferentemente en papel y, en todo caso, cuando el interesado resulte obligado a recibirlas por esta vía.",
+    "d": "Cuando la notificación se practique en el domicilio del interesado, de no hallarse presente éste en el momento de entregarse la notificación, podrá hacerse cargo de ella cualquier persona mayor de dieciséis años que se encuentre en el domicilio y haga constar su identidad."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · Cuando los interesados en un procedimiento sean desconocidos, se ignore el lugar de la notificación o bien, intentada ésta, no se hubiese podido practicar, la notificación se hará por medio de un anuncio publicado en el BOE.\n\nLos medios complementarios no sustituyen al anuncio estatal.",
+   "epigrafe": "Notificación y aviso",
+   "dificultad": 2,
+   "id": "t8-rev-h-010"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2016-ej1-I-II-19",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1",
+    "n": 19
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Cuál de los siguientes es un principio básico del Esquema Nacional de Seguridad?",
+   "ctx": null,
+   "op": {
+    "a": "Enfoque de seguridad multilateral.",
+    "b": "Prevención, reacción y recuperación.",
+    "c": "Reevaluación integral.",
+    "d": "Seguridad multidimensional."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": true,
+   "explicacion": "**B** · Prevención, reacción y recuperación.\n\nEn el RD 311/2022 se incluyen vigilancia y reevaluación. La anterior fórmula de prevención, reacción y recuperación cambió a prevención, detección, respuesta y conservación.",
+   "epigrafe": "ENS, de la valoración al control",
+   "dificultad": 2,
+   "id": "t8-rev-h-011"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025-ej1-18",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 18
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Con base en el Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad, indique qué se define como un incidente de seguridad en el que, debido a una violación de las medidas técnicas u organizativas de seguridad, una información o un servicio quedan expuestos, o potencialmente expuestos, a un acceso no autorizado.",
+   "ctx": null,
+   "op": {
+    "a": "Ciberincidente.",
+    "b": "Ciberataque.",
+    "c": "Compromiso de la seguridad.",
+    "d": "Categoría de seguridad de un sistema."
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · Compromiso de la seguridad.\n\nEl anexo IV contempla exposición incluso potencial de información o servicios por violación de medidas.",
+   "epigrafe": "ENS, de la valoración al control",
+   "dificultad": 2,
+   "id": "t8-rev-h-012"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025-ej1-19",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 19
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "De conformidad con el artículo 13 del Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad, ¿a quién le corresponde, por sí mismo o a través de recursos propios o contratados, encargarse de desarrollar la forma concreta de implementar la seguridad en el sistema y la supervisión de la operación diaria del mismo?",
+   "ctx": null,
+   "op": {
+    "a": "Al responsable del sistema.",
+    "b": "Al responsable del servicio del sistema.",
+    "c": "Al responsable de la Inspección Técnica de Seguridad.",
+    "d": "Al responsable de la seguridad."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · Al responsable del sistema.\n\nArt. 13. Seguridad decide cómo satisfacer requisitos y supervisa su implantación. Sistema se ocupa de la concreción técnica y la operación.",
+   "epigrafe": "ENS, de la valoración al control",
+   "dificultad": 2,
+   "id": "t8-rev-h-013"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025ext-ej1-16",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 16,
+    "conv": "extraordinaria"
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Con base en el Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad, indique cuál de las siguientes medidas de seguridad pertenece al marco operacional:",
+   "ctx": null,
+   "op": {
+    "a": "Protección del correo electrónico.",
+    "b": "Protección de la integridad y de la autenticidad.",
+    "c": "Protección frente a código dañino.",
+    "d": "Protección de dispositivos portátiles."
+   },
+   "ok": "c",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · Protección frente a código dañino.\n\nLa referencia op.exp.6 es de explotación dentro del marco operacional. El nombre no determina la familia.",
+   "epigrafe": "ENS, de la valoración al control",
+   "dificultad": 2,
+   "id": "t8-rev-h-014"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2022-ej1-15",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 15
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según el Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad, ¿cuál de las siguientes medidas de seguridad afecta a la dimensión de Confidencialidad?",
+   "ctx": null,
+   "op": {
+    "a": "Bloqueo de puesto de trabajo.",
+    "b": "Firma electrónica.",
+    "c": "Registro de la actividad.",
+    "d": "Criptografía."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · Criptografía.\n\nEl cifrado restringe la lectura a quien dispone de la clave adecuada. Esa es la función de confidencialidad que se pregunta.",
+   "epigrafe": "ENS, de la valoración al control",
+   "dificultad": 2,
+   "id": "t8-rev-h-015"
+  },
+  {
+   "tipo": "historica",
+   "ref": null,
+   "origen": {
+    "anio": 2019,
+    "parte": "ej1",
+    "n": 19
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según el Esquema Nacional de Seguridad, ¿cuál de las siguientes medidas de seguridad afecta a la dimensión de Trazabilidad?",
+   "ctx": null,
+   "op": {
+    "a": "Copias de seguridad.",
+    "b": "Sellos de tiempo.",
+    "c": "Cifrado.",
+    "d": "Firma electrónica."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · Sellos de tiempo.\n\nLos sellos de tiempo apoyan la trazabilidad. El cifrado orientado a evitar lecturas no autorizadas protege la confidencialidad.",
+   "epigrafe": "ENS, de la valoración al control",
+   "dificultad": 2,
+   "id": "t8-rev-h-016"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-16",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 16
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "La Declaración de Conformidad con el ENS es de aplicación a sistemas de información de categoría:",
+   "ctx": null,
+   "op": {
+    "a": "Alta",
+    "b": "Media",
+    "c": "Básica",
+    "d": "Media o alta"
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · Básica\n\nManda el nivel más alto. En BÁSICA basta declaración tras autoevaluación. MEDIA y ALTA requieren certificación.",
+   "epigrafe": "ENS, de la valoración al control",
+   "dificultad": 2,
+   "id": "t8-rev-h-017"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-71",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 71
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Qué tipo de estándares son elaborados por un comité con estatus legal y avalados por un gobierno o institución de estándares?:",
+   "ctx": null,
+   "op": {
+    "a": "De facto.",
+    "b": "De Guías de estilo.",
+    "c": "De usabilidad.",
+    "d": "De iure."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · De iure.\n\nUn estándar de iure nace de un procedimiento formal de aprobación. Uno de facto se consolida por el uso, aunque después se formalice.",
+   "epigrafe": "ENI y normas técnicas",
+   "dificultad": 2,
+   "id": "t8-rev-h-018"
+  },
+  {
+   "tipo": "historica",
+   "ref": null,
+   "origen": {
+    "anio": 2019,
+    "parte": "ej1",
+    "n": 21
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "La guía de auditoría, que identifica los requisitos a cumplir en conformidad con el Esquema Nacional de Interoperabilidad (ENI), contiene un conjunto de controles apropiados para evaluar el cumplimiento de lo previsto en el ENI, agrupados en tres categorías:",
+   "ctx": null,
+   "op": {
+    "a": "Marco organizativo, Marco operacional y Medidas de protección.",
+    "b": "Marco organizativo, Marco semántico y Marco de seguridad.",
+    "c": "Evaluación organizativa, Evaluación semántica y Evaluación temporal.",
+    "d": "Marco organizativo, Marco operacional y Medidas técnicas."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · Marco organizativo, Marco operacional y Medidas técnicas.\n\nEl tercer grupo del esquema de auditoría ENI de esta pregunta son medidas técnicas. En el anexo II del ENS el tercer grupo son medidas de protección. No confundas esos grupos con las dimensiones de interoperabilidad.",
+   "epigrafe": "ENI y normas técnicas",
+   "dificultad": 2,
+   "id": "t8-rev-h-019"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2015-ej1-I-II-18",
+   "origen": {
+    "anio": 2015,
+    "parte": "ej1",
+    "n": 18
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Cuál de las siguientes definiciones NO es uno de los roles de la Plataforma de Intermediación, según la Norma Técnica de Interoperabilidad de Protocolos de intermediación de datos:",
+   "ctx": null,
+   "op": {
+    "a": "Mantendrá un portal web informativo con toda la documentación relativa a la Plataforma.",
+    "b": "Almacenará información personal del ciudadano derivada de la transacción de intercambio de datos, asegurando para ello la confidencialidad e integridad de la misma a través de los mecanismos correspondientes.",
+    "c": "Mantendrá un centro de atención a usuarios e integradores que canalice todas las incidencias relativas al sistema.",
+    "d": "Mantendrá un portal web informativo con toda la documentación relativa a la Plataforma."
+   },
+   "ok": "b",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** es la afirmación incorrecta: la plataforma no almacena información personal derivada de las transacciones de intercambio (NTI, III.1.3.b). La trazabilidad documenta la operación, sin guardar una copia de su contenido.",
+   "epigrafe": "ENI y normas técnicas",
+   "dificultad": 2,
+   "id": "t8-rev-h-020"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2022-ej1-16",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 16
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Señale la respuesta correcta sobre lo que establece la Norma Técnica de Interoperabilidad de Protocolos de Intermediación de Datos:",
+   "ctx": null,
+   "op": {
+    "a": "Las tecnologías utilizadas para los intercambios se implementarán en base a estándares según lo establecido en la Norma Técnica de Interoperabilidad de Catálogo de estándares.",
+    "b": "De forma general en servicios de intercambio se utilizará la versión 2.0 del protocolo SCSP (Sustitución de Certificados en Soporte Papel).",
+    "c": "Emisores y Requirentes no mantendrán trazabilidad de los intercambios de datos producidos.",
+    "d": "Los intercambios de información se podrán implementar a través de servicios web."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · Los intercambios de información se podrán implementar a través de servicios web. La plataforma no almacena la información personal derivada del intercambio; las trazas documentan la operación y son distintas de su contenido.",
+   "epigrafe": "ENI y normas técnicas",
+   "dificultad": 2,
+   "id": "t8-rev-h-021"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025-ej1-17",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 17
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Cuál de las siguientes opciones NO está considerada una norma técnica de interoperabilidad a desarrollar, de obligado cumplimiento por parte de las Administraciones Públicas, según el Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica?",
+   "ctx": null,
+   "op": {
+    "a": "Norma Técnica de Interoperabilidad de Reutilización de Activos en modo producto y en modo servicio.",
+    "b": "Norma Técnica de Interoperabilidad de Plan de Seguridad para gestión de ciberataques.",
+    "c": "Norma Técnica de Interoperabilidad de Plan de Direccionamiento.",
+    "d": "Norma Técnica de Interoperabilidad de Sistema de Referencia de documentos y repositorios de confianza."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · Norma Técnica de Interoperabilidad de Plan de Seguridad para gestión de ciberataques.\n\nLa disposición adicional primera del ENI incluye el modelo para asientos, expediente y catálogo de estándares. No incluye los dos planes genéricos inventados.",
+   "epigrafe": "ENI y normas técnicas",
+   "dificultad": 2,
+   "id": "t8-rev-h-022"
+  },
+  {
+   "tipo": "historica",
+   "ref": null,
+   "origen": {
+    "anio": 2019,
+    "parte": "ej1",
+    "n": 22
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Cuál de las siguientes NO es una Norma Técnica de Interoperabilidad?",
+   "ctx": null,
+   "op": {
+    "a": "Catálogo de estándares.",
+    "b": "Modelo de Datos para el intercambio de asientos entre las Entidades Registrales.",
+    "c": "Protocolo de gestión de recursos de la Administración.",
+    "d": "Expediente Electrónico."
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · Protocolo de gestión de recursos de la Administración.\n\nLa disposición adicional primera del ENI incluye el modelo para asientos, expediente y catálogo de estándares. No incluye los dos planes genéricos inventados.",
+   "epigrafe": "ENI y normas técnicas",
+   "dificultad": 2,
+   "id": "t8-rev-h-023"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025ext-ej1-20",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 20,
+    "conv": "extraordinaria"
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según la Norma Técnica de Interoperabilidad de Digitalización de Documentos, el nivel de resolución mínimo en píxeles por pulgada (ppp) para imágenes electrónicas será de:",
+   "ctx": null,
+   "op": {
+    "a": "200 ppp para imágenes en blanco y negro, y 200 ppp para imágenes en color o escala de grises.",
+    "b": "200 ppp para imágenes en blanco y negro, y 150 ppp para imágenes en color o escala de grises.",
+    "c": "150 ppp para imágenes en blanco y negro, y 200 ppp para imágenes en color o escala de grises.",
+    "d": "150 ppp para imágenes en color, y 200 ppp para imágenes en blanco y negro o escala de grises."
+   },
+   "ok": "a",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · 200 ppp para imágenes en blanco y negro, y 200 ppp para imágenes en color o escala de grises.\n\nEl mínimo es igual para blanco y negro, grises y color. Para elegir formatos se usa otra NTI, el catálogo. En la reserva extraordinaria, BMP era el excluido de la categoría indicada.",
+   "epigrafe": "ENI y normas técnicas",
+   "dificultad": 2,
+   "id": "t8-rev-h-024"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025ext-ej1-R02",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 2,
+    "reserva": true,
+    "conv": "extraordinaria"
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Cuál de los siguientes estándares NO está incluido en la Norma Técnica de Interoperabilidad de \"Catálogo de Estándares\" en la categoría de \"Formatos ficheros - Imagen y/o texto\"?",
+   "ctx": null,
+   "op": {
+    "a": "CSS.",
+    "b": "JPEG.",
+    "c": "TIFF.",
+    "d": "BMP."
+   },
+   "ok": "d",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · BMP.\n\nLa plantilla provisional marca BMP. Se pregunta por una categoría concreta del Catálogo de Estándares, no por si BMP puede representar imágenes.",
+   "epigrafe": "ENI y normas técnicas",
+   "dificultad": 2,
+   "id": "t8-rev-h-025"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "La sede anticipa una necesidad y ofrece un formulario ya cubierto. ¿Qué principio predomina?",
+   "ctx": null,
+   "op": {
+    "a": "Accesibilidad",
+    "b": "Proporcionalidad",
+    "c": "Neutralidad tecnológica",
+    "d": "Personalización y proactividad"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El art. 2 del RD 203/2021 relaciona la anticipación y la precarga con el conocimiento del usuario.",
+   "epigrafe": "El mapa de normas",
+   "dificultad": 2,
+   "id": "t8-rev-n-001"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Una SL presenta en papel una solicitud el 5 y subsana electrónicamente el 9. ¿Qué fecha cuenta?",
+   "ctx": null,
+   "op": {
+    "a": "El primer lunes del mes",
+    "b": "El 5",
+    "c": "El día del requerimiento",
+    "d": "El 9"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Hoy las personas jurídicas están obligadas. El art. 68.4 toma la fecha de subsanación. La voluntariedad que describían los registros antiguos tenía excepciones.",
+   "epigrafe": "Personas, firma y representación",
+   "dificultad": 2,
+   "id": "t8-rev-n-002"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Para qué actuación basta como regla identificar al interesado?",
+   "ctx": null,
+   "op": {
+    "a": "Consultar el estado",
+    "b": "Renunciar a un derecho",
+    "c": "Recurrir",
+    "d": "Desistir"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El art. 11 LPAC obliga a firmar las otras tres, además de solicitudes, declaraciones responsables y comunicaciones.",
+   "epigrafe": "Personas, firma y representación",
+   "dificultad": 2,
+   "id": "t8-rev-n-003"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuál es el máximo de vigencia de un poder inscrito desde la inscripción?",
+   "ctx": null,
+   "op": {
+    "a": "2 años",
+    "b": "5 años",
+    "c": "Indefinido",
+    "d": "10 años"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Se registra la vigencia del poder. La duración de cada trámite es otra cosa. Cabe prorrogar antes de su vencimiento.",
+   "epigrafe": "Personas, firma y representación",
+   "dificultad": 2,
+   "id": "t8-rev-n-004"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué propiedad permite verificar una habilitación desde otra Administración?",
+   "ctx": null,
+   "op": {
+    "a": "Interoperabilidad e interconexión de los registros",
+    "b": "Publicación de claves",
+    "c": "Inscripción mercantil",
+    "d": "Aislamiento permanente"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Los registros de funcionarios habilitados y sus sistemas equivalentes deben poder interoperar entre Administraciones.",
+   "epigrafe": "Personas, firma y representación",
+   "dificultad": 2,
+   "id": "t8-rev-n-005"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué mecanismo garantiza la integridad del conjunto al remitir un expediente?",
+   "ctx": null,
+   "op": {
+    "a": "Código postal",
+    "b": "Borrador interno",
+    "c": "Número de orden del primer escrito",
+    "d": "Índice electrónico autentificado"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Art. 70 LPAC. Cada documento conserva identidad y puede formar parte de varios expedientes.",
+   "epigrafe": "Registro, documento y expediente",
+   "dificultad": 2,
+   "id": "t8-rev-n-006"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué actuación entra en el art. 41 de la Ley 40/2015?",
+   "ctx": null,
+   "op": {
+    "a": "Acto íntegramente electrónico sin intervención directa de empleado",
+    "b": "Cualquier PDF firmado manualmente",
+    "c": "Cita telefónica",
+    "d": "Lectura de una notificación en papel"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "En la actuación automatizada se determinan antes los órganos responsables y el competente a efectos de impugnación.",
+   "epigrafe": "Registro, documento y expediente",
+   "dificultad": 2,
+   "id": "t8-rev-n-007"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Una resolución se notifica en jueves y hay dos días hábiles sin festivos. ¿Cuándo termina el plazo?",
+   "ctx": null,
+   "op": {
+    "a": "Viernes",
+    "b": "Lunes",
+    "c": "Domingo",
+    "d": "Sábado"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El primer día es el viernes y el segundo el lunes. Se excluyen sábado y domingo.",
+   "epigrafe": "Los relojes del procedimiento",
+   "dificultad": 2,
+   "id": "t8-rev-n-008"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué calendario rige el cómputo en el registro electrónico del art. 31?",
+   "ctx": null,
+   "op": {
+    "a": "El más favorable de dos municipios",
+    "b": "Solo el de la sede correspondiente",
+    "c": "Todos los días se consideran hábiles",
+    "d": "El de la residencia siempre"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Para el cómputo en el registro electrónico se aplica el calendario de la sede correspondiente (art. 31.3 de la Ley 39/2015). La pregunta 20 de la OEP 2025 A sobre el antiguo registro telemático fue anulada.",
+   "epigrafe": "Los relojes del procedimiento",
+   "dificultad": 2,
+   "id": "t8-rev-n-009"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Notificación el 31 de enero de un año no bisiesto y plazo de un mes. Si el día final es hábil, ¿cuál es?",
+   "ctx": null,
+   "op": {
+    "a": "27 de febrero",
+    "b": "1 de marzo",
+    "c": "2 de marzo",
+    "d": "28 de febrero"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Si falta el ordinal en el mes de vencimiento se elige su último día.",
+   "epigrafe": "Los relojes del procedimiento",
+   "dificultad": 2,
+   "id": "t8-rev-n-010"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Una entidad obligada no abre la notificación puesta a disposición. ¿Qué intervalo determina el rechazo?",
+   "ctx": null,
+   "op": {
+    "a": "10 días hábiles",
+    "b": "20 días hábiles",
+    "c": "15 días naturales",
+    "d": "10 días naturales"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Art. 43.2. Los diez días para cursar desde que se dictó el acto son un plazo diferente.",
+   "epigrafe": "Notificación y aviso",
+   "dificultad": 2,
+   "id": "t8-rev-n-011"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Se desconoce el paradero del interesado y resulta imposible notificarle. ¿Cuál es la publicación obligatoria del art. 44?",
+   "ctx": null,
+   "op": {
+    "a": "Solo diario provincial",
+    "b": "Anuncio en el BOE",
+    "c": "Solo tablón municipal",
+    "d": "Solo sede del órgano"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Los medios complementarios no sustituyen al anuncio estatal.",
+   "epigrafe": "Notificación y aviso",
+   "dificultad": 2,
+   "id": "t8-rev-n-012"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "La persona accede a la notificación electrónica sin haber recibido aviso por correo. ¿Qué ocurre por esa sola falta?",
+   "ctx": null,
+   "op": {
+    "a": "La notificación sigue siendo válida",
+    "b": "El plazo se duplica",
+    "c": "Nulidad automática",
+    "d": "Se exige repetición en papel"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El aviso facilita el acceso. Su ausencia no impide la validez de la notificación.",
+   "epigrafe": "Notificación y aviso",
+   "dificultad": 2,
+   "id": "t8-rev-n-013"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué elemento pertenece a los principios básicos del ENS vigente?",
+   "ctx": null,
+   "op": {
+    "a": "Portabilidad documental",
+    "b": "Vigilancia continua",
+    "c": "Catálogo de estándares",
+    "d": "Unidad de mercado"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "En el RD 311/2022 se incluyen vigilancia y reevaluación. La anterior fórmula de prevención, reacción y recuperación cambió a prevención, detección, respuesta y conservación.",
+   "epigrafe": "ENS, de la valoración al control",
+   "dificultad": 2,
+   "id": "t8-rev-n-014"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Una violación de medidas deja datos potencialmente expuestos a accesos no autorizados. ¿Qué término exacto encaja?",
+   "ctx": null,
+   "op": {
+    "a": "Nivel de servicio",
+    "b": "Trazabilidad",
+    "c": "Categoría del sistema",
+    "d": "Compromiso de la seguridad"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El anexo IV contempla exposición incluso potencial de información o servicios por violación de medidas.",
+   "epigrafe": "ENS, de la valoración al control",
+   "dificultad": 2,
+   "id": "t8-rev-n-015"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Quién concreta la implantación y supervisa la operación diaria?",
+   "ctx": null,
+   "op": {
+    "a": "Responsable de la información",
+    "b": "Responsable del servicio",
+    "c": "Responsable del sistema",
+    "d": "Responsable de seguridad"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Art. 13. Seguridad decide cómo satisfacer requisitos y supervisa su implantación. Sistema se ocupa de la concreción técnica y la operación.",
+   "epigrafe": "ENS, de la valoración al control",
+   "dificultad": 2,
+   "id": "t8-rev-n-016"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿A qué familia pertenece la medida de protección frente a código dañino?",
+   "ctx": null,
+   "op": {
+    "a": "Marco organizativo",
+    "b": "Medidas de protección de instalaciones",
+    "c": "Marco operacional",
+    "d": "NTI de digitalización"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La referencia op.exp.6 es de explotación dentro del marco operacional. El nombre no determina la familia.",
+   "epigrafe": "ENS, de la valoración al control",
+   "dificultad": 2,
+   "id": "t8-rev-n-017"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Si quiero poder atribuir una acción con referencia temporal, ¿qué dimensión estoy reforzando?",
+   "ctx": null,
+   "op": {
+    "a": "Confidencialidad",
+    "b": "Escalabilidad",
+    "c": "Disponibilidad",
+    "d": "Trazabilidad"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Los sellos de tiempo apoyan la trazabilidad. El cifrado orientado a evitar lecturas no autorizadas protege la confidencialidad.",
+   "epigrafe": "ENS, de la valoración al control",
+   "dificultad": 2,
+   "id": "t8-rev-n-018"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Un sistema tiene nivel medio en una dimensión y bajo en las demás. ¿Qué categoría resulta?",
+   "ctx": null,
+   "op": {
+    "a": "Básica",
+    "b": "Se hace la media aritmética",
+    "c": "Alta",
+    "d": "Media"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Manda el nivel más alto. En BÁSICA basta declaración tras autoevaluación. MEDIA y ALTA requieren certificación.",
+   "epigrafe": "ENS, de la valoración al control",
+   "dificultad": 2,
+   "id": "t8-rev-n-019"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué guía consulta una unidad para valorar su sistema ENS?",
+   "ctx": null,
+   "op": {
+    "a": "805",
+    "b": "801",
+    "c": "803",
+    "d": "807"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "803 trata valoración, 801 responsabilidades, 805 política y 807 criptología.",
+   "epigrafe": "Guías CCN-STIC 800",
+   "dificultad": 2,
+   "id": "t8-rev-n-020"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué pareja separa auditoría de cumplimiento y verificación, en ese orden?",
+   "ctx": null,
+   "op": {
+    "a": "807 y 801",
+    "b": "803 y 804",
+    "c": "805 y 806",
+    "d": "802 y 808"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "802 orienta auditorías y 808 permite revisar evidencias por medida.",
+   "epigrafe": "Guías CCN-STIC 800",
+   "dificultad": 2,
+   "id": "t8-rev-n-021"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Dos Administraciones interpretan el mismo campo de forma distinta. ¿Qué dimensión falla?",
+   "ctx": null,
+   "op": {
+    "a": "Organizativa",
+    "b": "Trazabilidad",
+    "c": "Técnica",
+    "d": "Semántica"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La semántica preserva significado. Los estándares de iure se aprueban formalmente. La guía de auditoría ENI distingue marco organizativo, operacional y medidas técnicas.",
+   "epigrafe": "ENI y normas técnicas",
+   "dificultad": 2,
+   "id": "t8-rev-n-022"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué admite la NTI para el intercambio intermediado de datos?",
+   "ctx": null,
+   "op": {
+    "a": "Prohibición de trazabilidad",
+    "b": "Servicios web",
+    "c": "Almacenamiento en la plataforma de la información personal derivada de la transacción",
+    "d": "Solo correo postal"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La NTI admite servicios web. La plataforma no almacena información personal derivada de las transacciones de intercambio; las trazas documentan la operación, no su contenido.",
+   "epigrafe": "ENI y normas técnicas",
+   "dificultad": 2,
+   "id": "t8-rev-n-023"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuál es materia propia de una NTI?",
+   "ctx": null,
+   "op": {
+    "a": "Provisión de puestos",
+    "b": "Plan de ciberataques",
+    "c": "Protocolo general de gestión de recursos",
+    "d": "Intercambio de asientos registrales"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La disposición adicional primera del ENI incluye el modelo para asientos, expediente y catálogo de estándares. No incluye los dos planes genéricos inventados.",
+   "epigrafe": "ENI y normas técnicas",
+   "dificultad": 2,
+   "id": "t8-rev-n-024"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué resolución mínima exige la NTI de digitalización para una imagen en escala de grises?",
+   "ctx": null,
+   "op": {
+    "a": "200 ppp",
+    "b": "150 ppp",
+    "c": "300 ppp",
+    "d": "100 ppp"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El mínimo es igual para blanco y negro, grises y color. Para elegir formatos se usa otra NTI, el catálogo. En la reserva extraordinaria, BMP era el excluido de la categoría indicada.",
+   "epigrafe": "ENI y normas técnicas",
+   "dificultad": 2,
+   "id": "t8-rev-n-025"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "t8-rev-c-001",
+   "anverso": "La sede anticipa una necesidad y ofrece un formulario ya cubierto. ¿Qué principio predomina?",
+   "reverso": "Personalización y proactividad. El art. 2 del RD 203/2021 relaciona la anticipación y la precarga con el conocimiento del usuario.",
+   "epigrafe": "El mapa de normas"
+  },
+  {
+   "id": "t8-rev-c-002",
+   "anverso": "Una SL presenta en papel una solicitud el 5 y subsana electrónicamente el 9. ¿Qué fecha cuenta?",
+   "reverso": "El 9. Hoy las personas jurídicas están obligadas. El art. 68.4 toma la fecha de subsanación. La voluntariedad que describían los registros antiguos tenía excepciones.",
+   "epigrafe": "Personas, firma y representación"
+  },
+  {
+   "id": "t8-rev-c-003",
+   "anverso": "¿Para qué actuación basta como regla identificar al interesado?",
+   "reverso": "Consultar el estado. El art. 11 LPAC obliga a firmar las otras tres, además de solicitudes, declaraciones responsables y comunicaciones.",
+   "epigrafe": "Personas, firma y representación"
+  },
+  {
+   "id": "t8-rev-c-004",
+   "anverso": "¿Cuál es el máximo de vigencia de un poder inscrito desde la inscripción?",
+   "reverso": "5 años. Se registra la vigencia del poder. La duración de cada trámite es otra cosa. Cabe prorrogar antes de su vencimiento.",
+   "epigrafe": "Personas, firma y representación"
+  },
+  {
+   "id": "t8-rev-c-005",
+   "anverso": "¿Qué propiedad permite verificar una habilitación desde otra Administración?",
+   "reverso": "Interoperabilidad e interconexión de los registros. Los registros de funcionarios habilitados y sus sistemas equivalentes deben poder interoperar entre Administraciones.",
+   "epigrafe": "Personas, firma y representación"
+  },
+  {
+   "id": "t8-rev-c-006",
+   "anverso": "¿Qué mecanismo garantiza la integridad del conjunto al remitir un expediente?",
+   "reverso": "Índice electrónico autentificado. Art. 70 LPAC. Cada documento conserva identidad y puede formar parte de varios expedientes.",
+   "epigrafe": "Registro, documento y expediente"
+  },
+  {
+   "id": "t8-rev-c-007",
+   "anverso": "¿Qué actuación entra en el art. 41 de la Ley 40/2015?",
+   "reverso": "Acto íntegramente electrónico sin intervención directa de empleado. En la actuación automatizada se determinan antes los órganos responsables y el competente a efectos de impugnación.",
+   "epigrafe": "Registro, documento y expediente"
+  },
+  {
+   "id": "t8-rev-c-008",
+   "anverso": "Una resolución se notifica en jueves y hay dos días hábiles sin festivos. ¿Cuándo termina el plazo?",
+   "reverso": "Lunes. El primer día es el viernes y el segundo el lunes. Se excluyen sábado y domingo.",
+   "epigrafe": "Los relojes del procedimiento"
+  },
+  {
+   "id": "t8-rev-c-009",
+   "anverso": "¿Qué calendario rige el cómputo en el registro electrónico del art. 31?",
+   "reverso": "Para el cómputo en el registro electrónico se aplica el calendario de la sede correspondiente (art. 31.3 de la Ley 39/2015). La pregunta 20 de la OEP 2025 A sobre el antiguo registro telemático fue anulada.",
+   "epigrafe": "Los relojes del procedimiento"
+  },
+  {
+   "id": "t8-rev-c-010",
+   "anverso": "Notificación el 31 de enero de un año no bisiesto y plazo de un mes. Si el día final es hábil, ¿cuál es?",
+   "reverso": "28 de febrero. Si falta el ordinal en el mes de vencimiento se elige su último día.",
+   "epigrafe": "Los relojes del procedimiento"
+  },
+  {
+   "id": "t8-rev-c-011",
+   "anverso": "Una entidad obligada no abre la notificación puesta a disposición. ¿Qué intervalo determina el rechazo?",
+   "reverso": "10 días naturales. Art. 43.2. Los diez días para cursar desde que se dictó el acto son un plazo diferente.",
+   "epigrafe": "Notificación y aviso"
+  },
+  {
+   "id": "t8-rev-c-012",
+   "anverso": "Se desconoce el paradero del interesado y resulta imposible notificarle. ¿Cuál es la publicación obligatoria del art. 44?",
+   "reverso": "Anuncio en el BOE. Los medios complementarios no sustituyen al anuncio estatal.",
+   "epigrafe": "Notificación y aviso"
+  },
+  {
+   "id": "t8-rev-c-013",
+   "anverso": "La persona accede a la notificación electrónica sin haber recibido aviso por correo. ¿Qué ocurre por esa sola falta?",
+   "reverso": "La notificación sigue siendo válida. El aviso facilita el acceso. Su ausencia no impide la validez de la notificación.",
+   "epigrafe": "Notificación y aviso"
+  },
+  {
+   "id": "t8-rev-c-014",
+   "anverso": "¿Qué elemento pertenece a los principios básicos del ENS vigente?",
+   "reverso": "Vigilancia continua. En el RD 311/2022 se incluyen vigilancia y reevaluación. La anterior fórmula de prevención, reacción y recuperación cambió a prevención, detección, respuesta y conservación.",
+   "epigrafe": "ENS, de la valoración al control"
+  },
+  {
+   "id": "t8-rev-c-015",
+   "anverso": "Una violación de medidas deja datos potencialmente expuestos a accesos no autorizados. ¿Qué término exacto encaja?",
+   "reverso": "Compromiso de la seguridad. El anexo IV contempla exposición incluso potencial de información o servicios por violación de medidas.",
+   "epigrafe": "ENS, de la valoración al control"
+  },
+  {
+   "id": "t8-rev-c-016",
+   "anverso": "¿Quién concreta la implantación y supervisa la operación diaria?",
+   "reverso": "Responsable del sistema. Art. 13. Seguridad decide cómo satisfacer requisitos y supervisa su implantación. Sistema se ocupa de la concreción técnica y la operación.",
+   "epigrafe": "ENS, de la valoración al control"
+  },
+  {
+   "id": "t8-rev-c-017",
+   "anverso": "¿A qué familia pertenece la medida de protección frente a código dañino?",
+   "reverso": "Marco operacional. La referencia op.exp.6 es de explotación dentro del marco operacional. El nombre no determina la familia.",
+   "epigrafe": "ENS, de la valoración al control"
+  },
+  {
+   "id": "t8-rev-c-018",
+   "anverso": "Si quiero poder atribuir una acción con referencia temporal, ¿qué dimensión estoy reforzando?",
+   "reverso": "Trazabilidad. Los sellos de tiempo apoyan la trazabilidad. El cifrado orientado a evitar lecturas no autorizadas protege la confidencialidad.",
+   "epigrafe": "ENS, de la valoración al control"
+  },
+  {
+   "id": "t8-rev-c-019",
+   "anverso": "Un sistema tiene nivel medio en una dimensión y bajo en las demás. ¿Qué categoría resulta?",
+   "reverso": "Media. Manda el nivel más alto. En BÁSICA basta declaración tras autoevaluación. MEDIA y ALTA requieren certificación.",
+   "epigrafe": "ENS, de la valoración al control"
+  },
+  {
+   "id": "t8-rev-c-020",
+   "anverso": "¿Qué guía consulta una unidad para valorar su sistema ENS?",
+   "reverso": "803. 803 trata valoración, 801 responsabilidades, 805 política y 807 criptología.",
+   "epigrafe": "Guías CCN-STIC 800"
+  },
+  {
+   "id": "t8-rev-c-021",
+   "anverso": "¿Qué pareja separa auditoría de cumplimiento y verificación, en ese orden?",
+   "reverso": "802 y 808. 802 orienta auditorías y 808 permite revisar evidencias por medida.",
+   "epigrafe": "Guías CCN-STIC 800"
+  },
+  {
+   "id": "t8-rev-c-022",
+   "anverso": "Dos Administraciones interpretan el mismo campo de forma distinta. ¿Qué dimensión falla?",
+   "reverso": "Semántica. La semántica preserva significado. Los estándares de iure se aprueban formalmente. La guía de auditoría ENI distingue marco organizativo, operacional y medidas técnicas.",
+   "epigrafe": "ENI y normas técnicas"
+  },
+  {
+   "id": "t8-rev-c-023",
+   "anverso": "¿Qué admite la NTI para el intercambio intermediado de datos?",
+   "reverso": "Servicios web. La plataforma no almacena la información personal derivada del intercambio. Las trazas documentan la operación y no son una copia de su contenido.",
+   "epigrafe": "ENI y normas técnicas"
+  },
+  {
+   "id": "t8-rev-c-024",
+   "anverso": "¿Cuál es materia propia de una NTI?",
+   "reverso": "Intercambio de asientos registrales. La disposición adicional primera del ENI incluye el modelo para asientos, expediente y catálogo de estándares. No incluye los dos planes genéricos inventados.",
+   "epigrafe": "ENI y normas técnicas"
+  },
+  {
+   "id": "t8-rev-c-025",
+   "anverso": "¿Qué resolución mínima exige la NTI de digitalización para una imagen en escala de grises?",
+   "reverso": "200 ppp. El mínimo es igual para blanco y negro, grises y color. Para elegir formatos se usa otra NTI, el catálogo. En la reserva extraordinaria, BMP era el excluido de la categoría indicada.",
+   "epigrafe": "ENI y normas técnicas"
+  }
+ ]
+}

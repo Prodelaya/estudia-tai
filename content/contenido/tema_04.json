@@ -1,0 +1,1329 @@
+{
+ "tema": 4,
+ "generado": "2026-12-13",
+ "preguntas": [
+  {
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-21",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 21
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Cuál de las siguientes no es una de las categorías en que se clasifican los empleados públicos, de conformidad con Estatuto Básico del Empleado Público?",
+   "ctx": null,
+   "op": {
+    "a": "Funcionarios interinos.",
+    "b": "Personal eventual.",
+    "c": "Personal directivo.",
+    "d": "Personal laboral."
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · Personal directivo.\n\nEl art. 13 se ocupa de la dirección profesional. Las cuatro clases incluyen también funcionarios de carrera.",
+   "epigrafe": "Quién trabaja para la Administración",
+   "dificultad": 2,
+   "id": "t4-rev-h-001"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2016-ej1-I-II-10",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1",
+    "n": 10
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según el Real Decreto Legislativo 5/2015, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, es correcto indicar que:",
+   "ctx": null,
+   "op": {
+    "a": "Es personal eventual el que, en virtud de nombramiento y con carácter fijo, por tiempo indefinido o temporal dependiendo del caso, sólo realiza funciones expresamente calificadas como de confianza o asesoramiento especial.",
+    "b": "El nombramiento y cese del personal eventual no serán libres.",
+    "c": "La condición de personal eventual no podrá constituir mérito para el acceso a la Función Pública o para la promoción interna.",
+    "d": "Al personal eventual le será aplicable, en lo que sea adecuado a la naturaleza de su condición, el mismo convenio del personal laboral."
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · La condición de personal eventual no podrá constituir mérito para el acceso a la Función Pública o para la promoción interna.\n\nEl art. 12 excluye la condición de eventual como mérito tanto para acceso como para promoción.",
+   "epigrafe": "Quién trabaja para la Administración",
+   "dificultad": 2,
+   "id": "t4-rev-h-002"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-10",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 10
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Las disposiciones del texto refundido de la Ley del Estatuto Básico del Empleado Público aplicarán directamente, sólo cuando así lo disponga su legislación específica, al personal de:",
+   "ctx": null,
+   "op": {
+    "a": "Las Administraciones de las entidades locales.",
+    "b": "Las Universidades Públicas.",
+    "c": "Jueces, Magistrados, Fiscales y demás personal funcionario al servicio de la Administración de Justicia.",
+    "d": "Los organismos públicos, agencias y demás entidades de derecho público con personalidad jurídica propia, vinculadas o dependientes de cualquiera de las Administraciones Públicas."
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · Jueces, Magistrados, Fiscales y demás personal funcionario al servicio de la Administración de Justicia.\n\nLa aplicación directa a los colectivos del art. 4 depende de su legislación específica. Incluye también fiscales y demás personal de Justicia.",
+   "epigrafe": "Quién trabaja para la Administración",
+   "dificultad": 2,
+   "id": "t4-rev-h-003"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-22",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 22
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Los órganos específicos de representación de los funcionarios son:",
+   "ctx": null,
+   "op": {
+    "a": "Los Comités de empresa.",
+    "b": "La Unión General de Trabajadores y Comisiones Obreras.",
+    "c": "Los Subdirectores Generales.",
+    "d": "Los Delegados de Personal y las Juntas de Personal."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · Los Delegados de Personal y las Juntas de Personal.\n\nDe 31 a 49 corresponden tres delegados. La junta empieza en 50.",
+   "epigrafe": "Derechos, deberes y representación",
+   "dificultad": 2,
+   "id": "t4-rev-h-004"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-09",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 9
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según se establece en su art. 15 el Real Decreto Legislativo 5/2015, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, señale cuál de los siguientes derechos individuales se ejercitan de manera colectiva:",
+   "ctx": null,
+   "op": {
+    "a": "La libertad sindical.",
+    "b": "Las vacaciones, descansos, permisos y licencias.",
+    "c": "La libre asociación profesional.",
+    "d": "La progresión en la carrera profesional y promoción interna según principios constitucionales de igualdad, mérito y capacidad mediante la implantación de sistemas objetivos y transparentes de evaluación."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · La libertad sindical.\n\nEl ejercicio colectivo reúne libertad sindical, negociación, huelga, conflicto colectivo y reunión.",
+   "epigrafe": "Derechos, deberes y representación",
+   "dificultad": 2,
+   "id": "t4-rev-h-005"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-23",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 23
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Indique la afirmación correcta. De acuerdo con el Estatuto Básico del Empleado Público, los funcionarios públicos tienen derecho a obtener permiso:",
+   "ctx": null,
+   "op": {
+    "a": "Por traslado de domicilio sin cambio de residencia, dos días.",
+    "b": "Para la realización de exámenes prenatales y técnicas de preparación al parto por las funcionarias embarazadas.",
+    "c": "Por asuntos particulares, ocho días.",
+    "d": "De paternidad por el nacimiento, acogimiento o adopción de un hijo, que tendrá una duración de seis meses."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · Para la realización de exámenes prenatales y técnicas de preparación al parto por las funcionarias embarazadas.\n\nEl permiso se ajusta al tiempo necesario, no a una bolsa fija de días.",
+   "epigrafe": "Derechos, deberes y representación",
+   "dificultad": 2,
+   "id": "t4-rev-h-006"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-24",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 24
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Cuál de las siguientes es una retribución básica de los funcionarios públicos?:",
+   "ctx": null,
+   "op": {
+    "a": "El complemento de destino.",
+    "b": "Las pagas extraordinarias.",
+    "c": "El complemento de productividad.",
+    "d": "Las indemnizaciones por razón del servicio."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": true,
+   "explicacion": "La B corresponde al examen de 2007. El art. 22.2 del TREBEP incluye en las retribuciones básicas solo los componentes de sueldo y trienios de las pagas extraordinarias. El apartado 4 distingue los componentes complementarios.",
+   "epigrafe": "Derechos, deberes y representación",
+   "dificultad": 2,
+   "id": "t4-rev-h-007"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-25",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 25
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Indique la respuesta correcta en relación con el sistema retributivo de los funcionarios públicos:",
+   "ctx": null,
+   "op": {
+    "a": "El complemento de destino corresponde al grado consolidado en cada momento.",
+    "b": "Las gratificaciones por servicios extraordinarios pueden tener carácter fijo en su cuantía.",
+    "c": "El complemento específico retribuye la especial dedicación de algunos puestos de trabajo.",
+    "d": "Las cantidades que perciba cada funcionario por el concepto “complemento de productividad” no serán de conocimiento público de los demás funcionarios del departamento u organismo."
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · El complemento específico retribuye la especial dedicación de algunos puestos de trabajo.\n\nLas condiciones particulares del puesto explican el específico. La antigüedad da lugar al trienio.",
+   "epigrafe": "Derechos, deberes y representación",
+   "dificultad": 2,
+   "id": "t4-rev-h-008"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025-ej1-08",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 8
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según establece el artículo 78 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, señale cuál de los siguientes NO es uno de los principios de provisión de puestos de trabajo del personal funcionario de carrera:",
+   "ctx": null,
+   "op": {
+    "a": "Mérito.",
+    "b": "Conocimiento.",
+    "c": "Igualdad.",
+    "d": "Publicidad."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · Conocimiento.\n\nLa provisión de puestos exige publicidad. Conocimiento no figura en esa enumeración.",
+   "epigrafe": "Acceso, carrera y provisión",
+   "dificultad": 2,
+   "id": "t4-rev-h-009"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2022-ej1-08",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 8
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Conforme establece el artículo 18 de la Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas, todas las resoluciones de compatibilidad para desempeñar un segundo puesto o actividad en el sector público o el ejercicio de actividades privadas se inscribirán:",
+   "ctx": null,
+   "op": {
+    "a": "En el Registro Central de Personal.",
+    "b": "En la Oficina de Conflicto de Intereses.",
+    "c": "En la Unidad de Personal del Ministerio u Organismo correspondiente.",
+    "d": "En los Registros de Personal correspondientes."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · En los Registros de Personal correspondientes.\n\nArt. 18 de la Ley 53/1984. También se registra la compatibilidad pública. Para el segundo puesto público es requisito para acreditar haberes.",
+   "epigrafe": "Compatibilidad y disciplina",
+   "dificultad": 2,
+   "id": "t4-rev-h-010"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025ext-ej1-09",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 9,
+    "conv": "extraordinaria"
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Conforme establece el artículo 18 de la Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas, todas las resoluciones de compatibilidad para desempeñar un segundo puesto o actividad en el sector público o el ejercicio de actividades privadas se inscribirán:",
+   "ctx": null,
+   "op": {
+    "a": "En el Registro Administrativo de Compatibilidades del organismo (RAC).",
+    "b": "En la Oficina de Conflicto de Intereses.",
+    "c": "En el Registro Común de Actividades del Personal de las Administraciones Públicas (RCAP).",
+    "d": "En los Registros de Personal correspondientes."
+   },
+   "ok": "d",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · En los Registros de Personal correspondientes.\n\nArt. 18 de la Ley 53/1984. También se registra la compatibilidad pública. Para el segundo puesto público es requisito para acreditar haberes.",
+   "epigrafe": "Compatibilidad y disciplina",
+   "dificultad": 2,
+   "id": "t4-rev-h-011"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2024-ej1-12",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 12
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Señale la respuesta correcta sobre la solicitud de acceso a la información pública que recoge el artículo 17 de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno:",
+   "ctx": null,
+   "op": {
+    "a": "Sólo se podrá presentar en castellano.",
+    "b": "Es obligatorio indicar una dirección de contacto electrónica, a efectos de comunicaciones.",
+    "c": "Deberá dirigirse al titular del órgano administrativo o entidad que posea la información.",
+    "d": "Deberá motivarse."
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · Deberá dirigirse al titular del órgano administrativo o entidad que posea la información.\n\nLa solicitud va al titular del órgano o entidad que posee la información. El contacto es preferentemente electrónico. Motivar es opcional.",
+   "epigrafe": "Ley 19/2013 de transparencia",
+   "dificultad": 2,
+   "id": "t4-rev-h-012"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025ext-ej1-08",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 8,
+    "conv": "extraordinaria"
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "De acuerdo con el artículo 17.2 de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, la solicitud de acceso a la información podrá presentarse por cualquier medio que permita tener constancia de:",
+   "ctx": null,
+   "op": {
+    "a": "Una dirección de contacto, preferentemente electrónica, a efectos de comunicaciones.",
+    "b": "La identidad del requerido.",
+    "c": "La huella normativa.",
+    "d": "La motivación de la solicitud."
+   },
+   "ok": "a",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · Una dirección de contacto, preferentemente electrónica, a efectos de comunicaciones.\n\nLa solicitud va al titular del órgano o entidad que posee la información. El contacto es preferentemente electrónico. Motivar es opcional.",
+   "epigrafe": "Ley 19/2013 de transparencia",
+   "dificultad": 2,
+   "id": "t4-rev-h-013"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2022-ej1-06",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 6
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según establece el artículo 24 de la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, el plazo máximo para resolver y notificar la resolución de una reclamación ante el Consejo de Transparencia y Buen Gobierno será de:",
+   "ctx": null,
+   "op": {
+    "a": "Un mes, transcurrido el cual, la reclamación se entenderá estimada.",
+    "b": "Un mes, transcurrido el cual, la reclamación se entenderá desestimada.",
+    "c": "Tres meses, transcurrido el cual, la reclamación se entenderá estimada.",
+    "d": "Tres meses, transcurrido el cual, la reclamación se entenderá desestimada."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · Tres meses, transcurrido el cual, la reclamación se entenderá desestimada.\n\nDistingue reclamación, tres meses, de solicitud inicial, un mes ampliable otro por volumen o complejidad.",
+   "epigrafe": "Ley 19/2013 de transparencia",
+   "dificultad": 2,
+   "id": "t4-rev-h-014"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2016-ej1-I-II-08",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1",
+    "n": 8
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Cuál de los siguientes miembros forma parte del Consejo de Transparencia y Buen Gobierno:",
+   "ctx": null,
+   "op": {
+    "a": "Un representante del Consejo General del Poder Judicial.",
+    "b": "Un representante de los usuarios y consumidores.",
+    "c": "Un representante de la Autoridad Independiente de Responsabilidad Fiscal.",
+    "d": "Un representante del Tribunal Constitucional."
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · Un representante de la Autoridad Independiente de Responsabilidad Fiscal.\n\nArt. 36. También están Defensor del Pueblo, Tribunal de Cuentas, AEPD y Secretaría de Estado de Administraciones Públicas. No confundas Secretaría con Subsecretaría.",
+   "epigrafe": "Ley 19/2013 de transparencia",
+   "dificultad": 2,
+   "id": "t4-rev-h-015"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025-ej1-09",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 9
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según establece la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, señale cuál de los siguientes es miembro de la Comisión de Transparencia y Buen Gobierno:",
+   "ctx": null,
+   "op": {
+    "a": "Un representante del Defensor del Pueblo.",
+    "b": "Un representante de la Subsecretaría de Estado del Ministerio de Hacienda.",
+    "c": "Un representante del Tribunal Constitucional.",
+    "d": "Un representante de la Agencia Estatal de Administración Tributaria."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · Un representante del Defensor del Pueblo.\n\nArt. 36. También están Defensor del Pueblo, Tribunal de Cuentas, AEPD y Secretaría de Estado de Administraciones Públicas. No confundas Secretaría con Subsecretaría.",
+   "epigrafe": "Ley 19/2013 de transparencia",
+   "dificultad": 2,
+   "id": "t4-rev-h-016"
+  },
+  {
+   "tipo": "historica",
+   "ref": null,
+   "origen": {
+    "anio": 2019,
+    "parte": "ej1",
+    "n": 7
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según la Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno, ¿cuál de los siguientes NO es miembro de la Comisión de Transparencia y Buen Gobierno?",
+   "ctx": null,
+   "op": {
+    "a": "Un Diputado.",
+    "b": "Un representante de la Subsecretaria de Estado de Administraciones Públicas.",
+    "c": "Un representante del Defensor del Pueblo.",
+    "d": "Un representante de la Autoridad Independiente de Responsabilidad Fiscal."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · Un representante de la Subsecretaria de Estado de Administraciones Públicas.\n\nArt. 36. También están Defensor del Pueblo, Tribunal de Cuentas, AEPD y Secretaría de Estado de Administraciones Públicas. No confundas Secretaría con Subsecretaría.",
+   "epigrafe": "Ley 19/2013 de transparencia",
+   "dificultad": 2,
+   "id": "t4-rev-h-017"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2016-ej1-I-II-07",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1",
+    "n": 7
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Para la consecución de sus objetivos, el Consejo de Transparencia y Buen Gobierno tiene encomendadas varias funciones, entre las que se encuentra:",
+   "ctx": null,
+   "op": {
+    "a": "Responder las consultas que, con carácter facultativo, le planteen los órganos encargados de tramitar y resolver las solicitudes de acceso a la información.",
+    "b": "Promover la elaboración de borradores de recomendaciones y de directrices y normas de desarrollo de buenas prácticas en materia de transparencia, acceso a la información pública y buen gobierno.",
+    "c": "Instar el inicio del procedimiento sancionador previsto en el título II de la Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno. El órgano competente deberá motivar, en su caso, su decisión de no incoar el procedimiento.",
+    "d": "Adoptar criterios de interpretación uniforme de las obligaciones contenidas en la Ley 19/2013."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · Promover la elaboración de borradores de recomendaciones y de directrices y normas de desarrollo de buenas prácticas en materia de transparencia, acceso a la información pública y buen gobierno.\n\nEl Consejo promueve directrices y evalúa el cumplimiento de la ley. La Presidencia resuelve reclamaciones.",
+   "epigrafe": "Ley 19/2013 de transparencia",
+   "dificultad": 2,
+   "id": "t4-rev-h-018"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025-ej1-07",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 7
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Dentro del marco de la Agenda 2030, señale cuál de los siguientes es el Objetivo de Desarrollo Sostenible número 1:",
+   "ctx": null,
+   "op": {
+    "a": "Lucha contra el hambre.",
+    "b": "Consumo responsable.",
+    "c": "Paz y justicia.",
+    "d": "Erradicación de la pobreza."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · Erradicación de la pobreza.\n\nEl 1 trata del fin de la pobreza. El 6 es agua limpia y saneamiento, no aguas residuales. El 14 trata de vida submarina.",
+   "epigrafe": "Agenda 2030",
+   "dificultad": 2,
+   "id": "t4-rev-h-019"
+  },
+  {
+   "tipo": "historica",
+   "ref": null,
+   "origen": {
+    "anio": 2019,
+    "parte": "ej1",
+    "n": 6
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Cuál de los siguientes NO es uno de los 17 Objetivos de Desarrollo Sostenibles de la Agenda 2030?",
+   "ctx": null,
+   "op": {
+    "a": "Hambre cero.",
+    "b": "Educación de calidad.",
+    "c": "Aguas residuales y saneamiento.",
+    "d": "Trabajo decente y crecimiento económico."
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · Aguas residuales y saneamiento.\n\nEl 1 trata del fin de la pobreza. El 6 es agua limpia y saneamiento, no aguas residuales. El 14 trata de vida submarina.",
+   "epigrafe": "Agenda 2030",
+   "dificultad": 2,
+   "id": "t4-rev-h-020"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-08",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 8
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "El Tercer Plan de Acción de Gobierno Abierto de España (2017 - 2019) tiene 5 grandes ejes, que son:",
+   "ctx": null,
+   "op": {
+    "a": "Colaboración, Participación, Transparencia, Compartición y Comunicación.",
+    "b": "Colaboración, Inclusión, Transparencia, Rendición de cuentas y Formación.",
+    "c": "No discriminación, Participación, Transparencia, Planificación y Formación.",
+    "d": "Colaboración, Participación, Transparencia, Rendición de cuentas y Formación."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": true,
+   "explicacion": "**D** · Colaboración, Participación, Transparencia, Rendición de cuentas y Formación.\n\nEl IV incluía integridad, transparencia y rendición de cuentas, participación y sensibilización y formación. En el III destaca además colaboración. Comprueba qué edición cita el enunciado.",
+   "epigrafe": "Agenda 2030",
+   "dificultad": 2,
+   "id": "t4-rev-h-021"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2022-ej1-07",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 7
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Señale cuál de los siguientes NO es un compromiso del IV Plan de Gobierno Abierto de España:",
+   "ctx": null,
+   "op": {
+    "a": "Participación de los jóvenes en políticas públicas.",
+    "b": "Protección de denunciantes.",
+    "c": "Huella normativa.",
+    "d": "Reforma del marco regulatorio."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": true,
+   "explicacion": "**A** · Participación de los jóvenes en políticas públicas.\n\nEl IV incluía integridad, transparencia y rendición de cuentas, participación y sensibilización y formación. En el III destaca además colaboración. Comprueba qué edición cita el enunciado.",
+   "epigrafe": "Agenda 2030",
+   "dificultad": 2,
+   "id": "t4-rev-h-022"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué categoría tiene regulación separada de las cuatro clases del art. 8?",
+   "ctx": null,
+   "op": {
+    "a": "Personal laboral",
+    "b": "Personal eventual",
+    "c": "Funcionario interino",
+    "d": "Personal directivo profesional"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El art. 13 se ocupa de la dirección profesional. Las cuatro clases incluyen también funcionarios de carrera.",
+   "epigrafe": "Quién trabaja para la Administración",
+   "dificultad": 2,
+   "id": "t4-rev-n-001"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Se alega el nombramiento eventual como mérito para promoción interna. ¿Qué procede?",
+   "ctx": null,
+   "op": {
+    "a": "Excluir ese mérito",
+    "b": "Admitirlo tras dos años",
+    "c": "Admitirlo con informe favorable",
+    "d": "Valorarlo siempre"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El art. 12 excluye la condición de eventual como mérito tanto para acceso como para promoción.",
+   "epigrafe": "Quién trabaja para la Administración",
+   "dificultad": 2,
+   "id": "t4-rev-n-002"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué colectivo tiene legislación específica en el art. 4?",
+   "ctx": null,
+   "op": {
+    "a": "Todos los laborales",
+    "b": "Jueces y magistrados",
+    "c": "Todos los eventuales",
+    "d": "Todos los interinos"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La aplicación directa a los colectivos del art. 4 depende de su legislación específica. Incluye también fiscales y demás personal de Justicia.",
+   "epigrafe": "Quién trabaja para la Administración",
+   "dificultad": 2,
+   "id": "t4-rev-n-003"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuál es el máximo por acumulación de tareas en interinidad?",
+   "ctx": null,
+   "op": {
+    "a": "6 meses en 12",
+    "b": "9 meses en 18",
+    "c": "12 meses en 18",
+    "d": "3 años sin excepción"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El plazo depende de la causa. No traslades el de vacante o programa temporal a una acumulación.",
+   "epigrafe": "Quién trabaja para la Administración",
+   "dificultad": 2,
+   "id": "t4-rev-n-004"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "En una unidad electoral con 35 funcionarios, ¿qué corresponde?",
+   "ctx": null,
+   "op": {
+    "a": "Un comité de empresa",
+    "b": "Un delegado",
+    "c": "Una junta de personal",
+    "d": "Tres delegados"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "De 31 a 49 corresponden tres delegados. La junta empieza en 50.",
+   "epigrafe": "Derechos, deberes y representación",
+   "dificultad": 2,
+   "id": "t4-rev-n-005"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué derecho individual se ejerce colectivamente según el art. 15?",
+   "ctx": null,
+   "op": {
+    "a": "Vacaciones",
+    "b": "Defensa jurídica",
+    "c": "Libertad sindical",
+    "d": "Intimidad"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El ejercicio colectivo reúne libertad sindical, negociación, huelga, conflicto colectivo y reunión.",
+   "epigrafe": "Derechos, deberes y representación",
+   "dificultad": 2,
+   "id": "t4-rev-n-006"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuánto dura el permiso por exámenes prenatales en las condiciones del art. 48?",
+   "ctx": null,
+   "op": {
+    "a": "El tiempo indispensable",
+    "b": "Una semana",
+    "c": "Tres días",
+    "d": "Un mes"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El permiso se ajusta al tiempo necesario, no a una bolsa fija de días.",
+   "epigrafe": "Derechos, deberes y representación",
+   "dificultad": 2,
+   "id": "t4-rev-n-007"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué par fija el art. 23 al detallar las retribuciones básicas?",
+   "ctx": null,
+   "op": {
+    "a": "Gratificaciones y trienios",
+    "b": "Productividad y sueldo",
+    "c": "Destino y específico",
+    "d": "Sueldo y trienios"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El art. 22 comprende también los componentes básicos de las pagas extraordinarias. Distingue la formulación antigua que mencionaba las pagas enteras.",
+   "epigrafe": "Derechos, deberes y representación",
+   "dificultad": 2,
+   "id": "t4-rev-n-008"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué complemento se asocia a la especial dedicación del puesto?",
+   "ctx": null,
+   "op": {
+    "a": "Destino",
+    "b": "Paga extraordinaria",
+    "c": "Trienio",
+    "d": "Específico"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Las condiciones particulares del puesto explican el específico. La antigüedad da lugar al trienio.",
+   "epigrafe": "Derechos, deberes y representación",
+   "dificultad": 2,
+   "id": "t4-rev-n-009"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué término completa igualdad, mérito y capacidad en el art. 78?",
+   "ctx": null,
+   "op": {
+    "a": "Publicidad",
+    "b": "Movilidad",
+    "c": "Conocimiento",
+    "d": "Antigüedad"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La provisión de puestos exige publicidad. Conocimiento no figura en esa enumeración.",
+   "epigrafe": "Acceso, carrera y provisión",
+   "dificultad": 2,
+   "id": "t4-rev-n-010"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Se avanza de grado sin cambiar de puesto. ¿Qué modalidad es?",
+   "ctx": null,
+   "op": {
+    "a": "Promoción interna horizontal",
+    "b": "Carrera vertical",
+    "c": "Carrera horizontal",
+    "d": "Libre designación"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La promoción horizontal supondría cambiar de cuerpo o escala dentro del mismo subgrupo.",
+   "epigrafe": "Acceso, carrera y provisión",
+   "dificultad": 2,
+   "id": "t4-rev-n-011"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué plazo de servicio activo en el subgrupo inferior pide el art. 18?",
+   "ctx": null,
+   "op": {
+    "a": "6 meses",
+    "b": "Al menos 2 años",
+    "c": "1 año",
+    "d": "5 años"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Se suman requisitos de ingreso y superación del proceso selectivo.",
+   "epigrafe": "Acceso, carrera y provisión",
+   "dificultad": 2,
+   "id": "t4-rev-n-012"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué modalidad requiere como regla básica cinco años previos de servicios efectivos?",
+   "ctx": null,
+   "op": {
+    "a": "Agrupación familiar",
+    "b": "Excedencia por interés particular",
+    "c": "Excedencia por cuidado de hijo",
+    "d": "Servicios especiales"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La ley de desarrollo puede reducir el periodo para interés particular. No lo extrapoles a la agrupación.",
+   "epigrafe": "Situaciones administrativas",
+   "dificultad": 2,
+   "id": "t4-rev-n-013"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "En excedencia por cuidado, ¿cuál es la reserva mínima del mismo puesto?",
+   "ctx": null,
+   "op": {
+    "a": "Todo el periodo sin límite",
+    "b": "6 meses",
+    "c": "2 años",
+    "d": "1 año"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La excedencia puede llegar a tres años. Después de la reserva mínima corresponde puesto en igual localidad y de igual retribución.",
+   "epigrafe": "Situaciones administrativas",
+   "dificultad": 2,
+   "id": "t4-rev-n-014"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Dónde se inscribe la resolución de compatibilidad para una actividad privada?",
+   "ctx": null,
+   "op": {
+    "a": "Registro Civil",
+    "b": "Registro de Personal correspondiente",
+    "c": "Registro de Apoderamientos",
+    "d": "Registro Mercantil"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Art. 18 de la Ley 53/1984. También se registra la compatibilidad pública. Para el segundo puesto público es requisito para acreditar haberes.",
+   "epigrafe": "Compatibilidad y disciplina",
+   "dificultad": 2,
+   "id": "t4-rev-n-015"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué pareja corresponde a falta leve y sanción leve en el TREBEP?",
+   "ctx": null,
+   "op": {
+    "a": "1 año y 6 meses",
+    "b": "2 años y 2 años",
+    "c": "6 meses y 6 meses",
+    "d": "6 meses y 1 año"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Art. 97. La sanción empieza a prescribir desde la firmeza. Para la falta importa la comisión o el fin de la conducta continuada.",
+   "epigrafe": "Compatibilidad y disciplina",
+   "dificultad": 2,
+   "id": "t4-rev-n-016"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Una suspensión firme dura exactamente seis meses. ¿Se pierde por ello el puesto?",
+   "ctx": null,
+   "op": {
+    "a": "Sí, desde un mes",
+    "b": "Sí, siempre",
+    "c": "No, debe excederlos",
+    "d": "Sí, al alcanzarlos"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El art. 90 usa un umbral estricto. La pérdida del puesto tampoco equivale a perder la condición de funcionario.",
+   "epigrafe": "Compatibilidad y disciplina",
+   "dificultad": 2,
+   "id": "t4-rev-n-017"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué dato se debe indicar al pedir acceso a información pública?",
+   "ctx": null,
+   "op": {
+    "a": "Motivo obligatorio",
+    "b": "Interés legítimo probado",
+    "c": "Dirección exclusivamente postal",
+    "d": "Dirección de contacto"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La solicitud va al titular del órgano o entidad que posee la información. El contacto es preferentemente electrónico. Motivar es opcional.",
+   "epigrafe": "Ley 19/2013 de transparencia",
+   "dificultad": 2,
+   "id": "t4-rev-n-018"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué ocurre si pasan tres meses sin resolución de una reclamación del art. 24?",
+   "ctx": null,
+   "op": {
+    "a": "Se prorroga automáticamente otro mes",
+    "b": "Se concede el acceso",
+    "c": "Se reinicia el procedimiento",
+    "d": "Se entiende desestimada"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Distingue reclamación, tres meses, de solicitud inicial, un mes ampliable otro por volumen o complejidad.",
+   "epigrafe": "Ley 19/2013 de transparencia",
+   "dificultad": 2,
+   "id": "t4-rev-n-019"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué institución tiene representante en la Comisión de Transparencia y Buen Gobierno?",
+   "ctx": null,
+   "op": {
+    "a": "CGPJ",
+    "b": "Banco de España",
+    "c": "AIReF",
+    "d": "Consejo de Estado"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Art. 36. También están Defensor del Pueblo, Tribunal de Cuentas, AEPD y Secretaría de Estado de Administraciones Públicas. No confundas Secretaría con Subsecretaría.",
+   "epigrafe": "Ley 19/2013 de transparencia",
+   "dificultad": 2,
+   "id": "t4-rev-n-020"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuál es una función del Consejo de Transparencia?",
+   "ctx": null,
+   "op": {
+    "a": "Disolver las Cortes",
+    "b": "Resolver amparos",
+    "c": "Autorizar compatibilidades privadas",
+    "d": "Promover borradores de recomendaciones de buenas prácticas"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El Consejo promueve directrices y evalúa el cumplimiento de la ley. La Presidencia resuelve reclamaciones.",
+   "epigrafe": "Ley 19/2013 de transparencia",
+   "dificultad": 2,
+   "id": "t4-rev-n-021"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué plazo tiene el Congreso para refrendar el nombramiento de la Presidencia del Consejo?",
+   "ctx": null,
+   "op": {
+    "a": "Quince días",
+    "b": "Tres meses",
+    "c": "Seis meses",
+    "d": "Un mes natural"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La comisión competente decide por mayoría absoluta. El mandato dura cinco años sin renovación.",
+   "epigrafe": "Ley 19/2013 de transparencia",
+   "dificultad": 2,
+   "id": "t4-rev-n-022"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿A qué número corresponde Agua limpia y saneamiento?",
+   "ctx": null,
+   "op": {
+    "a": "5",
+    "b": "6",
+    "c": "1",
+    "d": "14"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El 1 trata del fin de la pobreza. El 6 es agua limpia y saneamiento, no aguas residuales. El 14 trata de vida submarina.",
+   "epigrafe": "Agenda 2030",
+   "dificultad": 2,
+   "id": "t4-rev-n-023"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué ODS se relaciona más directamente con instituciones eficaces y acceso público a la información?",
+   "ctx": null,
+   "op": {
+    "a": "9",
+    "b": "17",
+    "c": "12",
+    "d": "16"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El 16 trata paz, justicia e instituciones sólidas. El 17 se refiere a alianzas.",
+   "epigrafe": "Agenda 2030",
+   "dificultad": 2,
+   "id": "t4-rev-n-024"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuál era un ámbito del IV Plan de Gobierno Abierto?",
+   "ctx": null,
+   "op": {
+    "a": "Integridad",
+    "b": "Privatización industrial",
+    "c": "Política monetaria",
+    "d": "Defensa territorial"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El IV incluía integridad, transparencia y rendición de cuentas, participación y sensibilización y formación. En el III destaca además colaboración. Comprueba qué edición cita el enunciado.",
+   "epigrafe": "Agenda 2030",
+   "dificultad": 2,
+   "id": "t4-rev-n-025"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "t4-rev-c-001",
+   "anverso": "¿Qué categoría tiene regulación separada de las cuatro clases del art. 8?",
+   "reverso": "Personal directivo profesional. El art. 13 se ocupa de la dirección profesional. Las cuatro clases incluyen también funcionarios de carrera.",
+   "epigrafe": "Quién trabaja para la Administración"
+  },
+  {
+   "id": "t4-rev-c-002",
+   "anverso": "Se alega el nombramiento eventual como mérito para promoción interna. ¿Qué procede?",
+   "reverso": "Excluir ese mérito. El art. 12 excluye la condición de eventual como mérito tanto para acceso como para promoción.",
+   "epigrafe": "Quién trabaja para la Administración"
+  },
+  {
+   "id": "t4-rev-c-003",
+   "anverso": "¿Qué colectivo tiene legislación específica en el art. 4?",
+   "reverso": "Jueces y magistrados. La aplicación directa a los colectivos del art. 4 depende de su legislación específica. Incluye también fiscales y demás personal de Justicia.",
+   "epigrafe": "Quién trabaja para la Administración"
+  },
+  {
+   "id": "t4-rev-c-004",
+   "anverso": "¿Cuál es el máximo por acumulación de tareas en interinidad?",
+   "reverso": "9 meses en 18. El plazo depende de la causa. No traslades el de vacante o programa temporal a una acumulación.",
+   "epigrafe": "Quién trabaja para la Administración"
+  },
+  {
+   "id": "t4-rev-c-005",
+   "anverso": "En una unidad electoral con 35 funcionarios, ¿qué corresponde?",
+   "reverso": "Tres delegados. De 31 a 49 corresponden tres delegados. La junta empieza en 50.",
+   "epigrafe": "Derechos, deberes y representación"
+  },
+  {
+   "id": "t4-rev-c-006",
+   "anverso": "¿Qué derecho individual se ejerce colectivamente según el art. 15?",
+   "reverso": "Libertad sindical. El ejercicio colectivo reúne libertad sindical, negociación, huelga, conflicto colectivo y reunión.",
+   "epigrafe": "Derechos, deberes y representación"
+  },
+  {
+   "id": "t4-rev-c-007",
+   "anverso": "¿Cuánto dura el permiso por exámenes prenatales en las condiciones del art. 48?",
+   "reverso": "El tiempo indispensable. El permiso se ajusta al tiempo necesario, no a una bolsa fija de días.",
+   "epigrafe": "Derechos, deberes y representación"
+  },
+  {
+   "id": "t4-rev-c-008",
+   "anverso": "¿Qué par fija el art. 23 al detallar las retribuciones básicas?",
+   "reverso": "Sueldo y trienios. El art. 22 comprende también los componentes básicos de las pagas extraordinarias. Distingue la formulación antigua que mencionaba las pagas enteras.",
+   "epigrafe": "Derechos, deberes y representación"
+  },
+  {
+   "id": "t4-rev-c-009",
+   "anverso": "¿Qué complemento se asocia a la especial dedicación del puesto?",
+   "reverso": "Específico. Las condiciones particulares del puesto explican el específico. La antigüedad da lugar al trienio.",
+   "epigrafe": "Derechos, deberes y representación"
+  },
+  {
+   "id": "t4-rev-c-010",
+   "anverso": "¿Qué término completa igualdad, mérito y capacidad en el art. 78?",
+   "reverso": "Publicidad. La provisión de puestos exige publicidad. Conocimiento no figura en esa enumeración.",
+   "epigrafe": "Acceso, carrera y provisión"
+  },
+  {
+   "id": "t4-rev-c-011",
+   "anverso": "Se avanza de grado sin cambiar de puesto. ¿Qué modalidad es?",
+   "reverso": "Carrera horizontal. La promoción horizontal supondría cambiar de cuerpo o escala dentro del mismo subgrupo.",
+   "epigrafe": "Acceso, carrera y provisión"
+  },
+  {
+   "id": "t4-rev-c-012",
+   "anverso": "¿Qué plazo de servicio activo en el subgrupo inferior pide el art. 18?",
+   "reverso": "Al menos 2 años. Se suman requisitos de ingreso y superación del proceso selectivo.",
+   "epigrafe": "Acceso, carrera y provisión"
+  },
+  {
+   "id": "t4-rev-c-013",
+   "anverso": "¿Qué modalidad requiere como regla básica cinco años previos de servicios efectivos?",
+   "reverso": "Excedencia por interés particular. La ley de desarrollo puede reducir el periodo para interés particular. No lo extrapoles a la agrupación.",
+   "epigrafe": "Situaciones administrativas"
+  },
+  {
+   "id": "t4-rev-c-014",
+   "anverso": "En excedencia por cuidado, ¿cuál es la reserva mínima del mismo puesto?",
+   "reverso": "2 años. La excedencia puede llegar a tres años. Después de la reserva mínima corresponde puesto en igual localidad y de igual retribución.",
+   "epigrafe": "Situaciones administrativas"
+  },
+  {
+   "id": "t4-rev-c-015",
+   "anverso": "¿Dónde se inscribe la resolución de compatibilidad para una actividad privada?",
+   "reverso": "Registro de Personal correspondiente. Art. 18 de la Ley 53/1984. También se registra la compatibilidad pública. Para el segundo puesto público es requisito para acreditar haberes.",
+   "epigrafe": "Compatibilidad y disciplina"
+  },
+  {
+   "id": "t4-rev-c-016",
+   "anverso": "¿Qué pareja corresponde a falta leve y sanción leve en el TREBEP?",
+   "reverso": "6 meses y 1 año. Art. 97. La sanción empieza a prescribir desde la firmeza. Para la falta importa la comisión o el fin de la conducta continuada.",
+   "epigrafe": "Compatibilidad y disciplina"
+  },
+  {
+   "id": "t4-rev-c-017",
+   "anverso": "Una suspensión firme dura exactamente seis meses. ¿Se pierde por ello el puesto?",
+   "reverso": "No, debe excederlos. El art. 90 usa un umbral estricto. La pérdida del puesto tampoco equivale a perder la condición de funcionario.",
+   "epigrafe": "Compatibilidad y disciplina"
+  },
+  {
+   "id": "t4-rev-c-018",
+   "anverso": "¿Qué dato se debe indicar al pedir acceso a información pública?",
+   "reverso": "Dirección de contacto. La solicitud va al titular del órgano o entidad que posee la información. El contacto es preferentemente electrónico. Motivar es opcional.",
+   "epigrafe": "Ley 19/2013 de transparencia"
+  },
+  {
+   "id": "t4-rev-c-019",
+   "anverso": "¿Qué ocurre si pasan tres meses sin resolución de una reclamación del art. 24?",
+   "reverso": "Se entiende desestimada. Distingue reclamación, tres meses, de solicitud inicial, un mes ampliable otro por volumen o complejidad.",
+   "epigrafe": "Ley 19/2013 de transparencia"
+  },
+  {
+   "id": "t4-rev-c-020",
+   "anverso": "¿Qué institución tiene representante en la Comisión de Transparencia y Buen Gobierno?",
+   "reverso": "AIReF. Art. 36. También están Defensor del Pueblo, Tribunal de Cuentas, AEPD y Secretaría de Estado de Administraciones Públicas. No confundas Secretaría con Subsecretaría.",
+   "epigrafe": "Ley 19/2013 de transparencia"
+  },
+  {
+   "id": "t4-rev-c-021",
+   "anverso": "¿Cuál es una función del Consejo de Transparencia?",
+   "reverso": "Promover borradores de recomendaciones de buenas prácticas. El Consejo promueve directrices y evalúa el cumplimiento de la ley. La Presidencia resuelve reclamaciones.",
+   "epigrafe": "Ley 19/2013 de transparencia"
+  },
+  {
+   "id": "t4-rev-c-022",
+   "anverso": "¿Qué plazo tiene el Congreso para refrendar el nombramiento de la Presidencia del Consejo?",
+   "reverso": "Un mes natural. La comisión competente decide por mayoría absoluta. El mandato dura cinco años sin renovación.",
+   "epigrafe": "Ley 19/2013 de transparencia"
+  },
+  {
+   "id": "t4-rev-c-023",
+   "anverso": "¿A qué número corresponde Agua limpia y saneamiento?",
+   "reverso": "6. El 1 trata del fin de la pobreza. El 6 es agua limpia y saneamiento, no aguas residuales. El 14 trata de vida submarina.",
+   "epigrafe": "Agenda 2030"
+  },
+  {
+   "id": "t4-rev-c-024",
+   "anverso": "¿Qué ODS se relaciona más directamente con instituciones eficaces y acceso público a la información?",
+   "reverso": "16. El 16 trata paz, justicia e instituciones sólidas. El 17 se refiere a alianzas.",
+   "epigrafe": "Agenda 2030"
+  },
+  {
+   "id": "t4-rev-c-025",
+   "anverso": "¿Cuál era un ámbito del IV Plan de Gobierno Abierto?",
+   "reverso": "Integridad. El IV incluía integridad, transparencia y rendición de cuentas, participación y sensibilización y formación. En el III destaca además colaboración. Comprueba qué edición cita el enunciado.",
+   "epigrafe": "Agenda 2030"
+  }
+ ]
+}

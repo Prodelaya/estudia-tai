@@ -731,3 +731,17 @@ Jaql es un lenguaje de consulta para JSON creado por IBM, no un servicio de seri
 - **"Snapshot"** en 2006 se refería a la réplica de solo lectura de Oracle (hoy vista materializada), no a un nivel de aislamiento.
 - **Wait-die y wound-wait**: en ambos aborta siempre la transacción más joven; se reinicia con su marca original.
 - **NoSQL ya no implica "sin transacciones"**: MongoDB y Neo4j son ACID. Si una opción dice "NoSQL nunca soporta ACID", es falsa.
+
+## Práctica de examen y ampliación
+
+Si B lee una actualización de A y A aún puede revertirla, hay **lectura sucia**. Si B relee la misma fila después de un cambio confirmado y ahora ve otra cantidad, lectura **no repetible**. Si B repite el filtro y encuentra una fila nueva que lo cumple, **fantasma**. En el esquema clásico READ COMMITTED excluye la primera, REPEATABLE READ las dos primeras y SERIALIZABLE las tres. Un motor puede dar más garantías. Por ejemplo, PostgreSQL impide fantasmas también en REPEATABLE READ.
+
+Relaciona vista de usuario con nivel externo, esquema global con conceptual y organización física con interno. En objetos, el OID lo genera el sistema y conserva identidad aunque cambien atributos. OQL consulta objetos. Neo4j y JanusGraph modelan grafos. La escalabilidad horizontal no es exclusiva de NoSQL. Si falta una red entre réplicas, CAP plantea qué garantía se sacrifica **durante la partición**, no una elección permanente de dos letras.
+
+## Caso resuelto · Identidad y concurrencia
+
+**Pregunta.** Dos objetos tienen idénticos valores en todos sus atributos. ¿Tienen necesariamente la misma identidad en una base orientada a objetos? En una base relacional, ¿basta con comparar los nombres de dos clientes?
+
+**Razonamiento.** No en ambos casos. En el modelo de objetos habitual el sistema genera una identidad de objeto, OID, independiente del valor. En una tabla usa una clave candidata. Los nombres pueden repetirse.
+
+**Si cambia el enunciado.** Si el mismo cliente con la misma clave cambia de nombre entre dos lecturas de una transacción por un cambio confirmado ajeno, hay lectura no repetible. Si aparecen filas nuevas que cumplen el mismo filtro, piensa en fantasmas.

@@ -929,3 +929,17 @@ El BOE de 2026 menciona expresamente la **integración continua**. Las práctica
 - **Entrega continua ≠ despliegue continuo**: en la entrega, el paso a producción es manual; en el despliegue continuo, automático.
 - **Integración continua no es una herramienta**: es una práctica (integrar a diario con build y pruebas automáticas). Jenkins o GitHub Actions son solo el medio.
 - **Ágil no es «sin plan ni documentación»**: se planifica por iteraciones y se documenta lo que aporta valor.
+
+## Práctica de examen y ampliación
+
+**RACI.** Responsible ejecuta, Accountable responde por el resultado y da el visto bueno final, Consulted aporta criterio antes de decidir e Informed recibe información. Si Marta programa, Luis aprueba la entrega, Eva asesora y soporte recibe aviso, corresponden R, A, C e I. No confundas esta matriz de responsabilidad con las responsabilidades que define Scrum.
+
+**De cambio a entrega.** Un clone inicia una copia local. fetch descarga objetos y referencias sin fusionar la rama activa. add prepara el área de staging. commit registra esa instantánea. cherry-pick aplica un cambio seleccionado y crea normalmente otro commit. Una pull request propone integrar cambios. Un flujo en `.github/workflows` puede compilar, ejecutar unitarias, integración y análisis y publicar artefactos. JUnit 5 usa `@Test` y `assertThrows`. En NUnit reconoce `[TestFixture]` y `[Test]`. Un archivo `.spec.ts` es habitual en Angular. Prettier formatea, SonarQube analiza, Selenium automatiza el navegador, JMeter genera carga y OneTrust se asocia a privacidad. Entrega continua mantiene una versión desplegable, despliegue continuo automatiza también el paso a producción. La retrospectiva revisa cómo trabaja el equipo, la revisión de sprint inspecciona el resultado con interesados.
+
+## Caso resuelto · Prueba de una excepción
+
+**Pregunta.** Un método debe lanzar IllegalArgumentException cuando recibe un identificador negativo. ¿Cómo se comprueba en JUnit 5 sin ejecutar antes de tiempo la llamada?
+
+**Razonamiento.** Dentro de una prueba con @Test usa assertThrows(IllegalArgumentException.class, () -> servicio.buscar(-1)). La lambda difiere la ejecución hasta que la aserción pueda capturar la excepción. Es una prueba unitaria si se aísla el resto del sistema.
+
+**Si cambia el enunciado.** Si se exige la clase exacta, assertThrowsExactly evita aceptar una subclase. Si el objetivo cambia a medir latencia con mil usuarios simultáneos, diseña una prueba de carga.

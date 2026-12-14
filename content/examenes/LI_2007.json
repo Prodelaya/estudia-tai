@@ -492,9 +492,10 @@
      "ok": "b",
      "anulada": false,
      "tema": 4,
-     "obsoleta": false,
+     "obsoleta": true,
      "csv": 19,
-     "sim": 1.0
+     "sim": 1.0,
+     "nota_clave": "La B corresponde al examen de 2007. El art. 22.2 del TREBEP incluye en las retribuciones básicas solo los componentes de sueldo y trienios de las pagas extraordinarias. El apartado 4 distingue los componentes complementarios."
     },
     {
      "id": "LI2007-ej1-ej1-25",

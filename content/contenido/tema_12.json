@@ -23,7 +23,7 @@
     "d": "Resuelve el problema dividiéndolo en subproblemas pequeños y combinando sus soluciones."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Un algoritmo **voraz** (*greedy*) elige en cada paso la opción que parece mejor en ese momento (óptimo local) y no vuelve atrás.\n\n- a) Falsa: no siempre da el óptimo global. Por ejemplo, con monedas de 1, 3 y 4 para pagar 6, el voraz da 4+1+1 y el óptimo es 3+3.\n- c) Falsa: se aplica a muchos problemas (Dijkstra, Prim, Kruskal, Huffman, mochila fraccionaria).\n- d) Describe **divide y vencerás**, no la técnica voraz.",
@@ -50,7 +50,7 @@
     "d": "El tipo MIME registrado para CSV es “application/csv”."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "RFC 4180 define el CSV así: cada registro en su línea, terminada en **CRLF**. Los campos que contienen **coma, comillas dobles o saltos de línea** van entre **comillas dobles**, y una comilla dentro de un campo se escribe duplicada (`\"\"`).\n\n- a) Falsa: se usan comillas dobles, no simples.\n- c) Falsa: un campo entrecomillado sí puede contener comas.\n- d) Falsa: el tipo MIME registrado es **text/csv**.",
@@ -77,7 +77,7 @@
     "d": "object, array, number, string, boolean y NaN."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Según RFC 8259, un valor JSON es un **objeto, un array, un número o una cadena**, o uno de los tres literales **true, false y null**.\n\nJSON no tiene `date`, `undefined`, `function` ni `NaN`: son conceptos de JavaScript que JSON no admite. Las fechas viajan como cadenas (normalmente ISO 8601).",
@@ -104,7 +104,7 @@
     "d": "La raíz es un nodo negro."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Propiedades del árbol **rojo-negro**: todo nodo es rojo o negro; **la raíz es negra**; las hojas nulas son negras; un nodo rojo solo tiene hijos negros; todo camino de un nodo a sus hojas tiene el **mismo número de nodos negros** (altura negra).\n\n- a) Falsa: es un árbol binario, cada nodo tiene como mucho dos subárboles.\n- b) Falsa: es justo al revés, los hijos de un rojo son negros.\n- c) Falsa: lo que se mantiene igual es el número de nodos **negros**, no de rojos.",
@@ -132,7 +132,7 @@
     "d": "Quicksort."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**Radix sort** ordena dígito a dígito y no compara elementos entre sí. Su coste es O(d·(n+k)), con d dígitos y base k: lineal en n cuando d es fijo.\n\nHeapsort y mergesort son O(n log n) siempre. Quicksort es O(n log n) de media y O(n²) en el peor caso. Ningún algoritmo basado en comparaciones baja de O(n log n) en el peor caso.",
@@ -4032,6 +4032,30 @@
    "explicacion": "El **hash** dispersa los registros: acceder por clave es rápido, pero **no mantiene ningún orden**, así que un listado ordenado exige leerlo todo y ordenar.",
    "epigrafe": "Organización de ficheros",
    "dificultad": 2
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Una ruta tiene aristas de coste 2, 4 y 7 sin negativos. ¿Qué garantiza distancias mínimas desde un origen?",
+   "ctx": "Un servicio de reparto relaciona oficinas mediante un grafo ponderado.",
+   "op": {
+    "a": "Dijkstra",
+    "b": "Búsqueda en profundidad sin pesos",
+    "c": "Ordenación rápida",
+    "d": "Pila LIFO sin costes"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "BFS por sí sola minimiza el número de aristas. Dijkstra incorpora el coste acumulado.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t12-rev-n-001",
+   "estilo": "supuesto"
   }
  ],
  "tarjetas": [
@@ -4286,6 +4310,12 @@
    "anverso": "AV1 y AVIF",
    "reverso": "AV1: códec de vídeo libre de AOMedia (2018). AVIF: imagen basada en AV1.",
    "epigrafe": "Formatos de información y ficheros"
+  },
+  {
+   "id": "t12-rev-c-001",
+   "anverso": "Una ruta tiene aristas de coste 2, 4 y 7 sin negativos. ¿Qué garantiza distancias mínimas desde un origen?",
+   "reverso": "Dijkstra. BFS por sí sola minimiza el número de aristas. Dijkstra incorpora el coste acumulado.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [

@@ -22,7 +22,7 @@
     "d": "@Test void testException() {\nassertThrows(Exception.class);\n}"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** `assertThrows(Clase.class, ejecutable)` recibe el tipo de excepción esperado y un lambda con el código que debe lanzarla; la prueba pasa si el lambda lanza esa excepción (o una subclase).\n\n- a) `assertEquals` compara un valor esperado con uno real: el método lanza la excepción antes de devolver nada, así que la prueba falla con error.\n- c) Llama al método sin aserción: la excepción no capturada hace que la prueba **falle**, justo lo contrario de lo que se quiere verificar.\n- d) `assertThrows` sin ejecutable no compila: falta el código que debe lanzar la excepción.",
@@ -49,7 +49,7 @@
     "d": "Descarga objetos y referencias del remoto y actualiza las ramas de seguimiento remoto, registrando lo obtenido en .git/FETCH_HEAD, sin integrar cambios en la rama actual."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** `git fetch` **descarga** objetos y referencias del remoto, actualiza las ramas de seguimiento remoto (`origin/*`) y anota lo obtenido en `.git/FETCH_HEAD`, pero **no integra** nada en la rama actual ni toca el directorio de trabajo.\n\n- a) Descargar y fusionar automáticamente es `git pull` (= fetch + merge).\n- b) Subir commits al remoto es `git push`.\n- c) Reescribir el historial local para igualarlo al remoto sería algo como `git reset --hard origin/main`, no fetch.",
@@ -77,7 +77,7 @@
     "d": "En .git/workflows y con extensión .yaml"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** Los workflows de GitHub Actions son ficheros **YAML** (`.yml` o `.yaml`) guardados en **`.github/workflows/`** del repositorio.\n\n- a) `.github/actions` no es el directorio de workflows (ahí se suelen guardar acciones propias, no los flujos que GitHub ejecuta).\n- c) No se usan JSON ni un directorio `workflows/` en la raíz.\n- d) `.git/` es el directorio interno de Git y no se sube como contenido del repositorio.",
@@ -105,7 +105,7 @@
     "d": "File, Directory, Commit y Branch."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** Según la documentación de Git, su modelo de datos tiene cuatro piezas: **objetos** (objects), **referencias** (references), el **índice** (index, área de preparación) y los **reflogs**.\n\n- b) Commit, tree, blob y tag son los **cuatro tipos de objeto**: solo la primera de las cuatro piezas. Es el distractor más tentador.\n- c) Mezcla piezas (objects, references) con tipos de objeto (trees, tags).\n- d) File, Directory, Commit y Branch no es terminología del modelo de datos de Git.",
@@ -132,7 +132,7 @@
     "d": "OneTrust."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** **OneTrust** es una plataforma de gestión de privacidad, consentimiento (cookies) y cumplimiento normativo: no es un producto de pruebas.\n\n- a) **Avocado** es un framework libre de pruebas automatizadas (origen Red Hat, en Python).\n- b) **Cucumber** es la herramienta de BDD con escenarios Gherkin (Given/When/Then).\n- c) **TestLink** es un gestor de casos y planes de prueba.",
@@ -159,7 +159,7 @@
     "d": "Un mecanismo para que un desarrollador solicite retirar (“pull”) la versión de código actualmente en producción y volver a la versión anterior estable."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** Una pull request (merge request en GitLab) es una **propuesta para integrar los cambios de una rama en otra**, con revisión de código, comentarios y comprobaciones automáticas antes de fusionar.\n\n- a) Obtener e integrar cambios remotos en la rama local es `git pull`, un comando de Git; la PR es una función de la plataforma.\n- c) Marcar un punto del historial es una **etiqueta** (`git tag`).\n- d) Volver a la versión estable anterior sería un *rollback* o un `git revert`, no una pull request.",
@@ -186,7 +186,7 @@
     "d": "Las pruebas circunstanciales examinan las interfaces entre grupos de componentes o subsistemas para asegurar que son llamados en las circunstancias adecuadas y que los datos o mensajes que se transmiten son los requeridos."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** Es la definición de **pruebas de regresión** de Métrica v3: eliminan el *efecto onda*, comprobando que un cambio en un componente no introduce errores en otros no modificados.\n\n- b) Considerar solo entradas y salidas sin mirar la estructura interna es **caja negra**; la caja blanca mira el código.\n- c) La aceptación final por el usuario corresponde a las **pruebas de aceptación**, no a las unitarias (que verifican cada componente aislado).\n- d) \"Pruebas circunstanciales\" no existen; examinar interfaces entre componentes es propio de las pruebas de **integración**.",
@@ -944,7 +944,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 28
+    "n": 29
    },
    "de": null,
    "texto": "reformulado",
@@ -4954,6 +4954,58 @@
    "explicacion": "La **integración continua** es una de las prácticas de **XP** (Kent Beck), junto con TDD, la programación en parejas y la refactorización. Fowler la desarrolló en su artículo de 2006.",
    "epigrafe": "7. Integración y entrega continuas (CI/CD)",
    "dificultad": 2
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "La responsable de calidad asesora antes de aprobar una versión pero no toma la decisión. ¿Qué letra le corresponde en RACI?",
+   "ctx": "El equipo documenta responsabilidades del proceso de publicación.",
+   "op": {
+    "a": "C",
+    "b": "I",
+    "c": "A",
+    "d": "R"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Consulted participa aportando criterio. Informed solo recibe la comunicación del resultado.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t23-rev-n-001",
+   "estilo": "supuesto"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025ext-ej1-51",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 51,
+    "conv": "extraordinaria"
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Qué significan las siglas que dan nombre a una matriz RACI?",
+   "ctx": null,
+   "op": {
+    "a": "Reliable Algorithm for Confidential Information.",
+    "b": "Reasonably Allocated and Centrally Implemented.",
+    "c": "Responsible, Accountable, Consulted, Informed.",
+    "d": "Random, Asignated, Controlled, Isolated."
+   },
+   "ok": "c",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · Responsible, Accountable, Consulted, Informed.\n\nR ejecuta, A asume la responsabilidad final, C asesora y a I se le informa. La segunda letra corresponde a Accountable.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t23-rev-h-081"
   }
  ],
  "tarjetas": [
@@ -5250,6 +5302,12 @@
    "anverso": "Métricas DORA",
    "reverso": "Frecuencia de despliegue, lead time de cambios, tasa de fallo de cambios, tiempo de recuperación.",
    "epigrafe": "7. Integración y entrega continuas (CI/CD)"
+  },
+  {
+   "id": "t23-rev-c-001",
+   "anverso": "La responsable de calidad asesora antes de aprobar una versión pero no toma la decisión. ¿Qué letra le corresponde en RACI?",
+   "reverso": "C. Consulted participa aportando criterio. Informed solo recibe la comunicación del resultado.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [

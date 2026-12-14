@@ -952,7 +952,7 @@
    "origen": null,
    "de": null,
    "texto": "reformulado",
-   "q": "¿Desde qué fecha se aplican las prácticas prohibidas del Reglamento europeo de IA?",
+   "q": "¿Desde qué fecha se aplica el primer grupo de prácticas prohibidas del Reglamento europeo de IA?",
    "ctx": null,
    "op": {
     "a": "Desde el 2 de febrero de 2025",
@@ -964,7 +964,7 @@
    "clave": "claude",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "Las **prohibiciones** y la alfabetización en IA se aplican desde el **2 de febrero de 2025**, seis meses después de la entrada en vigor.",
+   "explicacion": "El primer grupo se aplica desde el 2 de febrero de 2025. El art. 113.a prevé excepciones posteriores para determinados apartados del art. 5.",
    "epigrafe": "Uso responsable y riesgos",
    "dificultad": 3
   },
@@ -2602,6 +2602,30 @@
    "explicacion": "**ROLLUP** genera los subtotales **jerárquicos** (año y comunidad, año, total). CUBE generaría además los subtotales por comunidad de todos los años.",
    "epigrafe": "OLTP y OLAP",
    "dificultad": 3
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Una oficina tramita 1 de 2 expedientes a tiempo y otra 90 de 100. ¿Qué proporción global es correcta?",
+   "ctx": "Se comparan dos oficinas mediante un único indicador de cumplimiento.",
+   "op": {
+    "a": "90/102",
+    "b": "70 %",
+    "c": "91/100",
+    "d": "91/102"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El denominador se suma igual que el numerador. El 70 % es la media simple de 50 % y 90 % y sobrepondera la oficina pequeña.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t34-rev-n-001",
+   "estilo": "supuesto"
   }
  ],
  "tarjetas": [
@@ -2764,7 +2788,7 @@
   {
    "id": "t34-c-027",
    "anverso": "Reglamento (UE) 2024/1689: fechas",
-   "reverso": "Vigor 1/8/2024. Prohibiciones 2/2/2025. Uso general 2/8/2025. General 2/8/2026. Alto riesgo en productos 2/8/2027.",
+   "reverso": "Vigor 1/8/2024. Prohibiciones iniciales 2/2/2025. Uso general 2/8/2025. Aplicación general 2/8/2026. Art. 113.c, alto riesgo del anexo III 2/12/2027 y del anexo I 2/8/2028, con las excepciones del artículo.",
    "epigrafe": "Uso responsable y riesgos"
   },
   {
@@ -2922,6 +2946,12 @@
    "anverso": "ROLLUP frente a CUBE en SQL",
    "reverso": "ROLLUP: subtotales jerárquicos (n + 1). CUBE: todas las combinaciones (2ⁿ).",
    "epigrafe": "OLTP y OLAP"
+  },
+  {
+   "id": "t34-rev-c-001",
+   "anverso": "Una oficina tramita 1 de 2 expedientes a tiempo y otra 90 de 100. ¿Qué proporción global es correcta?",
+   "reverso": "91/102. El denominador se suma igual que el numerador. El 70 % es la media simple de 50 % y 90 % y sobrepondera la oficina pequeña.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": []

@@ -21,10 +21,10 @@
     "d": "Neo4j."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "**d) Neo4j** (clave oficial provisional). Cypher es el lenguaje de consulta declarativo de Neo4j, basado en patrones de «arte ASCII» como `(a)-[:CONOCE]->(b)`. MongoDB y CouchDB son documentales (consultas con métodos/JSON y Mango o vistas MapReduce), y Cassandra es columnar con lenguaje CQL.",
+   "explicacion": "**d) Neo4j** (clave oficial definitiva). Cypher es el lenguaje de consulta declarativo de Neo4j, basado en patrones de «arte ASCII» como `(a)-[:CONOCE]->(b)`. MongoDB y CouchDB son documentales (consultas con métodos/JSON y Mango o vistas MapReduce), y Cassandra es columnar con lenguaje CQL.",
    "epigrafe": "6. Bases de datos NoSQL",
    "dificultad": 1,
    "id": "t14-h-001"
@@ -48,10 +48,10 @@
     "d": "Lista."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "**a) Columna** (clave oficial provisional). Los constructores de colección del modelo de objetos (ODMG) son **set, bag (bolsa), list, array y dictionary**. «Columna» es un concepto relacional o de las BD columnares, no un constructor de tipos de una BDOO.",
+   "explicacion": "**a) Columna** (clave oficial definitiva). Los constructores de colección del modelo de objetos (ODMG) son **set, bag (bolsa), list, array y dictionary**. «Columna» es un concepto relacional o de las BD columnares, no un constructor de tipos de una BDOO.",
    "epigrafe": "5. SGBD orientados a objetos",
    "dificultad": 2,
    "id": "t14-h-002"
@@ -75,10 +75,10 @@
     "d": "Está almacenado en el programa de aplicación que declara el objeto."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "**c)** (clave oficial provisional). El OID lo **genera el sistema**, es único e inmutable, **no es visible** para el usuario, **no depende de los valores de los atributos** (dos objetos con los mismos valores son distintos) y lo gestiona el SGBDOO, no el programa de aplicación.",
+   "explicacion": "**c)** (clave oficial definitiva). El OID lo **genera el sistema**, es único e inmutable, **no es visible** para el usuario, **no depende de los valores de los atributos** (dos objetos con los mismos valores son distintos) y lo gestiona el SGBDOO, no el programa de aplicación.",
    "epigrafe": "5. SGBD orientados a objetos",
    "dificultad": 2,
    "id": "t14-h-003"
@@ -102,10 +102,10 @@
     "d": "Grafos y metodológicas."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "**c)** (clave oficial provisional). Los cuatro tipos clásicos de NoSQL son **clave-valor, documentales, de columnas y de grafos**. «Sistemáticos» y «metodológicas» no son categorías de bases de datos; los distractores mezclan un tipo real con uno inventado.",
+   "explicacion": "**c)** (clave oficial definitiva). Los cuatro tipos clásicos de NoSQL son **clave-valor, documentales, de columnas y de grafos**. «Sistemáticos» y «metodológicas» no son categorías de bases de datos; los distractores mezclan un tipo real con uno inventado.",
    "epigrafe": "6. Bases de datos NoSQL",
    "dificultad": 1,
    "id": "t14-h-004"
@@ -3181,6 +3181,30 @@
    "explicacion": "Un **objeto-relacional** amplía el modelo relacional con tipos de usuario, herencia y colecciones (SQL:1999). Oracle y PostgreSQL lo son.",
    "epigrafe": "5. SGBD orientados a objetos",
    "dificultad": 3
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Repites un filtro y aparece una fila recién insertada por otra transacción confirmada. ¿Cómo se llama?",
+   "ctx": "Dos usuarios consultan y modifican simultáneamente el inventario.",
+   "op": {
+    "a": "Lectura sucia",
+    "b": "Interbloqueo",
+    "c": "Pérdida de actualización",
+    "d": "Fantasma"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Ha cambiado el conjunto que satisface el predicado. No se leyó información sin confirmar.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t14-rev-n-001",
+   "estilo": "supuesto"
   }
  ],
  "tarjetas": [
@@ -3453,6 +3477,12 @@
    "anverso": "MongoDB en datos",
    "reverso": "Documentos **BSON** en colecciones; `_id` con ObjectId de 12 bytes; replica sets y sharding; transacciones ACID multidocumento desde la **4.0** (4.2 en clústeres fragmentados).",
    "epigrafe": "6. Bases de datos NoSQL"
+  },
+  {
+   "id": "t14-rev-c-001",
+   "anverso": "Repites un filtro y aparece una fila recién insertada por otra transacción confirmada. ¿Cómo se llama?",
+   "reverso": "Fantasma. Ha cambiado el conjunto que satisface el predicado. No se leyó información sin confirmar.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": []

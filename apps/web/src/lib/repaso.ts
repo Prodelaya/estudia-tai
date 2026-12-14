@@ -25,12 +25,17 @@ export function motivoRepaso(p: ResumenPregunta | undefined, ahora = Date.now())
   return ahora - p.ts >= MARGEN_RETENCION_MS ? 'confirmar' : null;
 }
 
+type EstadoPregunta = Pick<PreguntaVista, 'ok' | 'anulada' | 'obsoleta'>;
+
+/** El examen histórico conserva su clave. El entrenamiento solo usa preguntas vigentes. */
+export const evaluable = (p: EstadoPregunta) => !!p.ok && !p.anulada && !p.obsoleta;
+
 /** La clave vigente determina si se puede contestar. El historial queda intacto. */
 export function motivoEnCola(
-  pregunta: Pick<PreguntaVista, 'ok' | 'anulada'>,
+  pregunta: EstadoPregunta,
   progreso: ResumenPregunta | undefined,
   ahora: number,
 ): MotivoRepaso | null {
-  if (pregunta.anulada || !pregunta.ok) return null;
+  if (!evaluable(pregunta)) return null;
   return motivoRepaso(progreso, ahora);
 }

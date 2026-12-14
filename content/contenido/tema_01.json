@@ -21,7 +21,7 @@
     "d": "En el mismo grado, la línea posterior a las anteriores."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** Art. 57.1 CE: se prefiere siempre la línea anterior a las posteriores; **en la misma línea, el grado más próximo al más remoto**; en el mismo grado, el varón a la mujer; y en el mismo sexo, la persona de más edad. Los distractores invierten el criterio (grado más lejano, línea posterior) o mezclan línea y grado.",
@@ -48,7 +48,7 @@
     "d": "La irretroactividad de disposiciones sancionadoras favorables o restrictivas de derechos colectivos."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** El art. 9.3 garantiza la legalidad, la jerarquía normativa, la publicidad de las normas, la **irretroactividad** de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, la seguridad jurídica, la responsabilidad y la **interdicción de la arbitrariedad de los poderes públicos**. Las demás cambian «irretroactividad» por «retroactividad» o «individuales» por «colectivos».",
@@ -1240,7 +1240,7 @@
    "clave": "oficial-provisional",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "**d) Cuatro veces** (clave oficial provisional). Reformas por el procedimiento del art. 167: **art. 13.2** (1992, sufragio pasivo de extranjeros en municipales), **art. 135** (2011, estabilidad presupuestaria), **art. 49** (2024, «personas con discapacidad») y **art. 69.3** (BOE de 20 de mayo de 2026: cada isla con Cabildo o Consejo Insular es circunscripción y **Formentera elige un senador propio**, separado de Ibiza). **Ojo: la lección y el temario todavía dicen «tres»; están desactualizados desde mayo de 2026.**",
+   "explicacion": "**d) Cuatro veces** (clave oficial provisional). Reformas por el procedimiento del art. 167: **art. 13.2** (1992, sufragio pasivo de extranjeros en municipales), **art. 135** (2011, estabilidad presupuestaria), **art. 49** (2024, «personas con discapacidad») y **art. 69.3** (BOE de 20 de mayo de 2026: cada isla con Cabildo o Consejo Insular es circunscripción y **Formentera elige un senador propio**, separado de Ibiza).",
    "epigrafe": "Estructura de la Constitución",
    "dificultad": 2,
    "id": "t1-h-046"
@@ -2928,6 +2928,29 @@
    "explicacion": "Art. 4.1: tres franjas horizontales, roja, amarilla y roja, siendo la amarilla de doble anchura que cada una de las rojas.",
    "epigrafe": "Título Preliminar: principios",
    "dificultad": 2
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué derecho admite amparo pero no figura en la lista de suspensión del art. 55.1?",
+   "ctx": null,
+   "op": {
+    "a": "Propiedad privada",
+    "b": "Objeción de conciencia del art. 30.2",
+    "c": "Circulación del art. 19",
+    "d": "Información veraz del art. 20.1.d"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El art. 53.2 amplía el amparo al 30.2. La propiedad queda fuera y los otros dos derechos sí figuran en el 55.1.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t1-rev-n-001"
   }
  ],
  "tarjetas": [
@@ -3170,6 +3193,12 @@
    "anverso": "Acto del Rey sin refrendo",
    "reverso": "Nombrar y relevar libremente a los miembros civiles y militares de su Casa (art. 65.2).",
    "epigrafe": "La Corona (Título II, arts. 56 a 65)"
+  },
+  {
+   "id": "t1-rev-c-001",
+   "anverso": "¿Qué derecho admite amparo pero no figura en la lista de suspensión del art. 55.1?",
+   "reverso": "Objeción de conciencia del art. 30.2. El art. 53.2 amplía el amparo al 30.2. La propiedad queda fuera y los otros dos derechos sí figuran en el 55.1.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [
@@ -3183,7 +3212,7 @@
    },
    "clave_oficial": "d",
    "temario_dice": "La CE se ha reformado tres veces: art. 13.2 (1992), art. 135 (2011) y art. 49 (2024).",
-   "veredicto": "Gana la oficial (d, cuatro veces) y es correcta: la cuarta reforma es la del art. 69.3 (Formentera elige un senador propio), publicada en el BOE el 20-05-2026 (BOE-A-2026-10881). El temario y la lección están desactualizados."
+   "veredicto": "Gana la oficial (d, cuatro veces) y es correcta: la cuarta reforma es la del art. 69.3 (Formentera elige un senador propio), publicada en el BOE el 20-05-2026 (BOE-A-2026-10881). La lección ya incorpora esta reforma."
   },
   {
    "ref": "LI2007-ej1-ej1-17",

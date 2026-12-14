@@ -672,3 +672,17 @@ Criterios que se repiten en los supuestos:
 - **ICANN, IEEE, TIA** como "organismo de la ONU": distractores. Solo la ITU es agencia de la ONU.
 - **Half duplex** frente a símplex: no confundas "en ambos sentidos pero no a la vez" con "un solo sentido".
 - **Wi-Fi 6 = 802.11ax**: "802.11ac wave 2" y "802.11az" son distractores.
+
+## Práctica de examen y ampliación
+
+**Tres asociaciones.** VPLS presenta redes Ethernet distantes como una LAN de nivel 2 sobre la red del operador. H.245 negocia capacidades y controla canales lógicos en comunicaciones multimedia H.323. No lo confundas con el transporte de medios de RTP. Un módulo QSFP+ para Ethernet de 40 Gbit/s agrupa típicamente cuatro vías de 10 Gbit/s. El signo + importa, pues QSFP28 se asocia habitualmente a 100 Gbit/s.
+
+**Elección del enlace.** En conmutación de circuitos se reserva un camino físico o lógico durante la comunicación. En paquetes se comparten recursos. La fibra monomodo tiene núcleo menor y menor dispersión modal que la multimodo. En cobre, pregunta siempre distancia y categoría antes de comparar velocidades. Wi-Fi 6 corresponde a 802.11ax. Bluetooth LE prioriza bajo consumo y una scatternet conecta varias piconets. En LPWAN se sacrifica tasa de datos para ganar alcance y autonomía.
+
+## Caso resuelto · Elegir una red
+
+**Pregunta.** Un sensor transmite unos pocos bytes a varios kilómetros con una batería de larga duración. ¿Encajan mejor Bluetooth LE convencional, Wi-Fi doméstico o una tecnología LPWAN?
+
+**Razonamiento.** La combinación de larga distancia, bajo consumo y poco caudal apunta a LPWAN, por ejemplo LoRaWAN. Que Bluetooth LE tenga bajo consumo no basta para clasificarlo como LPWAN.
+
+**Si cambia el enunciado.** Si el objetivo cambia a extender un mismo dominio Ethernet entre sedes mediante un operador, piensa en VPLS. Para interconectar redes IP diferentes se usa un enrutador.

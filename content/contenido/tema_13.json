@@ -22,7 +22,7 @@
     "d": "Microkernel L4."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** Android se apoya en un **núcleo Linux** modificado (Binder para IPC, gestión de energía propia). Desde Android 11-12 Google usa el **GKI** (Generic Kernel Image): un núcleo Linux común con los módulos del fabricante aparte.\n\n- a) Mach forma parte de **XNU**, el núcleo de macOS e iOS.\n- b) El núcleo NT es el de Windows.\n- d) L4 es una familia de micronúcleos de investigación; no es la base de Android.",
@@ -49,7 +49,7 @@
     "d": "Hypervisioning."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** El **sandboxing** encierra cada app de iOS en su propio contenedor: solo accede a sus ficheros, y para usar recursos sensibles (cámara, ubicación, contactos) necesita permisos del usuario y *entitlements*.\n\n- b) El *jailbreaking* es lo contrario: romper las restricciones de iOS.\n- c) El *sideloading* es instalar apps desde fuera de la tienda oficial.\n- d) \"Hypervisioning\" no es una técnica de iOS.",
@@ -3642,6 +3642,30 @@
    "explicacion": "Las **GPO** se vinculan a sitios, dominios o unidades organizativas y se aplican automáticamente a los equipos y usuarios. Hoy también se usa Intune (MDM).",
    "epigrafe": "Windows",
    "dificultad": 2
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "En Round Robin con cuanto 2, A y B llegan a la vez en ese orden y requieren 5 y 2 unidades. Sin coste de cambio, ¿cuánto espera A en total?",
+   "ctx": "Round Robin sin coste de cambio, cuanto 2. A y B llegan en t igual a 0, por ese orden. A necesita 5 unidades y B necesita 2.",
+   "op": {
+    "a": "5",
+    "b": "4",
+    "c": "2",
+    "d": "7"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Termina en 7, llegó en 0 y consumió 5 de CPU. Espera 7 − 5 = 2.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t13-rev-n-001",
+   "estilo": "supuesto"
   }
  ],
  "tarjetas": [
@@ -3914,6 +3938,12 @@
    "anverso": "Versiones de macOS",
    "reverso": "10.13 High Sierra (2017), 10.14 Mojave, 10.15 Catalina, 11 Big Sur, 12 Monterey, 13 Ventura, 14 Sonoma, 15 Sequoia, 26 Tahoe (2025).",
    "epigrafe": "Sistemas operativos móviles"
+  },
+  {
+   "id": "t13-rev-c-001",
+   "anverso": "En Round Robin con cuanto 2, A y B llegan a la vez en ese orden y requieren 5 y 2 unidades. Sin coste de cambio, ¿cuánto espera A en total?",
+   "reverso": "2. Termina en 7, llegó en 0 y consumió 5 de CPU. Espera 7 − 5 = 2.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [

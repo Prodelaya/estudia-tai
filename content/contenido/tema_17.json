@@ -3179,7 +3179,7 @@
     "d": "TCL."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**DENY** es una sentencia **DCL** de Transact-SQL: prohíbe expresamente un permiso y prevalece sobre GRANT. DQL sería SELECT; DML, INSERT/UPDATE/DELETE; TCL, COMMIT/ROLLBACK.",
@@ -3229,7 +3229,7 @@
     "d": "RETURNBACK"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**ROLLBACK** deshace los cambios desde el inicio de la transacción o, con `ROLLBACK TO SAVEPOINT`, desde un punto de retorno. SAVEPOINT solo marca el punto; DELETE borra filas; RETURNBACK no existe.",
@@ -3279,7 +3279,7 @@
     "d": "CREATE TRIGGER Validar_cambio BEFORE UPDATE ON Departamento"
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Orden ANSI: `CREATE TRIGGER nombre BEFORE|AFTER evento ON tabla` (d). a) usa `OF TABLE`; b) `CREATE NEW TRIGGER` no existe y falta ON; c) pone `ON TABLE` antes del momento.",
@@ -3329,7 +3329,7 @@
     "d": "CREATE VIEW v_alumno AS SELECT DISTINCT dni FROM ALUMNO;"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "b) **UNIQUE** impide duplicados y, al crear un índice único, acelera las búsquedas por DNI. a) un índice normal no impide duplicados. c) cambiaría la clave primaria (y la sintaxis MODIFY ... PRIMARY KEY no es la habitual). d) una vista no restringe nada.",
@@ -3379,7 +3379,7 @@
     "d": "SELECT * FROM MATRICULA WHERE ALUMNO.id_alumno = MATRICULA.id_alumno;"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Solo alumnos con matrícula = filas con pareja en ambas tablas: **INNER JOIN** con la condición de unión (b). a) es el producto cartesiano. c) `IN MATRICULA` sin subconsulta es inválido. d) referencia ALUMNO sin incluirlo en el FROM.",
@@ -3429,7 +3429,7 @@
     "d": "SELECT id_programa, SUM(*) FROM MATRICULA GROUP BY id_programa;"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "c) Agrupa por programa y cuenta: `SELECT id_programa, COUNT(*) FROM MATRICULA GROUP BY id_programa`. a) le falta BY y la columna. b) mezcla columna y agregado sin GROUP BY. d) `SUM(*)` no existe.",
@@ -3480,7 +3480,7 @@
     "d": "CREATE USER EDUCA_USER IDENTIFIED BY password123;"
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Oracle: **`CREATE USER nombre IDENTIFIED BY contraseña`** (d). REGISTER, ADD y NEW USER no existen. Para conectarse necesitará además el privilegio CREATE SESSION.",
@@ -3967,7 +3967,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 7
+    "n": 8
    },
    "de": null,
    "texto": "reformulado",
@@ -4017,7 +4017,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 8
+    "n": 9
    },
    "de": null,
    "texto": "reformulado",
@@ -4067,7 +4067,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 9
+    "n": 10
    },
    "de": null,
    "texto": "reformulado",
@@ -4117,7 +4117,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 10
+    "n": 11
    },
    "de": null,
    "texto": "reformulado",
@@ -4167,7 +4167,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 11
+    "n": 12
    },
    "de": null,
    "texto": "reformulado",
@@ -5592,6 +5592,30 @@
    "explicacion": "Oracle usa **DBMS_SCHEDULER** (antes DBMS_JOB). CREATE EVENT es de MySQL/MariaDB, el SQL Server Agent de SQL Server y pg_cron una extensión de PostgreSQL, que no trae planificador nativo.",
    "epigrafe": "13. Eventos",
    "dificultad": 2
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué cuenta COUNT(m.id) en la fila externa de un LEFT JOIN sin coincidencia?",
+   "ctx": "Alumno contiene dos personas y Matrícula solo tiene filas para la primera. Se hace LEFT JOIN desde Alumno y m.id es la clave de Matrícula.",
+   "op": {
+    "a": "NULL",
+    "b": "1",
+    "c": "0",
+    "d": "Produce error"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La fila artificial contiene NULL en m.id. COUNT de expresión excluye nulos y COUNT(*) cuenta filas.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t17-rev-n-001",
+   "estilo": "supuesto"
   }
  ],
  "tarjetas": [
@@ -5876,6 +5900,12 @@
    "anverso": "Planificador de Oracle / SQL Server / PostgreSQL",
    "reverso": "DBMS_SCHEDULER (antes DBMS_JOB) / SQL Server Agent / extensión pg_cron.",
    "epigrafe": "13. Eventos"
+  },
+  {
+   "id": "t17-rev-c-001",
+   "anverso": "¿Qué cuenta COUNT(m.id) en la fila externa de un LEFT JOIN sin coincidencia?",
+   "reverso": "0. La fila artificial contiene NULL en m.id. COUNT de expresión excluye nulos y COUNT(*) cuenta filas.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [

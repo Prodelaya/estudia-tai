@@ -26,7 +26,7 @@
      "anulada": false,
      "tema": 1,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-01",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 1.*\n\n**c)** Art. 57.1 CE: se prefiere siempre la línea anterior a las posteriores; **en la misma línea, el grado más próximo al más remoto**; en el mismo grado, el varón a la mujer; y en el mismo sexo, la persona de más edad. Los distractores invierten el criterio (grado más lejano, línea posterior) o mezclan línea y grado."
     },
@@ -83,7 +83,7 @@
      "anulada": false,
      "tema": 2,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-04",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 4.*"
     },
@@ -292,7 +292,7 @@
      "anulada": false,
      "tema": 8,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-18",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 18.*"
     },
@@ -349,7 +349,7 @@
      "anulada": false,
      "tema": 10,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-24",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 24.*\n\nEl **bus del sistema** lleva **datos, direcciones y señales de control** entre la CPU, la memoria y la E/S (d).\n\n- a) Ejecutar instrucciones es tarea de la CPU.\n- b) La energía la reparte la fuente de alimentación.\n- c) Almacenar de forma permanente es tarea de los discos."
     },
@@ -368,7 +368,7 @@
      "anulada": false,
      "tema": 11,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-28",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 28.*\n\n**IPP** (*Internet Printing Protocol*) es un conjunto de estándares abiertos (IETF, PWG; RFC 8011) que define un protocolo de impresión en red de alto nivel, sobre HTTP y el puerto **631/TCP** (a). Es la base de CUPS y de la impresión sin controlador (IPP Everywhere, AirPrint). No es compresión, ni formato de archivo, ni conexión física."
     },
@@ -786,7 +786,7 @@
      "anulada": false,
      "tema": 17,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-44",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 44.*\n\nOrden ANSI: `CREATE TRIGGER nombre BEFORE|AFTER evento ON tabla` (d). a) usa `OF TABLE`; b) `CREATE NEW TRIGGER` no existe y falta ON; c) pone `ON TABLE` antes del momento."
     },
@@ -881,7 +881,7 @@
      "anulada": false,
      "tema": 19,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-48",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 48.*\n\nEl **CLR** es el motor de ejecución de .NET: JIT, recolección de basura, excepciones, hilos, seguridad de tipos.\n\n- *MSBuild*: motor de compilación de proyectos.\n- *Kestrel*: servidor web de ASP.NET Core.\n- *NuGet*: gestor de paquetes."
     },
@@ -900,7 +900,7 @@
      "anulada": false,
      "tema": 20,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-50",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 50.*\n\n**a)** WSDL 2.0 (Recomendación W3C de 2007) es un **lenguaje XML para describir servicios web**: separa una parte **abstracta** (interface, operaciones, tipos) de una **concreta** (binding y service/endpoint).\n\n- b) Describe **SOAP** (sobre, reglas de codificación).\n- c) Describe **HTTP**.\n- d) Describe **WebSocket** (RFC 6455)."
     },
@@ -1147,7 +1147,7 @@
      "anulada": false,
      "tema": 25,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-62",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 62.*"
     },
@@ -1204,7 +1204,7 @@
      "anulada": false,
      "tema": 26,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-65",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 65.*"
     },
@@ -1223,7 +1223,7 @@
      "anulada": false,
      "tema": 27,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-66",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 66.*"
     },
@@ -1356,7 +1356,7 @@
      "anulada": false,
      "tema": 30,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-74",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 74.*\n\n**b)** El **Hop Limit** (8 bits) es el equivalente IPv6 del TTL de IPv4: cada router lo decrementa en 1 y, al llegar a 0, descarta el paquete y envía un ICMPv6 *Time Exceeded*. a) la prioridad/QoS va en **Traffic Class**; c) el tamaño de la carga va en **Payload Length**; d) el tipo de la siguiente cabecera va en **Next Header**."
     },
@@ -1603,9 +1603,9 @@
      "anulada": false,
      "tema": 28,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-69",
-     "nota_clave": "*Pregunta real: Mayo 2026, n.º 69.*\n\n**c) Usar frases cortas sin sentido** es la respuesta de la plantilla provisional: el CCN-CERT recomienda construir contraseñas a partir de **frases sin sentido**, fáciles de recordar para uno y difíciles de adivinar para otros.\n\n**Matiz:** las guías actuales (CCN-CERT, NIST SP 800-63B) ponen la **longitud** como primer factor, así que \"cortas\" es discutible; aun así, es la única opción aceptable.\n\n- a) 7 caracteres es muy poco: se recomiendan 12 o más.\n- b) Los datos personales son lo primero que prueba un atacante.\n- d) Apuntarla en un papel va contra cualquier recomendación."
+     "nota_clave": "*Pregunta real: Mayo 2026, n.º 69.*\n\n**c) Usar frases cortas sin sentido** es la respuesta de la plantilla definitiva: el CCN-CERT recomienda construir contraseñas a partir de **frases sin sentido**, fáciles de recordar para uno y difíciles de adivinar para otros.\n\n**Matiz:** las guías actuales (CCN-CERT, NIST SP 800-63B) ponen la **longitud** como primer factor, así que \"cortas\" es discutible; aun así, es la única opción aceptable.\n\n- a) 7 caracteres es muy poco: se recomiendan 12 o más.\n- b) Los datos personales son lo primero que prueba un atacante.\n- d) Apuntarla en un papel va contra cualquier recomendación."
     },
     {
      "id": "P2027_4-ej1-85",

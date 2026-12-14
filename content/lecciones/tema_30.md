@@ -1275,3 +1275,19 @@ LISTEN  0       128     0.0.0.0:22          0.0.0.0:*
 - **Multicast y tarjeta de red.** La tarjeta no puede filtrar perfectamente grupos IP multicast porque 32 grupos comparten MAC. Quien termina de filtrar es la capa de red (2008 b4 3).
 - **Loopback**: todo 127.0.0.0/8, no solo 127.0.0.1. Ping no se basa en "devolver sin procesar" (2015).
 - **Direcciones privadas**: 172.16 a 172.31, no 172.16 a 172.32. 128.x no está "reservado para servidores web" (2008).
+
+## Práctica de examen y ampliación
+
+**Ejercicio sin calculadora.** Para `172.20.137.26/18`, la máscara es 255.255.192.0 y el salto en el tercer octeto es 64. 137 cae entre 128 y 191. La red es 172.20.128.0, el broadcast 172.20.191.255 y los hosts ordinarios van de 172.20.128.1 a 172.20.191.254. Quedan 14 bits para host, luego hay 16 382 utilizables. La resta de dos no se traslada sin más a /31 punto a punto, /32 ni a IPv6.
+
+**Representación.** Una dirección IPv4 de 32 bits admite formas equivalentes en decimal, en binario y en hexadecimal. El primer octeto 192 equivale a 11000000 y a C0. Las tres formas son correctas para representar el número, aunque una interfaz concreta pueda exigir decimal con puntos. IPv6 utiliza 128 bits.
+
+**Descarte rápido.** 2.17.39.162 pertenece a la vieja clase A. En CIDR hace falta el prefijo. 100.64.0.0/10 es espacio compartido para operadores (CGNAT) distinto de RFC 1918. IPv6 usa ff00::/8 para multicast, fe80::/10 para enlace local y Hop Limit frente a TTL. ARP asocia IPv4 a dirección de enlace en la red local. En DNS distingue SOA, autoridad de la zona, y MX, recepción de correo. SIP usa por defecto 5060 por UDP o TCP y 5061 para señalización segura sobre TLS. Telnet se asocia a TCP 23. [RFC 3261](https://www.rfc-editor.org/rfc/rfc3261).
+
+## Caso resuelto · Dos redes contiguas
+
+**Pregunta.** ¿Están 192.168.1.126 y 192.168.1.129 en la misma red si ambas usan /25?
+
+**Razonamiento.** Quedan siete bits de host. El salto es 128. La primera dirección está en la red .0 con broadcast .127 y la segunda en la red .128 con broadcast .255. Para comunicarlas se necesita encaminamiento.
+
+**Si cambia el enunciado.** Con /24 ambas pertenecen a la misma subred. En el caso /25, si el destino es remoto se busca por ARP la dirección física del siguiente salto local, no la del equipo final remoto.

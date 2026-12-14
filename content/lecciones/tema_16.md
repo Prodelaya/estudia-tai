@@ -1330,3 +1330,17 @@ def fib(n):
 - **Generaciones**: C y C++ son de tercera generación; SQL, de cuarta; Prolog, de quinta.
 - **`Stack` admite duplicados**: es una `List`. El que no los admite es `Set`.
 - **Erratas de transcripción**: los enunciados oficiales a veces traen `1++` por `i++` o `lnt` por `int`. Interpreta la intención; el tribunal no suele anular por eso.
+
+## Práctica de examen y ampliación
+
+Empieza por comprobar si el código compila. En Java un `int` primitivo no admite invocar métodos como si fuera un objeto. Para comparar texto usa `equals` y para contenido mutable, `StringBuilder`. `LocalDateTime` carece de zona. Un Stream con `filter` conserva los elementos que satisfacen el predicado. La operación terminal solicita un resultado, pero no garantiza recorrer los elementos: `count()` puede omitir el recorrido cuando puede deducir el tamaño directamente. Un bucle do-while ejecuta el cuerpo al menos una vez.
+
+**Traza.** En Python, `{"notas":[5,8]}["notas"][1]` obtiene 8. En JS o TypeScript, `[...[1,2], ...[2,3]]` da `[1,2,2,3]`. La expansión concatena sin eliminar duplicados y la copia es superficial. En una cadena `"TAI".indexOf("T")` devuelve 0 y `charAt(2)` devuelve I. Para recursión escribe cada llamada y retrasa la operación pendiente hasta volver del caso base. En `f(0)=1` y `f(n)=2*f(n-1)+1`, f(1) es 3 y f(2) es 7.
+
+## Caso resuelto · Filtrar y contar
+
+**Pregunta.** Una lista de asientos contiene los años 2025, 2026, 2026 y 2024. ¿Qué devuelve en Java asientos.stream().filter(a -> a.getAnio() == 2026).count()?
+
+**Razonamiento.** Devuelve 2, de tipo long. filter conserva los dos registros y count es la operación terminal. Contar registros no equivale a contar años distintos.
+
+**Si cambia el enunciado.** Si proyectas primero al año con map y aplicas distinct antes de contar, tras ese filtro obtendrás 1. En Python, si los años están en un diccionario con clave anios, registro['anios'][1] recupera el segundo.

@@ -22,7 +22,7 @@
     "d": "Los datos se almacenan en los nodos intermedios antes de ser reenviados."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** En conmutación de circuitos hay una fase de establecimiento que reserva un **camino físico o lógico dedicado y exclusivo** durante toda la comunicación (como en la red telefónica clásica).\n\n- a) El ancho de banda compartido entre muchos usuarios es la ventaja de la **conmutación de paquetes**; en circuitos el canal reservado se desperdicia si no se transmite.\n- b) Que cada paquete siga una ruta distinta es propio del **datagrama** (IP).\n- d) Almacenar y reenviar en nodos intermedios (*store and forward*) es conmutación de **mensajes** o de paquetes.",
@@ -73,7 +73,7 @@
     "d": "40 canales."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d) 40 canales.** BLE divide la banda de 2,4 GHz en **40 canales de 2 MHz**: 3 primarios de anuncio (37, 38 y 39) y 37 de datos (0-36). El *Extended Advertising* de Bluetooth 5.0 anuncia en los 3 primarios y desplaza la carga útil del anuncio a los 37 restantes (canales secundarios), así que usa los 40.\n\n- a) 3 son solo los canales primarios de anuncio.\n- c) 37 son solo los de datos/secundarios.\n- b) 22 no corresponde a ningún reparto de BLE.",
@@ -5466,6 +5466,29 @@
    "explicacion": "Cada símbolo de 16 niveles lleva log2(16) = **4 bits**: 2400 baudios × 4 = **9600 bit/s**.",
    "epigrafe": "1. Conceptos básicos de transmisión",
    "dificultad": 2
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Se quieren unir varias sedes como un único dominio Ethernet a través del operador. ¿Qué servicio encaja?",
+   "ctx": null,
+   "op": {
+    "a": "IMAP",
+    "b": "H.245",
+    "c": "SIP",
+    "d": "VPLS"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "VPLS proporciona conectividad multipunto de nivel 2. La señalización multimedia no extiende una LAN.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t29-rev-n-001"
   }
  ],
  "tarjetas": [
@@ -5780,6 +5803,12 @@
    "anverso": "QSFP+ y QSFP28",
    "reverso": "QSFP+ 40 Gbps (4 × 10). QSFP28 100 Gbps (4 × 25). SFP+ 10 Gbps.",
    "epigrafe": "3. Medios de transmisión"
+  },
+  {
+   "id": "t29-rev-c-001",
+   "anverso": "Se quieren unir varias sedes como un único dominio Ethernet a través del operador. ¿Qué servicio encaja?",
+   "reverso": "VPLS. VPLS proporciona conectividad multipunto de nivel 2. La señalización multimedia no extiende una LAN.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [
