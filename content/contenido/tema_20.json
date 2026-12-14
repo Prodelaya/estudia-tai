@@ -22,7 +22,7 @@
     "d": "202 Accepted"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b) 201 Created.** Cuando una petición (normalmente POST) **crea** un recurso, el código adecuado es 201, idealmente con la cabecera `Location` apuntando a la URI del nuevo recurso.\n\n- a) 200 OK es éxito genérico; vale, pero no es el específico de creación.\n- c) 204 No Content es éxito sin cuerpo (típico de DELETE o PUT).\n- d) 202 Accepted indica que la petición se aceptó pero se procesará más tarde (asíncrono): no confirma que se haya creado.",
@@ -72,7 +72,7 @@
     "d": "Ser un protocolo de comunicación bidireccional con “handshake” y “framing” sobre TCP para tiempo real."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** WSDL 2.0 (Recomendación W3C de 2007) es un **lenguaje XML para describir servicios web**: separa una parte **abstracta** (interface, operaciones, tipos) de una **concreta** (binding y service/endpoint).\n\n- b) Describe **SOAP** (sobre, reglas de codificación).\n- c) Describe **HTTP**.\n- d) Describe **WebSocket** (RFC 6455).",
@@ -122,7 +122,7 @@
     "d": "CONNECT"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c) PUT.** Es **idempotente** (repetirlo deja el recurso igual que una sola vez) pero **no seguro** (modifica el estado del servidor).\n\n- a) GET es seguro **e** idempotente.\n- b) POST no es ni seguro ni idempotente.\n- d) CONNECT no es seguro ni idempotente (abre un túnel).\n\nOtros idempotentes no seguros: DELETE. Seguros: GET, HEAD, OPTIONS, TRACE.",

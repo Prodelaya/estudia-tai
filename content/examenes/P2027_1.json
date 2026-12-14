@@ -159,7 +159,7 @@
      "anulada": false,
      "tema": 4,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-08",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 8.*"
     },
@@ -273,7 +273,7 @@
      "anulada": false,
      "tema": 8,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-22",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 22.*"
     },
@@ -634,7 +634,7 @@
      "anulada": false,
      "tema": 15,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-39",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 39.*\n\n**d)** En notación de Chen, la elipse **discontinua** representa un atributo **derivado** (se calcula a partir de otros, como la edad a partir de la fecha de nacimiento).\n\n- a) El identificador se marca con el nombre subrayado.\n- b) El compuesto tiene elipses que cuelgan de él.\n- c) El multivaluado se dibuja con elipse doble."
     },
@@ -881,7 +881,7 @@
      "anulada": false,
      "tema": 19,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-47",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 47.*\n\nEl **JIT (Just-In-Time)** compila a código máquina, durante la ejecución, el bytecode de los métodos más usados.\n\n- El *Garbage Collector* libera memoria.\n- El *bytecode* es el código intermedio, no quien lo compila.\n- El *SDK/JDK* es el kit de desarrollo."
     },
@@ -1166,7 +1166,7 @@
      "anulada": false,
      "tema": 25,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-63",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 63.*"
     },
@@ -1280,7 +1280,7 @@
      "anulada": false,
      "tema": 28,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-R02",
      "nota_clave": "*Pregunta real: Mayo 2026, reserva n.º 2.*\n\n**c) 112 bits.** Según las recomendaciones criptográficas del CCN-CERT para el ENS, solo se autorizan métodos de intercambio de claves con una fortaleza de al menos **112 bits** (equivale a RSA o Diffie-Hellman de 2048 bits o a curva elíptica de 224 bits).\n\nEs el **mínimo**, no lo recomendado a largo plazo: para larga duración se aconsejan 128 bits o más (RSA de 3072 bits, curvas de 256). 128, 192 y 256 bits corresponden a AES-128, AES-192 y AES-256."
     },
@@ -1375,7 +1375,7 @@
      "anulada": false,
      "tema": 30,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-73",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 73.*\n\n**b)** 600 subredes: 2^9 = 512 no basta y 2^10 = 1.024 sí, así que hacen falta **10 bits de subred**. Desde una /8: 8 + 10 = **/18**. /17 (a) solo da 2^9 = 512 subredes; /16 (c) 256; /19 (d) da 2.048, pero no es la **mínima** máscara que cumple."
     },
@@ -1394,7 +1394,7 @@
      "anulada": false,
      "tema": 30,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-71",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 71.*\n\n**b)** La **capa de presentación** (6) se ocupa de la **sintaxis** de los datos: negocia la sintaxis de transferencia y aplica transformaciones como la **codificación, el cifrado y la compresión**. La de sesión (a) gestiona el diálogo y la sincronización; la de aplicación (c) da servicio a los programas de usuario; la de transporte (d) ofrece comunicación extremo a extremo fiable."
     },
@@ -1432,7 +1432,7 @@
      "anulada": false,
      "tema": 31,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-75",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 75.*"
     },
@@ -1451,7 +1451,7 @@
      "anulada": false,
      "tema": 31,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-76",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 76.*"
     },

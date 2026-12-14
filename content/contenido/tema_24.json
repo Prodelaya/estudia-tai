@@ -400,7 +400,7 @@
     "d": "tail -u"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** `tail -f` (*follow*) se queda abierto y va mostrando las líneas que se **añaden** al fichero en tiempo real (ideal para logs). `tail -r`, `-w` y `-u` no son opciones de GNU tail que sigan el fichero (`-r` solo existe en BSD y invierte el orden).",
@@ -698,7 +698,7 @@
     "d": "zip -r config_backup.tar.gz /srv/app/config/"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** `tar -czf config_backup.tar.gz /srv/app/config/`: `c` crea, `z` comprime con gzip y `f` va seguido del nombre del archivo. La a) usa `x` (extraer); `gzip` (c) comprime un solo fichero y no un directorio (y produciría un .gz, no un tar); `zip -r` (d) crea un ZIP aunque lo llames .tar.gz.",
@@ -942,7 +942,7 @@
     "d": "Añadir un PV nuevo al grupo vg_datos y ejecutar fsck sobre /contenido antes de ampliar el sistema de ficheros."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** Hay 200 GiB libres en el grupo de volúmenes, así que basta con **extender el LV** (`lvextend -L 600G`) y después **ampliar el XFS en línea** (`xfs_growfs /contenido`), sin desmontar; `lvextend -r` hace ambas cosas. Crear un LV nuevo y cambiar fstab (a) implica migrar datos; ampliar sobre un snapshot (b) no amplía el volumen original; no hace falta un PV nuevo porque hay espacio libre en el VG, y fsck (d) no amplía nada (además XFS se revisa con `xfs_repair`).",
@@ -1483,7 +1483,7 @@
     "d": "systemctl run nginx -onboot"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** `systemctl enable nginx` crea los enlaces para que el servicio **arranque al iniciar** el sistema (con `--now` además lo arranca ya). `autostart`, `start-enable` y `run ... -onboot` no son órdenes de systemd ni de service.",
@@ -1566,7 +1566,7 @@
     "d": "A las 00:05 del día 8 de noviembre."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** Los cinco campos de crontab son **minuto, hora, día del mes, mes y día de la semana**: `0 5 8 11 *` = minuto 0, hora 5, día 8, mes 11 → **a las 05:00 del 8 de noviembre**, sea el día de la semana que sea. a) y d) leen «0 5» como 00:05; a) y c) intercambian día y mes (11 de agosto).",
@@ -2323,7 +2323,7 @@
     "d": "ss -ltn"
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** `ss -ltn` lista los sockets **TCP** (`t`) en **escucha** (`l`) con puertos numéricos (`n`). `route -n` (a) muestra la tabla de rutas; `arp -an` (b) la caché ARP; `hostnamectl` (c) el nombre y datos del sistema.",
@@ -2350,7 +2350,7 @@
     "d": "tracert -r"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** En Linux moderno (RHEL) la tabla de rutas se ve con `ip route show` (o `ip r`); también con el antiguo `route -n`. `route print` (a) es de **Windows**; `netstat -p tcp` (b) muestra conexiones con su proceso, no la tabla de rutas; `tracert` (d) es de Windows y traza saltos.",
@@ -3381,7 +3381,7 @@
     "d": "Copy-Path “C:\\DirectorioA\\*” -Destination “C:\\DirectorioB” -Recursive"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** `Copy-Item -Path \"C:\\DirectorioA\\*\" -Destination \"C:\\DirectorioB\" -Recurse` copia **todo el contenido** de A (gracias a `\\*`) dentro de B, incluidas subcarpetas. El parámetro es `-Recurse`, no `-Recursive` (a, d), y `Copy-Path` no existe (b, d).",
@@ -3490,7 +3490,7 @@
     "d": "ReFS"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** **exFAT** se lee y escribe de forma nativa en Windows y macOS (y en Linux desde el kernel 5.4), no tiene el límite de 4 GB por fichero de FAT32 y Windows lo ofrece para volúmenes de más de 32 GB. **APFS** (b) es de Apple y Windows no lo lee de forma nativa; **HFS+** (c) es el antiguo sistema de macOS; **ReFS** (d) es de Windows Server y macOS no lo soporta.",

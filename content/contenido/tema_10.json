@@ -780,7 +780,7 @@
     "d": "Caché L4."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "La **caché L1** está dentro de **cada núcleo**: es la más rápida y la más pequeña, de decenas de KiB y separada en instrucciones y datos (a).\n\n- b) La L2 es mayor y algo más lenta.\n- c) La L3 suele ser compartida entre núcleos y aún mayor.\n- d) La L4 es poco frecuente y está fuera de los núcleos.",
@@ -807,7 +807,7 @@
     "d": "Transferir datos, direcciones y señales de control entre la CPU, la memoria y los periféricos."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "El **bus del sistema** lleva **datos, direcciones y señales de control** entre la CPU, la memoria y la E/S (d).\n\n- a) Ejecutar instrucciones es tarea de la CPU.\n- b) La energía la reparte la fuente de alimentación.\n- c) Almacenar de forma permanente es tarea de los discos.",

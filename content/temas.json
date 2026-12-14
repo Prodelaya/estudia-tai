@@ -22,7 +22,7 @@
   "preg_sup3": 2.6,
   "pts": 7.89,
   "horas": 14,
-  "palabras": 10872,
+  "palabras": 10873,
   "boe": "III.5",
   "test_2027": 2.0,
   "sup_2027": 1.7,
@@ -87,7 +87,7 @@
   "sup_2027": 0.0,
   "pts_2027": 1.48,
   "novedad": "Guías CCN-STIC 800",
-  "palabras": 2892,
+  "palabras": 2890,
   "horas_foco": 6
  },
  {
@@ -255,7 +255,7 @@
   "test_2027": 1.9,
   "sup_2027": 0.0,
   "pts_2027": 1.18,
-  "palabras": 1974,
+  "palabras": 1986,
   "horas_foco": 4
  },
  {
@@ -376,7 +376,7 @@
   "test_2027": 1.9,
   "sup_2027": 0.0,
   "pts_2027": 1.18,
-  "palabras": 2430,
+  "palabras": 2444,
   "horas_foco": 5
  }
 ]

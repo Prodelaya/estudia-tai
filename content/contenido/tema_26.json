@@ -183,7 +183,7 @@
     "d": "993"
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**D** · 993\n\nPOP3S usa 995, submissions 465 e IMAPS 993. El 587 se asocia a envío con STARTTLS.",
@@ -511,7 +511,7 @@
     "d": "docker play"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**A** · docker run\n\nDocker permite desplegar contenedores. run crea y arranca, descargando la imagen si falta por defecto. Podman y containerd también se relacionan con contenedores.",
@@ -566,7 +566,7 @@
     "d": "docker block 3f7"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**A** · docker kill 3f7\n\nCon la señal predeterminada de kill se interrumpe el proceso de inmediato. stop intenta antes una terminación ordenada. rm retira el contenedor.",
@@ -593,7 +593,7 @@
     "d": "docker excise 3f7"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**B** · docker rm 3f7\n\nrm elimina una instancia detenida. rmi elimina una imagen y stop se limita a detener el contenedor.",
@@ -620,7 +620,7 @@
     "d": "docker pull ImagenA"
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**D** · docker pull ImagenA\n\npull descarga la imagen al equipo local. push hace el recorrido inverso y run crea e inicia un contenedor.",
@@ -783,7 +783,7 @@
     "d": "kube-controller-manager"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**C** · kube-scheduler\n\nEl scheduler selecciona nodo. Kubelet actúa en el nodo asignado. etcd persiste el estado.",

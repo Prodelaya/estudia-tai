@@ -312,9 +312,10 @@
      "ok": "d",
      "anulada": false,
      "tema": 6,
-     "obsoleta": false,
+     "obsoleta": true,
      "csv": 14,
-     "sim": 1.0
+     "sim": 1.0,
+     "nota_clave": "La D corresponde al régimen del examen de 2016. Según el art. 7.1.d del RD 255/2025, desde los 70 años la validez es superior a diez años y se consigna fecha de caducidad."
     },
     {
      "id": "LI2016-ej1-I-II-16",

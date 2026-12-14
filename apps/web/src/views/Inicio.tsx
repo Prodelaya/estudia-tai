@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { datos, idProgreso, nombreExamen, pesoTema } from '../lib/datos';
 import { useProgreso } from '../lib/progreso';
-import { contestada } from '../lib/repaso';
+import { contestada, evaluable } from '../lib/repaso';
 import { hoy } from '../lib/srs';
 import { useCarga } from '../lib/useCarga';
 
@@ -41,7 +41,7 @@ export function Inicio() {
       </div>
       <div className="temas">
         {temas.map((t, i) => {
-          const preg = t.contenido?.preguntas ?? [];
+          const preg = t.contenido?.preguntas.filter(evaluable) ?? [];
           const tarj = t.contenido?.tarjetas ?? [];
           const dominadas = preg.filter(p => porPregunta.get(idProgreso(p))?.ultima === 1).length;
           const nuevasTarj = tarj.filter(c => !porTarjeta.has(c.id)).length;

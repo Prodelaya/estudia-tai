@@ -272,7 +272,7 @@ Distractores reales: **JAXR** (registros XML tipo UDDI, eliminado), **JAX-RS** (
 
 Componentes de Tomcat (fichero `conf/server.xml`): Server, Service, Connector (HTTP en 8080, AJP), Engine, Host, Context. **Catalina** es el contenedor de servlets y **Coyote** el conector HTTP. **Jasper** compila los JSP.
 
-Un **LifecycleListener** (`org.apache.catalina.LifecycleListener`) recibe los eventos del ciclo de vida de un componente de Tomcat (arranque, parada). **[Salió 2025 reserva]** Tiene un único método `lifecycleEvent(LifecycleEvent event)`. Se registra con un elemento `<Listener>` anidado en el elemento **`<Server>`** de `server.xml` (respuesta oficial de 2025: "implementar un LifecycleListener y registrarlo en el elemento <server> del fichero server.xml"); también puede declararse en `<Service>`, `<Engine>`, `<Host>` o en `context.xml` para un contexto.
+Un **LifecycleListener** (`org.apache.catalina.LifecycleListener`) recibe los eventos del ciclo de vida de un componente de Tomcat (arranque, parada). **[Salió 2025 reserva]** Tiene un único método `lifecycleEvent(LifecycleEvent event)`. Se registra con un elemento `<Listener>` anidado en el elemento **`<Server>`** de `server.xml` (la reserva 2 del supuesto I del modelo A de 2025 fue anulada en la definitiva); también puede declararse en `<Service>`, `<Engine>`, `<Host>` o en `context.xml` para un contexto.
 
 ```xml
 <Server port="8005" shutdown="SHUTDOWN">
@@ -1452,7 +1452,7 @@ xUnit, NUnit y MSTest son los frameworks de pruebas unitarias. Moq y NSubstitute
 - **Nombres inventados**: Mockete, Ruby Hibernation, track4j, logTrack, G#, Cloos, AppServer, Page_PrePage, Operation (ADO.NET), String2Date, Trash busher.
 - **async Task en C# (2025 b3 9).** La plantilla provisional dio "a) Thread int DevolverDato()", que no es C# válido; la definitiva lo corrigió a **b) `async Task DevolverDato()`**. Trampas de las otras opciones: `Thread` no es un modificador ni un tipo de retorno asíncrono, `async Thread<int>` no existe (lo asíncrono devuelve `Task`, `Task<T>` o `ValueTask`) y `await` se usa dentro del cuerpo, nunca en la firma.
 - **Ensamblados (2025).** La opción correcta fue "solo se cargan en memoria si son necesarios": el CLR carga los ensamblados bajo demanda, no todos al arrancar.
-- **LifecycleListener (2025 reserva).** Se registra en `server.xml` dentro de `<Server>` (elemento `<Listener>`), no en `web.xml`: no es un listener de Servlet.
+- **LifecycleListener (2025, reserva anulada).** Se registra en `server.xml` dentro de `<Server>` (elemento `<Listener>`), no en `web.xml`: no es un listener de Servlet.
 - **Distractores cruzados entre lenguajes**: `import` (Java) frente a `using` (C#), `executeQuery` (JDBC) frente a `ExecuteReader` (ADO.NET), `mysqli_query` (PHP), `To_date` (Oracle SQL), `Console.Read` frente a `ReadLine`.
 
 ## Práctica de examen y ampliación

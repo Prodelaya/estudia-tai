@@ -22,7 +22,7 @@
     "d": "@Rest public class AlumnoController {}"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "En Spring Boot un controlador REST se anota con **@RestController** (= @Controller + @ResponseBody) y cada método con el atajo del verbo: **@GetMapping(\"/alumnos\")**. El objeto devuelto se serializa a JSON.\n\n- `@Controller` sin @ResponseBody devolvería un nombre de vista, y `@Get` no existe en Spring.\n- `@WebController` y `@Rest` no existen, y esas clases ni siquiera tienen métodos válidos.",
@@ -49,7 +49,7 @@
     "d": "mvn launch spring-boot"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "El plugin de Maven de Spring Boot se invoca como `plugin:objetivo`: **mvn spring-boot:run** compila y arranca la aplicación. Con Gradle sería `gradle bootRun`.\n\n`spring-boot:launch`, `mvn run spring-boot` y `mvn launch spring-boot` no existen.",
@@ -76,7 +76,7 @@
     "d": "logger.Error(“Ejecución del método incorrecta”);"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Con `ILogger` (Microsoft.Extensions.Logging) se usan los métodos por nivel: `LogTrace`, `LogDebug`, **`LogInformation`**, `LogWarning`, `LogError`, `LogCritical`. Para dejar traza de que un método terminó bien, el nivel adecuado es Information.\n\n- `logger.Log(...)` exige además el nivel como primer argumento.\n- `LogWarn` y `Error` no existen en ILogger (son nombres de otras librerías: log4net/NLog).",
@@ -103,10 +103,10 @@
     "d": "await int DevolverDato()"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "Un método asíncrono en C# se declara con **async** y devuelve **Task** (sin valor) o `Task<T>` (con valor): `async Task DevolverDato()`. Dentro se usa `await`.\n\n- `Thread int ...` y `async Thread<int>` no son firmas válidas: Thread es una clase de hilos, no un tipo de retorno asíncrono.\n- `await` se usa dentro del cuerpo, no en la declaración.\n\nOjo: la plantilla provisional inicial daba «a» por error; la **plantilla actualizada** corrigió la clave a «b». Si el método debiera devolver el dato, lo ideal sería `async Task<int>`.",
+   "explicacion": "Un método asíncrono en C# se declara con **async** y devuelve **Task** (sin valor) o `Task<T>` (con valor): `async Task DevolverDato()`. Dentro se usa `await`.\n\n- `Thread int ...` y `async Thread<int>` no son firmas válidas: Thread es una clase de hilos, no un tipo de retorno asíncrono.\n- `await` se usa dentro del cuerpo, no en la declaración.\n\nOjo: la plantilla provisional inicial daba «a» por error; la **plantilla actualizada, confirmada por la definitiva** corrigió la clave a «b». Si el método debiera devolver el dato, lo ideal sería `async Task<int>`.",
    "epigrafe": "11. C# práctico para el supuesto",
    "dificultad": 2
   },
@@ -130,11 +130,11 @@
     "c": "Implementar un LifecycleListener y registrarlo en el elemento <server> del fichero \"server.xml\".",
     "d": "Definir en Tomcat una Valve personalizada en el elemento <Server> con el método de limpieza."
    },
-   "ok": "c",
-   "clave": "oficial-provisional",
-   "anulada": false,
+   "ok": null,
+   "clave": "oficial",
+   "anulada": true,
    "obsoleta": false,
-   "explicacion": "Un **LifecycleListener** (`org.apache.catalina.LifecycleListener`) recibe los eventos del ciclo de vida de los componentes de Tomcat (before_stop, stop, after_stop...). Registrado con `<Listener>` dentro de `<Server>` en **server.xml**, se ejecuta cuando Catalina se ha detenido, antes de que acabe la JVM.\n\n- Un *shutdown hook* de la JVM no está ligado a la parada de Catalina.\n- `@PreDestroy` actúa al destruir un bean, no al parar el motor.\n- Una *Valve* procesa peticiones y no se declara en `<Server>`.",
+   "explicacion": "Anulada en la plantilla definitiva de la OEP 2025, modelo A. No hay opción válida para puntuar.",
    "epigrafe": "3. Java EE / Jakarta EE",
    "dificultad": 3
   },
@@ -158,7 +158,7 @@
     "d": "El SDK (Software Development Kit)."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "El **JIT (Just-In-Time)** compila a código máquina, durante la ejecución, el bytecode de los métodos más usados.\n\n- El *Garbage Collector* libera memoria.\n- El *bytecode* es el código intermedio, no quien lo compila.\n- El *SDK/JDK* es el kit de desarrollo.",
@@ -185,7 +185,7 @@
     "d": "NuGet."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "El **CLR** es el motor de ejecución de .NET: JIT, recolección de basura, excepciones, hilos, seguridad de tipos.\n\n- *MSBuild*: motor de compilación de proyectos.\n- *Kestrel*: servidor web de ASP.NET Core.\n- *NuGet*: gestor de paquetes.",
@@ -212,7 +212,7 @@
     "d": "Solo se cargan en memoria si son necesarios. Si no se usan, no se cargan."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "El CLR carga los ensamblados **bajo demanda**: solo cuando se usa por primera vez un tipo suyo.\n\n- Las extensiones son **.dll** y **.exe**, no .jpx ni .dtl.\n- La caché global es la **GAC** (Global Assembly Cache), no «GAP».\n- Los ensamblados informan al **CLR** (manifiesto), no a IIS.",

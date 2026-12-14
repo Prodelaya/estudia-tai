@@ -22,7 +22,7 @@
     "d": "Microkernel L4."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** Android se apoya en un **núcleo Linux** modificado (Binder para IPC, gestión de energía propia). Desde Android 11-12 Google usa el **GKI** (Generic Kernel Image): un núcleo Linux común con los módulos del fabricante aparte.\n\n- a) Mach forma parte de **XNU**, el núcleo de macOS e iOS.\n- b) El núcleo NT es el de Windows.\n- d) L4 es una familia de micronúcleos de investigación; no es la base de Android.",
@@ -49,7 +49,7 @@
     "d": "Hypervisioning."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** El **sandboxing** encierra cada app de iOS en su propio contenedor: solo accede a sus ficheros, y para usar recursos sensibles (cámara, ubicación, contactos) necesita permisos del usuario y *entitlements*.\n\n- b) El *jailbreaking* es lo contrario: romper las restricciones de iOS.\n- c) El *sideloading* es instalar apps desde fuera de la tienda oficial.\n- d) \"Hypervisioning\" no es una técnica de iOS.",

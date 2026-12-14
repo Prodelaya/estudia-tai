@@ -121,7 +121,7 @@ Las **NTI** son de obligado cumplimiento dentro de su ámbito. Estudia por funci
 
 **Trampa de clasificaciones.** La guía de auditoría del ENI utilizada en 2019 agrupaba marco organizativo, marco operacional y medidas técnicas. El ENS termina en medidas de protección. Las tres dimensiones del ENI son otra clasificación distinta.
 
-**Memoria histórica.** En mayo de 2026 se citó el antiguo art. 18 en la redacción del RD 209/2003. Aquella regla impedía realizar o anotar salidas en inhábiles. Si el enunciado actual dice Ley 39/2015, aplica su art. 31. En la normativa anterior del ENS se leía prevención, reacción y recuperación. Usa el texto de 2022 cuando no pidan aquella edición.
+**Memoria histórica.** La plantilla definitiva anuló la pregunta 20 del modelo A de la OEP 2025 sobre el RD 209/2003. No memorices la respuesta provisional. Si el enunciado actual dice Ley 39/2015, aplica su art. 31. En la normativa anterior del ENS se leía prevención, reacción y recuperación. Usa el texto de 2022 cuando no pidan aquella edición.
 
 **Cruce de 2018.** Las preguntas 16 a 18 combinaban la definición del ENI del art. 156 LRJSP, la libertad de cambio de canal para personas no obligadas y la identificación de una NTI falsa. La política de reutilización de formatos de gestores documentales no es un título de la lista.
 

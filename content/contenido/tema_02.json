@@ -21,7 +21,7 @@
     "d": "Ejercer la potestad legislativa del Estado, nombrar al Defensor del Pueblo y elegir a los magistrados del Tribunal Supremo."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**A** · Ejercer la potestad legislativa del Estado, aprobar los Presupuestos y controlar la acción del Gobierno.\n\nLas Cortes legislan, aprueban los Presupuestos y controlan al Gobierno. El Gobierno elabora el proyecto de Presupuestos (arts. 66 y 134 CE).",
@@ -212,7 +212,7 @@
     "d": "La Diputación Permanente solo puede ejercer sus funciones durante los períodos entre sesiones ordinarias, quedando suspendidas en caso de disolución de las Cámaras."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**C** · En cada Cámara habrá una Diputación Permanente compuesta de un mínimo de veintiún miembros, que representarán a los grupos parlamentarios en proporción a su importancia numérica.\n\nArt. 78. Hay una por Cámara con al menos 21 miembros y representación proporcional.",

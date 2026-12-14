@@ -197,7 +197,7 @@
      "anulada": false,
      "tema": 5,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-11",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 11.*"
     },
@@ -254,7 +254,7 @@
      "anulada": false,
      "tema": 7,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-16",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 16.*"
     },
@@ -653,7 +653,7 @@
      "anulada": false,
      "tema": 15,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-38",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 38.*\n\n**a)** En el modelo relacional, el **grado** es el número de atributos (columnas) y la **cardinalidad** el número de tuplas (filas): grado 4, cardinalidad 7.\n\n- b) Invierte los términos.\n- c) y d) El **dominio** es el conjunto de valores posibles de un atributo, no un recuento de filas o columnas."
     },
@@ -691,7 +691,7 @@
      "anulada": false,
      "tema": 15,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-37",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 37.*\n\n**b)** En Kimball, una dimensión **outrigger** es una tabla de dimensión **enlazada desde otra dimensión** (no desde la tabla de hechos). Ejemplo: Cliente apunta a una dimensión Fecha de alta.\n\n- c) Una dimensión enlazada en la tabla de hechos es una dimensión normal: es el distractor típico.\n- a) y d) Las tablas de hechos no se enlazan entre sí ni desde dimensiones de esa forma."
     },
@@ -729,7 +729,7 @@
      "anulada": false,
      "tema": 16,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-40",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 40.*\n\n`(10 + 4) % 2` = 14 % 2 = **0**, así que `0 == 0` es **true** y el ternario devuelve la primera rama: `c + 4` = 4 + 4 = **8**. Si fuera falso, devolvería `c - 2` = 2."
     },
@@ -995,7 +995,7 @@
      "anulada": false,
      "tema": 22,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-54",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 54.*\n\n**b)** El art. 3 del RD 1112/2018 incluye como contenido accesible la información textual y no textual, los **documentos y formularios descargables**, los **contenidos multimedia pregrabados**, las formas de **interacción bidireccional** y la cumplimentación de procesos de **identificación, autenticación, firma y pago**.\n\n- a) El diseño de dispositivos físicos (pantallas, teclados, ratones) no es contenido de un sitio web.\n- c) y d) Los formularios descargables y los procesos de identificación, firma y pago **sí** están incluidos."
     },
@@ -1071,7 +1071,7 @@
      "anulada": false,
      "tema": 23,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-58",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 58.*\n\n**a)** Es la definición de **pruebas de regresión** de Métrica v3: eliminan el *efecto onda*, comprobando que un cambio en un componente no introduce errores en otros no modificados.\n\n- b) Considerar solo entradas y salidas sin mirar la estructura interna es **caja negra**; la caja blanca mira el código.\n- c) La aceptación final por el usuario corresponde a las **pruebas de aceptación**, no a las unitarias (que verifican cada componente aislado).\n- d) \"Pruebas circunstanciales\" no existen; examinar interfaces entre componentes es propio de las pruebas de **integración**."
     },
@@ -1109,7 +1109,7 @@
      "anulada": false,
      "tema": 24,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-60",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 60.*\n\n**b)** `tail -f` (*follow*) se queda abierto y va mostrando las líneas que se **añaden** al fichero en tiempo real (ideal para logs). `tail -r`, `-w` y `-u` no son opciones de GNU tail que sigan el fichero (`-r` solo existe en BSD y invierte el orden)."
     },
@@ -1337,7 +1337,7 @@
      "anulada": false,
      "tema": 29,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-R05",
      "nota_clave": "*Pregunta real: Mayo 2026, reserva n.º 5.*\n\n**d) 40 canales.** BLE divide la banda de 2,4 GHz en **40 canales de 2 MHz**: 3 primarios de anuncio (37, 38 y 39) y 37 de datos (0-36). El *Extended Advertising* de Bluetooth 5.0 anuncia en los 3 primarios y desplaza la carga útil del anuncio a los 37 restantes (canales secundarios), así que usa los 40.\n\n- a) 3 son solo los canales primarios de anuncio.\n- c) 37 son solo los de datos/secundarios.\n- b) 22 no corresponde a ningún reparto de BLE."
     },
@@ -1470,7 +1470,7 @@
      "anulada": false,
      "tema": 32,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-78",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 78.*"
     },
@@ -1527,7 +1527,7 @@
      "anulada": false,
      "tema": 33,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-80",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 80.*"
     },
@@ -1603,9 +1603,9 @@
      "anulada": false,
      "tema": 14,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-34",
-     "nota_clave": "*Pregunta real: Mayo 2026, n.º 34.*\n\n**a) Columna** (clave oficial provisional). Los constructores de colección del modelo de objetos (ODMG) son **set, bag (bolsa), list, array y dictionary**. «Columna» es un concepto relacional o de las BD columnares, no un constructor de tipos de una BDOO."
+     "nota_clave": "*Pregunta real: Mayo 2026, n.º 34.*\n\n**a) Columna** (clave oficial definitiva). Los constructores de colección del modelo de objetos (ODMG) son **set, bag (bolsa), list, array y dictionary**. «Columna» es un concepto relacional o de las BD columnares, no un constructor de tipos de una BDOO."
     },
     {
      "id": "P2027_3-ej1-85",

@@ -21,7 +21,7 @@
     "d": "<!HTML5><body><div id=\"alumnos\"></div></body>"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** Un documento HTML5 válido empieza por `<!DOCTYPE html>` y tiene `html` con `head` (que lleva `title`, el único hijo obligatorio de `head`) y `body`. **a)** no tiene DOCTYPE (modo *quirks*) ni `title`. **c)** `version=\"5\"` no existe y `container` no es un elemento HTML. **d)** `<!HTML5>` no es una declaración válida y falta el elemento `html`.",
@@ -48,7 +48,7 @@
     "d": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><alumno><id_alumno>10</id_alumno><nombre>Juan Pérez</id_alumno>\n</alumno>"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** Es la única con todas las etiquetas cerradas y bien anidadas dentro de un único raíz `alumno`. **a)** cierra `id_alumno` con `</nombre>`. **c)** no cierra el raíz `alumno`. **d)** cierra `nombre` con `</id_alumno>`. En XML las etiquetas de apertura y cierre deben coincidir exactamente.",
@@ -75,7 +75,7 @@
     "d": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><alumno>id_alumno=\"10\"<nombre>Juan Pérez</nombre></alumno>"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** Los atributos XML van dentro de la etiqueta de apertura con la forma `nombre=\"valor\"`, **siempre entre comillas** (simples o dobles). **a)** usa `:` en lugar de `=`. **b)** omite las comillas (sería válido en HTML, no en XML). **d)** escribe el «atributo» como texto fuera de la etiqueta: sería contenido, no atributo.",
@@ -102,7 +102,7 @@
     "d": "request.fetch(\"/alumnos\");"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** `fetch(url)` es la API nativa del navegador: devuelve una promesa con un `Response`; `response.json()` devuelve otra promesa con el cuerpo ya convertido, que se recoge en el segundo `then`. **b)** `get()`, **c)** `http.get()` y **d)** `request.fetch()` no son funciones nativas del navegador (`http.get` existe en Node.js, no en el navegador).",
@@ -129,7 +129,7 @@
     "d": "JavaScript ECMAScript 2022"
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** El único lenguaje de script que los navegadores ejecutan de forma nativa es JavaScript (ECMAScript). Python, Java y SQL se ejecutan en el servidor o necesitan otros entornos. (WebAssembly también es nativo, pero es un formato binario, no figuraba.)",
@@ -156,7 +156,7 @@
     "d": "Al inicio del elemento <body>, antes de cualquier contenido visible."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** Según el HTML Living Standard de WHATWG, el documento empieza (tras un posible BOM, espacios o comentarios) por el DOCTYPE, y después va el elemento raíz `html`. No va dentro de `head`, ni dentro de `html`, ni en `body`. Sin DOCTYPE el navegador entra en modo *quirks*.",
@@ -183,7 +183,7 @@
     "d": "Solo uno: el elemento raíz, cuyas etiquetas de apertura y cierre no se encuentran dentro del contenido de ningún otro elemento."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** La especificación XML 1.0 exige **exactamente un** elemento raíz (*document element*), que no aparece dentro de ningún otro. Un DTD externo no exime de tenerlo (**a**), las instrucciones de procesamiento no permiten varios raíces (**b**) y el prólogo no es un elemento (**c**).",

@@ -2400,7 +2400,7 @@
     "d": "9"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "`(10 + 4) % 2` = 14 % 2 = **0**, así que `0 == 0` es **true** y el ternario devuelve la primera rama: `c + 4` = 4 + 4 = **8**. Si fuera falso, devolvería `c - 2` = 2.",
@@ -2450,7 +2450,7 @@
     "d": "Se producirá error porque el método equals() solo funciona en Java 18 o superior."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "`idAlumno` es un **`int` primitivo** y los primitivos no tienen métodos: `idAlumno.equals(id)` da **error de compilación** («int cannot be dereferenced»). Con `Integer` sí compilaría. Se compara con `idAlumno == id`.",
@@ -2500,7 +2500,7 @@
     "d": "using tensorflow"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "En Python se carga un paquete con **`import`**; el alias habitual de TensorFlow es `tf`: `import tensorflow as tf`. `include` es de C/C++, `using` de C# y `load` no es instrucción de Python.",

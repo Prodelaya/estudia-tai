@@ -22,7 +22,7 @@
     "d": "Factory Method."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**Observer** (comportamiento, GoF): dependencia uno a muchos; cuando el sujeto cambia, notifica automáticamente a sus observadores, que solo conocen una interfaz común (acoplamiento débil).\n\n- *Singleton*: creacional, garantiza una única instancia.\n- *Adapter*: estructural, convierte una interfaz en otra.\n- *Factory Method*: creacional, delega en subclases qué clase instanciar.",
@@ -49,7 +49,7 @@
     "d": "Agregación (Aggregating)."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Redefinir en la subclase un método heredado **con la misma firma** es **sobrescritura (overriding)**; se resuelve en ejecución (ligadura dinámica).\n\n- *Sobrecarga*: mismo nombre con parámetros **distintos**.\n- *Ocultación de atributos*: declarar en la subclase un atributo con el mismo nombre; no afecta a métodos.\n- *Agregación*: relación todo-parte entre clases, no tiene que ver con métodos.",

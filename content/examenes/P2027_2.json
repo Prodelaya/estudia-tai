@@ -4,7 +4,7 @@
  "convocatoria": "Práctica con el formato de la convocatoria de 2026 · no es un examen oficial",
  "fuente_clave": "claude",
  "formato": "2027",
- "nota_formato": "Simulacro de práctica. Test: 80 + 5 preguntas reales de exámenes anteriores, repartidas según el peso estimado de cada tema con el programa de 2026 (las del tema 34, nuevo, son de Claude). Supuesto: caso nuevo escrito por Claude con preguntas de los bloques II y III; el BOE no fija el reparto entre bloques.",
+ "nota_formato": "Simulacro de práctica. Test: 80 + 5 preguntas de exámenes anteriores y adaptaciones a la normativa vigente, repartidas según el peso estimado de cada tema con el programa de 2026 (las del tema 34, nuevo, son de Claude). Supuesto: caso nuevo escrito por Claude con preguntas de los bloques II y III; el BOE no fija el reparto entre bloques.",
  "partes": {
   "ej1": {
    "titulo": "Primera parte (test)",
@@ -148,10 +148,10 @@
      "id": "P2027_2-ej1-08",
      "n": 8,
      "reserva": false,
-     "q": "¿Cuál de las siguientes es una retribución básica de los funcionarios públicos?:",
+     "q": "Según el art. 22.2 del TREBEP, ¿qué componentes de las pagas extraordinarias se incluyen en las retribuciones básicas?",
      "op": {
       "a": "El complemento de destino.",
-      "b": "Las pagas extraordinarias.",
+      "b": "Los componentes de sueldo y trienios.",
       "c": "El complemento de productividad.",
       "d": "Las indemnizaciones por razón del servicio."
      },
@@ -159,9 +159,8 @@
      "anulada": false,
      "tema": 4,
      "obsoleta": false,
-     "clave": "oficial",
-     "de": "LI2007-ej1-ej1-24",
-     "nota_clave": "*Pregunta real: OEP 2007, n.º 24.*"
+     "clave": "practica",
+     "nota_clave": "Adaptación a la normativa vigente. El sueldo y los trienios son los componentes básicos. Los complementos de la paga no se convierten en retribuciones básicas."
     },
     {
      "id": "P2027_2-ej1-09",
@@ -178,7 +177,7 @@
      "anulada": false,
      "tema": 4,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-07",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 7.*"
     },
@@ -235,7 +234,7 @@
      "anulada": false,
      "tema": 6,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-12",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 12.*"
     },
@@ -254,7 +253,7 @@
      "anulada": false,
      "tema": 7,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-15",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 15.*"
     },
@@ -368,7 +367,7 @@
      "anulada": false,
      "tema": 11,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-25",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 25.*\n\nUn **SSD** guarda los datos en **memoria flash NAND no volátil** y **no tiene partes móviles** (c). a) y d) describen un disco duro magnético (platos giratorios, cabezales). b) es falsa: la RAM es volátil y pierde los datos sin alimentación."
     },
@@ -482,7 +481,7 @@
      "anulada": false,
      "tema": 13,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-32",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 32.*\n\n**a)** El **sandboxing** encierra cada app de iOS en su propio contenedor: solo accede a sus ficheros, y para usar recursos sensibles (cámara, ubicación, contactos) necesita permisos del usuario y *entitlements*.\n\n- b) El *jailbreaking* es lo contrario: romper las restricciones de iOS.\n- c) El *sideloading* es instalar apps desde fuera de la tienda oficial.\n- d) \"Hypervisioning\" no es una técnica de iOS."
     },
@@ -577,9 +576,9 @@
      "anulada": false,
      "tema": 14,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-33",
-     "nota_clave": "*Pregunta real: Mayo 2026, n.º 33.*\n\n**d) Neo4j** (clave oficial provisional). Cypher es el lenguaje de consulta declarativo de Neo4j, basado en patrones de «arte ASCII» como `(a)-[:CONOCE]->(b)`. MongoDB y CouchDB son documentales (consultas con métodos/JSON y Mango o vistas MapReduce), y Cassandra es columnar con lenguaje CQL."
+     "nota_clave": "*Pregunta real: Mayo 2026, n.º 33.*\n\n**d) Neo4j** (clave oficial definitiva). Cypher es el lenguaje de consulta declarativo de Neo4j, basado en patrones de «arte ASCII» como `(a)-[:CONOCE]->(b)`. MongoDB y CouchDB son documentales (consultas con métodos/JSON y Mango o vistas MapReduce), y Cassandra es columnar con lenguaje CQL."
     },
     {
      "id": "P2027_2-ej1-31",
@@ -1261,7 +1260,7 @@
      "anulada": false,
      "tema": 28,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-68",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 68.*\n\n**a) NVD** (*National Vulnerability Database*) del **NIST**: base de datos pública que enriquece los identificadores **CVE** con puntuación CVSS, tipo de debilidad (CWE) y productos afectados (CPE).\n\n- b) UTM (*Unified Threat Management*) es un dispositivo que integra cortafuegos, IPS, antivirus, etc.\n- c) \"CVDB\" no es una base de datos de referencia.\n- d) SCAP es un conjunto de especificaciones del NIST para automatizar la evaluación de configuraciones y vulnerabilidades, no una base de datos."
     },
@@ -1299,7 +1298,7 @@
      "anulada": false,
      "tema": 28,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-70",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 70.*\n\n**b) EDA (Equipment Distribution Area):** zona donde se ubican los **equipos finales** (racks de servidores, mainframes, almacenamiento).\n\n- a) **MDA**: área de distribución principal (conexión cruzada principal, routers y switches de núcleo).\n- c) **HDA**: área de distribución horizontal (switches de acceso).\n- d) **IDA**: área de distribución intermedia, nivel opcional entre MDA y HDA."
     },
@@ -1318,7 +1317,7 @@
      "anulada": false,
      "tema": 29,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2025-ej1-72",
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 72.*\n\n**c)** En conmutación de circuitos hay una fase de establecimiento que reserva un **camino físico o lógico dedicado y exclusivo** durante toda la comunicación (como en la red telefónica clásica).\n\n- a) El ancho de banda compartido entre muchos usuarios es la ventaja de la **conmutación de paquetes**; en circuitos el canal reservado se desperdicia si no se transmite.\n- b) Que cada paquete siga una ruta distinta es propio del **datagrama** (IP).\n- d) Almacenar y reenviar en nodos intermedios (*store and forward*) es conmutación de **mensajes** o de paquetes."
     },

@@ -22,7 +22,7 @@
     "d": "Utilizar únicamente estilos CSS para definir visualmente la estructura del contenido."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** Las etiquetas **semánticas** de HTML5 (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`) exponen la estructura a los lectores de pantalla como puntos de referencia (*landmarks*). Responde al criterio 1.3.1 Información y relaciones.\n\n- a) Usar tablas para maquetar es una mala práctica: las tablas son para datos.\n- b) y d) Los `div` con clases y el CSS solo dan estructura **visual**; las tecnologías de apoyo no la perciben.",
@@ -49,7 +49,7 @@
     "d": "tabindex=\"1\""
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** `aria-expanded=\"true\"` en el control del menú indica que el elemento que controla está **desplegado** (\"false\" cuando está plegado). El script debe actualizarlo al abrir y cerrar.\n\n- b) `role=\"dropdown-status\"` no es un rol ARIA.\n- c) `alt` solo se usa en imágenes y áreas.\n- d) `tabindex` controla el orden del foco, no informa del estado.",
@@ -76,7 +76,7 @@
     "d": "Almacenar los datos únicamente en Oracle Database 19c."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** OWASP recomienda **validar** la entrada y, sobre todo, **codificar o escapar la salida** según el contexto (HTML, atributo, JavaScript, URL) antes de mostrarla. Se complementa con CSP y cookies HttpOnly.\n\n- b) HTTP sin cifrar empeora la seguridad.\n- c) La redundancia física mejora la disponibilidad, no protege frente a XSS.\n- d) El gestor de base de datos no influye en el XSS, que ocurre en el navegador.",
@@ -103,7 +103,7 @@
     "d": "La cumplimentación de procesos de identificación, autenticación, firma y pago no están incluidos, por gestionarse generalmente a través de sistemas de terceros."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** El art. 3 del RD 1112/2018 incluye como contenido accesible la información textual y no textual, los **documentos y formularios descargables**, los **contenidos multimedia pregrabados**, las formas de **interacción bidireccional** y la cumplimentación de procesos de **identificación, autenticación, firma y pago**.\n\n- a) El diseño de dispositivos físicos (pantallas, teclados, ratones) no es contenido de un sitio web.\n- c) y d) Los formularios descargables y los procesos de identificación, firma y pago **sí** están incluidos.",
@@ -130,7 +130,7 @@
     "d": "Tarjeta de identificación + Reconocimiento facial."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** Iris + huella **no** es MFA: los dos son del mismo factor (\"algo que se es\", biometría). La MFA combina factores de **categorías distintas**: algo que se sabe, algo que se tiene y algo que se es.\n\n- a) Contraseña (se sabe) + token OTP (se tiene): MFA.\n- c) Contraseña (se sabe) + iris (se es): MFA.\n- d) Tarjeta (se tiene) + rostro (se es): MFA.\n\nOjo: la pregunta pide la que **NO** es MFA; la clave oficial es coherente con la regla de factores.",

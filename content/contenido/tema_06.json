@@ -184,7 +184,7 @@
     "d": "Para personas físicas: al menos el nombre de la persona a la que se expida el certificado, o un seudónimo; si se usara un seudónimo, se indicará claramente."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**B** · Al menos, el nombre del creador del sello y, cuando proceda, el número de registro, tal como se recojan en los registros oficiales.\n\nEl III incluye nombre del creador y, cuando proceda, número de registro. El I se refiere a firma y el IV a sitios web.",
@@ -211,7 +211,7 @@
     "d": "Solo los certificados de sello electrónico de persona jurídica admiten pseudónimo."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**C** · El prestador está obligado a revelar la identidad real a solicitud de los órganos judiciales y otras autoridades públicas en el ejercicio de sus funciones.\n\nLa Ley 6/2020 exige revelarla a órganos judiciales u otras autoridades públicas en ejercicio de funciones legalmente atribuidas, con respeto a la protección de datos.",
@@ -402,8 +402,8 @@
    "ok": "d",
    "clave": "oficial",
    "anulada": false,
-   "obsoleta": false,
-   "explicacion": "**D** · permanente cuando el titular haya cumplido los 70 años.\n\nMenos de 5, dos años. De 5 a 29, cinco. De 30 a 69, diez. Desde 70, permanente.",
+   "obsoleta": true,
+   "explicacion": "La D corresponde al régimen del examen de 2016. Según el art. 7.1.d del RD 255/2025, desde los 70 años la validez es superior a diez años y se consigna fecha de caducidad.",
    "epigrafe": "DNI electrónico",
    "dificultad": 2,
    "id": "t6-rev-h-015"
@@ -430,7 +430,7 @@
    "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "**A** · Dos años cuando el solicitante no haya cumplido los cinco años de edad.\n\nMenos de 5, dos años. De 5 a 29, cinco. De 30 a 69, diez. Desde 70, permanente.",
+   "explicacion": "Menores de 5 años, dos años. De 5 a 29, cinco. De 30 a 69, diez. Desde los 70, más de diez años con fecha de caducidad (art. 7.1.d del RD 255/2025).",
    "epigrafe": "DNI electrónico",
    "dificultad": 2,
    "id": "t6-rev-h-016"
@@ -508,7 +508,7 @@
     "d": "La imagen de la fotografía."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**D** · La imagen de la fotografía.\n\nZona de seguridad para filiación, fotografía y firma manuscrita. La privada contiene certificados de firma y autenticación.",
@@ -618,7 +618,7 @@
     "d": "Actúa en dos dimensiones fundamentales: infraestructuras y tecnología, y servicios públicos."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**B** · Una de las prioridades de la Estrategia de Tecnologías Cuánticas de España es demostrar el impacto de la sensórica y metrología cuánticas.\n\nLa línea se refiere a sensórica y metrología cuánticas. Distingue el objetivo de esa estrategia de los ejes generales de España Digital.",
@@ -1035,7 +1035,7 @@
    "clave": "practica",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "Menos de 5, dos años. De 5 a 29, cinco. De 30 a 69, diez. Desde 70, permanente.",
+   "explicacion": "Menores de 5 años, dos años. De 5 a 29, cinco. De 30 a 69, diez. Desde los 70, más de diez años con fecha de caducidad (art. 7.1.d del RD 255/2025).",
    "epigrafe": "DNI electrónico",
    "dificultad": 2,
    "id": "t6-rev-n-018"
@@ -1308,7 +1308,7 @@
   {
    "id": "t6-rev-c-018",
    "anverso": "Una persona cumple 30 años el día de expedición. ¿Qué validez ordinaria tiene su tarjeta?",
-   "reverso": "10 años. Menos de 5, dos años. De 5 a 29, cinco. De 30 a 69, diez. Desde 70, permanente.",
+   "reverso": "10 años. Menores de 5 años, dos años. De 5 a 29, cinco. De 30 a 69, diez. Desde los 70, más de diez años con fecha de caducidad (art. 7.1.d del RD 255/2025).",
    "epigrafe": "DNI electrónico"
   },
   {

@@ -21,7 +21,7 @@
     "d": "Verificar la identidad del usuario mediante múltiples factores de autenticación personalizados en función del riesgo del trámite."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**A** · Proporcionar servicios precumplimentados y anticiparse a las posibles necesidades del usuario final, partiendo del conocimiento adquirido de este último.\n\nEl art. 2 del RD 203/2021 relaciona la anticipación y la precarga con el conocimiento del usuario.",
@@ -183,11 +183,11 @@
     "c": "Los registros telemáticos realizarán y anotarán entradas y salidas de escritos y comunicaciones en días inhábiles, aunque no compute a efectos de los plazos.",
     "d": "En lo que respecta a registros telemáticos referentes a trámites cuya instrucción y resolución corresponda a órganos cuya competencia esté territorialmente delimitada a una comunidad autónoma, provincia o municipio, serán días inhábiles los así declarados en el ámbito territorial correspondiente."
    },
-   "ok": "c",
-   "clave": "oficial-provisional",
-   "anulada": false,
+   "ok": null,
+   "clave": "oficial",
+   "anulada": true,
    "obsoleta": true,
-   "explicacion": "**C** · Los registros telemáticos realizarán y anotarán entradas y salidas de escritos y comunicaciones en días inhábiles, aunque no compute a efectos de los plazos.\n\nEl calendario de la sede rige el registro. En la pregunta histórica del RD 209/2003 se prohibía realizar y anotar salidas en inhábiles, de ahí la opción incorrecta del examen.",
+   "explicacion": "Anulada en la plantilla definitiva de la OEP 2025, modelo A. No hay opción válida para puntuar.",
    "epigrafe": "Los relojes del procedimiento",
    "dificultad": 2,
    "id": "t8-rev-h-007"
@@ -320,7 +320,7 @@
     "d": "Categoría de seguridad de un sistema."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**C** · Compromiso de la seguridad.\n\nEl anexo IV contempla exposición incluso potencial de información o servicios por violación de medidas.",
@@ -347,7 +347,7 @@
     "d": "Al responsable de la seguridad."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**A** · Al responsable del sistema.\n\nArt. 13. Seguridad decide cómo satisfacer requisitos y supervisa su implantación. Sistema se ocupa de la concreción técnica y la operación.",
@@ -591,7 +591,7 @@
     "d": "Norma Técnica de Interoperabilidad de Sistema de Referencia de documentos y repositorios de confianza."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**B** · Norma Técnica de Interoperabilidad de Plan de Seguridad para gestión de ciberataques.\n\nLa disposición adicional primera del ENI incluye el modelo para asientos, expediente y catálogo de estándares. No incluye los dos planes genéricos inventados.",
@@ -885,7 +885,7 @@
    "clave": "practica",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "El calendario de la sede rige el registro. En la pregunta histórica del RD 209/2003 se prohibía realizar y anotar salidas en inhábiles, de ahí la opción incorrecta del examen.",
+   "explicacion": "Para el cómputo en el registro electrónico se aplica el calendario de la sede correspondiente (art. 31.3 de la Ley 39/2015). La pregunta 20 de la OEP 2025 A sobre el antiguo registro telemático fue anulada.",
    "epigrafe": "Los relojes del procedimiento",
    "dificultad": 2,
    "id": "t8-rev-n-009"
@@ -1311,7 +1311,7 @@
   {
    "id": "t8-rev-c-009",
    "anverso": "¿Qué calendario rige el cómputo en el registro electrónico del art. 31?",
-   "reverso": "Solo el de la sede correspondiente. El calendario de la sede rige el registro. En la pregunta histórica del RD 209/2003 se prohibía realizar y anotar salidas en inhábiles, de ahí la opción incorrecta del examen.",
+   "reverso": "Para el cómputo en el registro electrónico se aplica el calendario de la sede correspondiente (art. 31.3 de la Ley 39/2015). La pregunta 20 de la OEP 2025 A sobre el antiguo registro telemático fue anulada.",
    "epigrafe": "Los relojes del procedimiento"
   },
   {

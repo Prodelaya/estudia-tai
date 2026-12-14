@@ -22,7 +22,7 @@
     "d": "Una tabla de hechos enlazada en una tabla de dimensión."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** En Kimball, una dimensión **outrigger** es una tabla de dimensión **enlazada desde otra dimensión** (no desde la tabla de hechos). Ejemplo: Cliente apunta a una dimensión Fecha de alta.\n\n- c) Una dimensión enlazada en la tabla de hechos es una dimensión normal: es el distractor típico.\n- a) y d) Las tablas de hechos no se enlazan entre sí ni desde dimensiones de esa forma.",
@@ -49,7 +49,7 @@
     "d": "El dominio es 4 y la cardinalidad 7."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** En el modelo relacional, el **grado** es el número de atributos (columnas) y la **cardinalidad** el número de tuplas (filas): grado 4, cardinalidad 7.\n\n- b) Invierte los términos.\n- c) y d) El **dominio** es el conjunto de valores posibles de un atributo, no un recuento de filas o columnas.",
@@ -76,7 +76,7 @@
     "d": "Derivado."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** En notación de Chen, la elipse **discontinua** representa un atributo **derivado** (se calcula a partir de otros, como la edad a partir de la fecha de nacimiento).\n\n- a) El identificador se marca con el nombre subrayado.\n- b) El compuesto tiene elipses que cuelgan de él.\n- c) El multivaluado se dibuja con elipse doble.",

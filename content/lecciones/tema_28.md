@@ -814,7 +814,7 @@ AllowUsers pablo admin
 - **Firma digital**: nunca da confidencialidad. Se firma con la **privada del emisor**. Se cifra con la **pública del receptor**.
 - **Hash**: las colisiones existen; lo que es difícil es encontrarlas. No es reversible ni "de doble sentido".
 - **DDoS**: es **distribuido** (muchos orígenes). "Desde un único punto" es DoS.
-- **Contraseñas con "frases cortas sin sentido" (2025 ej1 69)**: la plantilla provisional da por correcta "usar frases cortas sin sentido". Las guías del CCN-CERT y el NIST SP 800-63B ponen la longitud como primer factor, así que "cortas" es discutible (posible impugnación). En examen, responde lo que dio la plantilla.
+- **Contraseñas con "frases cortas sin sentido" (2025 ej1 69)**: la plantilla definitiva da por correcta "usar frases cortas sin sentido". Las guías del CCN-CERT y el NIST SP 800-63B ponen la longitud como primer factor, así que "cortas" es discutible (posible impugnación). En examen, responde lo que dio la plantilla.
 - **Key exchange 112 bits (2025 reserva 82)**: 112 bits es el mínimo aceptado hoy (equivale a RSA-2048), no el recomendado a largo plazo, que es 128 bits o más.
 
 ## Práctica de examen y ampliación

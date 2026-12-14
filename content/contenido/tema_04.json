@@ -185,8 +185,8 @@
    "ok": "b",
    "clave": "oficial",
    "anulada": false,
-   "obsoleta": false,
-   "explicacion": "**B** · Las pagas extraordinarias.\n\nLa plantilla del ejercicio antiguo escogió las pagas extraordinarias. En el TREBEP actual incluye en las básicas el sueldo y los trienios de las extras, no su parte complementaria. Distingue los arts. 22 y 23.",
+   "obsoleta": true,
+   "explicacion": "La B corresponde al examen de 2007. El art. 22.2 del TREBEP incluye en las retribuciones básicas solo los componentes de sueldo y trienios de las pagas extraordinarias. El apartado 4 distingue los componentes complementarios.",
    "epigrafe": "Derechos, deberes y representación",
    "dificultad": 2,
    "id": "t4-rev-h-007"
@@ -237,7 +237,7 @@
     "d": "Publicidad."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**B** · Conocimiento.\n\nLa provisión de puestos exige publicidad. Conocimiento no figura en esa enumeración.",
@@ -428,7 +428,7 @@
     "d": "Un representante de la Agencia Estatal de Administración Tributaria."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**A** · Un representante del Defensor del Pueblo.\n\nArt. 36. También están Defensor del Pueblo, Tribunal de Cuentas, AEPD y Secretaría de Estado de Administraciones Públicas. No confundas Secretaría con Subsecretaría.",
@@ -509,7 +509,7 @@
     "d": "Erradicación de la pobreza."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**D** · Erradicación de la pobreza.\n\nEl 1 trata del fin de la pobreza. El 6 es agua limpia y saneamiento, no aguas residuales. El 14 trata de vida submarina.",

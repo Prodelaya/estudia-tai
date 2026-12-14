@@ -59,9 +59,9 @@ Aplica el **RD 255/2025** si se pregunta por la norma vigente. Distingue la vali
 | Menos de 5 | 2 años |
 | De 5 a menos de 30 | 5 años |
 | De 30 a menos de 70 | 10 años |
-| 70 cumplidos o más | Permanente |
+| 70 cumplidos o más | Más de diez años, con fecha de caducidad [según el art. 7.1.d](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601#a7) |
 
-Los **certificados del DNI duran dos años** con el RD 255/2025. Una persona de 35 años puede renovar certificados varias veces mientras conserva tarjeta válida. La vigencia permanente de la tarjeta tampoco hace permanente la firma. El Ministerio del Interior, a través de la Dirección General de la Policía, es la referencia de expedición. Para la representación digital del DNI distingue la acreditación presencial mediante el sistema oficial y las funciones de identificación o firma telemática que especifique el enunciado.
+Los **certificados del DNI duran dos años** con el RD 255/2025. Una persona de 35 años puede renovar certificados varias veces mientras conserva tarjeta válida. Los plazos del soporte y de los certificados se computan por separado. El Ministerio del Interior, a través de la Dirección General de la Policía, es la referencia de expedición. Para la representación digital del DNI distingue la acreditación presencial mediante el sistema oficial y las funciones de identificación o firma telemática que especifique el enunciado.
 
 | Zona del chip DNIe 3.0 | Acceso y contenido |
 |---|---|

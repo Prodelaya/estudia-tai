@@ -24,7 +24,7 @@ El art. 14 reúne derechos individuales como la formación continua, defensa jur
 | Pregunta | Regla útil |
 |---|---|
 | ¿Cómo se representa al personal funcionario? | De 6 a 49 funcionarios, delegados de personal. Hasta 30, uno. De 31 a 49, tres. Desde 50 funcionarios, junta de personal. Para laborales, comprueba el Estatuto de los Trabajadores |
-| ¿Qué se cobra? | Retribuciones básicas por subgrupo o grupo y antigüedad, con sueldo y trienios. Las dos pagas extraordinarias anuales tienen componentes básicos y complementarios. El específico retribuye condiciones particulares del puesto, como especial dificultad técnica o dedicación |
+| ¿Qué se cobra? | Retribuciones básicas por subgrupo o grupo y antigüedad, con sueldo y trienios. En las dos pagas extraordinarias solo son básicos el sueldo y los trienios. Los componentes complementarios se regulan en el [art. 22.4 del TREBEP](https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719#a22). El específico retribuye condiciones particulares del puesto, como especial dificultad técnica o dedicación |
 | ¿Qué plazo de descanso hay? | Regla general de 22 días hábiles de vacaciones por año completo, proporcionales por menos tiempo. Los sábados se excluyen a estos efectos con la salvedad de horarios especiales. Seis días anuales por asuntos particulares son otro permiso |
 | ¿Qué ocurre si coincide una prueba prenatal con la jornada? | Permiso por el tiempo indispensable para exámenes prenatales y preparación al parto en los términos del art. 48. Otros permisos de conciliación están en el art. 49 |
 

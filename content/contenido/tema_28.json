@@ -1399,7 +1399,7 @@
     "d": "SCAP."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a) NVD** (*National Vulnerability Database*) del **NIST**: base de datos pública que enriquece los identificadores **CVE** con puntuación CVSS, tipo de debilidad (CWE) y productos afectados (CPE).\n\n- b) UTM (*Unified Threat Management*) es un dispositivo que integra cortafuegos, IPS, antivirus, etc.\n- c) \"CVDB\" no es una base de datos de referencia.\n- d) SCAP es un conjunto de especificaciones del NIST para automatizar la evaluación de configuraciones y vulnerabilidades, no una base de datos.",
@@ -1499,10 +1499,10 @@
     "d": "Apuntar la contraseña en un papel guardado en un bolso o cartera personal."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "**c) Usar frases cortas sin sentido** es la respuesta de la plantilla provisional: el CCN-CERT recomienda construir contraseñas a partir de **frases sin sentido**, fáciles de recordar para uno y difíciles de adivinar para otros.\n\n**Matiz:** las guías actuales (CCN-CERT, NIST SP 800-63B) ponen la **longitud** como primer factor, así que \"cortas\" es discutible; aun así, es la única opción aceptable.\n\n- a) 7 caracteres es muy poco: se recomiendan 12 o más.\n- b) Los datos personales son lo primero que prueba un atacante.\n- d) Apuntarla en un papel va contra cualquier recomendación.",
+   "explicacion": "**c) Usar frases cortas sin sentido** es la respuesta de la plantilla definitiva: el CCN-CERT recomienda construir contraseñas a partir de **frases sin sentido**, fáciles de recordar para uno y difíciles de adivinar para otros.\n\n**Matiz:** las guías actuales (CCN-CERT, NIST SP 800-63B) ponen la **longitud** como primer factor, así que \"cortas\" es discutible; aun así, es la única opción aceptable.\n\n- a) 7 caracteres es muy poco: se recomiendan 12 o más.\n- b) Los datos personales son lo primero que prueba un atacante.\n- d) Apuntarla en un papel va contra cualquier recomendación.",
    "epigrafe": "Seguridad lógica: identificación, autenticación y control de acceso",
    "dificultad": 1
   },
@@ -1999,7 +1999,7 @@
     "d": "auditd"
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d) auditd** (Linux Audit) registra con detalle eventos del sistema (accesos y modificaciones de ficheros, llamadas al sistema, cambios de usuarios) según reglas configuradas con `auditctl` o en `/etc/audit/rules.d/`. El registro va a `/var/log/audit/audit.log` y se consulta con `ausearch` y `aureport`.\n\n- a) \"traceguardian\" no existe.\n- b) `top` muestra procesos y consumo de recursos.\n- c) `journalctl` consulta el diario de systemd, pero no aplica reglas de auditoría de ficheros.",
@@ -2050,7 +2050,7 @@
     "d": "256 bits."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c) 112 bits.** Según las recomendaciones criptográficas del CCN-CERT para el ENS, solo se autorizan métodos de intercambio de claves con una fortaleza de al menos **112 bits** (equivale a RSA o Diffie-Hellman de 2048 bits o a curva elíptica de 224 bits).\n\nEs el **mínimo**, no lo recomendado a largo plazo: para larga duración se aconsejan 128 bits o más (RSA de 3072 bits, curvas de 256). 128, 192 y 256 bits corresponden a AES-128, AES-192 y AES-256.",
@@ -3709,7 +3709,7 @@
     "d": "IDA (Intermediate Distribution Area)."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b) EDA (Equipment Distribution Area):** zona donde se ubican los **equipos finales** (racks de servidores, mainframes, almacenamiento).\n\n- a) **MDA**: área de distribución principal (conexión cruzada principal, routers y switches de núcleo).\n- c) **HDA**: área de distribución horizontal (switches de acceso).\n- d) **IDA**: área de distribución intermedia, nivel opcional entre MDA y HDA.",
@@ -4311,7 +4311,7 @@
     "d": "3 copias de los datos, en 2 soportes distintos, con 1 copia cifrada."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** La estrategia **3-2-1**: **3 copias** de los datos (la original y dos más), en **2 soportes distintos** y **1 copia fuera de la sede**.\n\nLas demás cambian alguno de los elementos (cifrado, nube o servidores fuera de la sede) por otros que no forman parte de la regla. La variante moderna 3-2-1-1-0 añade una copia inmutable o desconectada y cero errores en la verificación.",
