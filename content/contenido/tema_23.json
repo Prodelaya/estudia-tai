@@ -497,7 +497,7 @@
     "d": "Mercurial."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** **Mercurial** es un sistema de control de versiones distribuido; no analiza la calidad del código.\n\n- a) SonarQube: análisis estático de calidad y seguridad.\n- b) Un linter de JavaScript (ESLint): análisis estático y estilo.\n- c) PMD: análisis estático de código Java.",
@@ -524,7 +524,7 @@
     "d": "En la Sprint Review."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** En la **Sprint Retrospective** el equipo inspecciona cómo fue el Sprint (personas, interacciones, procesos, herramientas) y planifica cómo **mejorar la calidad y la eficacia**. Es la reunión para tratar una mala práctica.\n\n- a) El Daily Scrum (15 min) inspecciona el progreso hacia el Objetivo del Sprint.\n- c) La Sprint Planning decide qué se hará en el Sprint y cómo.\n- d) La Sprint Review inspecciona el **Incremento** (el producto) con los interesados, no el proceso.",
@@ -552,7 +552,7 @@
     "d": "CITATION."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** El **README.md** describe el propósito del proyecto, cómo instalarlo, arrancarlo en local y usarlo: es la puerta de entrada para nuevos desarrolladores.\n\n- a) CODEOWNERS indica los responsables de revisar cada ruta.\n- c) LICENSE contiene el texto de la licencia.\n- d) CITATION (CITATION.cff) indica cómo citar el software en trabajos académicos.",
@@ -579,7 +579,7 @@
     "d": "Selenium, Cucumber y GitLab."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** GitLab y GitHub (plataformas que alojan repositorios Git) y Apache Subversion se usan para el control de versiones. El tribunal acepta las plataformas como herramientas de control de versiones.\n\n- a) y d) incluyen **Selenium**, que automatiza pruebas en el navegador.\n- c) incluye **Cucumber**, herramienta de BDD.",
@@ -606,7 +606,7 @@
     "d": "Pruebas de migración."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** Es la definición de Métrica v3 de **pruebas de integración**: componentes o subsistemas que interactúan correctamente **a través de sus interfaces, internas y externas**.\n\n- a) Las unitarias verifican cada componente **individualmente**.\n- c) Las del sistema prueban el **sistema completo** y su relación con otros sistemas.\n- d) Las pruebas de migración (carga inicial de datos) no responden a esa definición.",

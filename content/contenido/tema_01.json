@@ -75,7 +75,7 @@
     "d": "Derecho a elegir libremente su residencia."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** La propiedad privada y la herencia están en el art. 33, en la **Sección 2.ª** del Capítulo II (arts. 30 a 38). Sindicarse (art. 28.1), la producción y creación literaria, artística, científica y técnica (art. 20.1.b) y elegir residencia (art. 19) están en la Sección 1.ª (arts. 15 a 29).",
@@ -102,7 +102,7 @@
     "d": "El reconocimiento, el respeto y la protección de los principios reconocidos en el Capítulo tercero, informará la judicialización positiva, la práctica legislativa y la actuación de los poderes públicos."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** Literal del art. 54: «Una **ley orgánica** regulará la institución del Defensor del Pueblo». **a)** el art. 53.1 dice que los derechos «**vinculan** a todos los poderes públicos»; **b)** dice «sólo por **ley**» (no orgánica); **d)** dice que los principios rectores informarán «la **legislación** positiva, la **práctica judicial** y la actuación de los poderes públicos».",
@@ -129,7 +129,7 @@
     "d": "Nombrar y separar a los miembros del Gobierno, a propuesta de su Presidente."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** es la incorrecta: el art. 62.c dice solo «Convocar a referéndum en los casos previstos en la Constitución», sin «previa autorización de las Cortes Generales» (en el referéndum consultivo del art. 92 la autorización previa es del **Congreso** y la propuesta del Presidente del Gobierno). Las demás son literales del art. 62.b, d y e.",

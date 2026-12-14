@@ -217,7 +217,7 @@
     "d": "Facilitar la comunicación entre usuarios a través de terminales."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** El kernel **controla los procesos, la memoria y los dispositivos**: planifica la CPU, gestiona la memoria virtual, atiende interrupciones y drivers, y recibe las llamadas al sistema.\n\n- a) La interfaz gráfica (X11, Wayland, entornos de escritorio) va en espacio de usuario.\n- c) La pila TCP/IP está en el núcleo de Linux, pero \"proveer servicios de red\" no es *la* función del kernel; los servicios de red (servidores) son programas de usuario.\n- d) La comunicación entre usuarios por terminales (write, talk) la hacen utilidades de usuario.",
@@ -244,7 +244,7 @@
     "d": "No permite la reutilización de código, no pudiendo usar bibliotecas de otros desarrolladores."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** Es la INCORRECTA: el **NDK sí permite reutilizar código** y bibliotecas de terceros escritas en C/C++ (por ejemplo, motores de juego, códecs, OpenCV).\n\n- a) Correcta: el NDK permite implementar partes de la app en C y C++.\n- b) Correcta: genera bibliotecas nativas (.so) por arquitectura (arm64-v8a, x86_64...) que se llaman desde Java/Kotlin con **JNI**.\n- c) Correcta: se recomienda para tareas intensivas en cálculo (juegos, simulación física).",
@@ -271,7 +271,7 @@
     "d": "Hilos."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** Los **hilos** (threads) permiten que un mismo proceso ejecute varias tareas concurrentes. Comparten código, datos, montículo y ficheros; cada hilo tiene su pila, registros y contador de programa.\n\n- a) La segmentación divide la memoria en segmentos lógicos (código, datos, pila).\n- b) La paginación divide la memoria en páginas de tamaño fijo.\n- c) El *prepaging* (prepaginación) carga páginas por adelantado.\n\nLas tres son técnicas de **memoria**, no de concurrencia.",
@@ -299,7 +299,7 @@
     "d": "iOS SDK permite el desarrollo de aplicaciones para macOS, iOS, watchOS y tvOS."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** **SwiftUI** (2019) es el framework declarativo de interfaz de Apple para **todas** sus plataformas: iOS, iPadOS, macOS, watchOS, tvOS y visionOS.\n\n- a) Falsa: Xcode sirve para desarrollar para todas las plataformas Apple, no solo iOS.\n- b) Falsa: **Xcode Cloud** existe desde 2022 (CI/CD de Apple en la nube).\n- d) Falsa: el iOS SDK es para iOS; cada plataforma tiene su propio SDK (macOS SDK, watchOS SDK...).",

@@ -726,7 +726,7 @@
     "d": "Una clasificación de los tipos de controladores (drivers) JDBC."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "La **taxonomía de Flynn** (1966) clasifica las computadoras **según su paralelismo**: número de flujos de instrucciones y de datos (SISD, SIMD, MISD y MIMD) (b).\n\n- a) Esa clasificación es la de los patrones de diseño GoF (creacionales, estructurales y de comportamiento).\n- c) Es una invención.\n- d) Los drivers JDBC tienen sus propios tipos (del 1 al 4).",
@@ -753,7 +753,7 @@
     "d": "CEGADA"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Un número hexadecimal solo admite **0–9 y A–F**. **ACCEDA** solo usa A, C, D y E (c).\n\n- a) EBOCA lleva una O, que no es un cero.\n- b) BECADAS lleva una S.\n- d) CEGADA lleva una G.",

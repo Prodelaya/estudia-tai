@@ -215,7 +215,7 @@
     "d": "Un registro de SolicitudBeca puede tener cero o como máximo un registro de FicheroAdjunto."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** La clave ajena está en el lado \"muchos\": como FicheroAdjunto referencia a SolicitudBeca, cada solicitud puede tener **N** ficheros adjuntos (relación 1:N).\n\n- b) y d) Limitar a un fichero sería 1:1.\n- c) Una N:M necesitaría una tabla intermedia.",
@@ -242,7 +242,7 @@
     "d": "Normalizar las tablas en Forma Normal de Boyce-Codd (FNBC)."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** Métrica v3 (Técnicas y Prácticas) propone, para reducir accesos, **introducir elementos redundantes** (desnormalizar), dividir entidades, combinar entidades accedidas en la **misma** transacción y redefinir relaciones.\n\n- a) Combinar entidades solo si los accesos son frecuentes **dentro de la misma** transacción; \"en transacciones distintas\" es el distractor.\n- b) Eliminar entidades no es una técnica de optimización: perdería información.\n- d) Normalizar más (FNBC) aumenta tablas y accesos.",
@@ -269,7 +269,7 @@
     "d": "Dominio."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** En Métrica v3, la **cardinalidad** \"representa la participación en la relación de cada una de las entidades afectadas\": mínimo y máximo, como (0,n) o (1,1).\n\n- c) El **tipo de correspondencia** es el número **máximo** de ocurrencias (1:1, 1:N, N:M).\n- a) y d) Atributo y dominio no describen la participación en una relación.",
@@ -296,7 +296,7 @@
     "d": "Una relación en 3FN estará también en 2FN, pero no en 1FN."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** Es la definición literal de **2FN** en Métrica v3: en 1FN y todos los atributos que no forman parte de las claves candidatas con dependencia funcional **completa** respecto de ellas.\n\n- a) Depender \"a través de otro atributo\" es dependencia **transitiva**, no completa.\n- b) La 1FN exige que **no** haya grupos repetitivos.\n- d) Cada forma normal incluye las anteriores: una relación en 3FN está también en 2FN y en 1FN.",
@@ -323,7 +323,7 @@
     "d": "Regresión."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** Es la definición literal de **asociación** en Métrica v3: relacionar dos tipos de entidades que normalmente son de dominios independientes pero coyunturalmente se asocian (un tipo de agregación).\n\n- b) La generalización agrupa subtipos en un supertipo.\n- c) PERT es una técnica de planificación de proyectos.\n- d) Regresión es un tipo de prueba.",

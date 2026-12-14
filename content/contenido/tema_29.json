@@ -123,7 +123,7 @@
     "d": "Un repetidor (repeater)."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b) Pasarela (gateway).** Unir una red coaxial de CCTV con una LAN Ethernet exige traducir entre medios y redes distintas; eso lo hace una **pasarela** (en la práctica, un convertidor *Ethernet over Coax* o un codificador de vídeo que pasa la señal a IP).\n\n- a) El cortafuegos filtra tráfico, no traduce entre redes heterogéneas.\n- c) El switch interconecta segmentos Ethernet en capa 2, no un coaxial de CCTV.\n- d) El repetidor solo regenera la señal en el mismo tipo de medio.",
@@ -174,7 +174,7 @@
     "d": "Una contraseña de 192 bits usando el algoritmo GMCP-256."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** WPA3-**Enterprise** autentica a cada usuario con **IEEE 802.1X/EAP** frente a un **servidor RADIUS** (por ejemplo con EAP-TLS y certificados). No se basa en una contraseña compartida.\n\n- a) y b) Las contraseñas compartidas son del modo **Personal** (en WPA3-Personal se usa SAE).\n- d) El modo opcional de **192 bits** de WPA3-Enterprise usa GCMP-256 (no \"GMCP\"), pero no es \"una contraseña de 192 bits\": sigue necesitando 802.1X con RADIUS.",
@@ -224,7 +224,7 @@
     "d": "Seguridad de red."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** IEEE **802.11** es la familia de normas de **redes de área local inalámbricas (WLAN)**, comercializadas como Wi-Fi.\n\n- b) Las redes metropolitanas son 802.6 (DQDB, obsoleta) y la inalámbrica metropolitana 802.16 (WiMAX).\n- c) Las redes integradas de voz y datos remiten a RDSI (ITU-T), no a IEEE 802.\n- d) La seguridad de red en IEEE está en 802.1X (autenticación) y 802.1AE (MACsec); la seguridad Wi-Fi es la enmienda 802.11i, pero la norma 802.11 en sí es de WLAN.",
@@ -274,7 +274,7 @@
     "d": "NB-IoT."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b) Bluetooth LE** no es LPWAN: es una tecnología de **área personal (WPAN)** y corto alcance (decenas de metros).\n\nLas LPWAN (*Low Power Wide Area Network*) combinan bajo consumo y **kilómetros** de alcance: **LoRaWAN** y **Sigfox** (espectro sin licencia, 868 MHz en Europa) y **NB-IoT** (3GPP, espectro con licencia de la red móvil).",
@@ -4834,11 +4834,11 @@
     "c": "Categoría 6.",
     "d": "Categoría 5E."
    },
-   "ok": "a",
-   "clave": "oficial-provisional",
-   "anulada": false,
+   "ok": null,
+   "clave": "oficial",
+   "anulada": true,
    "obsoleta": false,
-   "explicacion": "**a) Categoría 6A**: 500 MHz y **10GBASE-T (10.000 Mbps) a 100 m**; es la categoría pensada para ese tope.\n\n- b) Cat 8 llega a 25 y 40 Gbps (a 30 m).\n- c) Cat 6 puede dar 10 Gbps solo en tramos cortos (37-55 m); su uso típico es 1 Gbps a 100 m.\n- d) Cat 5e está pensada para 1 Gbps (y 2,5G/5GBASE-T).",
+   "explicacion": "Pregunta anulada en la plantilla definitiva de la OEP 2024, modelo A. Se sustituye por reserva y no se memoriza la opción provisional.",
    "epigrafe": "3. Medios de transmisión",
    "dificultad": 1
   },

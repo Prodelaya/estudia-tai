@@ -426,7 +426,7 @@
     "d": "M.2"
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**M.2** (antes NGFF) es un formato de tarjeta para SSD (2242, 2280...) que puede ir por SATA o por PCIe/NVMe (d). HHP, MMVe y MMD no existen; MMVe juega con el parecido a NVMe.",
@@ -475,11 +475,11 @@
     "c": "Es la interfaz entre el adaptador y la unidad de entrada y salida.",
     "d": "Es la interfaz entre la tarjeta controladora y el cable de conexión."
    },
-   "ok": "a",
-   "clave": "oficial-provisional",
-   "anulada": false,
+   "ok": null,
+   "clave": "oficial",
+   "anulada": true,
    "obsoleta": false,
-   "explicacion": "Una unidad de entrada/salida tiene dos partes: el **componente mecánico** (el dispositivo propiamente dicho: motor, cabezales, teclas) y el **componente electrónico**, que es el **controlador** (*device controller*) (a). El controlador recibe órdenes de la CPU, gestiona el dispositivo y lo comunica con el bus. b) describe la parte mecánica; c) y d) confunden el controlador con la interfaz o el cable. La lección no lo trata de forma expresa: es un concepto clásico de estructura de computadores.",
+   "explicacion": "Pregunta anulada en la plantilla definitiva de la OEP 2024, modelo A. Se sustituye por reserva y no se memoriza la opción provisional.",
    "epigrafe": "Conectividad: buses e interfaces externas",
    "dificultad": 3
   },
@@ -527,7 +527,7 @@
     "d": "HD - 1920 × 1080 píxeles."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**WQHD/QHD = 2560 × 1440** (16:9) es correcta (c). a) 8K UHD es 7680 × **4320**; b) Ultra HD (4K) es 3840 × 2160; d) 1920 × 1080 es **Full HD**, no «HD» (HD o 720p es 1280 × 720). La trampa está en emparejar bien nombre y cifra.",
@@ -578,7 +578,7 @@
     "d": "PSI (Plane Switching Input)."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Los paneles LCD son **TN** (*Twisted Nematic*), **IPS** (*In-Plane Switching*) (a) y **VA** (*Vertical Alignment*). VN, TA y PSI son cruces inventados de esas siglas.",
