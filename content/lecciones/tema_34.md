@@ -1,6 +1,6 @@
 # Tema 34. Inteligencia artificial, inteligencia de negocio y OLAP
 
-> **Tema nuevo en la convocatoria de 2026** (tema II.6 del BOE): «Fundamentos de inteligencia artificial, tecnologías asociadas y áreas de aplicación. Uso responsable y riesgos. Inteligencia de negocio y cuadros de mando. OLTP y OLAP». No hay preguntas históricas de TAI. Estimación: unas 3 preguntas de test y 1 del supuesto de los bloques II y III, unos 4,5 puntos sobre 100. Todas las preguntas de este tema son de Claude.
+> **Tema nuevo en la convocatoria de 2026** (tema II.6 del BOE): «Fundamentos de inteligencia artificial, tecnologías asociadas y áreas de aplicación. Uso responsable y riesgos. Inteligencia de negocio y cuadros de mando. OLTP y OLAP». No hay preguntas históricas de TAI. Estimación: unas 3 preguntas de test y 1 del supuesto de los bloques II y III, unos 4,5 puntos sobre 100. Las preguntas de este tema son de práctica.
 
 El supuesto de mayo de 2026 (EDUCA-DATA 2030) ya traía indicadores clave (KPI), procesos ETL y un modelo de predicción con TensorFlow. Es razonable esperar que el supuesto II+III use este tema en escenarios como un cuadro de mando, un almacén de datos o un asistente con IA. El Reglamento europeo de IA está en el tema I.7 (protección de datos), pero aquí se resume lo imprescindible para el «uso responsable».
 
@@ -145,7 +145,7 @@ Según las directrices éticas de la UE (2019) para una IA fiable y los principi
 
 ### Reglamento (UE) 2024/1689 de inteligencia artificial
 
-Es el primer marco legal general sobre IA. Entró en vigor el **1 de agosto de 2024** y se aplica de forma escalonada: las **prácticas prohibidas** y la alfabetización en IA desde el **2 de febrero de 2025**; las obligaciones de los **modelos de uso general** desde el **2 de agosto de 2025**; la mayor parte del reglamento desde el **2 de agosto de 2026**; y los sistemas de alto riesgo que son componentes de productos regulados, desde el 2 de agosto de 2027. La Comisión propuso en noviembre de 2025 retrasar parte de las obligaciones de alto riesgo («ómnibus digital»): hay que comprobar su estado antes del examen.
+El [art. 113 del Reglamento de IA consolidado](https://eur-lex.europa.eu/eli/reg/2024/1689/2026-07-27/spa) distingue entrada en vigor (1 de agosto de 2024) y aplicación general (2 de agosto de 2026). Los capítulos I y II se aplican en general desde el 2 de febrero de 2025, con excepciones nuevas del art. 5 desde el 2 de diciembre de 2026. El régimen de modelos de uso general se aplica desde el 2 de agosto de 2025, con disposiciones transitorias. Para las secciones 1 a 3 del capítulo III, salvo el art. 6.5, distingue el **2 de diciembre de 2027** para alto riesgo del art. 6.2 y anexo III y el **2 de agosto de 2028** para art. 6.1 y anexo I. No uses la antigua referencia a agosto de 2027 para productos.
 
 Sigue un **enfoque basado en el riesgo**:
 
@@ -242,7 +242,7 @@ Un **cubo OLAP** organiza las **medidas** según varias **dimensiones**: por eje
 - **Sobreajuste**: muy bien con los datos de entrenamiento y mal con los nuevos. No es «poco entrenamiento» (eso es el subajuste).
 - **Precisión ≠ exactitud**: la precisión es VP / (VP + FP); la exactitud es el acierto global.
 - **RAG no reentrena el modelo**: le aporta documentos en el contexto. El *fine-tuning* sí modifica pesos.
-- **Riesgo limitado** implica obligaciones de **transparencia**, no prohibición. La puntuación social está **prohibida**, no es de alto riesgo.
+- **Riesgo limitado** implica obligaciones de **transparencia**, no prohibición. La puntuación social en las condiciones del art. 5, con trato perjudicial en contextos no relacionados o injustificado o desproporcionado, está prohibida.
 - **AESIA** está en **A Coruña** y es española; la Oficina de IA es de la Comisión Europea.
 - **Almacén de datos**: es **no volátil** (no se modifica registro a registro) y **variable en el tiempo**. «Volátil» es una trampa.
 - **Estrella**: las dimensiones están **desnormalizadas**; en el **copo de nieve**, normalizadas.
@@ -252,3 +252,19 @@ Un **cubo OLAP** organiza las **medidas** según varias **dimensiones**: por eje
 - **OLTP** está **normalizado** y es transaccional (ACID); **OLAP**, desnormalizado y analítico.
 - **KPI**: una métrica con **objetivo** y meta. No toda métrica es un KPI.
 - **Cuadro de mando integral**: las cuatro perspectivas son **financiera, clientes, procesos internos, y aprendizaje y crecimiento**.
+
+## Práctica de examen y ampliación
+
+**Caso mixto.** Una aplicación registra cada solicitud en OLTP. Para el análisis diario, ETL extrae, depura y carga una tabla de hechos con una fila por solicitud y claves de fecha, oficina y trámite. Si cada solicitud tiene varias actuaciones, unirlas antes de contar multiplica filas. Define primero la granularidad y usa el identificador de solicitud para contar distintas. Pasar de mes a trimestre es roll-up. Bajar de trimestre a mes es drill-down. Fijar una oficina es slice. Un porcentaje global se obtiene con sumas de numeradores y denominadores, no promediando sin ponderar porcentajes de oficinas de tamaños diferentes.
+
+**Predicción.** De 100 expedientes, 10 se retrasan. El modelo marca 15, de los que 6 se retrasan. Hay 6 verdaderos positivos, 9 falsos positivos, 4 falsos negativos y 81 verdaderos negativos. Precisión positiva 6/15 = 40 %, sensibilidad 6/10 = 60 %, F1 = 12/25 = 48 % y exactitud 87 %. Predecir siempre «en plazo» alcanzaría 90 % de exactitud pero no detectaría ningún retraso. Si importa no omitir casos, vigila sensibilidad y revisa el coste de falsas alarmas.
+
+No incluyas como predictor la fecha real de resolución si se predice al registrar. Es fuga de información. Valida en un periodo posterior y compara errores entre colectivos. Limita los datos y registra la revisión humana. Una respuesta generativa plausible puede inventar referencias incluso si utiliza recuperación documental. Exige verificar cada fundamento. Para el alto riesgo jurídico atiende a finalidad, condiciones del art. 6 y excepciones. No basta el nombre del sector.
+
+## Caso resuelto · Sesgo por clase mayoritaria
+
+**Pregunta.** Hay 1.000 solicitudes y 20 fraudes. El modelo señala 30 posibles fraudes, de los que 15 lo son. Calcula precisión, sensibilidad y exactitud.
+
+**Razonamiento.** Hay 15 verdaderos positivos, 15 falsos positivos, 5 falsos negativos y 965 verdaderos negativos. Precisión 15/30 = 50 %. Sensibilidad 15/20 = 75 %. Exactitud 980/1.000 = 98 %.
+
+**Si cambia el enunciado.** Un modelo que nunca señalase fraude también alcanzaría el 98 % de exactitud pero tendría sensibilidad cero. Si preocupa omitir casos, vigila sensibilidad y revisa el coste de las falsas alarmas.

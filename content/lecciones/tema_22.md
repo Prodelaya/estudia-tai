@@ -709,3 +709,17 @@ El **Reglamento (UE) 2024/2847 de Ciberresiliencia** exige seguridad desde el di
 - **SMS como MFA**: válido como segundo factor, pero desaconsejado frente a FIDO2 o apps.
 - **MFA con dos biometrías (2025)**: la pregunta pedía cuál **NO** es MFA y la respuesta es "Escáner de Iris + Huella dactilar", porque ambos son del mismo factor (algo que se es). Lee bien el «NO»: contraseña + OTP, contraseña + iris y tarjeta + reconocimiento facial sí combinan factores distintos.
 - **XSS (2025)**: la plantilla da "validar y escapar los datos antes de mostrarlos". Coincide con OWASP: escapar la salida es la defensa principal y validar la entrada, la complementaria.
+
+## Práctica de examen y ampliación
+
+**Caso de interfaz.** Un botón despliega una lista. Usa botón nativo, nombre accesible, teclado y foco visible. Sincroniza `aria-expanded` con el estado real y asocia el panel mediante `aria-controls`. ARIA no implementa por sí misma eventos de teclado. Revisa jerarquía de encabezados y regiones. El contraste AA para texto corriente es 4,5 a 1 y para texto grande 3 a 1. QualWeb automatiza comprobaciones pero hace falta revisar manualmente el sentido, el foco y el teclado. Material Design es un sistema de diseño. El art. 12 del RD 1112/2018 contempla veinte días hábiles para responder a solicitudes de información accesible y quejas, con el alcance competencial de su texto consolidado.
+
+**Caso de API.** Iris y huella pertenecen a la misma familia de factores. Una cabecera Bearer indica el esquema de presentación, no demuestra por sí sola que sea JWT. Un JWS compacto habitual tiene tres segmentos y exige verificar firma y restricciones. HttpOnly impide leer la cookie mediante JavaScript, Secure limita el transporte y SameSite restringe el envío entre sitios. `X-Content-Type-Options: nosniff` dificulta reinterpretar tipos. Combina codificación de salida según contexto frente a XSS y protección específica frente a CSRF para operaciones con credenciales automáticas.
+
+## Caso resuelto · Control de acceso al menú
+
+**Pregunta.** Un menú se abre al pasar el ratón, sin equivalente de teclado. ¿Qué principio WCAG falla y qué debería hacer un botón nativo para desplegarlo?
+
+**Razonamiento.** Falla la operabilidad. Un botón accesible por teclado debe abrir o cerrar el contenido y mantener aria-expanded coherente con el estado. aria-controls permite señalar el elemento asociado.
+
+**Si cambia el enunciado.** Si el fallo pasa a ser una imagen informativa sin alternativa textual, el principio afectado es perceptibilidad. Añadir un atributo ARIA por sí solo no programa el comportamiento del teclado.

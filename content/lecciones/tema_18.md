@@ -933,3 +933,17 @@ Solicitud "0..*" --> "1" Tramite
 - **Lenguajes OO.** PL/SQL, Pascal estándar, C y GW-Basic no son OO. Lisp clásico tampoco (CLOS es un añadido). Visual Basic 6.0 es basado en objetos.
 - **Casos de uso.** Es diagrama de **comportamiento**, no de estructura.
 - **include y extend.** En include la flecha va del caso base al incluido. En extend va del extensor al base. Include es obligatorio; extend, opcional.
+
+## Práctica de examen y ampliación
+
+Si varios módulos utilizan la misma variable global, el acoplamiento es **común**. El principio de inversión de dependencias hace que las políticas y los detalles dependan de abstracciones. Un adaptador traduce una interfaz, un decorador añade conducta envolviendo al objeto, Composite trata hoja y conjunto de manera uniforme y Observer avisa a suscriptores. Factory Method permite especializar la creación mediante subclases. Abstract Factory crea familias compatibles y Builder construye por pasos.
+
+En UML un menos es privado, un más público, # protegido y ~ de paquete. El rombo se sitúa en el todo, negro para composición y blanco para agregación compartida. En `Cliente 1 — 0..* Pedido` lee el extremo opuesto. Cada pedido se refiere a un cliente y este puede no tener pedidos. Secuencia ordena mensajes entre líneas de vida, actividad describe flujos y despliegue asigna artefactos a nodos. En Java, final sobre la clase impide heredar, sobre un método impide sobrescribirlo.
+
+## Caso resuelto · Dependencias y multiplicidad
+
+**Pregunta.** Cada pedido pertenece a un cliente y se permite que haya clientes sin pedidos. ¿Dónde sitúas 1 y 0..* en el diagrama? ¿Cómo evitas que el servicio de pedidos dependa de un repositorio SQL concreto?
+
+**Razonamiento.** Pon 1 junto a Cliente y 0..* junto a Pedido. Lee desde una instancia del extremo contrario. Haz que el servicio dependa de una interfaz y que el adaptador SQL la implemente. Es inversión de dependencias, DIP.
+
+**Si cambia el enunciado.** Si cada cliente debe tener al menos un pedido, sustituye 0..* por 1..*. En Java una clase usa implements con la interfaz y extends para heredar de otra clase.

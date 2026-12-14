@@ -944,7 +944,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 28
+    "n": 29
    },
    "de": null,
    "texto": "reformulado",
@@ -4954,6 +4954,58 @@
    "explicacion": "La **integración continua** es una de las prácticas de **XP** (Kent Beck), junto con TDD, la programación en parejas y la refactorización. Fowler la desarrolló en su artículo de 2006.",
    "epigrafe": "7. Integración y entrega continuas (CI/CD)",
    "dificultad": 2
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "La responsable de calidad asesora antes de aprobar una versión pero no toma la decisión. ¿Qué letra le corresponde en RACI?",
+   "ctx": "El equipo documenta responsabilidades del proceso de publicación.",
+   "op": {
+    "a": "C",
+    "b": "I",
+    "c": "A",
+    "d": "R"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Consulted participa aportando criterio. Informed solo recibe la comunicación del resultado.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t23-rev-n-001",
+   "estilo": "supuesto"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025ext-ej1-51",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 51,
+    "conv": "extraordinaria"
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Qué significan las siglas que dan nombre a una matriz RACI?",
+   "ctx": null,
+   "op": {
+    "a": "Reliable Algorithm for Confidential Information.",
+    "b": "Reasonably Allocated and Centrally Implemented.",
+    "c": "Responsible, Accountable, Consulted, Informed.",
+    "d": "Random, Asignated, Controlled, Isolated."
+   },
+   "ok": "c",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · Responsible, Accountable, Consulted, Informed.\n\nR ejecuta, A asume la responsabilidad final, C asesora y a I se le informa. La segunda letra corresponde a Accountable.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t23-rev-h-081"
   }
  ],
  "tarjetas": [
@@ -5250,6 +5302,12 @@
    "anverso": "Métricas DORA",
    "reverso": "Frecuencia de despliegue, lead time de cambios, tasa de fallo de cambios, tiempo de recuperación.",
    "epigrafe": "7. Integración y entrega continuas (CI/CD)"
+  },
+  {
+   "id": "t23-rev-c-001",
+   "anverso": "La responsable de calidad asesora antes de aprobar una versión pero no toma la decisión. ¿Qué letra le corresponde en RACI?",
+   "reverso": "C. Consulted participa aportando criterio. Informed solo recibe la comunicación del resultado.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [

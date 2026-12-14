@@ -836,7 +836,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 29
+    "n": 30
    },
    "de": null,
    "texto": "reformulado",
@@ -5769,6 +5769,29 @@
    "explicacion": "**Password spraying**: una contraseña común contra muchas cuentas. **Credential stuffing**: probar pares usuario/contraseña filtrados de otros servicios. El ataque de diccionario prueba muchas palabras contra una cuenta. **Replay**: reenviar un mensaje capturado.",
    "epigrafe": "Amenazas y ataques",
    "dificultad": 2
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Se restaura la aplicación hoy y se investiga después la causa recurrente. ¿Qué se gestiona en la segunda fase?",
+   "ctx": null,
+   "op": {
+    "a": "Un evento de calendario",
+    "b": "Solo una petición de acceso",
+    "c": "Un problema",
+    "d": "Un catálogo de servicios"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El objetivo de problemas es reducir recurrencia y efecto identificando causas. Incidentes prioriza recuperar el servicio.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t28-rev-n-001"
   }
  ],
  "tarjetas": [
@@ -6089,6 +6112,12 @@
    "anverso": "Puertos de control remoto",
    "reverso": "RDP 3389 · VNC 5900 · SSH 22 · Telnet 23 · WinRM 5985/5986.",
    "epigrafe": "Control remoto"
+  },
+  {
+   "id": "t28-rev-c-001",
+   "anverso": "Se restaura la aplicación hoy y se investiga después la causa recurrente. ¿Qué se gestiona en la segunda fase?",
+   "reverso": "Un problema. El objetivo de problemas es reducir recurrencia y efecto identificando causas. Incidentes prioriza recuperar el servicio.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [

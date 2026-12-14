@@ -3967,7 +3967,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 7
+    "n": 8
    },
    "de": null,
    "texto": "reformulado",
@@ -4017,7 +4017,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 8
+    "n": 9
    },
    "de": null,
    "texto": "reformulado",
@@ -4067,7 +4067,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 9
+    "n": 10
    },
    "de": null,
    "texto": "reformulado",
@@ -4117,7 +4117,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 10
+    "n": 11
    },
    "de": null,
    "texto": "reformulado",
@@ -4167,7 +4167,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 11
+    "n": 12
    },
    "de": null,
    "texto": "reformulado",
@@ -5592,6 +5592,30 @@
    "explicacion": "Oracle usa **DBMS_SCHEDULER** (antes DBMS_JOB). CREATE EVENT es de MySQL/MariaDB, el SQL Server Agent de SQL Server y pg_cron una extensión de PostgreSQL, que no trae planificador nativo.",
    "epigrafe": "13. Eventos",
    "dificultad": 2
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué cuenta COUNT(m.id) en la fila externa de un LEFT JOIN sin coincidencia?",
+   "ctx": "Alumno contiene dos personas y Matrícula solo tiene filas para la primera. Se hace LEFT JOIN desde Alumno y m.id es la clave de Matrícula.",
+   "op": {
+    "a": "NULL",
+    "b": "1",
+    "c": "0",
+    "d": "Produce error"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La fila artificial contiene NULL en m.id. COUNT de expresión excluye nulos y COUNT(*) cuenta filas.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t17-rev-n-001",
+   "estilo": "supuesto"
   }
  ],
  "tarjetas": [
@@ -5876,6 +5900,12 @@
    "anverso": "Planificador de Oracle / SQL Server / PostgreSQL",
    "reverso": "DBMS_SCHEDULER (antes DBMS_JOB) / SQL Server Agent / extensión pg_cron.",
    "epigrafe": "13. Eventos"
+  },
+  {
+   "id": "t17-rev-c-001",
+   "anverso": "¿Qué cuenta COUNT(m.id) en la fila externa de un LEFT JOIN sin coincidencia?",
+   "reverso": "0. La fila artificial contiene NULL en m.id. COUNT de expresión excluye nulos y COUNT(*) cuenta filas.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [

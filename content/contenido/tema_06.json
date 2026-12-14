@@ -1,0 +1,1357 @@
+{
+ "tema": 6,
+ "generado": "2026-12-13",
+ "preguntas": [
+  {
+   "tipo": "historica",
+   "ref": "LI2015-ej1-I-II-12",
+   "origen": {
+    "anio": 2015,
+    "parte": "ej1",
+    "n": 12
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según el artículo 10 de la Ley 34/2002 de servicios de la Sociedad de la Información y de comercio electrónico, expone qué información está obligado el prestador de servicios de la sociedad de la información a poner a disposición por medios electrónicos, señale la FALSA entre las siguientes:",
+   "ctx": null,
+   "op": {
+    "a": "Los prestadores de servicios de intermediación que presten colaboración con la entidad.",
+    "b": "Los datos de su inscripción en el Registro Mercantil o el registro público en el que haya adquirido personalidad jurídica.",
+    "c": "El número de identificación fiscal que le corresponda.",
+    "d": "Su dirección de correo electrónico."
+   },
+   "ok": "a",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · Los prestadores de servicios de intermediación que presten colaboración con la entidad.\n\nEl acceso gratuito y permanente identifica al prestador. No exige enumerar sus colaboradores.",
+   "epigrafe": "Servicios digitales y contratación",
+   "dificultad": 2,
+   "id": "t6-rev-h-001"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2016-ej1-I-II-16",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1",
+    "n": 16
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según la Ley 34/2002, de 11 de julio, de servicios de sociedad de la Información y de comercio electrónico, señale la respuesta correcta:",
+   "ctx": null,
+   "op": {
+    "a": "En la celebración de un contrato por medios electrónicos, el oferente está obligado a confirmar la recepción de la aceptación del contrato por cualquier medio electrónico en un plazo máximo de 72 horas.",
+    "b": "Para que sea válida la celebración de contratos por vía electrónica es necesario el previo acuerdo de las partes sobre la utilización de medios electrónicos.",
+    "c": "Siempre que la Ley exija que el contrato o cualquier información relacionada con el mismo conste por escrito, este requisito se entenderá satisfecho si el contrato o la información se contiene en un soporte electrónico. No obstante lo anterior, será necesario almacenar una copia en papel de la que se pueda verificar su veracidad en formato impreso.",
+    "d": "Los contratos celebrados por vía electrónica en los que intervenga como parte un consumidor se presumirán celebrados en el lugar en que éste tenga su residencia habitual."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · Los contratos celebrados por vía electrónica en los que intervenga como parte un consumidor se presumirán celebrados en el lugar en que éste tenga su residencia habitual.\n\nEl art. 29 LSSI toma la residencia habitual del consumidor. Entre empresarios rige en defecto de pacto el establecimiento del prestador.",
+   "epigrafe": "Servicios digitales y contratación",
+   "dificultad": 2,
+   "id": "t6-rev-h-002"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2008-ej1-I-II-12",
+   "origen": {
+    "anio": 2008,
+    "parte": "ej1",
+    "n": 12
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Qué requisitos de seguridad debe satisfacer una factura electrónica, de acuerdo con la ley 56/2007, de Medidas de Impulso de la Sociedad de la Información?",
+   "ctx": null,
+   "op": {
+    "a": "Autenticidad de su origen y confidencialidad.",
+    "b": "Integridad de su contenido y confidencialidad.",
+    "c": "Autenticidad de su origen e integridad de su contenido.",
+    "d": "Autenticidad de su origen, integridad de su contenido y confidencialidad."
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": true,
+   "explicacion": "**C** · Autenticidad de su origen e integridad de su contenido.\n\nLa autenticidad del origen permite identificar al emisor. La integridad protege frente a cambios del contenido. La confidencialidad no sustituye a ninguna de las dos.",
+   "epigrafe": "Servicios digitales y contratación",
+   "dificultad": 2,
+   "id": "t6-rev-h-003"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2024-ej1-14",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 14
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "La Ley 56/2007, de 28 de diciembre, de Medidas de Impulso de la Sociedad de la Información, ¿qué establece sobre la factura electrónica en el artículo 1?",
+   "ctx": null,
+   "op": {
+    "a": "Los formatos estructurados de las facturas electrónicas permitirán su visualización y emisión en las distintas lenguas oficiales existentes y en inglés, con la finalidad de garantizar los derechos de los usuarios nacionales y extranjeros.",
+    "b": "Los formatos estructurados de las facturas electrónicas permitirán su visualización y emisión en las distintas lenguas oficiales existentes, con la finalidad de garantizar los derechos de los usuarios.",
+    "c": "No trata en ningún artículo sobre la factura electrónica.",
+    "d": "La factura electrónica solo se utilizará en contratación, estando excluida de la justificación de ayudas y subvenciones."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · Los formatos estructurados de las facturas electrónicas permitirán su visualización y emisión en las distintas lenguas oficiales existentes, con la finalidad de garantizar los derechos de los usuarios.\n\nEl art. 1 tutela el uso de las lenguas oficiales. Autenticidad del origen e integridad del contenido son garantías distintas de la factura.",
+   "epigrafe": "Servicios digitales y contratación",
+   "dificultad": 2,
+   "id": "t6-rev-h-004"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025ext-ej1-12",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 12,
+    "conv": "extraordinaria"
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "De acuerdo con el artículo 8 del Reglamento (UE) 910/2014 (eIDAS), un sistema de identificación electrónica notificado, para los medios de identificación electrónica expedidos en virtud del mismo, deberá especificar los niveles de seguridad:",
+   "ctx": null,
+   "op": {
+    "a": "Inseguro, seguro y muy seguro.",
+    "b": "Básico, medio y avanzado.",
+    "c": "Bajo, sustancial y alto.",
+    "d": "Nivel 1, nivel 2 y nivel 3."
+   },
+   "ok": "c",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · Bajo, sustancial y alto.\n\nArt. 8. Bajo, sustancial y alto califican identificación. Avanzada y cualificada se utilizan en firma y sello.",
+   "epigrafe": "Identidad, autenticación y firma",
+   "dificultad": 2,
+   "id": "t6-rev-h-005"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-13",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 13
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según se establece en el art.3 del Reglamento (UE) 910/2014, ¿cuántos tipos de sello electrónico se consideran?",
+   "ctx": null,
+   "op": {
+    "a": "2 tipos de sello electrónico: sello electrónico y sello electrónico avanzado.",
+    "b": "3 tipos de sello electrónico: sello electrónico, sello electrónico avanzado y sello electrónico cualificado.",
+    "c": "2 tipos de sello electrónico: sello electrónico avanzado y el sello electrónico cualificado.",
+    "d": "3 tipos de sello electrónico: sello electrónico cualificado, sello electrónico reconocido y sello electrónico avanzado."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · 3 tipos de sello electrónico: sello electrónico, sello electrónico avanzado y sello electrónico cualificado.\n\nDistingue sello electrónico, avanzado y cualificado. El creador es una persona jurídica.",
+   "epigrafe": "eIDAS y certificados",
+   "dificultad": 2,
+   "id": "t6-rev-h-006"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025-ej1-13",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 13
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "De conformidad con el Anexo III del Reglamento 910/2014 del Parlamento Europeo y del Consejo de 23 de julio de 2014 relativo a la identificación electrónica y los servicios de confianza para las transacciones electrónicas en el mercado interior y por la que se deroga la Directiva 1999/93/CE, los certificados cualificados de sello electrónico contendrán:",
+   "ctx": null,
+   "op": {
+    "a": "El nombre o los nombres de dominio explotados por la persona física o jurídica a la que se expida el certificado.",
+    "b": "Al menos, el nombre del creador del sello y, cuando proceda, el número de registro, tal como se recojan en los registros oficiales.",
+    "c": "Los elementos de la dirección, incluyendo al menos la ciudad y el Estado de la persona física o jurídica a quien se expida el certificado, y, cuando proceda, según figure en los registros oficiales.",
+    "d": "Para personas físicas: al menos el nombre de la persona a la que se expida el certificado, o un seudónimo; si se usara un seudónimo, se indicará claramente."
+   },
+   "ok": "b",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · Al menos, el nombre del creador del sello y, cuando proceda, el número de registro, tal como se recojan en los registros oficiales.\n\nEl III incluye nombre del creador y, cuando proceda, número de registro. El I se refiere a firma y el IV a sitios web.",
+   "epigrafe": "eIDAS y certificados",
+   "dificultad": 2,
+   "id": "t6-rev-h-007"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025-ej1-14",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 14
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "En relación con el uso de pseudónimos en los certificados cualificados, la Ley 6/2020, de 11 de noviembre, reguladora de determinados aspectos de los servicios electrónicos de confianza, establece que:",
+   "ctx": null,
+   "op": {
+    "a": "Está prohibido el uso de pseudónimos para garantizar la transparencia y la gestión del proceso administrativo.",
+    "b": "El prestador debe revelar la identidad real del titular únicamente si este lo autoriza expresamente.",
+    "c": "El prestador está obligado a revelar la identidad real a solicitud de los órganos judiciales y otras autoridades públicas en el ejercicio de sus funciones.",
+    "d": "Solo los certificados de sello electrónico de persona jurídica admiten pseudónimo."
+   },
+   "ok": "c",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · El prestador está obligado a revelar la identidad real a solicitud de los órganos judiciales y otras autoridades públicas en el ejercicio de sus funciones.\n\nLa Ley 6/2020 exige revelarla a órganos judiciales u otras autoridades públicas en ejercicio de funciones legalmente atribuidas, con respeto a la protección de datos.",
+   "epigrafe": "eIDAS y certificados",
+   "dificultad": 2,
+   "id": "t6-rev-h-008"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2022-ej1-12",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 12
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "De acuerdo con el artículo 4 de la Ley 6/2020, de 11 de noviembre, reguladora de determinados aspectos de los servicios electrónicos de confianza, el periodo de vigencia de los certificados cualificados:",
+   "ctx": null,
+   "op": {
+    "a": "No será superior a 5 años.",
+    "b": "No será superior a 3 años.",
+    "c": "Es ilimitado.",
+    "d": "No será superior a 6 años."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · No será superior a 5 años.\n\nEs un límite general. El plazo específico de los certificados del DNI vigente es inferior.",
+   "epigrafe": "eIDAS y certificados",
+   "dificultad": 2,
+   "id": "t6-rev-h-009"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2024-ej1-13",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 13
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Indique la respuesta correcta sobre la vigencia que tienen los certificados electrónicos reconocidos incorporados al documento nacional de identidad, según la legislación vigente:",
+   "ctx": null,
+   "op": {
+    "a": "No podrá ser superior a tres años.",
+    "b": "No podrá ser superior a cuatro años.",
+    "c": "No podrá ser superior a cinco años.",
+    "d": "No podrá ser superior a seis años."
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": true,
+   "explicacion": "**C** · No podrá ser superior a cinco años.\n\nEl enunciado se resolvió en diciembre de 2024 bajo el marco anterior del DNI. Hoy la tarjeta y sus certificados tienen plazos distintos. El RD 255/2025 fija dos años para los certificados del DNI. El máximo general del certificado cualificado en la Ley 6/2020 sigue siendo cinco.",
+   "epigrafe": "eIDAS y certificados",
+   "dificultad": 2,
+   "id": "t6-rev-h-010"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2022-ej1-70",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 70
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Seleccione la respuesta INCORRECTA sobre la firma electrónica:",
+   "ctx": null,
+   "op": {
+    "a": "Se llama Co-firma a la firma múltiple en la que todos los firmantes están al mismo nivel y en la que no importa el orden en el que se firma.",
+    "b": "Cuando se firma en formato XAdES (XML Avanzado), el resultado es un fichero de texto XML.",
+    "c": "En el formato XAdES se habla de firmas despegadas (detached), envolventes (enveloping) y envueltas (enveloped) según en qué sitio del propio fichero de firma se guarde el documento original.",
+    "d": "El formato PAdES (Propietario Avanzado) es el formato propio utilizado por Microsoft Office, si bien existe una implementación abierta que se aplica en Open Office."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · El formato PAdES (Propietario Avanzado) es el formato propio utilizado por Microsoft Office, si bien existe una implementación abierta que se aplica en Open Office.\n\nPAdES se relaciona con PDF. La P no significa propietario ni designa el formato de Office.",
+   "epigrafe": "eIDAS y certificados",
+   "dificultad": 2,
+   "id": "t6-rev-h-011"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2008-ej1-I-II-10",
+   "origen": {
+    "anio": 2008,
+    "parte": "ej1",
+    "n": 10
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Qué objetivo tiene el proyecto CERES, que lidera la Fábrica Nacional de Moneda y Timbre?",
+   "ctx": null,
+   "op": {
+    "a": "Crear una red para la comunicación interministerial a través de Internet.",
+    "b": "Crear una red para la comunicación interministerial a través de una intranet propia de la Administración.",
+    "c": "Establecer una Entidad Pública de Certificación.",
+    "d": "Dotar a los ciudadanos de una tarjeta inteligente dotada de microchip que sirva como tarjeta sanitaria."
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · Establecer una Entidad Pública de Certificación.\n\nCERES se creó para establecer una entidad pública de certificación. La autoridad de certificación expide certificados.",
+   "epigrafe": "eIDAS y certificados",
+   "dificultad": 2,
+   "id": "t6-rev-h-012"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-85",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 85
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según la Ley 59/2003 de firma electrónica, los certificados reconocidos deben incluir:",
+   "ctx": null,
+   "op": {
+    "a": "La fecha de inicio y, opcionalmente, la fecha del fin del período de validez del certificado.",
+    "b": "El domicilio del prestador de servicios de certificación que expide el certificado.",
+    "c": "El domicilio del firmante en el momento de expedición del certificado.",
+    "d": "La clave privada del firmante."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": true,
+   "explicacion": "**B** · El domicilio del prestador de servicios de certificación que expide el certificado.\n\nEn la derogada Ley 59/2003 se identificaba al prestador con su domicilio. Nunca se publica la clave privada del firmante. Para preguntas actuales revisa eIDAS y la Ley 6/2020.",
+   "epigrafe": "eIDAS y certificados",
+   "dificultad": 2,
+   "id": "t6-rev-h-013"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2016-ej1-I-II-14",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1",
+    "n": 14
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "La ley 59/2003, de firma electrónica, establece en el artículo 32 la cuantía para las sanciones a aplicar por la comisión de infracciones, siendo las cuantías a aplicar:",
+   "ctx": null,
+   "op": {
+    "a": "Infracciones leves: hasta 3.000 euros, graves: de 3.001 a 150.000 euros, muy graves: de 150.001 a 600.000 euros.",
+    "b": "Infracciones leves: hasta 30.000 euros, graves: de 30.001 a 150.000 euros, muy graves: de 150.001 a 600.000 euros.",
+    "c": "Infracciones leves: hasta 30.000 euros, graves: de 30.001 a 300.000 euros, muy graves: de 300.001 a 600.000 euros.",
+    "d": "Infracciones leves: hasta 60.000 euros, graves: de 60.001 a 300.000 euros, muy graves: de 300.001 a 600.000 euros."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": true,
+   "explicacion": "**B** · Infracciones leves: hasta 30.000 euros, graves: de 30.001 a 150.000 euros, muy graves: de 150.001 a 600.000 euros.\n\nLa escala pertenece al art. 32 de la antigua Ley 59/2003. Sus límites superiores por gravedad eran 30 000, 150 000 y 600 000 euros. No extrapoles estos importes al régimen vigente.",
+   "epigrafe": "eIDAS y certificados",
+   "dificultad": 2,
+   "id": "t6-rev-h-014"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2016-ej1-I-II-15",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1",
+    "n": 15
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Con carácter general, el documento nacional de identidad, tendrá un periodo de validez de:",
+   "ctx": null,
+   "op": {
+    "a": "3 años cuando el solicitante no haya cumplido los 5 años de edad.",
+    "b": "5 años, cuando el titular haya cumplido los 5 años de edad y no haya alcanzado los 25 al momento de la expedición o renovación.",
+    "c": "10 años, cuando el titular haya cumplido los 25 y no haya alcanzado la edad de validez permanente del DNI.",
+    "d": "permanente cuando el titular haya cumplido los 70 años."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · permanente cuando el titular haya cumplido los 70 años.\n\nMenos de 5, dos años. De 5 a 29, cinco. De 30 a 69, diez. Desde 70, permanente.",
+   "epigrafe": "DNI electrónico",
+   "dificultad": 2,
+   "id": "t6-rev-h-015"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2022-ej1-11",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 11
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Con carácter general el documento nacional de identidad tendrá un período de validez, a contar desde la fecha de la expedición o de cada una de sus renovaciones, de:",
+   "ctx": null,
+   "op": {
+    "a": "Dos años cuando el solicitante no haya cumplido los cinco años de edad.",
+    "b": "Cuatro años, cuando el titular haya cumplido los cinco años de edad y no haya alcanzado los treinta al momento de la expedición o renovación.",
+    "c": "Nueve años, cuando el titular haya cumplido los treinta y no haya alcanzado los setenta.",
+    "d": "Permanente cuando el titular haya cumplido los sesenta años."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · Dos años cuando el solicitante no haya cumplido los cinco años de edad.\n\nMenos de 5, dos años. De 5 a 29, cinco. De 30 a 69, diez. Desde 70, permanente.",
+   "epigrafe": "DNI electrónico",
+   "dificultad": 2,
+   "id": "t6-rev-h-016"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2016-ej1-I-II-17",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1",
+    "n": 17
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según el Real Decreto 414/2015, por el que se modifica el RD 1553/2005, por el que se regula la expedición del DNI y sus certificados de firma electrónica, en relación con la vigencia de los certificados electrónicos reconocidos incorporados al DNI electrónico:",
+   "ctx": null,
+   "op": {
+    "a": "Es de 30 meses.",
+    "b": "No podrá ser superior a 4 años.",
+    "c": "No podrá ser superior a 5 años.",
+    "d": "Es de 2 años."
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": true,
+   "explicacion": "**C** · No podrá ser superior a 5 años.\n\nEl DNIe v3 de la pregunta de 2019 indicaba 24 meses. El tope de cinco años de la pregunta de 2016 correspondía a su norma histórica.",
+   "epigrafe": "DNI electrónico",
+   "dificultad": 2,
+   "id": "t6-rev-h-017"
+  },
+  {
+   "tipo": "historica",
+   "ref": null,
+   "origen": {
+    "anio": 2019,
+    "parte": "ej1",
+    "n": 14
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "En relación al DNIe v3.0, indique la respuesta correcta:",
+   "ctx": null,
+   "op": {
+    "a": "Contiene dos certificados electrónicos de componentes: uno de Autenticación y otro de Firma.",
+    "b": "La renovación de los certificados incluidos en la tarjeta del DNI electrónico puede realizarse en los Puntos de Actualización del DNIe y a través de Internet.",
+    "c": "Actualmente, los certificados electrónicos de Autenticación y de Firma Electrónica que contiene tienen un plazo de validez de 24 meses.",
+    "d": "El PIN debe tener un mínimo de 8 caracteres y un máximo de 12."
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · Actualmente, los certificados electrónicos de Autenticación y de Firma Electrónica que contiene tienen un plazo de validez de 24 meses.\n\nEl DNIe v3 de la pregunta de 2019 indicaba 24 meses. El tope de cinco años de la pregunta de 2016 correspondía a su norma histórica.",
+   "epigrafe": "DNI electrónico",
+   "dificultad": 2,
+   "id": "t6-rev-h-018"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025-ej1-12",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 12
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Qué información está almacenada en la zona de seguridad del DNI electrónico, accesible en lectura por el ciudadano en los Puntos de Actualización del DNIe?",
+   "ctx": null,
+   "op": {
+    "a": "El certificado de Firma (No Repudio).",
+    "b": "El certificado de Autenticación (Digital Signature).",
+    "c": "El certificado CA intermedia emisora.",
+    "d": "La imagen de la fotografía."
+   },
+   "ok": "d",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · La imagen de la fotografía.\n\nZona de seguridad para filiación, fotografía y firma manuscrita. La privada contiene certificados de firma y autenticación.",
+   "epigrafe": "DNI electrónico",
+   "dificultad": 2,
+   "id": "t6-rev-h-019"
+  },
+  {
+   "tipo": "historica",
+   "ref": null,
+   "origen": {
+    "anio": 2019,
+    "parte": "ej1",
+    "n": 16
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Qué algoritmos criptográficos soporta el DNIe v3.0?",
+   "ctx": null,
+   "op": {
+    "a": "RSA, PGP y Blowfish.",
+    "b": "RC5 y algoritmo de hash MD5.",
+    "c": "ElGamal, algoritmo de hash MD5 y cifrado simétrico Triple DES.",
+    "d": "RSA, algoritmo de hash SHA-256 y cifrado simétrico Triple DES y AES."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · RSA, algoritmo de hash SHA-256 y cifrado simétrico Triple DES y AES.\n\nLa combinación histórica incluye RSA, SHA-256, Triple DES y AES. Los dos últimos son cifrados simétricos.",
+   "epigrafe": "DNI electrónico",
+   "dificultad": 2,
+   "id": "t6-rev-h-020"
+  },
+  {
+   "tipo": "historica",
+   "ref": null,
+   "origen": {
+    "anio": 2019,
+    "parte": "ej1",
+    "n": 15
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "La nueva Agenda Digital \"España Digital 2025\" recoge un conjunto de medidas, reformas e inversiones. ¿En cuántos ejes se articulan estas medidas?",
+   "ctx": null,
+   "op": {
+    "a": "6",
+    "b": "9",
+    "c": "12",
+    "d": "10"
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · 10\n\nDistingue seis objetivos en 2013, diez ejes en España Digital 2025 y doce en 2026.",
+   "epigrafe": "Qué agenda nombra la pregunta",
+   "dificultad": 2,
+   "id": "t6-rev-h-021"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025ext-ej1-13",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 13,
+    "conv": "extraordinaria"
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Cuál de las siguientes opciones NO se incluye entre los ejes estratégicos de la Agenda Digital \"España Digital 2026\"?",
+   "ctx": null,
+   "op": {
+    "a": "Las competencias digitales.",
+    "b": "El eLearning y la Universidad Digital.",
+    "c": "Los derechos digitales.",
+    "d": "La ciberseguridad."
+   },
+   "ok": "b",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · El eLearning y la Universidad Digital.\n\nCompetencias y derechos son ejes. eLearning y Universidad Digital no es el título de uno de los doce.",
+   "epigrafe": "Qué agenda nombra la pregunta",
+   "dificultad": 2,
+   "id": "t6-rev-h-022"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025-ej1-R01",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 1,
+    "reserva": true
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "En relación con la Agenda España Digital 2026, indique la respuesta correcta:",
+   "ctx": null,
+   "op": {
+    "a": "La Dirección General del Dato es la entidad ejecutora de las iniciativas propuestas en los distintos ejes de acción del Plan de Impulso de los Espacios de Datos Sectoriales.",
+    "b": "Una de las prioridades de la Estrategia de Tecnologías Cuánticas de España es demostrar el impacto de la sensórica y metrología cuánticas.",
+    "c": "La coordinación del Proyecto ALIA está a cargo de la Agencia Española de Supervisión de la Inteligencia Artificial.",
+    "d": "Actúa en dos dimensiones fundamentales: infraestructuras y tecnología, y servicios públicos."
+   },
+   "ok": "b",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · Una de las prioridades de la Estrategia de Tecnologías Cuánticas de España es demostrar el impacto de la sensórica y metrología cuánticas.\n\nLa línea se refiere a sensórica y metrología cuánticas. Distingue el objetivo de esa estrategia de los ejes generales de España Digital.",
+   "epigrafe": "Qué agenda nombra la pregunta",
+   "dificultad": 2,
+   "id": "t6-rev-h-023"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué dato queda fuera del listado general del art. 10 LSSI?",
+   "ctx": null,
+   "op": {
+    "a": "Correo electrónico",
+    "b": "NIF",
+    "c": "Listado de intermediarios colaboradores",
+    "d": "Nombre o denominación"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El acceso gratuito y permanente identifica al prestador. No exige enumerar sus colaboradores.",
+   "epigrafe": "Servicios digitales y contratación",
+   "dificultad": 2,
+   "id": "t6-rev-n-001"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Un consumidor de Madrid compra a una tienda de Bilbao con servidor en París. Reside habitualmente en Madrid. ¿Lugar presunto del contrato?",
+   "ctx": null,
+   "op": {
+    "a": "Bilbao",
+    "b": "París",
+    "c": "Domicilio del transportista",
+    "d": "Madrid"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El art. 29 LSSI toma la residencia habitual del consumidor. Entre empresarios rige en defecto de pacto el establecimiento del prestador.",
+   "epigrafe": "Servicios digitales y contratación",
+   "dificultad": 2,
+   "id": "t6-rev-n-002"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué permite el formato estructurado de factura según la Ley 56/2007 en materia lingüística?",
+   "ctx": null,
+   "op": {
+    "a": "Solo visualización en inglés",
+    "b": "Traducción jurada obligatoria",
+    "c": "Emisión y visualización en distintas lenguas oficiales",
+    "d": "Solo emisión en castellano"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El art. 1 tutela el uso de las lenguas oficiales. Autenticidad del origen e integridad del contenido son garantías distintas de la factura.",
+   "epigrafe": "Servicios digitales y contratación",
+   "dificultad": 2,
+   "id": "t6-rev-n-003"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Con contacto lícitamente obtenido en una venta previa, ¿qué oferta admite la excepción comercial del art. 21.2 si se facilita oposición?",
+   "ctx": null,
+   "op": {
+    "a": "Publicidad ajena sin relación",
+    "b": "Cualquier lista adquirida",
+    "c": "Productos propios similares",
+    "d": "Cualquier servicio de terceros"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La relación previa no equivale a autorización general. Hay que facilitar oposición sencilla y gratuita.",
+   "epigrafe": "Servicios digitales y contratación",
+   "dificultad": 2,
+   "id": "t6-rev-n-004"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué nivel de identificación eIDAS queda entre bajo y alto?",
+   "ctx": null,
+   "op": {
+    "a": "Reforzado",
+    "b": "Cualificado",
+    "c": "Avanzado",
+    "d": "Sustancial"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Art. 8. Bajo, sustancial y alto califican identificación. Avanzada y cualificada se utilizan en firma y sello.",
+   "epigrafe": "Identidad, autenticación y firma",
+   "dificultad": 2,
+   "id": "t6-rev-n-005"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué mecanismo permitiría demostrar mayoría de edad sin mostrar toda la identidad?",
+   "ctx": null,
+   "op": {
+    "a": "CRL",
+    "b": "Sello de tiempo",
+    "c": "Declaración electrónica de atributos",
+    "d": "Registro MX"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Un atributo acredita una propiedad. La cartera europea puede facilitar su presentación selectiva.",
+   "epigrafe": "Identidad, autenticación y firma",
+   "dificultad": 2,
+   "id": "t6-rev-n-006"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué necesita una persona para interponer un recurso electrónico por sí misma?",
+   "ctx": null,
+   "op": {
+    "a": "Firmar el recurso",
+    "b": "Solo aportar un correo",
+    "c": "Únicamente consultar el expediente",
+    "d": "Sellar como persona jurídica"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El recurso exige firma en el art. 11 LPAC. La consulta del estado es el distractor.",
+   "epigrafe": "Identidad, autenticación y firma",
+   "dificultad": 2,
+   "id": "t6-rev-n-007"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué servicio acredita la vinculación de datos con un instante?",
+   "ctx": null,
+   "op": {
+    "a": "Registro de poderes",
+    "b": "Certificado de sitio web",
+    "c": "Autenticación por PIN",
+    "d": "Sello de tiempo"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El sello cualificado de tiempo añade presunciones de exactitud temporal e integridad.",
+   "epigrafe": "Identidad, autenticación y firma",
+   "dificultad": 2,
+   "id": "t6-rev-n-008"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuál es el grado superior en la escala de sellos de eIDAS?",
+   "ctx": null,
+   "op": {
+    "a": "Sustancial",
+    "b": "Alto",
+    "c": "Reconocido básico",
+    "d": "Cualificado"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Distingue sello electrónico, avanzado y cualificado. El creador es una persona jurídica.",
+   "epigrafe": "eIDAS y certificados",
+   "dificultad": 2,
+   "id": "t6-rev-n-009"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué anexo eIDAS regula el contenido del certificado cualificado de sello?",
+   "ctx": null,
+   "op": {
+    "a": "II",
+    "b": "I",
+    "c": "III",
+    "d": "IV"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El III incluye nombre del creador y, cuando proceda, número de registro. El I se refiere a firma y el IV a sitios web.",
+   "epigrafe": "eIDAS y certificados",
+   "dificultad": 2,
+   "id": "t6-rev-n-010"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Puede un prestador que emite un certificado con seudónimo ignorar la identidad real?",
+   "ctx": null,
+   "op": {
+    "a": "Sí, si cobra por adelantado",
+    "b": "Sí, siempre",
+    "c": "Solo en certificados públicos",
+    "d": "No, debe comprobarla y conservar la prueba"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La Ley 6/2020 exige revelarla a órganos judiciales u otras autoridades públicas en ejercicio de funciones legalmente atribuidas, con respeto a la protección de datos.",
+   "epigrafe": "eIDAS y certificados",
+   "dificultad": 2,
+   "id": "t6-rev-n-011"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué máximo general establece el art. 4 de la Ley 6/2020 para certificados cualificados?",
+   "ctx": null,
+   "op": {
+    "a": "2 años",
+    "b": "Sin máximo",
+    "c": "10 años",
+    "d": "5 años"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Es un límite general. El plazo específico de los certificados del DNI vigente es inferior.",
+   "epigrafe": "eIDAS y certificados",
+   "dificultad": 2,
+   "id": "t6-rev-n-012"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Al firmar un PDF manteniendo la firma integrada, ¿qué familia es la natural?",
+   "ctx": null,
+   "op": {
+    "a": "CAdES separado",
+    "b": "OCSP",
+    "c": "XAdES",
+    "d": "PAdES"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "PAdES se relaciona con PDF. La P no significa propietario ni designa el formato de Office.",
+   "epigrafe": "eIDAS y certificados",
+   "dificultad": 2,
+   "id": "t6-rev-n-013"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué organismo lidera el proyecto de certificación CERES?",
+   "ctx": null,
+   "op": {
+    "a": "CGPJ",
+    "b": "INAP",
+    "c": "AEPD",
+    "d": "FNMT-RCM"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "CERES se creó para establecer una entidad pública de certificación. La autoridad de certificación expide certificados.",
+   "epigrafe": "eIDAS y certificados",
+   "dificultad": 2,
+   "id": "t6-rev-n-014"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué ley española sustituyó a la Ley 59/2003 en servicios electrónicos de confianza?",
+   "ctx": null,
+   "op": {
+    "a": "Ley 6/2020",
+    "b": "Ley 19/2013",
+    "c": "Ley 34/2002",
+    "d": "Ley 39/2015"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Los requisitos de certificados reconocidos y tramos sancionadores de la Ley 59/2003 pertenecen a la pregunta histórica. Hoy se consulta eIDAS y la Ley 6/2020.",
+   "epigrafe": "eIDAS y certificados",
+   "dificultad": 2,
+   "id": "t6-rev-n-015"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Firma avanzada con certificado cualificado. ¿Qué más debe comprobarse para considerarla cualificada?",
+   "ctx": null,
+   "op": {
+    "a": "Dispositivo cualificado de creación",
+    "b": "Sello de una empresa",
+    "c": "Nombre visible en cada página",
+    "d": "Formato PDF"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El dispositivo y el certificado son requisitos acumulativos. Un formato no garantiza la categoría jurídica.",
+   "epigrafe": "eIDAS y certificados",
+   "dificultad": 2,
+   "id": "t6-rev-n-016"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué consulta permite obtener el estado de un certificado en línea?",
+   "ctx": null,
+   "op": {
+    "a": "OCSP",
+    "b": "SMTP",
+    "c": "SAML",
+    "d": "MX"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "OCSP permite consultar el estado. CRL es una lista de revocación.",
+   "epigrafe": "eIDAS y certificados",
+   "dificultad": 2,
+   "id": "t6-rev-n-017"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Una persona cumple 30 años el día de expedición. ¿Qué validez ordinaria tiene su tarjeta?",
+   "ctx": null,
+   "op": {
+    "a": "5 años",
+    "b": "2 años",
+    "c": "10 años",
+    "d": "Permanente"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Menos de 5, dos años. De 5 a 29, cinco. De 30 a 69, diez. Desde 70, permanente.",
+   "epigrafe": "DNI electrónico",
+   "dificultad": 2,
+   "id": "t6-rev-n-018"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Según el RD 255/2025, ¿cuánto duran los certificados incorporados al DNI?",
+   "ctx": null,
+   "op": {
+    "a": "10 años",
+    "b": "Tanto como la tarjeta",
+    "c": "5 años",
+    "d": "2 años"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El DNIe v3 de la pregunta de 2019 indicaba 24 meses. El tope de cinco años de la pregunta de 2016 correspondía a su norma histórica.",
+   "epigrafe": "DNI electrónico",
+   "dificultad": 2,
+   "id": "t6-rev-n-019"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿En qué zona del DNIe 3.0 se consulta la imagen de la firma manuscrita en el punto de actualización?",
+   "ctx": null,
+   "op": {
+    "a": "Pública",
+    "b": "Registro de apoderados",
+    "c": "Privada",
+    "d": "Seguridad"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Zona de seguridad para filiación, fotografía y firma manuscrita. La privada contiene certificados de firma y autenticación.",
+   "epigrafe": "DNI electrónico",
+   "dificultad": 2,
+   "id": "t6-rev-n-020"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "En el conjunto de algoritmos del DNIe 3.0, ¿cuál obtiene un resumen?",
+   "ctx": null,
+   "op": {
+    "a": "AES",
+    "b": "RSA",
+    "c": "SHA-256",
+    "d": "Triple DES"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La combinación histórica incluye RSA, SHA-256, Triple DES y AES. Los dos últimos son cifrados simétricos.",
+   "epigrafe": "DNI electrónico",
+   "dificultad": 2,
+   "id": "t6-rev-n-021"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuántos ejes tenía España Digital 2025?",
+   "ctx": null,
+   "op": {
+    "a": "6",
+    "b": "12",
+    "c": "10",
+    "d": "17"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Distingue seis objetivos en 2013, diez ejes en España Digital 2025 y doce en 2026.",
+   "epigrafe": "Qué agenda nombra la pregunta",
+   "dificultad": 2,
+   "id": "t6-rev-n-022"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué pareja pertenece a la dimensión personas de España Digital 2026?",
+   "ctx": null,
+   "op": {
+    "a": "Competencias y derechos digitales",
+    "b": "Economía del dato y 5G",
+    "c": "5G y conectividad",
+    "d": "PERTE y RETECH"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Competencias y derechos son ejes. eLearning y Universidad Digital no es el título de uno de los doce.",
+   "epigrafe": "Qué agenda nombra la pregunta",
+   "dificultad": 2,
+   "id": "t6-rev-n-023"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué dos ejes transversales añade la actualización de España Digital?",
+   "ctx": null,
+   "op": {
+    "a": "5G y ciberseguridad",
+    "b": "IA y conectividad",
+    "c": "Derechos y competencias",
+    "d": "PERTE y RETECH"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Los dos transversales se añaden a los diez ejes temáticos anteriores.",
+   "epigrafe": "Qué agenda nombra la pregunta",
+   "dificultad": 2,
+   "id": "t6-rev-n-024"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué aplicación encaja en la línea cuántica preguntada en la reserva de mayo?",
+   "ctx": null,
+   "op": {
+    "a": "Validación OCSP",
+    "b": "Enrutamiento de correo MX",
+    "c": "Sensórica y metrología",
+    "d": "Gestión de asientos SICRES"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La pregunta identifica demostrar el impacto de la sensórica y la metrología cuánticas como prioridad de esa estrategia.",
+   "epigrafe": "Qué agenda nombra la pregunta",
+   "dificultad": 2,
+   "id": "t6-rev-n-025"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "t6-rev-c-001",
+   "anverso": "¿Qué dato queda fuera del listado general del art. 10 LSSI?",
+   "reverso": "Listado de intermediarios colaboradores. El acceso gratuito y permanente identifica al prestador. No exige enumerar sus colaboradores.",
+   "epigrafe": "Servicios digitales y contratación"
+  },
+  {
+   "id": "t6-rev-c-002",
+   "anverso": "Un consumidor de Madrid compra a una tienda de Bilbao con servidor en París. Reside habitualmente en Madrid. ¿Lugar presunto del contrato?",
+   "reverso": "Madrid. El art. 29 LSSI toma la residencia habitual del consumidor. Entre empresarios rige en defecto de pacto el establecimiento del prestador.",
+   "epigrafe": "Servicios digitales y contratación"
+  },
+  {
+   "id": "t6-rev-c-003",
+   "anverso": "¿Qué permite el formato estructurado de factura según la Ley 56/2007 en materia lingüística?",
+   "reverso": "Emisión y visualización en distintas lenguas oficiales. El art. 1 tutela el uso de las lenguas oficiales. Autenticidad del origen e integridad del contenido son garantías distintas de la factura.",
+   "epigrafe": "Servicios digitales y contratación"
+  },
+  {
+   "id": "t6-rev-c-004",
+   "anverso": "Con contacto lícitamente obtenido en una venta previa, ¿qué oferta admite la excepción comercial del art. 21.2 si se facilita oposición?",
+   "reverso": "Productos propios similares. La relación previa no equivale a autorización general. Hay que facilitar oposición sencilla y gratuita.",
+   "epigrafe": "Servicios digitales y contratación"
+  },
+  {
+   "id": "t6-rev-c-005",
+   "anverso": "¿Qué nivel de identificación eIDAS queda entre bajo y alto?",
+   "reverso": "Sustancial. Art. 8. Bajo, sustancial y alto califican identificación. Avanzada y cualificada se utilizan en firma y sello.",
+   "epigrafe": "Identidad, autenticación y firma"
+  },
+  {
+   "id": "t6-rev-c-006",
+   "anverso": "¿Qué mecanismo permitiría demostrar mayoría de edad sin mostrar toda la identidad?",
+   "reverso": "Declaración electrónica de atributos. Un atributo acredita una propiedad. La cartera europea puede facilitar su presentación selectiva.",
+   "epigrafe": "Identidad, autenticación y firma"
+  },
+  {
+   "id": "t6-rev-c-007",
+   "anverso": "¿Qué necesita una persona para interponer un recurso electrónico por sí misma?",
+   "reverso": "Firmar el recurso. El recurso exige firma en el art. 11 LPAC. La consulta del estado es el distractor.",
+   "epigrafe": "Identidad, autenticación y firma"
+  },
+  {
+   "id": "t6-rev-c-008",
+   "anverso": "¿Qué servicio acredita la vinculación de datos con un instante?",
+   "reverso": "Sello de tiempo. El sello cualificado de tiempo añade presunciones de exactitud temporal e integridad.",
+   "epigrafe": "Identidad, autenticación y firma"
+  },
+  {
+   "id": "t6-rev-c-009",
+   "anverso": "¿Cuál es el grado superior en la escala de sellos de eIDAS?",
+   "reverso": "Cualificado. Distingue sello electrónico, avanzado y cualificado. El creador es una persona jurídica.",
+   "epigrafe": "eIDAS y certificados"
+  },
+  {
+   "id": "t6-rev-c-010",
+   "anverso": "¿Qué anexo eIDAS regula el contenido del certificado cualificado de sello?",
+   "reverso": "III. El III incluye nombre del creador y, cuando proceda, número de registro. El I se refiere a firma y el IV a sitios web.",
+   "epigrafe": "eIDAS y certificados"
+  },
+  {
+   "id": "t6-rev-c-011",
+   "anverso": "¿Puede un prestador que emite un certificado con seudónimo ignorar la identidad real?",
+   "reverso": "No, debe comprobarla y conservar la prueba. La Ley 6/2020 exige revelarla a órganos judiciales u otras autoridades públicas en ejercicio de funciones legalmente atribuidas, con respeto a la protección de datos.",
+   "epigrafe": "eIDAS y certificados"
+  },
+  {
+   "id": "t6-rev-c-012",
+   "anverso": "¿Qué máximo general establece el art. 4 de la Ley 6/2020 para certificados cualificados?",
+   "reverso": "5 años. Es un límite general. El plazo específico de los certificados del DNI vigente es inferior.",
+   "epigrafe": "eIDAS y certificados"
+  },
+  {
+   "id": "t6-rev-c-013",
+   "anverso": "Al firmar un PDF manteniendo la firma integrada, ¿qué familia es la natural?",
+   "reverso": "PAdES. PAdES se relaciona con PDF. La P no significa propietario ni designa el formato de Office.",
+   "epigrafe": "eIDAS y certificados"
+  },
+  {
+   "id": "t6-rev-c-014",
+   "anverso": "¿Qué organismo lidera el proyecto de certificación CERES?",
+   "reverso": "FNMT-RCM. CERES se creó para establecer una entidad pública de certificación. La autoridad de certificación expide certificados.",
+   "epigrafe": "eIDAS y certificados"
+  },
+  {
+   "id": "t6-rev-c-015",
+   "anverso": "¿Qué ley española sustituyó a la Ley 59/2003 en servicios electrónicos de confianza?",
+   "reverso": "Ley 6/2020. Los requisitos de certificados reconocidos y tramos sancionadores de la Ley 59/2003 pertenecen a la pregunta histórica. Hoy se consulta eIDAS y la Ley 6/2020.",
+   "epigrafe": "eIDAS y certificados"
+  },
+  {
+   "id": "t6-rev-c-016",
+   "anverso": "Firma avanzada con certificado cualificado. ¿Qué más debe comprobarse para considerarla cualificada?",
+   "reverso": "Dispositivo cualificado de creación. El dispositivo y el certificado son requisitos acumulativos. Un formato no garantiza la categoría jurídica.",
+   "epigrafe": "eIDAS y certificados"
+  },
+  {
+   "id": "t6-rev-c-017",
+   "anverso": "¿Qué consulta permite obtener el estado de un certificado en línea?",
+   "reverso": "OCSP. OCSP permite consultar el estado. CRL es una lista de revocación.",
+   "epigrafe": "eIDAS y certificados"
+  },
+  {
+   "id": "t6-rev-c-018",
+   "anverso": "Una persona cumple 30 años el día de expedición. ¿Qué validez ordinaria tiene su tarjeta?",
+   "reverso": "10 años. Menos de 5, dos años. De 5 a 29, cinco. De 30 a 69, diez. Desde 70, permanente.",
+   "epigrafe": "DNI electrónico"
+  },
+  {
+   "id": "t6-rev-c-019",
+   "anverso": "Según el RD 255/2025, ¿cuánto duran los certificados incorporados al DNI?",
+   "reverso": "2 años. El DNIe v3 de la pregunta de 2019 indicaba 24 meses. El tope de cinco años de la pregunta de 2016 correspondía a su norma histórica.",
+   "epigrafe": "DNI electrónico"
+  },
+  {
+   "id": "t6-rev-c-020",
+   "anverso": "¿En qué zona del DNIe 3.0 se consulta la imagen de la firma manuscrita en el punto de actualización?",
+   "reverso": "Seguridad. Zona de seguridad para filiación, fotografía y firma manuscrita. La privada contiene certificados de firma y autenticación.",
+   "epigrafe": "DNI electrónico"
+  },
+  {
+   "id": "t6-rev-c-021",
+   "anverso": "En el conjunto de algoritmos del DNIe 3.0, ¿cuál obtiene un resumen?",
+   "reverso": "SHA-256. La combinación histórica incluye RSA, SHA-256, Triple DES y AES. Los dos últimos son cifrados simétricos.",
+   "epigrafe": "DNI electrónico"
+  },
+  {
+   "id": "t6-rev-c-022",
+   "anverso": "¿Cuántos ejes tenía España Digital 2025?",
+   "reverso": "10. Distingue seis objetivos en 2013, diez ejes en España Digital 2025 y doce en 2026.",
+   "epigrafe": "Qué agenda nombra la pregunta"
+  },
+  {
+   "id": "t6-rev-c-023",
+   "anverso": "¿Qué pareja pertenece a la dimensión personas de España Digital 2026?",
+   "reverso": "Competencias y derechos digitales. Competencias y derechos son ejes. eLearning y Universidad Digital no es el título de uno de los doce.",
+   "epigrafe": "Qué agenda nombra la pregunta"
+  },
+  {
+   "id": "t6-rev-c-024",
+   "anverso": "¿Qué dos ejes transversales añade la actualización de España Digital?",
+   "reverso": "PERTE y RETECH. Los dos transversales se añaden a los diez ejes temáticos anteriores.",
+   "epigrafe": "Qué agenda nombra la pregunta"
+  },
+  {
+   "id": "t6-rev-c-025",
+   "anverso": "¿Qué aplicación encaja en la línea cuántica preguntada en la reserva de mayo?",
+   "reverso": "Sensórica y metrología. La pregunta identifica demostrar el impacto de la sensórica y la metrología cuánticas como prioridad de esa estrategia.",
+   "epigrafe": "Qué agenda nombra la pregunta"
+  }
+ ]
+}

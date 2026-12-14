@@ -430,3 +430,17 @@ Al encender, el firmware hace el **POST** (autodiagnóstico; avisa de errores co
 - **Flynn** clasifica **arquitecturas de computadoras paralelas**, no patrones de diseño ni controladores.
 - **UTF-8** usa de 1 a 4 bytes (no 1 o 2) y es compatible con ASCII. ASCII es de **7 bits**.
 - **Complemento a 2** tiene un solo cero y el rango es asimétrico: con 8 bits, de −128 a +127.
+
+## Práctica de examen y ampliación
+
+**Caso de ocho bits.** `A5` en hexadecimal da `10100101`. Sin signo vale 128 + 32 + 4 + 1 = 165. En complemento a dos, al ser uno el bit alto, resta 256 y obtienes −91. Con ocho bits el rango es de −128 a 127. La suma de 127 y 1 desborda con signo aunque quepa el patrón binario.
+
+**CPU.** El PC contiene en el modelo básico la dirección de la próxima instrucción y el IR la instrucción en curso. La unidad de control la decodifica y la ALU opera. Distingue bus de datos, direcciones y control. Si hay 24 líneas de dirección y se direcciona por byte, hay 2²⁴ bytes, 16 MiB. Si cada posición contiene cuatro bytes, 64 MiB. En Flynn, una instrucción sobre muchos datos es SIMD y varios flujos independientes son MIMD. El rendimiento real de una CPU no se deduce únicamente de los GHz.
+
+## Caso resuelto · Capacidad frente a velocidad
+
+**Pregunta.** Una máquina tiene 24 bits de dirección, direcciona bytes y su bus de datos mide 32 bits. ¿Puede direccionar 16 o 64 MiB?
+
+**Razonamiento.** Hay 2 elevado a 24 direcciones de un byte, es decir, 16 MiB. El bus de datos de 32 bits permite transferir cuatro bytes por transferencia completa. No multiplica el número de direcciones.
+
+**Si cambia el enunciado.** Si cada dirección designa una palabra de 32 bits, la capacidad sí sube a 64 MiB. Para identificar registros, el de instrucción guarda la instrucción actual y el contador de programa señala la siguiente dirección en el modelo básico.

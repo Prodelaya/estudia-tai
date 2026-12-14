@@ -4032,6 +4032,30 @@
    "explicacion": "El **hash** dispersa los registros: acceder por clave es rápido, pero **no mantiene ningún orden**, así que un listado ordenado exige leerlo todo y ordenar.",
    "epigrafe": "Organización de ficheros",
    "dificultad": 2
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Una ruta tiene aristas de coste 2, 4 y 7 sin negativos. ¿Qué garantiza distancias mínimas desde un origen?",
+   "ctx": "Un servicio de reparto relaciona oficinas mediante un grafo ponderado.",
+   "op": {
+    "a": "Dijkstra",
+    "b": "Búsqueda en profundidad sin pesos",
+    "c": "Ordenación rápida",
+    "d": "Pila LIFO sin costes"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "BFS por sí sola minimiza el número de aristas. Dijkstra incorpora el coste acumulado.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t12-rev-n-001",
+   "estilo": "supuesto"
   }
  ],
  "tarjetas": [
@@ -4286,6 +4310,12 @@
    "anverso": "AV1 y AVIF",
    "reverso": "AV1: códec de vídeo libre de AOMedia (2018). AVIF: imagen basada en AV1.",
    "epigrafe": "Formatos de información y ficheros"
+  },
+  {
+   "id": "t12-rev-c-001",
+   "anverso": "Una ruta tiene aristas de coste 2, 4 y 7 sin negativos. ¿Qué garantiza distancias mínimas desde un origen?",
+   "reverso": "Dijkstra. BFS por sí sola minimiza el número de aristas. Dijkstra incorpora el coste acumulado.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [

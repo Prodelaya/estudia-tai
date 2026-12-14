@@ -1,0 +1,1411 @@
+{
+ "tema": 2,
+ "generado": "2026-12-13",
+ "preguntas": [
+  {
+   "tipo": "historica",
+   "ref": "LI2025-ej1-04",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 4
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Cuáles son las funciones que el artículo 66 de la Constitución Española de 1978 atribuye directamente a las Cortes Generales?",
+   "ctx": null,
+   "op": {
+    "a": "Ejercer la potestad legislativa del Estado, aprobar los Presupuestos y controlar la acción del Gobierno.",
+    "b": "Elegir al Presidente del Gobierno, aprobar los Presupuestos y ratificar los tratados internacionales.",
+    "c": "Dictar decretos-leyes, aprobar los Presupuestos y controlar la acción del Gobierno.",
+    "d": "Ejercer la potestad legislativa del Estado, nombrar al Defensor del Pueblo y elegir a los magistrados del Tribunal Supremo."
+   },
+   "ok": "a",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · Ejercer la potestad legislativa del Estado, aprobar los Presupuestos y controlar la acción del Gobierno.\n\nLas Cortes legislan, aprueban los Presupuestos y controlan al Gobierno. El Gobierno elabora el proyecto de Presupuestos (arts. 66 y 134 CE).",
+   "epigrafe": "Qué hace cada Cámara",
+   "dificultad": 2,
+   "id": "t2-rev-h-001"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025ext-ej1-03",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 3,
+    "conv": "extraordinaria"
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según establece el artículo 66 de la Constitución Española de 1978, las Cortes Generales están formadas por:",
+   "ctx": null,
+   "op": {
+    "a": "El Congreso de los Diputados y el Senado.",
+    "b": "El Congreso de los Diputados, el Senado y el Gobierno.",
+    "c": "El Congreso de los Senadores y Diputados.",
+    "d": "El Congreso de los Diputados, el Senado y el Consejo de Estado."
+   },
+   "ok": "a",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · El Congreso de los Diputados y el Senado.\n\nEl art. 66.1 CE establece la composición bicameral. El Gobierno y el Tribunal Constitucional no integran las Cortes.",
+   "epigrafe": "Qué hace cada Cámara",
+   "dificultad": 2,
+   "id": "t2-rev-h-002"
+  },
+  {
+   "tipo": "historica",
+   "ref": null,
+   "origen": {
+    "anio": 2019,
+    "parte": "ej1",
+    "n": 4
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según el artículo 68 de la Constitución Española, indique de cuántos diputados se compone el Congreso:",
+   "ctx": null,
+   "op": {
+    "a": "De un mínimo de 250 y de un máximo de 350.",
+    "b": "De un mínimo de 300 y de un máximo de 400.",
+    "c": "De un mínimo de 300 y de un máximo de 350.",
+    "d": "De un mínimo de 350 y de un máximo de 400."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · De un mínimo de 300 y de un máximo de 400.\n\nEl art. 68 CE fija límites de 300 y 400. La ley electoral concreta 350.",
+   "epigrafe": "Qué hace cada Cámara",
+   "dificultad": 2,
+   "id": "t2-rev-h-003"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2022-ej1-03",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 3
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según el artículo 68 de la CE, ¿cuál es la circunscripción electoral en nuestro sistema electoral?",
+   "ctx": null,
+   "op": {
+    "a": "La provincia.",
+    "b": "El municipio.",
+    "c": "La Comunidad Autónoma.",
+    "d": "Distrito Municipal."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · La provincia.\n\nArt. 68.2. Ceuta y Melilla eligen un diputado cada una.",
+   "epigrafe": "Qué hace cada Cámara",
+   "dificultad": 2,
+   "id": "t2-rev-h-004"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025ext-ej1-04",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 4,
+    "conv": "extraordinaria"
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Qué establece la Constitución Española de 1978 sobre el mandato imperativo de los miembros de las Cortes Generales?",
+   "ctx": null,
+   "op": {
+    "a": "Los miembros de las Cortes Generales están ligados por el mandato imperativo de sus grupos parlamentarios.",
+    "b": "El mandato imperativo es obligatorio en las votaciones sobre reformas constitucionales.",
+    "c": "El mandato imperativo solo se prohíbe para los Senadores, no para los Diputados.",
+    "d": "Los miembros de las Cortes Generales no estarán ligados por mandato imperativo."
+   },
+   "ok": "d",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · Los miembros de las Cortes Generales no estarán ligados por mandato imperativo.\n\nEl voto es personal e indelegable y el mandato imperativo está prohibido.",
+   "epigrafe": "Qué hace cada Cámara",
+   "dificultad": 2,
+   "id": "t2-rev-h-005"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2008-ej1-I-II-02",
+   "origen": {
+    "anio": 2008,
+    "parte": "ej1",
+    "n": 2
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Señale la afirmación correcta. Las Cámaras funcionarán en:",
+   "ctx": null,
+   "op": {
+    "a": "Consejo y por Comisiones.",
+    "b": "Pleno, Salas y por Comisiones.",
+    "c": "Pleno a instancia del Presidente del Congreso.",
+    "d": "Pleno y por Comisiones."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · Pleno y por Comisiones.\n\nEl art. 72 atribuye esos poderes al presidente de cada Cámara. Las Cámaras funcionan en Pleno y comisiones (art. 75).",
+   "epigrafe": "Qué hace cada Cámara",
+   "dificultad": 2,
+   "id": "t2-rev-h-006"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-02",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 2
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Cuál de las siguientes afirmaciones es correcta en referencia a las Cortes Generales:",
+   "ctx": null,
+   "op": {
+    "a": "Las Cortes Generales ejercen la potestad ejecutiva del Estado, aprueban sus Presupuestos, controlan la acción del Gobierno y tienen las demás competencias que les atribuya la Constitución.",
+    "b": "El Congreso se compone de un mínimo de 200 y un máximo de 400 Diputados.",
+    "c": "Los Presidentes de las Cámaras ejercen en nombre de las mismas todos los poderes administrativos y facultades de policía en el interior de sus respectivas sedes.",
+    "d": "Se podrá ser miembro de las dos Cámaras simultáneamente siempre que sean elegidos por sufragio universal, libre, igual, directo y secreto, en los términos que establezca la ley."
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · Los Presidentes de las Cámaras ejercen en nombre de las mismas todos los poderes administrativos y facultades de policía en el interior de sus respectivas sedes.\n\nEl art. 72 atribuye esos poderes al presidente de cada Cámara. Las Cámaras funcionan en Pleno y comisiones (art. 75).",
+   "epigrafe": "Qué hace cada Cámara",
+   "dificultad": 2,
+   "id": "t2-rev-h-007"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025-ej1-03",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 3
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Cuál de las siguientes afirmaciones sobre la Diputación Permanente es correcta, según el artículo 78 de la Constitución Española de 1978?",
+   "ctx": null,
+   "op": {
+    "a": "Cada Cámara contará con una Diputación Permanente de al menos quince miembros, elegidos por sufragio directo de entre los parlamentarios de cada grupo.",
+    "b": "La Diputación Permanente del Congreso será presidida por el Presidente del Senado, y la del Senado por el Presidente del Congreso.",
+    "c": "En cada Cámara habrá una Diputación Permanente compuesta de un mínimo de veintiún miembros, que representarán a los grupos parlamentarios en proporción a su importancia numérica.",
+    "d": "La Diputación Permanente solo puede ejercer sus funciones durante los períodos entre sesiones ordinarias, quedando suspendidas en caso de disolución de las Cámaras."
+   },
+   "ok": "c",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · En cada Cámara habrá una Diputación Permanente compuesta de un mínimo de veintiún miembros, que representarán a los grupos parlamentarios en proporción a su importancia numérica.\n\nArt. 78. Hay una por Cámara con al menos 21 miembros y representación proporcional.",
+   "epigrafe": "Diputación Permanente y garantías parlamentarias",
+   "dificultad": 2,
+   "id": "t2-rev-h-008"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2022-ej1-05",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 5
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "De acuerdo con el artículo 78 de la CE, expirado el mandato de las Cortes Generales o en caso de disolución de las mismas, las Diputaciones Permanentes seguirán ejerciendo sus funciones hasta:",
+   "ctx": null,
+   "op": {
+    "a": "La celebración de las elecciones.",
+    "b": "La proclamación de los resultados electorales definitivos.",
+    "c": "La elección de los nuevos presidentes de cada una de las Cámaras de las Cortes Generales.",
+    "d": "La constitución de las nuevas Cortes Generales."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · La constitución de las nuevas Cortes Generales.\n\nLa constitución de las nuevas Cortes marca el final, no el día de la votación.",
+   "epigrafe": "Diputación Permanente y garantías parlamentarias",
+   "dificultad": 2,
+   "id": "t2-rev-h-009"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2024-ej1-05",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 5
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según el artículo 71 de la Constitución Española de 1978, ¿quién es el competente en las causas contra Diputados y Senadores?",
+   "ctx": null,
+   "op": {
+    "a": "Sala de lo Penal del Tribunal Constitucional.",
+    "b": "Sala de lo Contencioso Administrativo del Tribunal Supremo.",
+    "c": "Sala de lo Penal del Tribunal Supremo.",
+    "d": "Sala de lo Civil del Tribunal Supremo."
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · Sala de lo Penal del Tribunal Supremo.\n\nArt. 71. Aforamiento determina tribunal. Inmunidad determina las garantías procesales.",
+   "epigrafe": "Diputación Permanente y garantías parlamentarias",
+   "dificultad": 2,
+   "id": "t2-rev-h-010"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2024-ej1-06",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 6
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según el Título III \"De las Cortes Generales\" de la Constitución Española de 1978, las Cámaras podrán:",
+   "ctx": null,
+   "op": {
+    "a": "Recibir peticiones individuales y colectivas, siempre por escrito, quedando prohibida la presentación directa por manifestaciones ciudadanas.",
+    "b": "Delegar en las Comisiones Legislativas Permanentes la aprobación de proyectos o proposiciones de ley relativas a los Presupuestos Generales del Estado.",
+    "c": "Reunirse en sesión extraordinaria a petición de la mayoría simple de los miembros de cualquiera de las Cámaras.",
+    "d": "Nombrar conjuntamente Comisiones de Investigación sobre asuntos de interés público. Sus conclusiones serán vinculantes para los Tribunales."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · Recibir peticiones individuales y colectivas, siempre por escrito, quedando prohibida la presentación directa por manifestaciones ciudadanas.\n\nEl art. 77 admite peticiones individuales y colectivas por escrito y excluye la entrega directa por manifestaciones.",
+   "epigrafe": "Diputación Permanente y garantías parlamentarias",
+   "dificultad": 2,
+   "id": "t2-rev-h-011"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-05",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 5
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿De qué plazo dispone el Senado para vetar o enmendar un proyecto de ley?",
+   "ctx": null,
+   "op": {
+    "a": "40 días.",
+    "b": "Un mes.",
+    "c": "20 días o un mes, en función de lo que disponga el Congreso.",
+    "d": "2 meses."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · 2 meses.\n\nEl plazo ordinario de dos meses se reduce a veinte días naturales en el supuesto del art. 90.3.",
+   "epigrafe": "Cómo se aprueba una ley",
+   "dificultad": 2,
+   "id": "t2-rev-h-012"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-01",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 1
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según la Constitución Española, en relación con las leyes orgánicas:",
+   "ctx": null,
+   "op": {
+    "a": "La derogación de una ley orgánica requiere el voto favorable de la mayoría absoluta de los miembros del Senado.",
+    "b": "Será una ley orgánica la que regulará las condiciones y el procedimiento de las distintas modalidades de referéndum previstas en esta Constitución.",
+    "c": "En caso de extraordinaria y urgente necesidad, el Gobierno podrá dictar disposiciones legislativas provisionales que tomarán la forma de leyes orgánicas.",
+    "d": "Son las relativas al desarrollo de los derechos humanos y de las libertades privadas, las que aprueben los Estatutos de Autonomía y el régimen electoral general y las demás previstas en la Constitución."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · Será una ley orgánica la que regulará las condiciones y el procedimiento de las distintas modalidades de referéndum previstas en esta Constitución.\n\nEs reserva expresa del art. 92.3. La votación final de conjunto requiere mayoría absoluta del Congreso.",
+   "epigrafe": "Cómo se aprueba una ley",
+   "dificultad": 2,
+   "id": "t2-rev-h-013"
+  },
+  {
+   "tipo": "historica",
+   "ref": null,
+   "origen": {
+    "anio": 2019,
+    "parte": "ej1",
+    "n": 10
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según lo establecido en el artículo 82 de la Constitución Española, cuando se trate de refundir varios textos legales en uno solo, la delegación legislativa de las Cortes Generales en el Gobierno deberá otorgarse mediante:",
+   "ctx": null,
+   "op": {
+    "a": "Una Ley de Bases.",
+    "b": "Una Ley Orgánica.",
+    "c": "Una Ley Ordinaria.",
+    "d": "Un Decreto Legislativo."
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · Una Ley Ordinaria.\n\nArt. 82. Las bases se usan para articular. Para refundir se delega mediante ley ordinaria. El resultado es decreto legislativo.",
+   "epigrafe": "Cómo se aprueba una ley",
+   "dificultad": 2,
+   "id": "t2-rev-h-014"
+  },
+  {
+   "tipo": "historica",
+   "ref": null,
+   "origen": {
+    "anio": 2019,
+    "parte": "ej1",
+    "n": 3
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según el artículo 159 de la Constitución Española, el Tribunal Constitucional se compone de:",
+   "ctx": null,
+   "op": {
+    "a": "Doce miembros nombrados por el Rey; de ellos, tres serán a propuesta del Congreso por mayoría de tres quintos de sus miembros.",
+    "b": "Doce miembros nombrados por el Rey; de ellos, cuatro serán a propuesta del Congreso por mayoría de tres quintos de sus miembros.",
+    "c": "Dieciséis miembros nombrados por el Rey; de ellos, cuatro serán a propuesta del Congreso por mayoría de tres quintos de sus miembros.",
+    "d": "Dieciséis miembros nombrados por el Rey; de ellos, tres serán a propuesta del Congreso por mayoría de tres quintos de sus miembros."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · Doce miembros nombrados por el Rey; de ellos, cuatro serán a propuesta del Congreso por mayoría de tres quintos de sus miembros.\n\nDe los doce nombrados por el Rey, Congreso y Senado proponen cuatro cada uno por tres quintos. Gobierno y CGPJ proponen dos cada uno.",
+   "epigrafe": "Tribunal Constitucional",
+   "dificultad": 2,
+   "id": "t2-rev-h-015"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2016-ej1-I-II-05",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1",
+    "n": 5
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Señale la respuesta FALSA, el Tribunal Constitucional se compone de 12 miembros nombrados por el Rey, de ellos:",
+   "ctx": null,
+   "op": {
+    "a": "4 a propuesta del Congreso por mayoría de tres quintos de sus miembros.",
+    "b": "4 a propuesta del Senado por mayoría de dos quintos de sus miembros.",
+    "c": "2 a propuesta del Gobierno.",
+    "d": "2 a propuesta del Consejo General del Poder Judicial."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · 4 a propuesta del Senado por mayoría de dos quintos de sus miembros.\n\nDe los doce nombrados por el Rey, Congreso y Senado proponen cuatro cada uno por tres quintos. Gobierno y CGPJ proponen dos cada uno.",
+   "epigrafe": "Tribunal Constitucional",
+   "dificultad": 2,
+   "id": "t2-rev-h-016"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-04",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 4
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según la Constitución Española, de los miembros que componen el Tribunal Constitucional, 4 de ellos son a propuesta del:",
+   "ctx": null,
+   "op": {
+    "a": "Congreso por mayoría de tres quintos de sus miembros.",
+    "b": "Senado por mayoría de dos quintos de sus miembros.",
+    "c": "Gobierno.",
+    "d": "Consejo General del Poder Judicial."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · Congreso por mayoría de tres quintos de sus miembros.\n\nDe los doce nombrados por el Rey, Congreso y Senado proponen cuatro cada uno por tres quintos. Gobierno y CGPJ proponen dos cada uno.",
+   "epigrafe": "Tribunal Constitucional",
+   "dificultad": 2,
+   "id": "t2-rev-h-017"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2015-ej1-I-II-04",
+   "origen": {
+    "anio": 2015,
+    "parte": "ej1",
+    "n": 4
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según la Constitución española en su artículo 159, los miembros del Tribunal Constitucional serán designados por un período de:",
+   "ctx": null,
+   "op": {
+    "a": "seis años y se renovarán por terceras partes cada tres.",
+    "b": "nueve años y se renovarán por terceras partes cada tres.",
+    "c": "ocho años y se renovarán por terceras partes cada dos.",
+    "d": "cuatro años y se renovarán por terceras partes cada dos."
+   },
+   "ok": "b",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · nueve años y se renovarán por terceras partes cada tres.\n\nUn tercio de doce es cuatro. El mandato individual es de nueve años.",
+   "epigrafe": "Tribunal Constitucional",
+   "dificultad": 2,
+   "id": "t2-rev-h-018"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2024-ej1-07",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 7
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según lo establecido en el artículo 159 de la Constitución Española de 1978, los miembros del Tribunal Constitucional serán designados por períodos de:",
+   "ctx": null,
+   "op": {
+    "a": "9 años y se renovarán por terceras partes cada 3.",
+    "b": "9 años y se renovarán por terceras partes cada 2.",
+    "c": "6 años y se renovarán por terceras partes cada 3.",
+    "d": "6 años y se renovarán por terceras partes cada 2."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · 9 años y se renovarán por terceras partes cada 3.\n\nUn tercio de doce es cuatro. El mandato individual es de nueve años.",
+   "epigrafe": "Tribunal Constitucional",
+   "dificultad": 2,
+   "id": "t2-rev-h-019"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-07",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 7
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Señale cuál de las siguientes competencias, NO pertenecen al Tribunal Constitucional:",
+   "ctx": null,
+   "op": {
+    "a": "Recurso previo de inconstitucionalidad.",
+    "b": "Recurso contra disposiciones reglamentarias.",
+    "c": "Recurso de amparo.",
+    "d": "Impugnaciones del artículo 161 de la Constitución."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · Recurso contra disposiciones reglamentarias.\n\nEl recurso de inconstitucionalidad se dirige contra leyes y disposiciones con fuerza de ley. No confundas el control ordinario con el conflicto competencial.",
+   "epigrafe": "Tribunal Constitucional",
+   "dificultad": 2,
+   "id": "t2-rev-h-020"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025ext-ej1-05",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 5,
+    "conv": "extraordinaria"
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Según el artículo 161 de la Constitución Española de 1978, cuando el Gobierno impugna ante el Tribunal Constitucional una disposición adoptada por los órganos de una Comunidad Autónoma, ¿qué efecto produce dicha impugnación y en qué plazo debe resolverla el Tribunal?",
+   "ctx": null,
+   "op": {
+    "a": "Produce la suspensión automática de la disposición impugnada; el Tribunal Constitucional deberá ratificarla o levantarla en un plazo no superior a seis meses.",
+    "b": "No produce suspensión automática; el Tribunal Constitucional puede acordarla cautelarmente a petición fundada del Gobierno.",
+    "c": "Produce la suspensión de la disposición o resolución recurrida; el Tribunal Constitucional deberá ratificarla o levantarla en un plazo no superior a cinco meses.",
+    "d": "Produce la suspensión cautelar solo si el Tribunal Constitucional la ratifica expresamente en el plazo de tres meses."
+   },
+   "ok": "c",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · Produce la suspensión de la disposición o resolución recurrida; el Tribunal Constitucional deberá ratificarla o levantarla en un plazo no superior a cinco meses.\n\nLa impugnación por el Gobierno en ese cauce suspende la disposición o resolución autonómica y obliga al TC a pronunciarse sobre la suspensión.",
+   "epigrafe": "Tribunal Constitucional",
+   "dificultad": 2,
+   "id": "t2-rev-h-021"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-06",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 6
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Contra las sentencias del Tribunal Constitucional:",
+   "ctx": null,
+   "op": {
+    "a": "Cabe recurso de casación en interés de ley.",
+    "b": "Cabe recurso para la unificación de la doctrina.",
+    "c": "No cabe recurso alguno.",
+    "d": "Cabe recurso especial de apelación ante el Tribunal Supremo, en los casos establecidos por la ley."
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · No cabe recurso alguno.\n\nEl art. 164 remite a la publicación en el BOE. Las sentencias del TC no son recurribles.",
+   "epigrafe": "Tribunal Constitucional",
+   "dificultad": 2,
+   "id": "t2-rev-h-022"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2016-ej1-I-II-04",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1",
+    "n": 4
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Respecto al artículo 54 de la Constitución española de 1978 y la figura del Defensor del Pueblo, señale la sentencia INCORRECTA:",
+   "ctx": null,
+   "op": {
+    "a": "Tiene como misión la vigilancia y defensa de los derechos del Título I de la Constitución española.",
+    "b": "Una ley orgánica regulará la institución del Defensor del Pueblo.",
+    "c": "Es un órgano de la Administración pública española.",
+    "d": "Supervisa la actividad de la Administración."
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · Es un órgano de la Administración pública española.\n\nEs alto comisionado de las Cortes. Supervisa la Administración y no es un órgano de la Administración supervisada.",
+   "epigrafe": "Defensor del Pueblo",
+   "dificultad": 2,
+   "id": "t2-rev-h-023"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2022-ej1-19",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 19
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "La CE regula la institución del Defensor del Pueblo como:",
+   "ctx": null,
+   "op": {
+    "a": "Alto comisionado del Congreso de los Diputados.",
+    "b": "Alto comisionado de las Cortes Generales.",
+    "c": "Alto comisionado del Poder judicial.",
+    "d": "Alto comisionado del Gobierno de la nación."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · Alto comisionado de las Cortes Generales.\n\nEs alto comisionado de las Cortes. Supervisa la Administración y no es un órgano de la Administración supervisada.",
+   "epigrafe": "Defensor del Pueblo",
+   "dificultad": 2,
+   "id": "t2-rev-h-024"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2024-ej1-04",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 4
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Quién puede ser elegido Defensor del Pueblo, según la Ley Orgánica 3/1981, de 6 de abril?",
+   "ctx": null,
+   "op": {
+    "a": "Cualquier Magistrado elegido por las Cortes Generales.",
+    "b": "Cualquier Senador elegido por las Cortes Generales.",
+    "c": "Cualquier persona que se encuentre en el pleno disfrute de sus derechos civiles.",
+    "d": "Cualquier español mayor de edad que se encuentre en el pleno disfrute de sus derechos civiles y políticos."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · Cualquier español mayor de edad que se encuentre en el pleno disfrute de sus derechos civiles y políticos.\n\nEl art. 3 de la LO 3/1981 establece los requisitos personales. Diferéncialos de los de un magistrado del TC.",
+   "epigrafe": "Defensor del Pueblo",
+   "dificultad": 2,
+   "id": "t2-rev-h-025"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Quién aprueba los Presupuestos Generales del Estado?",
+   "ctx": null,
+   "op": {
+    "a": "Las Cortes Generales",
+    "b": "El Gobierno por decreto",
+    "c": "El Senado en exclusiva",
+    "d": "La Diputación Permanente del Congreso"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El Gobierno los elabora. Congreso y Senado integran las Cortes, que legislan, aprueban los presupuestos y controlan al Gobierno (arts. 66 y 134).",
+   "epigrafe": "Qué hace cada Cámara",
+   "dificultad": 2,
+   "id": "t2-rev-n-001"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuántos escaños fija la LOREG para el Congreso?",
+   "ctx": null,
+   "op": {
+    "a": "400",
+    "b": "365",
+    "c": "300",
+    "d": "350"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El art. 68 CE fija límites de 300 y 400. La ley electoral concreta 350.",
+   "epigrafe": "Qué hace cada Cámara",
+   "dificultad": 2,
+   "id": "t2-rev-n-002"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuál es la circunscripción ordinaria del Congreso?",
+   "ctx": null,
+   "op": {
+    "a": "Provincia",
+    "b": "Municipio",
+    "c": "Comunidad autónoma",
+    "d": "Partido judicial"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Art. 68.2. Ceuta y Melilla eligen un diputado cada una.",
+   "epigrafe": "Qué hace cada Cámara",
+   "dificultad": 2,
+   "id": "t2-rev-n-003"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuántos senadores designa una comunidad con 3,2 millones de habitantes?",
+   "ctx": null,
+   "op": {
+    "a": "4",
+    "b": "3",
+    "c": "5",
+    "d": "6"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Se suma uno fijo a otro por millón completo. No incluyas aquí los de elección provincial.",
+   "epigrafe": "Qué hace cada Cámara",
+   "dificultad": 2,
+   "id": "t2-rev-n-004"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué isla elige senador propio tras la reforma de 2026 que separa su circunscripción de Ibiza?",
+   "ctx": null,
+   "op": {
+    "a": "Formentera",
+    "b": "Lanzarote",
+    "c": "Tenerife",
+    "d": "Mallorca"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La reforma del art. 69.3 afecta a la anterior agrupación Ibiza-Formentera.",
+   "epigrafe": "Qué hace cada Cámara",
+   "dificultad": 2,
+   "id": "t2-rev-n-005"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Puede imponerse al diputado un mandato imperativo?",
+   "ctx": null,
+   "op": {
+    "a": "Sí, por sus votantes",
+    "b": "No, por el art. 67",
+    "c": "Sí, si lo autoriza la Mesa",
+    "d": "Sí, por su grupo"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El voto es personal e indelegable y el mandato imperativo está prohibido.",
+   "epigrafe": "Qué hace cada Cámara",
+   "dificultad": 2,
+   "id": "t2-rev-n-006"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Quién ejerce los poderes de policía en la sede parlamentaria en nombre de la Cámara?",
+   "ctx": null,
+   "op": {
+    "a": "El Gobierno",
+    "b": "El Defensor",
+    "c": "El TC",
+    "d": "Su presidente"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El art. 72 atribuye esos poderes al presidente de cada Cámara. Las Cámaras funcionan en Pleno y comisiones (art. 75).",
+   "epigrafe": "Qué hace cada Cámara",
+   "dificultad": 2,
+   "id": "t2-rev-n-007"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Es válida una Diputación Permanente de 20 miembros más el presidente, 21 en total, por su tamaño?",
+   "ctx": null,
+   "op": {
+    "a": "No, exige exactamente 20",
+    "b": "No, exige 25",
+    "c": "Sí, llega al mínimo",
+    "d": "No, exige 30"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Art. 78. Hay una por Cámara con al menos 21 miembros y representación proporcional.",
+   "epigrafe": "Diputación Permanente y garantías parlamentarias",
+   "dificultad": 2,
+   "id": "t2-rev-n-008"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Se han celebrado elecciones y aún no se han constituido las Cortes. ¿Quién conserva sus funciones de continuidad?",
+   "ctx": null,
+   "op": {
+    "a": "El Gobierno en funciones exclusivamente",
+    "b": "La Diputación Permanente saliente",
+    "c": "La Mesa electoral central",
+    "d": "Los nuevos grupos"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La constitución de las nuevas Cortes marca el final, no el día de la votación.",
+   "epigrafe": "Diputación Permanente y garantías parlamentarias",
+   "dificultad": 2,
+   "id": "t2-rev-n-009"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué órgano conoce de las causas penales contra senadores?",
+   "ctx": null,
+   "op": {
+    "a": "Tribunal Constitucional",
+    "b": "Sala de lo Civil del Supremo",
+    "c": "Sala de lo Penal del Tribunal Supremo",
+    "d": "Audiencia Nacional"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Art. 71. Aforamiento determina tribunal. Inmunidad determina las garantías procesales.",
+   "epigrafe": "Diputación Permanente y garantías parlamentarias",
+   "dificultad": 2,
+   "id": "t2-rev-n-010"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cómo puede llegar una petición colectiva a las Cámaras?",
+   "ctx": null,
+   "op": {
+    "a": "Solo a través del Gobierno",
+    "b": "Por escrito",
+    "c": "Por entrega directa de una manifestación",
+    "d": "Solo oralmente"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El art. 77 admite peticiones individuales y colectivas por escrito y excluye la entrega directa por manifestaciones.",
+   "epigrafe": "Diputación Permanente y garantías parlamentarias",
+   "dificultad": 2,
+   "id": "t2-rev-n-011"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuándo cabe detener a un diputado durante su mandato según el art. 71?",
+   "ctx": null,
+   "op": {
+    "a": "Delito flagrante",
+    "b": "Cuando lo autorice el partido",
+    "c": "Cualquier denuncia",
+    "d": "Tras una pregunta parlamentaria"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La detención en flagrancia y el permiso para inculpar o procesar son garantías distintas.",
+   "epigrafe": "Diputación Permanente y garantías parlamentarias",
+   "dificultad": 2,
+   "id": "t2-rev-n-012"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿De cuánto tiempo dispone el Senado ante un proyecto declarado urgente por el Gobierno?",
+   "ctx": null,
+   "op": {
+    "a": "30 días naturales",
+    "b": "20 días naturales",
+    "c": "15 días hábiles",
+    "d": "20 días hábiles"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El plazo ordinario de dos meses se reduce a veinte días naturales en el supuesto del art. 90.3.",
+   "epigrafe": "Cómo se aprueba una ley",
+   "dificultad": 2,
+   "id": "t2-rev-n-013"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué mayoría exige el veto del Senado?",
+   "ctx": null,
+   "op": {
+    "a": "Simple",
+    "b": "Tres quintos",
+    "c": "Dos tercios",
+    "d": "Absoluta"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El veto requiere motivación y mayoría absoluta. El Congreso puede levantarlo por simple tras dos meses.",
+   "epigrafe": "Cómo se aprueba una ley",
+   "dificultad": 2,
+   "id": "t2-rev-n-014"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué instrumento regula las modalidades constitucionales de referéndum?",
+   "ctx": null,
+   "op": {
+    "a": "Decreto legislativo",
+    "b": "Reglamento parlamentario",
+    "c": "Ley orgánica",
+    "d": "Ley ordinaria"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Es reserva expresa del art. 92.3. La votación final de conjunto requiere mayoría absoluta del Congreso.",
+   "epigrafe": "Cómo se aprueba una ley",
+   "dificultad": 2,
+   "id": "t2-rev-n-015"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Para autorizar al Gobierno a redactar un texto articulado, ¿qué se aprueba?",
+   "ctx": null,
+   "op": {
+    "a": "Ley de bases",
+    "b": "Ley ordinaria de refundición",
+    "c": "Resolución de la Mesa",
+    "d": "Decreto ley"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Art. 82. Las bases se usan para articular. Para refundir se delega mediante ley ordinaria. El resultado es decreto legislativo.",
+   "epigrafe": "Cómo se aprueba una ley",
+   "dificultad": 2,
+   "id": "t2-rev-n-016"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Quién decide sobre la convalidación de un decreto ley?",
+   "ctx": null,
+   "op": {
+    "a": "TC",
+    "b": "Congreso",
+    "c": "Senado",
+    "d": "Ambas Cámaras en sesión conjunta"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El art. 86 prevé un pronunciamiento del Congreso dentro de los 30 días siguientes a la promulgación.",
+   "epigrafe": "Cómo se aprueba una ley",
+   "dificultad": 2,
+   "id": "t2-rev-n-017"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuántos magistrados del TC propone el Senado y por qué mayoría?",
+   "ctx": null,
+   "op": {
+    "a": "2 por mayoría absoluta",
+    "b": "6 por dos tercios",
+    "c": "4 por tres quintos",
+    "d": "4 por dos quintos"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "De los doce nombrados por el Rey, Congreso y Senado proponen cuatro cada uno por tres quintos. Gobierno y CGPJ proponen dos cada uno.",
+   "epigrafe": "Tribunal Constitucional",
+   "dificultad": 2,
+   "id": "t2-rev-n-018"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuántos magistrados corresponde renovar cada tres años en el TC en situación ordinaria?",
+   "ctx": null,
+   "op": {
+    "a": "6",
+    "b": "3",
+    "c": "4",
+    "d": "12"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Un tercio de doce es cuatro. El mandato individual es de nueve años.",
+   "epigrafe": "Tribunal Constitucional",
+   "dificultad": 2,
+   "id": "t2-rev-n-019"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Quién controla ordinariamente la legalidad de un reglamento administrativo?",
+   "ctx": null,
+   "op": {
+    "a": "TC mediante recurso de inconstitucionalidad",
+    "b": "Senado",
+    "c": "Defensor mediante sentencia",
+    "d": "Jurisdicción contencioso-administrativa"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El recurso de inconstitucionalidad se dirige contra leyes y disposiciones con fuerza de ley. No confundas el control ordinario con el conflicto competencial.",
+   "epigrafe": "Tribunal Constitucional",
+   "dificultad": 2,
+   "id": "t2-rev-n-020"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Si se invoca el art. 161.2, ¿cuándo debe ratificar o levantar el TC la suspensión?",
+   "ctx": null,
+   "op": {
+    "a": "En treinta días",
+    "b": "En un máximo de cinco meses",
+    "c": "En nueve meses",
+    "d": "En veinte días"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La impugnación por el Gobierno en ese cauce suspende la disposición o resolución autonómica y obliga al TC a pronunciarse sobre la suspensión.",
+   "epigrafe": "Tribunal Constitucional",
+   "dificultad": 2,
+   "id": "t2-rev-n-021"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Desde cuándo es cosa juzgada una sentencia del TC?",
+   "ctx": null,
+   "op": {
+    "a": "Tras la apelación",
+    "b": "Día siguiente a publicarse",
+    "c": "Desde la deliberación",
+    "d": "Al mes de notificarse"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El art. 164 remite a la publicación en el BOE. Las sentencias del TC no son recurribles.",
+   "epigrafe": "Tribunal Constitucional",
+   "dificultad": 2,
+   "id": "t2-rev-n-022"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿A quién rinde cuentas el Defensor del Pueblo?",
+   "ctx": null,
+   "op": {
+    "a": "Cortes Generales",
+    "b": "Tribunal Supremo",
+    "c": "CGPJ",
+    "d": "Consejo de Ministros"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Es alto comisionado de las Cortes. Supervisa la Administración y no es un órgano de la Administración supervisada.",
+   "epigrafe": "Defensor del Pueblo",
+   "dificultad": 2,
+   "id": "t2-rev-n-023"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuál es un requisito para ser elegido Defensor del Pueblo?",
+   "ctx": null,
+   "op": {
+    "a": "Ser español mayor de edad con plenitud de derechos civiles y políticos",
+    "b": "Tener 15 años de ejercicio jurídico",
+    "c": "Haber sido juez",
+    "d": "Ser senador en activo"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El art. 3 de la LO 3/1981 establece los requisitos personales. Diferéncialos de los de un magistrado del TC.",
+   "epigrafe": "Defensor del Pueblo",
+   "dificultad": 2,
+   "id": "t2-rev-n-024"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "En la fase de sucesivas propuestas, ¿qué mayoría basta en el Senado para el Defensor?",
+   "ctx": null,
+   "op": {
+    "a": "Un tercio",
+    "b": "Dos tercios",
+    "c": "Absoluta",
+    "d": "Simple"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Se mantienen los tres quintos del Congreso. Inicialmente el Senado también requiere tres quintos.",
+   "epigrafe": "Defensor del Pueblo",
+   "dificultad": 2,
+   "id": "t2-rev-n-025"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "t2-rev-c-001",
+   "anverso": "¿Quién aprueba los Presupuestos Generales del Estado?",
+   "reverso": "Las Cortes Generales. El Gobierno los elabora. Congreso y Senado integran las Cortes, que legislan, aprueban los presupuestos y controlan al Gobierno (arts. 66 y 134).",
+   "epigrafe": "Qué hace cada Cámara"
+  },
+  {
+   "id": "t2-rev-c-002",
+   "anverso": "¿Cuántos escaños fija la LOREG para el Congreso?",
+   "reverso": "350. El art. 68 CE fija límites de 300 y 400. La ley electoral concreta 350.",
+   "epigrafe": "Qué hace cada Cámara"
+  },
+  {
+   "id": "t2-rev-c-003",
+   "anverso": "¿Cuál es la circunscripción ordinaria del Congreso?",
+   "reverso": "Provincia. Art. 68.2. Ceuta y Melilla eligen un diputado cada una.",
+   "epigrafe": "Qué hace cada Cámara"
+  },
+  {
+   "id": "t2-rev-c-004",
+   "anverso": "¿Cuántos senadores designa una comunidad con 3,2 millones de habitantes?",
+   "reverso": "4. Se suma uno fijo a otro por millón completo. No incluyas aquí los de elección provincial.",
+   "epigrafe": "Qué hace cada Cámara"
+  },
+  {
+   "id": "t2-rev-c-005",
+   "anverso": "¿Qué isla elige senador propio tras la reforma de 2026 que separa su circunscripción de Ibiza?",
+   "reverso": "Formentera. La reforma del art. 69.3 afecta a la anterior agrupación Ibiza-Formentera.",
+   "epigrafe": "Qué hace cada Cámara"
+  },
+  {
+   "id": "t2-rev-c-006",
+   "anverso": "¿Puede imponerse al diputado un mandato imperativo?",
+   "reverso": "No, por el art. 67. El voto es personal e indelegable y el mandato imperativo está prohibido.",
+   "epigrafe": "Qué hace cada Cámara"
+  },
+  {
+   "id": "t2-rev-c-007",
+   "anverso": "¿Quién ejerce los poderes de policía en la sede parlamentaria en nombre de la Cámara?",
+   "reverso": "Su presidente. El art. 72 atribuye esos poderes al presidente de cada Cámara. Las Cámaras funcionan en Pleno y comisiones (art. 75).",
+   "epigrafe": "Qué hace cada Cámara"
+  },
+  {
+   "id": "t2-rev-c-008",
+   "anverso": "¿Es válida una Diputación Permanente de 20 miembros más el presidente, 21 en total, por su tamaño?",
+   "reverso": "Sí, llega al mínimo. Art. 78. Hay una por Cámara con al menos 21 miembros y representación proporcional.",
+   "epigrafe": "Diputación Permanente y garantías parlamentarias"
+  },
+  {
+   "id": "t2-rev-c-009",
+   "anverso": "Se han celebrado elecciones y aún no se han constituido las Cortes. ¿Quién conserva sus funciones de continuidad?",
+   "reverso": "La Diputación Permanente saliente. La constitución de las nuevas Cortes marca el final, no el día de la votación.",
+   "epigrafe": "Diputación Permanente y garantías parlamentarias"
+  },
+  {
+   "id": "t2-rev-c-010",
+   "anverso": "¿Qué órgano conoce de las causas penales contra senadores?",
+   "reverso": "Sala de lo Penal del Tribunal Supremo. Art. 71. Aforamiento determina tribunal. Inmunidad determina las garantías procesales.",
+   "epigrafe": "Diputación Permanente y garantías parlamentarias"
+  },
+  {
+   "id": "t2-rev-c-011",
+   "anverso": "¿Cómo puede llegar una petición colectiva a las Cámaras?",
+   "reverso": "Por escrito. El art. 77 admite peticiones individuales y colectivas por escrito y excluye la entrega directa por manifestaciones.",
+   "epigrafe": "Diputación Permanente y garantías parlamentarias"
+  },
+  {
+   "id": "t2-rev-c-012",
+   "anverso": "¿Cuándo cabe detener a un diputado durante su mandato según el art. 71?",
+   "reverso": "Delito flagrante. La detención en flagrancia y el permiso para inculpar o procesar son garantías distintas.",
+   "epigrafe": "Diputación Permanente y garantías parlamentarias"
+  },
+  {
+   "id": "t2-rev-c-013",
+   "anverso": "¿De cuánto tiempo dispone el Senado ante un proyecto declarado urgente por el Gobierno?",
+   "reverso": "20 días naturales. El plazo ordinario de dos meses se reduce a veinte días naturales en el supuesto del art. 90.3.",
+   "epigrafe": "Cómo se aprueba una ley"
+  },
+  {
+   "id": "t2-rev-c-014",
+   "anverso": "¿Qué mayoría exige el veto del Senado?",
+   "reverso": "Absoluta. El veto requiere motivación y mayoría absoluta. El Congreso puede levantarlo por simple tras dos meses.",
+   "epigrafe": "Cómo se aprueba una ley"
+  },
+  {
+   "id": "t2-rev-c-015",
+   "anverso": "¿Qué instrumento regula las modalidades constitucionales de referéndum?",
+   "reverso": "Ley orgánica. Es reserva expresa del art. 92.3. La votación final de conjunto requiere mayoría absoluta del Congreso.",
+   "epigrafe": "Cómo se aprueba una ley"
+  },
+  {
+   "id": "t2-rev-c-016",
+   "anverso": "Para autorizar al Gobierno a redactar un texto articulado, ¿qué se aprueba?",
+   "reverso": "Ley de bases. Art. 82. Las bases se usan para articular. Para refundir se delega mediante ley ordinaria. El resultado es decreto legislativo.",
+   "epigrafe": "Cómo se aprueba una ley"
+  },
+  {
+   "id": "t2-rev-c-017",
+   "anverso": "¿Quién decide sobre la convalidación de un decreto ley?",
+   "reverso": "Congreso. El art. 86 prevé un pronunciamiento del Congreso dentro de los 30 días siguientes a la promulgación.",
+   "epigrafe": "Cómo se aprueba una ley"
+  },
+  {
+   "id": "t2-rev-c-018",
+   "anverso": "¿Cuántos magistrados del TC propone el Senado y por qué mayoría?",
+   "reverso": "4 por tres quintos. De los doce nombrados por el Rey, Congreso y Senado proponen cuatro cada uno por tres quintos. Gobierno y CGPJ proponen dos cada uno.",
+   "epigrafe": "Tribunal Constitucional"
+  },
+  {
+   "id": "t2-rev-c-019",
+   "anverso": "¿Cuántos magistrados corresponde renovar cada tres años en el TC en situación ordinaria?",
+   "reverso": "4. Un tercio de doce es cuatro. El mandato individual es de nueve años.",
+   "epigrafe": "Tribunal Constitucional"
+  },
+  {
+   "id": "t2-rev-c-020",
+   "anverso": "¿Quién controla ordinariamente la legalidad de un reglamento administrativo?",
+   "reverso": "Jurisdicción contencioso-administrativa. El recurso de inconstitucionalidad se dirige contra leyes y disposiciones con fuerza de ley. No confundas el control ordinario con el conflicto competencial.",
+   "epigrafe": "Tribunal Constitucional"
+  },
+  {
+   "id": "t2-rev-c-021",
+   "anverso": "Si se invoca el art. 161.2, ¿cuándo debe ratificar o levantar el TC la suspensión?",
+   "reverso": "En un máximo de cinco meses. La impugnación por el Gobierno en ese cauce suspende la disposición o resolución autonómica y obliga al TC a pronunciarse sobre la suspensión.",
+   "epigrafe": "Tribunal Constitucional"
+  },
+  {
+   "id": "t2-rev-c-022",
+   "anverso": "¿Desde cuándo es cosa juzgada una sentencia del TC?",
+   "reverso": "Día siguiente a publicarse. El art. 164 remite a la publicación en el BOE. Las sentencias del TC no son recurribles.",
+   "epigrafe": "Tribunal Constitucional"
+  },
+  {
+   "id": "t2-rev-c-023",
+   "anverso": "¿A quién rinde cuentas el Defensor del Pueblo?",
+   "reverso": "Cortes Generales. Es alto comisionado de las Cortes. Supervisa la Administración y no es un órgano de la Administración supervisada.",
+   "epigrafe": "Defensor del Pueblo"
+  },
+  {
+   "id": "t2-rev-c-024",
+   "anverso": "¿Cuál es un requisito para ser elegido Defensor del Pueblo?",
+   "reverso": "Ser español mayor de edad con plenitud de derechos civiles y políticos. El art. 3 de la LO 3/1981 establece los requisitos personales. Diferéncialos de los de un magistrado del TC.",
+   "epigrafe": "Defensor del Pueblo"
+  },
+  {
+   "id": "t2-rev-c-025",
+   "anverso": "En la fase de sucesivas propuestas, ¿qué mayoría basta en el Senado para el Defensor?",
+   "reverso": "Absoluta. Se mantienen los tres quintos del Congreso. Inicialmente el Senado también requiere tres quintos.",
+   "epigrafe": "Defensor del Pueblo"
+  }
+ ]
+}

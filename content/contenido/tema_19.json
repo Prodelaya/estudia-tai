@@ -826,7 +826,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 18
+    "n": 19
    },
    "de": null,
    "texto": "reformulado",
@@ -853,7 +853,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 19
+    "n": 20
    },
    "de": null,
    "texto": "reformulado",
@@ -880,7 +880,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 22
+    "n": 23
    },
    "de": null,
    "texto": "reformulado",
@@ -907,7 +907,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 23
+    "n": 24
    },
    "de": null,
    "texto": "reformulado",
@@ -934,7 +934,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 24
+    "n": 25
    },
    "de": null,
    "texto": "reformulado",
@@ -961,7 +961,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 26
+    "n": 27
    },
    "de": null,
    "texto": "reformulado",
@@ -988,7 +988,8 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 30
+    "n": 1,
+    "reserva": true
    },
    "de": null,
    "texto": "reformulado",
@@ -1015,7 +1016,8 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 31
+    "n": 2,
+    "reserva": true
    },
    "de": null,
    "texto": "reformulado",
@@ -1042,7 +1044,8 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 32
+    "n": 3,
+    "reserva": true
    },
    "de": null,
    "texto": "reformulado",
@@ -1058,7 +1061,7 @@
    "clave": "claude-dudosa",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "**F#** es el lenguaje funcional-primero y **multiparadigma** (funcional, imperativo y orientado a objetos) de .NET. **G#** y **Cloos** no existen.\n\nOjo: **C# también es multiparadigma** (OO con rasgos funcionales), así que la pregunta es ambigua; se esperaba F#, el lenguaje cuya seña de identidad es ser multiparadigma.",
+   "explicacion": "**F#** es el lenguaje funcional-primero y **multiparadigma** (funcional, imperativo y orientado a objetos) de .NET. **G#** y **Cloos** no existen.\n\nOjo: **C# también es multiparadigma** (OO con rasgos funcionales), así que la pregunta es ambigua; se esperaba F#, el lenguaje cuya seña de identidad es ser multiparadigma. La reserva 3 del bloque III de 2018 se corrigió con la D.",
    "epigrafe": "10. Plataforma .NET",
    "dificultad": 3
   },
@@ -4484,6 +4487,30 @@
    "explicacion": "**Blazor Hybrid** aloja componentes Razor en una app nativa a través de un control WebView, con acceso a las APIs del dispositivo.",
    "epigrafe": "13. Interfaces de usuario en .NET",
    "dificultad": 2
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Una operación C# debe poder esperarse y devolver el número de filas. ¿Qué tipo de retorno elegirías?",
+   "ctx": "El servicio de matrícula almacena datos de forma asíncrona con .NET.",
+   "op": {
+    "a": "Task<int>",
+    "b": "int? sin tarea",
+    "c": "void",
+    "d": "Task sin resultado"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Task<int> expresa una tarea con resultado entero. El modificador async no convierte void en una tarea esperable.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t19-rev-n-001",
+   "estilo": "supuesto"
   }
  ],
  "tarjetas": [
@@ -4726,6 +4753,12 @@
    "anverso": "Logging en .NET",
    "reverso": "ILogger<T> con LogTrace, LogDebug, LogInformation, LogWarning, LogError y LogCritical. Librerías: log4net, NLog, Serilog. AOP: PostSharp.",
    "epigrafe": "15. Utilidades transversales en .NET"
+  },
+  {
+   "id": "t19-rev-c-001",
+   "anverso": "Una operación C# debe poder esperarse y devolver el número de filas. ¿Qué tipo de retorno elegirías?",
+   "reverso": "Task<int>. Task<int> expresa una tarea con resultado entero. El modificador async no convierte void en una tarea esperable.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [

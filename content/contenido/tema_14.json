@@ -3181,6 +3181,30 @@
    "explicacion": "Un **objeto-relacional** amplía el modelo relacional con tipos de usuario, herencia y colecciones (SQL:1999). Oracle y PostgreSQL lo son.",
    "epigrafe": "5. SGBD orientados a objetos",
    "dificultad": 3
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Repites un filtro y aparece una fila recién insertada por otra transacción confirmada. ¿Cómo se llama?",
+   "ctx": "Dos usuarios consultan y modifican simultáneamente el inventario.",
+   "op": {
+    "a": "Lectura sucia",
+    "b": "Interbloqueo",
+    "c": "Pérdida de actualización",
+    "d": "Fantasma"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Ha cambiado el conjunto que satisface el predicado. No se leyó información sin confirmar.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t14-rev-n-001",
+   "estilo": "supuesto"
   }
  ],
  "tarjetas": [
@@ -3453,6 +3477,12 @@
    "anverso": "MongoDB en datos",
    "reverso": "Documentos **BSON** en colecciones; `_id` con ObjectId de 12 bytes; replica sets y sharding; transacciones ACID multidocumento desde la **4.0** (4.2 en clústeres fragmentados).",
    "epigrafe": "6. Bases de datos NoSQL"
+  },
+  {
+   "id": "t14-rev-c-001",
+   "anverso": "Repites un filtro y aparece una fila recién insertada por otra transacción confirmada. ¿Cómo se llama?",
+   "reverso": "Fantasma. Ha cambiado el conjunto que satisface el predicado. No se leyó información sin confirmar.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": []

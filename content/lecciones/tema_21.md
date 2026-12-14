@@ -1899,3 +1899,17 @@ CMS en PHP: WordPress, Drupal, Joomla, Moodle.
 - **Laravel**: Eloquent es su ORM. Doctrine es de Symfony, SQLAlchemy de Python, Hibernate de Java.
 - **Responsive frente a adaptativo (2017)**: responsive es una sola plantilla fluida; adaptativo, varias plantillas fijas.
 - **Gecko frente a Firefox (2022)**: Firefox es el navegador; Gecko, su motor. WebKit es de Apple; Blink, de Google.
+
+## Práctica de examen y ampliación
+
+**Del formulario al dato.** Un campo `disabled` no se envía, un `readonly` con nombre sí. Agrupa radios por name, enlaza label y control con for e id. `li > a` solo elige hijos directos. El selector `.aviso.urgente` exige ambas clases en el mismo elemento. Flexbox distribuye hijos del contenedor con `display:flex`. En una tabla usa th para cabeceras. En Angular, `[(ngModel)]="email"` enlaza en ambos sentidos con el soporte de formularios correspondiente. `{{ fechaHora | date:'dd/MM/yyyy HH:mm' }}` muestra mes en MM y minutos en mm. En diseño adaptable (RWD) combina medidas flexibles con consultas de medios.
+
+**Traza de JavaScript.** Entre las afirmaciones del extraordinario, la incorrecta decía que la igualdad débil devolvería falso. Los tipos String, Boolean, Undefined y Number existen. Una variable declarada con let y sin valor asignado queda en undefined tras la declaración. Su alcance es de bloque. `123 == "123"` es verdadero por conversión de tipos. Con tres iguales da falso. `fetch` puede resolver la promesa aunque llegue un 404. Comprueba `response.ok` antes de leer `response.json()`. JSON exige nombres con comillas dobles y no acepta undefined. Un XML bien formado tiene un único elemento raíz, anidación correcta y valores de atributos entre comillas. Ser válido añade respetar su DTD o esquema. XOP permite optimizar la representación de contenido binario. En PHP, `$_POST` sirve para formularios compatibles. Para JSON enviado en el cuerpo se lee el flujo de entrada y se decodifica.
+
+## Caso resuelto · Formulario y respuesta del servidor
+
+**Pregunta.** Un formulario tiene dos campos con nombre. El primero está deshabilitado y el segundo es de solo lectura. El servidor responde 404 con un JSON válido. ¿Qué se envía y dónde se detecta el error?
+
+**Razonamiento.** En el envío normal se incluye el campo de solo lectura. El deshabilitado queda fuera. La promesa de fetch puede resolverse aunque la respuesta sea 404. Comprueba response.ok antes de procesar el cuerpo.
+
+**Si cambia el enunciado.** Si la respuesta cambia a 204, ok será verdadero pero no habrá cuerpo para convertir a JSON. Distingue el estado HTTP del formato del contenido.

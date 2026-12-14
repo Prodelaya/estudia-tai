@@ -3517,6 +3517,84 @@
    "explicacion": "**IPP** (puerto 631) con **IPP Everywhere** o Mopria permite imprimir sin controladores específicos. SMTP es correo y SNMP, gestión.",
    "epigrafe": "Impresión",
    "dificultad": 2
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "En seis discos iguales de 1 TB, ¿qué solución convencional da 4 TB útiles y tolera dos fallos cualesquiera?",
+   "ctx": "Se diseña un almacenamiento con tolerancia a fallos y sin discos de reserva.",
+   "op": {
+    "a": "RAID 0",
+    "b": "RAID 5",
+    "c": "RAID 10",
+    "d": "RAID 6"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La doble paridad consume dos discos equivalentes. En RAID 10 importa qué miembros fallan.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t11-rev-n-001",
+   "estilo": "supuesto"
+  },
+  {
+   "tipo": "historica",
+   "ref": null,
+   "origen": {
+    "anio": 2019,
+    "parte": "ej1",
+    "n": 61
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "En relación a los sistemas RAID, indique qué configuración permite acceso independiente con paridad distribuida:",
+   "ctx": null,
+   "op": {
+    "a": "RAID 1",
+    "b": "RAID 3",
+    "c": "RAID 4",
+    "d": "RAID 5"
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · RAID 5\n\nRAID 5 reparte la paridad entre los discos. RAID 4 mantiene paridad dedicada y RAID 1 usa espejo.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t11-rev-h-048"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2022-ej1-26",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 26
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "En relación con los sistemas RAID señale la respuesta INCORRECTA:",
+   "ctx": null,
+   "op": {
+    "a": "El RAID 1+0 exige un mínimo de 4 discos.",
+    "b": "RAID 6 amplía el RAID 5 agregando un bloque de paridad.",
+    "c": "RAID 5 necesitará un mínimo de 3 discos para ser implementado.",
+    "d": "Un RAID 4 distribuye la información a nivel de bloques con dos discos de paridad dedicados."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · Un RAID 4 distribuye la información a nivel de bloques con dos discos de paridad dedicados.\n\nEn RAID 4 solo hay un disco de paridad dedicado. RAID 6 utiliza doble paridad distribuida. Por eso se descarta la afirmación que asigna dos discos de paridad a RAID 4.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t11-rev-h-049"
   }
  ],
  "tarjetas": [
@@ -3807,6 +3885,12 @@
    "anverso": "Latencia, transporte y códecs",
    "reverso": "Máx. ~150 ms en un sentido (G.114). RTP sobre UDP. Vídeo: H.264, H.265, VP8, VP9, AV1. Audio: Opus, G.711, G.722.",
    "epigrafe": "Videoconferencia"
+  },
+  {
+   "id": "t11-rev-c-001",
+   "anverso": "En seis discos iguales de 1 TB, ¿qué solución convencional da 4 TB útiles y tolera dos fallos cualesquiera?",
+   "reverso": "RAID 6. La doble paridad consume dos discos equivalentes. En RAID 10 importa qué miembros fallan.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [

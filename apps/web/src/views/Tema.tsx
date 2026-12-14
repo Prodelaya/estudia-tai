@@ -31,9 +31,9 @@ export function TemaVista() {
         <Link to="/" className="eyebrow">← Temas</Link>
         <h1>Tema {tema.n}. {tema.titulo}</h1>
         {tema.pts_2027 !== undefined ? (
-          <p className="lead">{tema.boe && `Tema ${tema.boe} del BOE de 2026 · `}≈{coma(tema.test_2027 ?? tema.preg_test)} preguntas de test{tema.sup_2027 ? ` y ${coma(tema.sup_2027)} del supuesto II+III` : ''} por examen · {tema.horas} h de estudio estimadas</p>
+          <p className="lead">{tema.boe && `Tema ${tema.boe} del BOE de 2026 · `}≈{coma(tema.test_2027 ?? tema.preg_test)} preguntas de test{tema.sup_2027 ? ` y ${coma(tema.sup_2027)} del supuesto II+III` : ''} por examen · {tema.horas_foco != null && `${tema.horas_foco} h de primera vuelta · `}{tema.horas} h de estudio completo</p>
         ) : (
-          <p className="lead">≈{coma(tema.preg_test)} preguntas de test por examen{tema.preg_sup3 ? ` y ${coma(tema.preg_sup3)} del supuesto III` : ''} · {tema.horas} h de estudio estimadas</p>
+          <p className="lead">≈{coma(tema.preg_test)} preguntas de test por examen{tema.preg_sup3 ? ` y ${coma(tema.preg_sup3)} del supuesto III` : ''} · {tema.horas_foco != null && `${tema.horas_foco} h de primera vuelta · `}{tema.horas} h de estudio completo</p>
         )}
         {tema.novedad && <p className="note"><span className="chip warn">Novedad 2026</span> {tema.novedad}</p>}
       </div>

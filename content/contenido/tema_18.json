@@ -663,7 +663,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 25
+    "n": 26
    },
    "de": null,
    "texto": "reformulado",
@@ -690,7 +690,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 27
+    "n": 28
    },
    "de": null,
    "texto": "reformulado",
@@ -4761,6 +4761,30 @@
    "explicacion": "`Observable` y `Observer` están **deprecadas desde Java 9**. El patrón sigue vigente con interfaces propias, `PropertyChangeListener` o `java.util.concurrent.Flow` (programación reactiva).",
    "epigrafe": "4. Patrones de diseño",
    "dificultad": 3
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Se necesitan botones y menús coherentes para dos familias visuales intercambiables. ¿Qué patrón encaja mejor?",
+   "ctx": "Se quiere poder cambiar el aspecto completo de la interfaz sin mezclar familias.",
+   "op": {
+    "a": "Abstract Factory",
+    "b": "Observer",
+    "c": "Adapter",
+    "d": "Iterator"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La decisión se refiere a familias de productos relacionados que se crean juntos.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t18-rev-n-001",
+   "estilo": "supuesto"
   }
  ],
  "tarjetas": [
@@ -5015,6 +5039,12 @@
    "anverso": "Multiplicidad en UML",
    "reverso": "Se escribe en cada extremo: cuántos objetos de esa clase se relacionan con uno del otro extremo (1, 0..1, *, 1..*).",
    "epigrafe": "5. UML: Lenguaje Unificado de Modelado"
+  },
+  {
+   "id": "t18-rev-c-001",
+   "anverso": "Se necesitan botones y menús coherentes para dos familias visuales intercambiables. ¿Qué patrón encaja mejor?",
+   "reverso": "Abstract Factory. La decisión se refiere a familias de productos relacionados que se crean juntos.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [

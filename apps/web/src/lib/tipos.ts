@@ -1,5 +1,5 @@
 export type Letra = 'a' | 'b' | 'c' | 'd';
-export type Clave = 'oficial' | 'oficial-provisional' | 'claude' | 'claude-dudosa';
+export type Clave = 'oficial' | 'oficial-provisional' | 'claude' | 'claude-dudosa' | 'practica';
 
 export interface Tema {
   n: number;
@@ -8,7 +8,10 @@ export interface Tema {
   preg_test: number;
   preg_sup3: number;
   pts: number;
+  /** Estudio completo según la guía. */
   horas: number;
+  /** Primera vuelta, sin las horas semanales de práctica. */
+  horas_foco?: number;
   palabras: number;
   /** Número del tema en el programa del BOE de 2026, por bloques («III.7»). El número interno `n` no cambia. */
   boe?: string;

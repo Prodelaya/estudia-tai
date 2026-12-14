@@ -816,3 +816,17 @@ AllowUsers pablo admin
 - **DDoS**: es **distribuido** (muchos orígenes). "Desde un único punto" es DoS.
 - **Contraseñas con "frases cortas sin sentido" (2025 ej1 69)**: la plantilla provisional da por correcta "usar frases cortas sin sentido". Las guías del CCN-CERT y el NIST SP 800-63B ponen la longitud como primer factor, así que "cortas" es discutible (posible impugnación). En examen, responde lo que dio la plantilla.
 - **Key exchange 112 bits (2025 reserva 82)**: 112 bits es el mínimo aceptado hoy (equivale a RSA-2048), no el recomendado a largo plazo, que es 128 bits o más.
+
+## Práctica de examen y ampliación
+
+**Caso de operación.** Un incidente exige restaurar servicio y un problema requiere identificar la causa. ITIL aporta prácticas de gestión de servicios. BMC Remedy/Helix es herramienta ITSM. MAGERIT es metodología de análisis y gestión de riesgos. En el extraordinario PRICE3 era el distractor. CVE identifica vulnerabilidades y NVD enriquece registros con información técnica. LUCIA se asocia a gestión de incidentes del CCN. Distingue el área EDA de distribución de equipos de un CPD del plénum, espacio empleado para circulación de aire. No derives reglas absolutas de humedad de la pregunta 15 anulada de sistemas de 2024.
+
+**Protección.** La firma proporciona integridad y autenticidad de origen, sin hacer secreto el documento. ECDSA firma, AES cifra simétricamente, RSA es de clave pública y SHA-256 resume. En un flujo de firma separada, conservar tanto original como firma es esencial. MACsec corresponde a IEEE 802.1AE y protege en la capa de enlace. WireGuard es una tecnología de VPN. La clave de contraseña de mayo se estudia como respuesta de esa plantilla, sin convertir «corta» en una recomendación. Para uso real importa longitud, unicidad y evitar patrones predecibles.
+
+## Caso resuelto · Qué acredita una firma
+
+**Pregunta.** El receptor valida la firma de un documento público con la clave pública del emisor. ¿Puede concluir que nadie más leyó el documento?
+
+**Razonamiento.** No. Una firma válida permite comprobar la integridad y, con la identidad y confianza en la clave verificadas, autenticar al firmante. La confidencialidad requiere otra medida. RSA es asimétrico y ECDSA es un algoritmo de firma.
+
+**Si cambia el enunciado.** Si la pregunta se refiere al formato, distingue PAdES para PDF, XAdES para XML y CAdES basado en CMS. Si pregunta por gestión de servicios, Remedy o Helix son herramientas ITSM.

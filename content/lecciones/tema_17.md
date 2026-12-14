@@ -1323,3 +1323,17 @@ El estándar ANSI no define eventos programados.
 - **MySQL y GROUP BY**: versiones anteriores a 5.7 aceptaban columnas sin agrupar. Desde 5.7 ONLY_FULL_GROUP_BY lo impide. Responde según el estándar.
 - **Oracle 10g (2019 ej1 43)**: la pregunta citaba una versión muy antigua. La respuesta (SAVEPOINT) sigue valiendo. Oracle 23ai pasó a llamarse Oracle AI Database 26ai en octubre de 2025.
 - **PostgreSQL sin procedimientos**: falso desde la versión 11 (2018), que añadió CREATE PROCEDURE y CALL.
+
+## Práctica de examen y ampliación
+
+**Caso.** Alumno tiene dos filas A y B. Matrícula tiene dos de A y ninguna de B. `SELECT a.id, COUNT(m.id) FROM Alumno a LEFT JOIN Matricula m ON m.alumno=a.id GROUP BY a.id` devuelve A con 2 y B con 0 si m.id no admite nulos. Con `COUNT(*)`, B da 1. Para conservar a B, filtra el curso de m dentro de ON. En WHERE, la condición sobre m puede eliminar la fila extendida con nulos. HAVING filtra grupos. Para prohibir DNI repetido usa UNIQUE y añade NOT NULL si debe existir siempre.
+
+**Motor.** Oracle numera desde 1. `INSTR('Corporate Floor','or',3,2)` ignora la coincidencia que comienza en 2, encuentra la de 5 y después la de **14**. SAVEPOINT permite volver a una marca. Un error de sentencia no equivale por sí solo a revertir toda la transacción. En SQL Server `TOP (10)` requiere ORDER BY para elegir de forma determinista con criterio de desempate. `DBCC CHECKIDENT` permite comprobar o ajustar el contador de identidad. Distingue desencadenadores DML, DDL y LOGON y procedimientos definidos por usuario, temporales, de sistema y extendidos, estos últimos heredados. No trasplantes la sintaxis BEFORE de otros motores a SQL Server.
+
+## Caso resuelto · Agregación y registros ausentes
+
+**Pregunta.** Hay dos usuarios. El primero tiene dos expedientes cerrados y uno abierto. El segundo solo tiene uno abierto. ¿Cómo sacas los dos usuarios con sus recuentos de cerrados?
+
+**Razonamiento.** Usa SELECT u.id, COUNT(e.id) FROM Usuario u LEFT JOIN Expediente e ON e.usuario=u.id AND e.estado='C' GROUP BY u.id. Si e.id es clave primaria, los resultados son 2 y 0. La fila externa sin coincidencia tiene e.id nulo.
+
+**Si cambia el enunciado.** Si mueves el filtro al WHERE desaparece el segundo usuario. Si mantienes el filtro en ON pero usas COUNT(*), el segundo da 1. Para guardar la consulta utiliza CREATE VIEW nombre AS SELECT …, sin asumir que una vista ordinaria materializa los datos.

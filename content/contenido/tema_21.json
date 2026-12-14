@@ -1202,7 +1202,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 12
+    "n": 13
    },
    "de": null,
    "texto": "reformulado",
@@ -1229,7 +1229,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 13
+    "n": 14
    },
    "de": null,
    "texto": "reformulado",
@@ -1256,7 +1256,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 14
+    "n": 15
    },
    "de": null,
    "texto": "reformulado",
@@ -1283,7 +1283,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 15
+    "n": 16
    },
    "de": null,
    "texto": "reformulado",
@@ -1310,7 +1310,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 16
+    "n": 17
    },
    "de": null,
    "texto": "reformulado",
@@ -1337,7 +1337,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 17
+    "n": 18
    },
    "de": null,
    "texto": "reformulado",
@@ -1364,7 +1364,8 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 33
+    "n": 4,
+    "reserva": true
    },
    "de": null,
    "texto": "reformulado",
@@ -1391,7 +1392,8 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 34
+    "n": 5,
+    "reserva": true
    },
    "de": null,
    "texto": "reformulado",
@@ -9225,6 +9227,30 @@
    "explicacion": "SSG genera el HTML al compilar y lo sirve desde una CDN. SSR lo genera en cada petición y CSR en el navegador con JavaScript (SPA).",
    "epigrafe": "Aplicaciones web: front-end, back-end y modelos de renderizado",
    "dificultad": 2
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Angular debe sincronizar el texto introducido y el estado del modelo en ambos sentidos. ¿Qué sintaxis lo identifica?",
+   "ctx": "Desarrollas el formulario de alta en Angular con FormsModule disponible.",
+   "op": {
+    "a": "[value] exclusivamente",
+    "b": "(click) exclusivamente",
+    "c": "[(ngModel)]",
+    "d": "Un atributo id"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La combinación de corchetes y paréntesis expresa entrada y salida. El elemento necesita la directiva disponible.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t21-rev-n-001",
+   "estilo": "supuesto"
   }
  ],
  "tarjetas": [
@@ -9479,6 +9505,12 @@
    "anverso": "Paso por referencia en PHP",
    "reverso": "`function f(&$x)`: la función modifica la variable original. Por defecto se pasa por valor.",
    "epigrafe": "PHP y otros lenguajes de servidor"
+  },
+  {
+   "id": "t21-rev-c-001",
+   "anverso": "Angular debe sincronizar el texto introducido y el estado del modelo en ambos sentidos. ¿Qué sintaxis lo identifica?",
+   "reverso": "[(ngModel)]. La combinación de corchetes y paréntesis expresa entrada y salida. El elemento necesita la directiva disponible.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [

@@ -495,3 +495,17 @@ Ha entrado en el examen en 2025. Se usa en almacenes de datos (data warehouse) y
 - **"Cuántas formas normales"** (2007): no hay número oficial universal. Depende de si se cuentan FNBC, FNDC y 6FN. Es una pregunta antigua y discutible.
 - **Métrica v3 sigue vigente** como referencia en el examen. No hay versión 4. Las preguntas copian su texto de 2001.
 - **Kimball outrigger**: el distractor típico es "dimensión enlazada en la tabla de hechos", que es una dimensión normal (2025).
+
+## Práctica de examen y ampliación
+
+**Caso.** En Matrícula(alumno, curso, nombreAlumno, nota) la clave es (alumno, curso). Si nombreAlumno depende solo de alumno, existe dependencia parcial. Aunque los campos sean atómicos se incumple 2FN. Separa Alumno y deja en Matrícula las dos claves foráneas y nota. Si un curso fija su departamento y este determina el teléfono, guardar teléfono en Curso introduce dependencia transitiva. Formalmente en 3FN cada dependencia no trivial X → A requiere que X sea superclave o A atributo primo. BCNF exige siempre superclave para el determinante.
+
+En una tabla de cuatro columnas y siete filas el grado es cuatro y la cardinalidad siete. En E/R distingue atributo derivado, como edad calculada, y agregación, que permite tratar una relación y sus participantes como unidad. En Kimball una dimensión conectada a otra dimensión, por ejemplo una tabla de zona que cuelga de oficina, puede ser una **outrigger**. No cuentes esa tabla como un hecho adicional.
+
+## Caso resuelto · Dependencia parcial
+
+**Pregunta.** Matrícula tiene clave compuesta por alumno y curso. Guarda nombre del alumno, título del curso y nota. Cada alumno tiene un nombre y cada curso un título. ¿Qué forma normal se incumple si los valores son atómicos?
+
+**Razonamiento.** Se incumple la segunda forma normal. El nombre depende solo del alumno y el título solo del curso. Separa Alumno y Curso y deja en Matrícula la clave compuesta y la nota, que depende de ambos.
+
+**Si cambia el enunciado.** Si un alumno puede repetir curso, añade a la clave el periodo o intento que distinga las matrículas. Si se modela una tutoría sobre una matrícula concreta, la agregación E/R permite tratar la relación como una unidad de nivel superior.

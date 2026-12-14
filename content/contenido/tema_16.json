@@ -4240,7 +4240,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 20
+    "n": 21
    },
    "de": null,
    "texto": "reformulado",
@@ -5407,6 +5407,30 @@
    "explicacion": "El teorema (1966) demuestra que bastan **secuencia, selección e iteración**: es la base de la programación estructurada y el motivo por el que se desaconseja `goto`.",
    "epigrafe": "Estructuras de control",
    "dificultad": 1
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuánto devuelve f(3) con la recurrencia anterior, f(0)=1 y f(n)=2f(n−1)+1?",
+   "ctx": "Un método calcula una función recursiva de enteros positivos con caso base cero.",
+   "op": {
+    "a": "14",
+    "b": "15",
+    "c": "16",
+    "d": "8"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Al volver de las llamadas se obtienen 1, 3, 7 y 15.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t16-rev-n-001",
+   "estilo": "supuesto"
   }
  ],
  "tarjetas": [
@@ -5679,6 +5703,12 @@
    "anverso": "Fibonacci con secuencia(1)=secuencia(2)=1",
    "reverso": "1, 1, 2, 3, 5, 8, 13: devuelve 8 con n = 6.",
    "epigrafe": "Recursividad"
+  },
+  {
+   "id": "t16-rev-c-001",
+   "anverso": "¿Cuánto devuelve f(3) con la recurrencia anterior, f(0)=1 y f(n)=2f(n−1)+1?",
+   "reverso": "15. Al volver de las llamadas se obtienen 1, 3, 7 y 15.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [

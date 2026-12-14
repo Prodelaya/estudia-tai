@@ -1066,3 +1066,17 @@ Nubes privadas de ficheros instalables en el CPD, alternativa a Dropbox: **ownCl
 - **Comandos inventados**: `checkdisk`, `getcpu`, `scancpu`, `concatenate`, `giveservername`, `pid systemd`, `apt-dist`, `ipconfig /cleardns`, `IIS RESET`. Si no te suena, descártalo.
 - **2016 b4 6 (dd)**: el enunciado escaneado aparece con `/dev/zcro` y `ltmp`. Con `/dev/zero` la respuesta es 512.000 bytes. Si el origen estuviera mal escrito daría "No existe el fichero", opción que no se ofrecía.
 - **Preguntas obsoletas** (2005 ej1 61, 2006 ej1 66, 2007 ej1 74): organización clásica del CPD por áreas (explotación, sistemas, desarrollo). Ya no está en el temario.
+
+## Práctica de examen y ampliación
+
+**Caso.** `chmod 764 fichero` da rwx al propietario, rw al grupo y r al resto. `mv PAGOS RECIBOS` cambia el nombre si el destino no existe. `tail -f` sigue nuevas líneas de un fichero, y `journalctl -u nginx -n 50` limita la consulta a las últimas 50 entradas de la unidad. `apt update` actualiza índices, `apt upgrade` instala actualizaciones aplicables. `systemctl enable` configura el arranque y `start` inicia ahora. Para comprobar ficheros protegidos de Windows, identifica `sfc /scannow`. `Get-Service` enumera servicios y `net start` sin argumentos lista los iniciados. exFAT permite ficheros de más de 4 GiB, límite problemático en FAT32.
+
+**Cron.** En el formato de usuario clásico, lee minuto, hora, día del mes, mes y día de semana. `0 5 8 11 *` es a las 05:00 del 8 de noviembre. Si restringes ambos campos de día, en cron tradicional se cumple uno u otro. Un asterisco en minuto significa cada minuto.
+
+## Caso resuelto · Permisos y directorios
+
+**Pregunta.** Un directorio tiene permisos 750. ¿Puede un miembro del grupo listar los nombres, atravesar el directorio y crear un fichero nuevo sin privilegios ni ACL adicionales?
+
+**Razonamiento.** El grupo tiene 5, suma de lectura y ejecución. Puede listar y atravesar el directorio, pero le falta escritura para crear entradas. El propietario tiene 7 y los demás 0.
+
+**Si cambia el enunciado.** Con 770 el grupo gana escritura. En un fichero ordinario, el bit de ejecución permite ejecutarlo si se cumplen las demás condiciones. En un directorio permite recorrerlo.

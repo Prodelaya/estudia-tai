@@ -3550,6 +3550,30 @@
    "explicacion": "El **SUS** da una puntuación de 0 a 100. NASA-TLX mide carga de trabajo; WCAG-EM es la metodología de evaluación de conformidad con WCAG.",
    "epigrafe": "Usabilidad e interfaz de usuario",
    "dificultad": 3
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Un panel ya está abierto y su botón permanece visible. ¿Qué estado corresponde al botón?",
+   "ctx": "Una aplicación presenta un menú desplegable accesible.",
+   "op": {
+    "a": "aria-expanded=true",
+    "b": "aria-expanded=false",
+    "c": "aria-hidden=true",
+    "d": "aria-disabled=true"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El estado comunica que el contenido controlado está desplegado. No lo oculta ni desactiva.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t22-rev-n-001",
+   "estilo": "supuesto"
   }
  ],
  "tarjetas": [
@@ -3804,6 +3828,12 @@
    "anverso": "Inyección SQL",
    "reverso": "Entrada que altera la consulta (\"100 OR 1=1\"). Defensa: consultas parametrizadas.",
    "epigrafe": "Seguridad en el desarrollo de aplicaciones"
+  },
+  {
+   "id": "t22-rev-c-001",
+   "anverso": "Un panel ya está abierto y su botón permanece visible. ¿Qué estado corresponde al botón?",
+   "reverso": "aria-expanded=true. El estado comunica que el contenido controlado está desplegado. No lo oculta ni desactiva.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [

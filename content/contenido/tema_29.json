@@ -5466,6 +5466,29 @@
    "explicacion": "Cada símbolo de 16 niveles lleva log2(16) = **4 bits**: 2400 baudios × 4 = **9600 bit/s**.",
    "epigrafe": "1. Conceptos básicos de transmisión",
    "dificultad": 2
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Se quieren unir varias sedes como un único dominio Ethernet a través del operador. ¿Qué servicio encaja?",
+   "ctx": null,
+   "op": {
+    "a": "IMAP",
+    "b": "H.245",
+    "c": "SIP",
+    "d": "VPLS"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "VPLS proporciona conectividad multipunto de nivel 2. La señalización multimedia no extiende una LAN.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t29-rev-n-001"
   }
  ],
  "tarjetas": [
@@ -5780,6 +5803,12 @@
    "anverso": "QSFP+ y QSFP28",
    "reverso": "QSFP+ 40 Gbps (4 × 10). QSFP28 100 Gbps (4 × 25). SFP+ 10 Gbps.",
    "epigrafe": "3. Medios de transmisión"
+  },
+  {
+   "id": "t29-rev-c-001",
+   "anverso": "Se quieren unir varias sedes como un único dominio Ethernet a través del operador. ¿Qué servicio encaja?",
+   "reverso": "VPLS. VPLS proporciona conectividad multipunto de nivel 2. La señalización multimedia no extiende una LAN.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [
