@@ -497,7 +497,7 @@
     "d": "Mercurial."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** **Mercurial** es un sistema de control de versiones distribuido; no analiza la calidad del código.\n\n- a) SonarQube: análisis estático de calidad y seguridad.\n- b) Un linter de JavaScript (ESLint): análisis estático y estilo.\n- c) PMD: análisis estático de código Java.",
@@ -524,7 +524,7 @@
     "d": "En la Sprint Review."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** En la **Sprint Retrospective** el equipo inspecciona cómo fue el Sprint (personas, interacciones, procesos, herramientas) y planifica cómo **mejorar la calidad y la eficacia**. Es la reunión para tratar una mala práctica.\n\n- a) El Daily Scrum (15 min) inspecciona el progreso hacia el Objetivo del Sprint.\n- c) La Sprint Planning decide qué se hará en el Sprint y cómo.\n- d) La Sprint Review inspecciona el **Incremento** (el producto) con los interesados, no el proceso.",
@@ -552,7 +552,7 @@
     "d": "CITATION."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** El **README.md** describe el propósito del proyecto, cómo instalarlo, arrancarlo en local y usarlo: es la puerta de entrada para nuevos desarrolladores.\n\n- a) CODEOWNERS indica los responsables de revisar cada ruta.\n- c) LICENSE contiene el texto de la licencia.\n- d) CITATION (CITATION.cff) indica cómo citar el software en trabajos académicos.",
@@ -579,7 +579,7 @@
     "d": "Selenium, Cucumber y GitLab."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** GitLab y GitHub (plataformas que alojan repositorios Git) y Apache Subversion se usan para el control de versiones. El tribunal acepta las plataformas como herramientas de control de versiones.\n\n- a) y d) incluyen **Selenium**, que automatiza pruebas en el navegador.\n- c) incluye **Cucumber**, herramienta de BDD.",
@@ -606,7 +606,7 @@
     "d": "Pruebas de migración."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** Es la definición de Métrica v3 de **pruebas de integración**: componentes o subsistemas que interactúan correctamente **a través de sus interfaces, internas y externas**.\n\n- a) Las unitarias verifican cada componente **individualmente**.\n- c) Las del sistema prueban el **sistema completo** y su relación con otros sistemas.\n- d) Las pruebas de migración (carga inicial de datos) no responden a esa definición.",
@@ -944,7 +944,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 28
+    "n": 29
    },
    "de": null,
    "texto": "reformulado",
@@ -4954,6 +4954,58 @@
    "explicacion": "La **integración continua** es una de las prácticas de **XP** (Kent Beck), junto con TDD, la programación en parejas y la refactorización. Fowler la desarrolló en su artículo de 2006.",
    "epigrafe": "7. Integración y entrega continuas (CI/CD)",
    "dificultad": 2
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "La responsable de calidad asesora antes de aprobar una versión pero no toma la decisión. ¿Qué letra le corresponde en RACI?",
+   "ctx": "El equipo documenta responsabilidades del proceso de publicación.",
+   "op": {
+    "a": "C",
+    "b": "I",
+    "c": "A",
+    "d": "R"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Consulted participa aportando criterio. Informed solo recibe la comunicación del resultado.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t23-rev-n-001",
+   "estilo": "supuesto"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025ext-ej1-51",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 51,
+    "conv": "extraordinaria"
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Qué significan las siglas que dan nombre a una matriz RACI?",
+   "ctx": null,
+   "op": {
+    "a": "Reliable Algorithm for Confidential Information.",
+    "b": "Reasonably Allocated and Centrally Implemented.",
+    "c": "Responsible, Accountable, Consulted, Informed.",
+    "d": "Random, Asignated, Controlled, Isolated."
+   },
+   "ok": "c",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · Responsible, Accountable, Consulted, Informed.\n\nR ejecuta, A asume la responsabilidad final, C asesora y a I se le informa. La segunda letra corresponde a Accountable.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t23-rev-h-081"
   }
  ],
  "tarjetas": [
@@ -5250,6 +5302,12 @@
    "anverso": "Métricas DORA",
    "reverso": "Frecuencia de despliegue, lead time de cambios, tasa de fallo de cambios, tiempo de recuperación.",
    "epigrafe": "7. Integración y entrega continuas (CI/CD)"
+  },
+  {
+   "id": "t23-rev-c-001",
+   "anverso": "La responsable de calidad asesora antes de aprobar una versión pero no toma la decisión. ¿Qué letra le corresponde en RACI?",
+   "reverso": "C. Consulted participa aportando criterio. Informed solo recibe la comunicación del resultado.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [

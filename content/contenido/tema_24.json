@@ -914,7 +914,7 @@
     "d": "checkdisk /dev/sda8"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** `fsck -y /dev/sda8` comprueba la partición y responde «sí» a todas las preguntas, es decir, **repara automáticamente**. `mount` (a) no repara y `-T` no es una opción de reparación; `fsck -m` (c) no es la opción de reparación automática; `checkdisk` (d) no existe en Linux (`chkdsk` es de Windows).",
@@ -1974,7 +1974,7 @@
    "clave": "claude-dudosa",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "**a)** `dpkg --show nginx` (equivale a `dpkg-query -W`) muestra el nombre y la **versión instalada**. `apt-cache show` (b) muestra las versiones disponibles en los repositorios, que pueden no coincidir con la instalada; `--get-selections` (c) solo da el estado, sin versión; `apt show -v` (d) no es una forma válida de pedir la versión. Clave razonada (sin plantilla oficial).",
+   "explicacion": "La plantilla definitiva del original de 2018, bloque IV, pregunta 13, marca B. En esta adaptación la respuesta técnica sobre la versión instalada es discutible. Se excluye del repaso puntuable. **a)** `dpkg --show nginx` (equivale a `dpkg-query -W`) muestra el nombre y la **versión instalada**. `apt-cache show` (b) muestra las versiones disponibles en los repositorios, que pueden no coincidir con la instalada; `--get-selections` (c) solo da el estado, sin versión; `apt show -v` (d) no es una forma válida de pedir la versión. ",
    "epigrafe": "2. Linux: los comandos más preguntados (a fondo)",
    "dificultad": 3
   },
@@ -2025,7 +2025,7 @@
     "d": "kexec -l"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** `uname -r` muestra la **versión (release) del kernel**, por ejemplo 6.8.0-45-generic. `dpkg -i` (a) instala paquetes .deb; `uname -o` (c) muestra el nombre del sistema operativo («GNU/Linux»), no la versión; `kexec -l` (d) carga un kernel para reiniciar en él.",
@@ -2944,7 +2944,7 @@
     "d": "Analizar uno o varios servidores con una directiva generada por SCW."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** `sfc /scannow` (*System File Checker*) examina los ficheros protegidos del sistema y **sustituye los dañados por una copia en caché**. Reparar el entorno de arranque (b) es tarea de `bootrec`/`bcdedit`; la directiva SAN (c) es de `diskpart san`; analizar servidores con una directiva SCW (d) es de `scwcmd`.",
@@ -7474,6 +7474,57 @@
    "explicacion": "`chown -R usuario:grupo` cambia ambos de forma recursiva. chmod cambia permisos, chgrp solo el grupo (y no acepta usuario:grupo) y chown no tiene -g.",
    "epigrafe": "2. Linux: los comandos más preguntados (a fondo)",
    "dificultad": 1
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuándo se ejecuta 15 6 * * 1 en crontab tradicional?",
+   "ctx": null,
+   "op": {
+    "a": "Lunes a las 06:15",
+    "b": "Primero de cada mes a las 06:15",
+    "c": "Cada seis minutos del lunes",
+    "d": "Cada día a las 15:06"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La primera posición es minuto y la última día de semana. El 1 representa lunes.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t24-rev-n-001"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025ext-ej1-30",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 30,
+    "conv": "extraordinaria"
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "En Linux si queremos renombrar el archivo denominado “PAGOS” con el nuevo nombre “RECIBOS”, ejecutaremos el comando:",
+   "ctx": null,
+   "op": {
+    "a": "rm PAGOS RECIBOS",
+    "b": "mv PAGOS RECIBOS",
+    "c": "mv RECIBOS PAGOS",
+    "d": "rm RECIBOS PAGOS"
+   },
+   "ok": "b",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · mv PAGOS RECIBOS\n\nmv recibe primero la ruta de origen y luego el nombre de destino. rm elimina y no renombra.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t24-rev-h-142"
   }
  ],
  "tarjetas": [
@@ -7746,6 +7797,12 @@
    "anverso": "Mantenimiento preventivo frente a correctivo",
    "reverso": "Preventivo: antes de la avería (limpiar cabezales). Correctivo: reparar lo averiado. Adaptativo y perfectivo: software.",
    "epigrafe": "1. El administrador de sistemas y el mantenimiento"
+  },
+  {
+   "id": "t24-rev-c-001",
+   "anverso": "¿Cuándo se ejecuta 15 6 * * 1 en crontab tradicional?",
+   "reverso": "Lunes a las 06:15. La primera posición es minuto y la última día de semana. El 1 representa lunes.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [

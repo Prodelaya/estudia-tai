@@ -215,7 +215,7 @@
     "d": "Un registro de SolicitudBeca puede tener cero o como máximo un registro de FicheroAdjunto."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** La clave ajena está en el lado \"muchos\": como FicheroAdjunto referencia a SolicitudBeca, cada solicitud puede tener **N** ficheros adjuntos (relación 1:N).\n\n- b) y d) Limitar a un fichero sería 1:1.\n- c) Una N:M necesitaría una tabla intermedia.",
@@ -242,7 +242,7 @@
     "d": "Normalizar las tablas en Forma Normal de Boyce-Codd (FNBC)."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** Métrica v3 (Técnicas y Prácticas) propone, para reducir accesos, **introducir elementos redundantes** (desnormalizar), dividir entidades, combinar entidades accedidas en la **misma** transacción y redefinir relaciones.\n\n- a) Combinar entidades solo si los accesos son frecuentes **dentro de la misma** transacción; \"en transacciones distintas\" es el distractor.\n- b) Eliminar entidades no es una técnica de optimización: perdería información.\n- d) Normalizar más (FNBC) aumenta tablas y accesos.",
@@ -269,7 +269,7 @@
     "d": "Dominio."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** En Métrica v3, la **cardinalidad** \"representa la participación en la relación de cada una de las entidades afectadas\": mínimo y máximo, como (0,n) o (1,1).\n\n- c) El **tipo de correspondencia** es el número **máximo** de ocurrencias (1:1, 1:N, N:M).\n- a) y d) Atributo y dominio no describen la participación en una relación.",
@@ -296,7 +296,7 @@
     "d": "Una relación en 3FN estará también en 2FN, pero no en 1FN."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** Es la definición literal de **2FN** en Métrica v3: en 1FN y todos los atributos que no forman parte de las claves candidatas con dependencia funcional **completa** respecto de ellas.\n\n- a) Depender \"a través de otro atributo\" es dependencia **transitiva**, no completa.\n- b) La 1FN exige que **no** haya grupos repetitivos.\n- d) Cada forma normal incluye las anteriores: una relación en 3FN está también en 2FN y en 1FN.",
@@ -323,7 +323,7 @@
     "d": "Regresión."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** Es la definición literal de **asociación** en Métrica v3: relacionar dos tipos de entidades que normalmente son de dominios independientes pero coyunturalmente se asocian (un tipo de agregación).\n\n- b) La generalización agrupa subtipos en un supertipo.\n- c) PERT es una técnica de planificación de proyectos.\n- d) Regresión es un tipo de prueba.",
@@ -445,7 +445,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 6
+    "n": 7
    },
    "de": null,
    "texto": "reformulado",
@@ -461,7 +461,7 @@
    "clave": "claude-dudosa",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "**d)** Una tabla para el supertipo y una por subtipo, cuya clave es la del supertipo y a la vez **clave ajena** hacia él. Es la transformación más fiel y general de una jerarquía.\n\n- a) Sin claves foráneas se pierde la relación entre el supertipo y sus subtipos.\n- c) Las claves ajenas van de los subtipos al supertipo, no al revés (además, una de las dos quedaría siempre a nulo).\n- b) **Duda**: la tabla única también es una transformación válida si añade un atributo discriminador y los subtipos tienen pocos atributos. Tal como está redactada (sin discriminador) es incompleta, por eso se elige d). Texto reconstruido desde forjatic; clave no oficial.",
+   "explicacion": "**d)** Una tabla para el supertipo y una por subtipo, cuya clave es la del supertipo y a la vez **clave ajena** hacia él. Es la transformación más fiel y general de una jerarquía.\n\n- a) Sin claves foráneas se pierde la relación entre el supertipo y sus subtipos.\n- c) Las claves ajenas van de los subtipos al supertipo, no al revés (además, una de las dos quedaría siempre a nulo).\n- b) **Duda**: la tabla única también es una transformación válida si añade un atributo discriminador y los subtipos tienen pocos atributos. Tal como está redactada (sin discriminador) es incompleta, por eso se elige d). El original es la pregunta 7 del bloque III de 2018. La plantilla definitiva indica D. Aquí se conserva la advertencia por tratarse de una adaptación.",
    "epigrafe": "Transformación del modelo E/R al relacional",
    "dificultad": 2
   },
@@ -569,7 +569,7 @@
    "clave": "claude-dudosa",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "**Clave no oficial (la del JSON del examen, resuelta por Claude, es d).** El **arco de exclusividad** indica que un trabajador participa en la Relación 1 **o** en la Relación 2, nunca en ambas: trabaja en una ubicación central **o** en una exterior.\n\n- a) y b) Contradicen la exclusividad (puesto central y exterior a la vez).\n- c) Expresa exactamente la exclusividad, sin afirmar nada que el diagrama no diga.\n- d) Añade \"solo un puesto de trabajo\": con la Relación 1 de tipo 1:N, si la N está en el lado de UbicacionCentral un trabajador podría tener varios puestos centrales. Solo sería correcta si el 1:N se leyera como \"muchos trabajadores por ubicación\". Por esa ambigüedad la clave es dudosa.",
+   "explicacion": "**Lectura de la adaptación.** El **arco de exclusividad** indica que un trabajador participa en la Relación 1 **o** en la Relación 2, nunca en ambas: trabaja en una ubicación central **o** en una exterior.\n\n- a) y b) Contradicen la exclusividad (puesto central y exterior a la vez).\n- c) Expresa exactamente la exclusividad, sin afirmar nada que el diagrama no diga.\n- d) Añade \"solo un puesto de trabajo\": con la Relación 1 de tipo 1:N, si la N está en el lado de UbicacionCentral un trabajador podría tener varios puestos centrales. Solo sería correcta si el 1:N se leyera como \"muchos trabajadores por ubicación\". Por esa ambigüedad la clave es dudosa.",
    "epigrafe": "Modelo Entidad/Relación",
    "dificultad": 3
   },
@@ -3594,6 +3594,30 @@
    "explicacion": "σ filtra filas (WHERE) y π elige columnas (lista del SELECT). El DISTINCT refleja que la proyección elimina duplicados.",
    "epigrafe": "Modelo relacional",
    "dificultad": 2
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Una relación N a M entre alumnos y cursos tiene fecha por matrícula. ¿Dónde colocarla?",
+   "ctx": "Un alumno puede matricularse una vez en cada curso. Cada curso admite varios alumnos.",
+   "op": {
+    "a": "Solo en Curso",
+    "b": "En un índice sin columna",
+    "c": "Solo en Alumno",
+    "d": "En la tabla asociativa"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La fecha caracteriza a la pareja. Si hay varias matrículas de la misma pareja, amplía la clave, por ejemplo con la convocatoria.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t15-rev-n-001",
+   "estilo": "supuesto"
   }
  ],
  "tarjetas": [
@@ -3848,6 +3872,12 @@
    "anverso": "Estrella frente a copo de nieve",
    "reverso": "Estrella: dimensiones desnormalizadas. Copo de nieve: dimensiones normalizadas en varias tablas.",
    "epigrafe": "Modelado dimensional (Kimball)"
+  },
+  {
+   "id": "t15-rev-c-001",
+   "anverso": "Una relación N a M entre alumnos y cursos tiene fecha por matrícula. ¿Dónde colocarla?",
+   "reverso": "En la tabla asociativa. La fecha caracteriza a la pareja. Si hay varias matrículas de la misma pareja, amplía la clave, por ejemplo con la convocatoria.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [

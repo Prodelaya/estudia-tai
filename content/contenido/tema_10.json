@@ -726,7 +726,7 @@
     "d": "Una clasificación de los tipos de controladores (drivers) JDBC."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "La **taxonomía de Flynn** (1966) clasifica las computadoras **según su paralelismo**: número de flujos de instrucciones y de datos (SISD, SIMD, MISD y MIMD) (b).\n\n- a) Esa clasificación es la de los patrones de diseño GoF (creacionales, estructurales y de comportamiento).\n- c) Es una invención.\n- d) Los drivers JDBC tienen sus propios tipos (del 1 al 4).",
@@ -753,7 +753,7 @@
     "d": "CEGADA"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Un número hexadecimal solo admite **0–9 y A–F**. **ACCEDA** solo usa A, C, D y E (c).\n\n- a) EBOCA lleva una O, que no es un cero.\n- b) BECADAS lleva una S.\n- d) CEGADA lleva una G.",
@@ -3095,6 +3095,30 @@
    "explicacion": "900 MB × 8 = 7.200 Mbit; 7.200 / 100 = **72 s**. El error típico es olvidar que la velocidad está en **bits** y el tamaño en **bytes**.",
    "epigrafe": "Comunicación de la información",
    "dificultad": 2
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Un sistema direcciona palabras de dos bytes con 20 líneas de dirección. ¿Qué capacidad alcanza?",
+   "ctx": "La memoria tiene direccionamiento por palabra.",
+   "op": {
+    "a": "2 MiB",
+    "b": "1 MiB",
+    "c": "20 MiB",
+    "d": "40 MiB"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Hay 2²⁰ posiciones de dos bytes. Multiplica antes de convertir unidades.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t10-rev-n-001",
+   "estilo": "supuesto"
   }
  ],
  "tarjetas": [
@@ -3349,6 +3373,12 @@
    "anverso": "BIOS frente a UEFI",
    "reverso": "UEFI: 32 o 64 bits, GPT (más de 2 TiB), Secure Boot, interfaz gráfica. BIOS: 16 bits, MBR (hasta 2 TiB).",
    "epigrafe": "Componentes internos de los equipos microinformáticos"
+  },
+  {
+   "id": "t10-rev-c-001",
+   "anverso": "Un sistema direcciona palabras de dos bytes con 20 líneas de dirección. ¿Qué capacidad alcanza?",
+   "reverso": "2 MiB. Hay 2²⁰ posiciones de dos bytes. Multiplica antes de convertir unidades.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [

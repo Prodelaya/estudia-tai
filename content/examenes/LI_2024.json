@@ -2,12 +2,12 @@
  "id": "LI_2024",
  "anio": 2024,
  "convocatoria": "OEP 2024 · modelo A",
- "fuente_clave": "oficial-provisional",
+ "fuente_clave": "oficial",
  "fuente": {
   "cuestionario": "Cuestionario oficial modelo A (OEP 2023-2024, 14/12/2024), en PDF",
-  "plantilla": "Copia de baquedano.es: TAI_sol_1_A_libre_AGE_2024.pdf",
+  "plantilla": "https://sede.inap.gob.es/notas-inap/ficheros/Plantilla%20Cuestionario_TAI_LI_2024_A_definitiva.pdf",
   "modelo": "A",
-  "version_plantilla": "provisional"
+  "version_plantilla": "definitiva"
  },
  "partes": {
   "ej1": {
@@ -404,8 +404,8 @@
       "c": "Es la interfaz entre el adaptador y la unidad de entrada y salida.",
       "d": "Es la interfaz entre la tarjeta controladora y el cable de conexión."
      },
-     "ok": "a",
-     "anulada": false,
+     "ok": null,
+     "anulada": true,
      "tema": null,
      "obsoleta": false,
      "csv": null
@@ -924,8 +924,8 @@
       "c": "Robustez.",
       "d": "Alto esfuerzo físico."
      },
-     "ok": "a",
-     "anulada": false,
+     "ok": null,
+     "anulada": true,
      "tema": null,
      "obsoleta": false,
      "csv": null
@@ -1264,8 +1264,8 @@
       "c": "Categoría 6.",
       "d": "Categoría 5E."
      },
-     "ok": "a",
-     "anulada": false,
+     "ok": null,
+     "anulada": true,
      "tema": null,
      "obsoleta": false,
      "csv": null
@@ -2267,8 +2267,8 @@
       "c": "Porque el filtro de impurezas y polvo para las personas es mucho más sensible que lo que se recomienda para un CPD.",
       "d": "Porque el aire acondicionado para un CPD siempre debe provenir del techo y para las personas puede provenir lateralmente."
      },
-     "ok": "a",
-     "anulada": false,
+     "ok": null,
+     "anulada": true,
      "tema": null,
      "obsoleta": false,
      "csv": null

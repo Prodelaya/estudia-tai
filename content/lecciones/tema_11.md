@@ -603,3 +603,19 @@ El BOE de 2026 añade a este tema los **elementos de videoconferencia**. Todaví
 - **MCU frente a SFU**: la MCU **mezcla** (mucho servidor, un flujo por cliente); la SFU **reenvía** sin mezclar (lo habitual hoy).
 - **Cancelación de eco ≠ supresión de ruido**: la AEC quita lo que sale del propio altavoz; la supresión de ruido, el ruido ambiente.
 - **H.323 es de la ITU-T; SIP, del IETF**. WebRTC no necesita instalar cliente.
+
+## Práctica de examen y ampliación
+
+**Conectores.** Lightning es el conector propietario de Apple que aparecía en 2022. USB-C describe el conector. No garantiza una velocidad ni la salida de vídeo. USB 2.0 alcanza 480 Mbit/s teóricos. Thunderbolt 3 y 4 llegan a 40 Gbit/s y HDMI 2.1 a 48 Gbit/s máximos de enlace. QHD equivale a 2560 × 1440 frente a UHD 3840 × 2160. Un SSD M.2 puede usar SATA o PCIe. NVMe es un protocolo. IPP se ocupa de la impresión en red.
+
+**Almacenamiento.** Una arquitectura NAS comparte ficheros en un área de almacenamiento centralizada. Varios usuarios y dispositivos de la red de área local acceden mediante SMB o NFS. Una SAN presenta bloques a los equipos y el DAS se conecta directamente al equipo. En cuatro discos de 2 TB, RAID 5 ofrece 6 TB y tolera un fallo. RAID 6 ofrece 4 TB y tolera dos. RAID 4 usa un solo disco de paridad dedicado. RAID 10 admite dos fallos solo si no caen ambas copias del mismo espejo. En HDD separa búsqueda de pista, espera rotacional y transferencia. A 7200 rpm la espera media es media vuelta, aproximadamente 4,17 ms.
+
+**Sala.** Si vuelve al interlocutor su propia voz, piensa en cancelación acústica de eco. Un MCU mezcla o transcodifica medios. Una SFU selecciona y reenvía flujos. El códec comprime vídeo y la señalización negocia la sesión.
+
+## Caso resuelto · Discos de tamaños distintos
+
+**Pregunta.** Cuatro discos de 2, 2, 4 y 4 TB forman un RAID 5 convencional con una partición igual por disco. ¿Cuánto espacio útil hay y qué avería soporta?
+
+**Razonamiento.** La partición común máxima es de 2 TB. Quedan (4 − 1) × 2 = 6 TB útiles antes de formatear. Tolera el fallo de un disco. La paridad está distribuida.
+
+**Si cambia el enunciado.** En RAID 6 quedan 4 TB y se toleran dos fallos. Si preguntan por un HDD, la búsqueda mueve el cabezal a la pista y la latencia rotacional espera al sector. Un SSD carece de ambos movimientos.

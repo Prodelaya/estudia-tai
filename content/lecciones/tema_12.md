@@ -770,3 +770,17 @@ nif,nombre,observaciones
 - **CSV** (2025): RFC 4180 es informativo, no un estándar obligatorio. Las comillas se escapan duplicándolas, no con barra invertida.
 - **SWF** (2015): Flash dejó de tener soporte en diciembre de 2020. Hoy ni siquiera se usa para animaciones.
 - **Clase Stack de Java**: sigue existiendo, pero es heredada. Si preguntan la recomendada, es `Deque`/`ArrayDeque`.
+
+## Práctica de examen y ampliación
+
+**Árbol.** Inserta 8, 3, 10, 1 y 6 en un árbol binario de búsqueda vacío. En preorden sale 8, 3, 1, 6, 10. En inorden, 1, 3, 6, 8, 10. En postorden, 1, 6, 3, 10, 8. Por niveles usa una cola y obtienes 8, 3, 10, 1, 6. Cuatro niveles con raíz en 1 dan como máximo 2⁴ − 1 = 15 nodos. Altura de cuatro **aristas** da cinco niveles, es decir, 31. Los internos de un árbol 2-3-4 tienen de dos a cuatro hijos. En la formulación habitual de rojo-negro la raíz es negra.
+
+**Elección.** Una colección sin duplicados sugiere Set. Para distancias con aristas de idéntico coste positivo basta BFS. Con pesos no negativos diferentes puede usarse Dijkstra. En JSON un objeto tiene pares nombre-valor y un array conserva el orden. En CSV del RFC 4180 se usa CRLF y se entrecomillan campos que contienen coma, salto o comillas, duplicando las comillas internas. AV1 codifica vídeo. MP4 es un contenedor. JPEG significa Joint Photographic Experts Group.
+
+## Caso resuelto · Cola, conjunto y formato
+
+**Pregunta.** Entran por orden las solicitudes A, B y otra vez A. Se atiende una. ¿Qué queda en una cola FIFO? ¿Qué cambia si se rechazan duplicados ya pendientes?
+
+**Razonamiento.** En la cola ordinaria quedan B y A. Si al encolar comprobaste los identificadores pendientes, la segunda A se descartó y queda B. Una lista enlazada con referencias a ambos extremos permite encolar y desencolar en tiempo constante.
+
+**Si cambia el enunciado.** No atribuyas el orden FIFO a un conjunto genérico. En formatos, aplica también el criterio de finalidad. PDF/A se orienta a preservación, PDF/X al intercambio para impresión y AV1 es un códec de vídeo.

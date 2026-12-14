@@ -1454,3 +1454,17 @@ xUnit, NUnit y MSTest son los frameworks de pruebas unitarias. Moq y NSubstitute
 - **Ensamblados (2025).** La opción correcta fue "solo se cargan en memoria si son necesarios": el CLR carga los ensamblados bajo demanda, no todos al arrancar.
 - **LifecycleListener (2025 reserva).** Se registra en `server.xml` dentro de `<Server>` (elemento `<Listener>`), no en `web.xml`: no es un listener de Servlet.
 - **Distractores cruzados entre lenguajes**: `import` (Java) frente a `using` (C#), `executeQuery` (JDBC) frente a `ExecuteReader` (ADO.NET), `mysqli_query` (PHP), `To_date` (Oracle SQL), `Console.Read` frente a `ReadLine`.
+
+## Práctica de examen y ampliación
+
+**Petición de alumnos.** En Spring, `@RestController` combina controlador y respuesta serializada. `@GetMapping("/alumnos")` y `repositorio.findAll()` permiten devolver la lista. `mvn spring-boot:run` usa el plugin y `pom.xml` define el proyecto y su versión. JPA o Jakarta Persistence es especificación, Hibernate puede implementarla. JDBC accede a datos, JAXB enlaza objetos y XML, StAX lee XML por eventos a demanda. MicroProfile reúne especificaciones para microservicios. En interfaces distingue Razor, plantillas web, y MAUI, interfaz multiplataforma.
+
+**Equivalencia en C#.** `int?` admite nulo. `async Task` representa una operación sin valor de retorno y `Task<T>` con resultado. `await context.Usuarios.Where(u => u.Apellido1.Contains(texto)).ToListAsync()` compone el filtro y después materializa. `using` libera un recurso IDisposable incluso ante excepción. CLR es el entorno de ejecución y JIT compila código intermedio a nativo. `LogInformation` registra información ordinaria. En SDK 10 usa `dotnet package add Microsoft.EntityFrameworkCore`. En SDK 9 y anteriores se emplea `dotnet add package Microsoft.EntityFrameworkCore`. [Referencia de Microsoft](https://learn.microsoft.com/es-es/dotnet/core/tools/dotnet-add-package).
+
+## Caso resuelto · Del controlador a la persistencia
+
+**Pregunta.** Un servicio Java recibe una petición y devuelve un alumno en JSON. Se va a portar a .NET. ¿Qué piezas buscarías para exponer el recurso, acceder a la base y gestionar dependencias?
+
+**Razonamiento.** En Spring, @RestController permite devolver el objeto en el cuerpo y un convertidor lo serializa. JPA define la API de persistencia y Maven puede gestionar dependencias. En .NET encajan un controlador de ASP.NET Core, Entity Framework Core y NuGet respectivamente.
+
+**Si cambia el enunciado.** Si lo que pide el enunciado es una interfaz nativa multiplataforma, busca .NET MAUI. Si pregunta por la ejecución de código administrado, el CLR. Cada herramienta resuelve una capa distinta.

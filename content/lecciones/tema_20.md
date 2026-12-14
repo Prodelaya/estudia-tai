@@ -475,7 +475,7 @@ Fuente: RFC 9110 (HTTP Semantics, 2022) y RFC 5789 (PATCH).
 | PATCH | No | No (en general) | Modificación parcial |
 | CONNECT | No | No | Túnel (proxies HTTPS) |
 
-**Idempotentes pero no seguros: PUT y DELETE** **[Salió 2025]**. POST y PATCH no son idempotentes. Un DELETE repetido puede dar 404 la segunda vez, pero el estado del servidor no cambia: sigue siendo idempotente.
+**Idempotentes pero no seguros: PUT y DELETE** **[Salió 2025]**. POST y PATCH no garantizan idempotencia por definición. Un DELETE repetido puede dar 404 la segunda vez, pero el estado del servidor no cambia: sigue siendo idempotente.
 
 ### Códigos de estado HTTP
 
@@ -767,3 +767,17 @@ public class BecasController : ControllerBase
 - **Modo asíncrono**: el cliente continúa al recibir el acuse, no al expirar un timeout (2005).
 - **Presentación distribuida frente a remota**: distribuida reparte la presentación; remota la saca entera al cliente (2005, 2008).
 - **Firmar SOAP**: WS-Security, no SAML ni XML-Encryption ni JWT (2024 b3).
+
+## Práctica de examen y ampliación
+
+En SOA un proveedor publica la descripción del servicio, el consumidor la descubre y lo invoca. UDDI es un registro. WSIL permite inspeccionar referencias publicadas en un sitio. WSDL describe el contrato y SOAP los mensajes. WS-Security protege el mensaje y TLS el canal. Para producir clases Java desde contrato, `wsimport -p notificaciones notifica.wsdl` selecciona el paquete. Es herramienta de JAX-WS, ya no incluida por defecto en el JDK desde la versión 11.
+
+**Caso.** Envías un objeto JSON en Postman mediante Body → raw y `Content-Type: application/json`. La creación del recurso puede devolver 201 y su URI en Location. 202 indica aceptación pendiente, 204 éxito sin cuerpo y 429 exceso de solicitudes. En un contrato OpenAPI son habituales JSON y YAML. GET es seguro e idempotente. PUT y DELETE son idempotentes, aunque la respuesta de una repetición varíe. POST y PATCH carecen de garantía general de idempotencia. Una operación concreta puede diseñarse para ser idempotente.
+
+## Caso resuelto · Alta, cola y consulta
+
+**Pregunta.** Un POST crea un expediente de inmediato. Otro POST encola la generación de un informe que tardará minutos. ¿Qué códigos distinguen ambos casos?
+
+**Razonamiento.** 201 Created indica que se ha creado un recurso. Location puede identificarlo. 202 Accepted indica aceptación sin completar el procesamiento. Conviene devolver una referencia para consultar el estado.
+
+**Si cambia el enunciado.** Si la operación termina correctamente sin devolver contenido, considera 204. Repetir un PUT idéntico conserva el efecto pretendido aunque las respuestas difieran. Un POST necesita garantías adicionales para evitar duplicados.

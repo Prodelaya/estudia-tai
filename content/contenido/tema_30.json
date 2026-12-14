@@ -49,7 +49,7 @@
     "d": "La capa de sesión a menudo se divide en dos subcapas: la capa de control de acceso a los medios (MAC) y la capa de control de enlace lógico (LLC)."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** La norma vigente del modelo de referencia OSI es la **ISO/IEC 7498-1:1994** (equivalente a la UIT-T X.200). a) olvida la capa de **enlace de datos** (son 7 capas); c) describe la capa de **red** (encaminamiento, reenvío y direccionamiento), no la de transporte; d) las subcapas **MAC y LLC** son de la capa de **enlace**, no de sesión.",
@@ -238,7 +238,7 @@
     "d": "ICMP es un protocolo de la capa de Internet."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** **ICMP** pertenece a la **capa de Internet** junto con IP. a) TCP/IP (RFC 1122) tiene **cuatro** capas y **no** tiene capa de sesión; b) TCP y UDP son de **transporte**; c) Telnet es de **aplicación** (en TCP/IP no hay capa de sesión).",
@@ -265,7 +265,7 @@
     "d": "FTP es un protocolo de usuario y DNS es un protocolo de soporte."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** La RFC 1123 distingue **protocolos de usuario** (los usa directamente una persona: Telnet, **FTP** y su versión segura, SMTP, HTTP) y **protocolos de soporte** (hacen funcionar la red: **DNS**, DHCP/BOOTP, SNMP). a) lo dice al revés; b) es falsa: DNS usa sobre todo **UDP**, sin conexión; c) es falsa porque sí se diferencian.",
@@ -484,7 +484,7 @@
    "clave": "claude",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "**d)** Una dirección IP es un número de 32 bits y puede escribirse en **decimal con puntos** (lo habitual), en **binario** o en **hexadecimal**: 192.168.1.10 = 11000000.10101000.00000001.00001010 = C0.A8.01.0A. Por eso ninguna de las tres primeras es la única forma válida. Clave razonada (sin plantilla oficial).",
+   "explicacion": "**d)** Una dirección IPv4 es un número de 32 bits y puede escribirse en **decimal con puntos** (lo habitual), en **binario** o en **hexadecimal**: 192.168.1.10 = 11000000.10101000.00000001.00001010 = C0.A8.01.0A. Por eso ninguna de las tres primeras es la única forma válida. Clave razonada (sin plantilla oficial).",
    "epigrafe": "3. Protocolo IPv4",
    "dificultad": 1
   },
@@ -1104,7 +1104,7 @@
     "d": "65536"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** La red 10.9.0.0/16 se divide en 16 subredes (4 bits más): cada una es una **/20**, con 2^12 − 2 = **4.094** hosts; el organismo recibe la última, 10.9.240.0/20. 4.096 (c) olvida restar la red y el broadcast; 65.534 (b) y 65.536 (d) corresponden a la /16 completa.",
@@ -1131,7 +1131,7 @@
     "d": "En las redes clase C se permite direccionar 254 equipos como máximo."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** es la INCORRECTA: con 255.255.255.192 (/26, bloques de 64) .71 cae en la subred **.64** (.64-.127) y .133 en la **.128** (.128-.191): **no** están en la misma red. Las demás son ciertas: 172.16.52.63 es clase B (a), la máscara por defecto de la A es 255.0.0.0 (c) y una clase C admite 254 hosts (d).",
@@ -2510,7 +2510,7 @@
     "d": "PAT."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** **ARP** (RFC 826) obtiene la dirección física (MAC) a partir de la lógica (IP), con una petición broadcast y una respuesta unicast. a) RARP hace lo contrario (de MAC a IP, hoy sustituido por DHCP); b) y d) NAT y PAT traducen direcciones IP y puertos, no resuelven MAC.",
@@ -7077,6 +7077,57 @@
    "explicacion": "La capa **Internet** de TCP/IP (IP, ICMP, IGMP) equivale a la de **red** de OSI. Acceso a red = física + enlace; transporte = transporte; aplicación = sesión + presentación + aplicación.",
    "epigrafe": "2. Modelo TCP/IP",
    "dificultad": 1
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Cuál es la red de 192.168.10.190/26?",
+   "ctx": null,
+   "op": {
+    "a": "192.168.10.64",
+    "b": "192.168.10.128",
+    "c": "192.168.10.0",
+    "d": "192.168.10.192"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El salto es 64. El intervalo que incluye el 190 es 128–191. El 191 es broadcast.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t30-rev-n-001"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025ext-ej1-72",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 72,
+    "conv": "extraordinaria"
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "El protocolo SIP (Session Initiation Protocol) utiliza por defecto el puerto:",
+   "ctx": null,
+   "op": {
+    "a": "Solo 5060 UDP.",
+    "b": "Solo 6050 UDP.",
+    "c": "5060 tanto en TCP como en UDP.",
+    "d": "6050 tanto en TCP como en UDP."
+   },
+   "ok": "c",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · 5060 tanto en TCP como en UDP.\n\nSIP utiliza por defecto 5060 por UDP o TCP. Para señalización segura sobre TLS la referencia es 5061.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t30-rev-h-134"
   }
  ],
  "tarjetas": [
@@ -7337,6 +7388,12 @@
    "anverso": "NTP",
    "reverso": "UDP 123. Estrato 0 = reloj de referencia; 1 = servidor conectado a él; máximo 15 (16 = no sincronizado). NTS (RFC 8915) lo autentica.",
    "epigrafe": "11. NTP y otros servicios de soporte"
+  },
+  {
+   "id": "t30-rev-c-001",
+   "anverso": "¿Cuál es la red de 192.168.10.190/26?",
+   "reverso": "192.168.10.128. El salto es 64. El intervalo que incluye el 190 es 128–191. El 191 es broadcast.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [

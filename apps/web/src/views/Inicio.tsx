@@ -27,7 +27,7 @@ export function Inicio() {
     <div className="stack">
       <div>
         <h1>Tus {temas.length} temas</h1>
-        <p className="lead">Lección, tarjetas y test de cada tema. Ordenados por su peso con el formato de 2026: los puntos que valdrían de media con el supuesto de los bloques II y III, estimados desde los exámenes reales. No es la nota que vas a sacar. Debajo de cada número, el del programa del BOE de 2026.</p>
+        <p className="lead">Estudia en este orden para el supuesto II + III. Los 20 primeros cubren los dos bloques y cinco refuerzos para el test. Con 128 horas de estudio llegas al 23.º y con 136 a los 25. Reserva otras 4 horas semanales para practicar. El peso es la estimación anterior de la web. El número grande identifica el tema.</p>
       </div>
       <div className="stats">
         <div className="stat"><b>{respondidas}</b><span>preguntas practicadas</span></div>
@@ -37,7 +37,7 @@ export function Inicio() {
         <div className="stat"><b>{ultimo ? nombreExamen(Number(ultimo.examen_id.slice(3, 7)), ultimo.examen_id) : '—'}</b><span>{ultimo && !ultimo.modo ? 'último intento' : 'último simulacro'}</span></div>
       </div>
       <div className="temas">
-        {[...temas].sort((a, b) => pesoTema(b) - pesoTema(a)).map(t => {
+        {temas.map((t, i) => {
           const preg = t.contenido?.preguntas ?? [];
           const tarj = t.contenido?.tarjetas ?? [];
           const dominadas = preg.filter(p => porPregunta.get(idProgreso(p))?.ultima === 1).length;
@@ -46,9 +46,9 @@ export function Inicio() {
             <Link key={t.n} className="tema-card" to={`/tema/${t.n}`}>
               <div className="tema-num">{t.n}<small title={t.boe ? `Tema ${t.boe} del programa del BOE de 2026` : undefined}>{t.boe ?? `BLOQUE ${t.bloque}`}</small></div>
               <div>
-                <h3>{t.titulo}{t.novedad && <> <span className="chip warn" title={t.novedad}>Novedad 2026</span></>}</h3>
+                <h3><span className="chip">{i + 1}.º</span> {t.titulo}{t.novedad && <> <span className="chip warn" title={t.novedad}>Novedad 2026</span></>}</h3>
                 <div className="meta">
-                  peso {pesoTema(t).toFixed(1).replace('.', ',')} pts{t.pts_2027 !== undefined && ` (histórico ${t.pts.toFixed(1).replace('.', ',')})`} · {preg.length ? `${dominadas}/${preg.length} preguntas` : 'contenido en preparación'}
+                  peso orientativo {pesoTema(t).toFixed(1).replace('.', ',')} pts{t.pts_2027 !== undefined && ` (histórico ${t.pts.toFixed(1).replace('.', ',')})`} · {preg.length ? `${dominadas}/${preg.length} preguntas` : 'contenido en preparación'}
                   {tarj.length > 0 && ` · ${nuevasTarj} tarjetas sin ver`}
                 </div>
                 <div className="bar"><i style={{ width: `${preg.length ? (dominadas / preg.length) * 100 : 0}%` }} /></div>

@@ -22,7 +22,7 @@
     "d": "A la trazabilidad, porque no podremos averiguar lo que ha pasado por mucho que nos esforcemos, la seguridad es así."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a) Disponibilidad e integridad.** No se puede acceder a la base de datos (**disponibilidad**) y su fichero está corrupto, es decir, los datos ya no son exactos ni completos (**integridad**).\n\n- b) Que estén dañados no hace que cualquiera pueda leerlos: la **confidencialidad** no se ve afectada.\n- c) Se queda corta: olvida la integridad.\n- d) La **trazabilidad** está intacta: el enunciado dice que se sabe quién, cómo y por qué.",
@@ -649,7 +649,7 @@
     "d": "Disrupción."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a) Tailgating o piggybacking:** colarse en una zona protegida pegado a una persona autorizada. (En sentido estricto, en el *tailgating* el autorizado no se da cuenta y en el *piggybacking* lo consiente; el examen los da como equivalentes.) Se combate con esclusas o tornos que dejan pasar a una persona cada vez.\n\n- b) Quid pro quo: ofrecer algo a cambio de información o acceso.\n- c) Pretexto (*pretexting*): inventar una historia creíble para sonsacar información.\n- d) \"Disrupción\" no es una técnica de ingeniería social.",
@@ -699,7 +699,7 @@
     "d": "Es un ataque masivo a una organización ocurrido por un fallo que no se había advertido hasta ese momento y, por tanto, no se cuenta con la salvaguarda o parche para prevenirlo."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** Para el CCN una **APT** (*Advanced Persistent Threat*) es un ataque **selectivo** de **ciberespionaje o cibersabotaje** llevado a cabo bajo el auspicio o la dirección de un **país** u organización adversaria, por razones que van más allá de lo económico, delictivo o de protesta política. Son sofisticadas y permanecen ocultas mucho tiempo.\n\n- a) Describe un **ransomware**.\n- b) Describe suplantación y escalada de privilegios (puede formar parte de una APT, pero no la define).\n- d) Describe un ataque de **día cero**.",
@@ -749,7 +749,7 @@
     "d": "El barrido (“escaneo”) de puertos es un ataque que trata de obtener información básica acerca de qué servicios se ofrecen en un determinado sistema, así como otros detalles técnicos del mismo."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** El **escaneo (barrido) de puertos** es un ataque de reconocimiento que averigua qué servicios ofrece un sistema y otros detalles técnicos (con herramientas como Nmap).\n\n- a) Generar tráfico con un origen falseado es **spoofing**, no sniffing.\n- b) Capturar el tráfico de la red es **sniffing**, no spoofing (están intercambiados).\n- c) El **DDoS** ataca **un** objetivo desde **muchos** puntos (botnet), no al revés.",
@@ -799,7 +799,7 @@
     "d": "Whaling."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c) Vishing** (*voice phishing*): suplantar a una entidad legítima mediante **llamadas telefónicas**.\n\n- a) Pharming: redirigir a una web falsa manipulando DNS o el fichero hosts.\n- b) Smishing: phishing por **SMS**.\n- d) Whaling: phishing dirigido a **altos cargos**.",
@@ -836,7 +836,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 29
+    "n": 30
    },
    "de": null,
    "texto": "reformulado",
@@ -2100,7 +2100,7 @@
     "d": "El hash es la firma del CCN de la página web donde se presenta la herramienta que estamos intentando descargar y es una medida para evitar que los hackers puedan manipular la página y subir otro fichero en vez del que se pretende descargar."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** El hash publicado sirve para comprobar la **integridad** de la descarga: se calcula el hash del fichero descargado (por ejemplo con `sha256sum` o `Get-FileHash`) y, si no coincide con el publicado, el fichero está dañado o manipulado y no debe usarse.\n\n- a) Un hash no \"sanitiza\" nada.\n- c) y d) Un hash no es una firma: no identifica a quien lo publica ni certifica el producto. Para eso haría falta firmarlo con una clave privada.",
@@ -2951,7 +2951,7 @@
     "d": "Es el formato más adecuado cuando el documento original es un PDF."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** **CAdES** (basado en CMS/PKCS#7, binario) sirve para firmar **cualquier fichero** y es adecuado para **ficheros grandes**, también cuando la firma incluye el documento (*attached*).\n\n- b) Microsoft Office (OOXML) usa **XAdES**.\n- c) El resultado XML, poco adecuado para ficheros muy grandes, es **XAdES**.\n- d) Para PDF lo adecuado es **PAdES** (la firma va dentro del PDF).",
@@ -3328,7 +3328,7 @@
     "d": "FTPS no contiene comandos estandarizados para manipular directorios o listar atributos, mientras que SFTP sí."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b) es la INCORRECTA:** no es verdad que SFTP use solo certificado y FTPS solo usuario y contraseña. **Ambos admiten** usuario y contraseña; SFTP admite además **clave pública** SSH y FTPS **certificados** X.509.\n\nLas demás son correctas: a) SFTP va por el puerto 22 de SSH y FTPS por el de FTP con TLS (21 explícito, 990 implícito); c) FTPS separa canal de control y de datos y SFTP usa una sola conexión; d) SFTP tiene órdenes normalizadas para directorios y atributos, mientras que FTPS hereda los listados no normalizados de FTP.",
@@ -3809,11 +3809,11 @@
     "c": "Porque el filtro de impurezas y polvo para las personas es mucho más sensible que lo que se recomienda para un CPD.",
     "d": "Porque el aire acondicionado para un CPD siempre debe provenir del techo y para las personas puede provenir lateralmente."
    },
-   "ok": "a",
-   "clave": "oficial-provisional",
-   "anulada": false,
+   "ok": null,
+   "clave": "oficial",
+   "anulada": true,
    "obsoleta": false,
-   "explicacion": "**Clave oficial: a)** (humedad). El tribunal da como razón principal que las condiciones de **humedad** adecuadas para un CPD no son las de confort de las personas.\n\n**Matiz:** la razón de fondo es que un CPD necesita una **climatización de precisión, dedicada y 24x7**, que controle a la vez temperatura y humedad para la carga térmica de los equipos (ASHRAE: entrada de aire a 18-27 °C, con humedad limitada para evitar condensación y electricidad estática). Decir que la humedad recomendada es \"mucho menor\" es una simplificación, pero es la opción más defendible.\n\n- b) Falso como regla: el rango de temperatura del CPD (18-27 °C) no es \"mucho mayor\" que el de confort.\n- c) Al revés: el CPD exige mejor filtrado de polvo.\n- d) La impulsión de aire puede ser por suelo técnico, techo o en fila: no hay tal regla.",
+   "explicacion": "Pregunta anulada en la plantilla definitiva de la OEP 2024, modelo A. Se sustituye por reserva y no se memoriza la opción provisional.",
    "epigrafe": "Seguridad física y CPD",
    "dificultad": 3
   },
@@ -4612,7 +4612,7 @@
     "d": "INES."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c) LUCIA:** herramienta de *ticketing* para la **gestión de ciberincidentes** en las entidades del ámbito del ENS, que mejora la coordinación con el CCN-CERT.\n\n- a) ATENEA: plataforma de **retos** de seguridad (CTF).\n- b) MÓNICA: gestión de **eventos** e información de seguridad (SIEM).\n- d) INÉS: **informe nacional del estado de seguridad** de las entidades del ENS.",
@@ -5769,6 +5769,29 @@
    "explicacion": "**Password spraying**: una contraseña común contra muchas cuentas. **Credential stuffing**: probar pares usuario/contraseña filtrados de otros servicios. El ataque de diccionario prueba muchas palabras contra una cuenta. **Replay**: reenviar un mensaje capturado.",
    "epigrafe": "Amenazas y ataques",
    "dificultad": 2
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Se restaura la aplicación hoy y se investiga después la causa recurrente. ¿Qué se gestiona en la segunda fase?",
+   "ctx": null,
+   "op": {
+    "a": "Un evento de calendario",
+    "b": "Solo una petición de acceso",
+    "c": "Un problema",
+    "d": "Un catálogo de servicios"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El objetivo de problemas es reducir recurrencia y efecto identificando causas. Incidentes prioriza recuperar el servicio.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t28-rev-n-001"
   }
  ],
  "tarjetas": [
@@ -6089,6 +6112,12 @@
    "anverso": "Puertos de control remoto",
    "reverso": "RDP 3389 · VNC 5900 · SSH 22 · Telnet 23 · WinRM 5985/5986.",
    "epigrafe": "Control remoto"
+  },
+  {
+   "id": "t28-rev-c-001",
+   "anverso": "Se restaura la aplicación hoy y se investiga después la causa recurrente. ¿Qué se gestiona en la segunda fase?",
+   "reverso": "Un problema. El objetivo de problemas es reducir recurrencia y efecto identificando causas. Incidentes prioriza recuperar el servicio.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [

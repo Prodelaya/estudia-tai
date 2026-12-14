@@ -297,7 +297,7 @@
     "d": "Shovel."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** **QualWeb** es un evaluador automático de accesibilidad web (WCAG 2.1), usado por el Observatorio de Accesibilidad.\n\nEqual Automatic Checker, AccSite y Shovel no son herramientas conocidas de evaluación de accesibilidad: son distractores.",
@@ -325,7 +325,7 @@
     "d": "aria-valuenow."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** `aria-live` marca una **región viva** cuyo contenido se actualizará; el lector de pantalla anuncia los cambios (`polite` espera, `assertive` interrumpe).\n\n- b) `aria-checked` (mal escrito en la opción) indica el estado de una casilla.\n- c) `aria-flowto` indica un orden de lectura alternativo.\n- d) `aria-valuenow` es el valor actual de un deslizador o barra de progreso.",
@@ -353,7 +353,7 @@
     "d": "CORS."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** **CORS** se configura en el servidor (cabecera `Access-Control-Allow-Origin` y relacionadas) para indicar **qué orígenes** pueden hacer peticiones desde scripts.\n\n- a) HSTS obliga a usar HTTPS.\n- b) CSP limita qué recursos carga la **página** (en el navegador), no quién llama a la API.\n- c) TLS cifra la conexión.",
@@ -380,7 +380,7 @@
     "d": "Recibidas las solicitudes de información accesible y quejas, la entidad obligada deberá responder a la persona interesada en el plazo de diez días hábiles."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** El RD 1112/2018 fija **veinte días hábiles** para responder a solicitudes de información accesible y quejas.\n\nLas demás opciones cambian el número (diez) o el tipo de días (naturales).",
@@ -407,7 +407,7 @@
     "d": "Son un conjunto de normas que deben cumplir las herramientas de autor para ser accesibles y generar contenidos también accesibles."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** **ATAG** (*Authoring Tool Accessibility Guidelines*): normas para que las **herramientas de autor** (CMS, editores) sean accesibles (parte A) y ayuden a generar contenido accesible (parte B).\n\n- a) Es WCAG.\n- b) Es WAI-ARIA.\n- c) Es UAAG (agentes de usuario).",
@@ -3550,6 +3550,30 @@
    "explicacion": "El **SUS** da una puntuación de 0 a 100. NASA-TLX mide carga de trabajo; WCAG-EM es la metodología de evaluación de conformidad con WCAG.",
    "epigrafe": "Usabilidad e interfaz de usuario",
    "dificultad": 3
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Un panel ya está abierto y su botón permanece visible. ¿Qué estado corresponde al botón?",
+   "ctx": "Una aplicación presenta un menú desplegable accesible.",
+   "op": {
+    "a": "aria-expanded=true",
+    "b": "aria-expanded=false",
+    "c": "aria-hidden=true",
+    "d": "aria-disabled=true"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El estado comunica que el contenido controlado está desplegado. No lo oculta ni desactiva.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t22-rev-n-001",
+   "estilo": "supuesto"
   }
  ],
  "tarjetas": [
@@ -3804,6 +3828,12 @@
    "anverso": "Inyección SQL",
    "reverso": "Entrada que altera la consulta (\"100 OR 1=1\"). Defensa: consultas parametrizadas.",
    "epigrafe": "Seguridad en el desarrollo de aplicaciones"
+  },
+  {
+   "id": "t22-rev-c-001",
+   "anverso": "Un panel ya está abierto y su botón permanece visible. ¿Qué estado corresponde al botón?",
+   "reverso": "aria-expanded=true. El estado comunica que el contenido controlado está desplegado. No lo oculta ni desactiva.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [

@@ -682,3 +682,17 @@ Sistema de ficheros: APFS. Los nombres desde Mavericks (10.9) son lugares de Cal
 - **NDK (2024)**: sí permite reutilizar bibliotecas de terceros.
 - **Distractores inventados**: "Main term scheduler", "TPID", "Kilimanjaro", "estado Ocioso", "paginación heteroscedástica". Si un término te suena raro, suele ser el intruso.
 - **RPC 32/64 bits (2022)**: funciona en el mismo equipo y entre equipos distintos.
+
+## Práctica de examen y ampliación
+
+En la arquitectura Wi-Fi de Android 14 y posteriores distingue **Vendor HAL**, interfaz específica de proveedor, **Supplicant HAL**, asociada al cliente que se conecta, y **Hostapd HAL**, relacionada con el punto de acceso. Android se apoya en el kernel Linux. DEX contiene bytecode, APK es el paquete de instalación y ART el entorno de ejecución. El aislamiento de aplicaciones limita el acceso mutuo.
+
+**Caso.** Dos procesos llegan en t = 0, A necesita cinco unidades y B dos. Round Robin con cuanto dos y orden A, B asigna A de 0 a 2, B de 2 a 4 y A de 4 a 7 en dos turnos. B termina en 4 y espera 2. En un cambio de contexto se guarda estado como registros y contador en estructuras de control. Los hilos de un proceso comparten el espacio de direcciones pero tienen pila y registros propios. En Linux `/etc` contiene configuración del sistema. [Detalle de Android](https://source.android.com/docs/core/connect/wifi-hal).
+
+## Caso resuelto · Llegadas escalonadas
+
+**Pregunta.** En Round Robin con cuanto de 2, A llega en el instante 0 y necesita 5 unidades. B llega en el instante 1 y necesita 2. Sin coste de cambio, ¿cuánto espera B?
+
+**Razonamiento.** A ocupa de 0 a 2. B se ejecuta de 2 a 4 y finaliza. Su espera es 4 − 1 − 2 = 1. A ocupa de 4 a 6 y de 6 a 7. A espera 2.
+
+**Si cambia el enunciado.** Con FCFS no expropiativo, A conserva la CPU hasta 5. B espera 4. En Unix distingue además el arranque del sistema, con el proceso inicial del espacio de usuario, del inicio de sesión de un usuario.

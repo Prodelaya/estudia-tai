@@ -129,10 +129,10 @@
     "d": "Repeatable read."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "**d) Repeatable read** (clave oficial provisional). Según la tabla de SQL-92: READ UNCOMMITTED lo permite todo; READ COMMITTED evita las lecturas sucias; **REPEATABLE READ** evita además las no repetibles pero **permite fantasmas**; SERIALIZABLE lo evita todo. Truco: cada nivel elimina una anomalía más, en el orden sucia → no repetible → fantasma.",
+   "explicacion": "**d) Repeatable read** (clave oficial definitiva). Según la tabla de SQL-92: READ UNCOMMITTED lo permite todo; READ COMMITTED evita las lecturas sucias; **REPEATABLE READ** evita además las no repetibles pero **permite fantasmas**; SERIALIZABLE lo evita todo. Truco: cada nivel elimina una anomalía más, en el orden sucia → no repetible → fantasma.",
    "epigrafe": "3. Transacciones, ACID y concurrencia",
    "dificultad": 2,
    "id": "t14-h-005"
@@ -156,10 +156,10 @@
     "d": "Un atributo que se utiliza solo para consultas."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "**b)** (clave oficial provisional). Una clave ajena o foránea es un atributo (o conjunto) que **referencia la clave primaria (o una candidata) de otra tabla** y sirve para la integridad referencial. Que admita duplicados es cierto, pero no es lo que la distingue (cualquier atributo no clave los admite); y no se usa «solo para consultas». *Se ha quitado de la opción c un resto de maquetación del PDF («de datos.»).*",
+   "explicacion": "**b)** (clave oficial definitiva). Una clave ajena o foránea es un atributo (o conjunto) que **referencia la clave primaria (o una candidata) de otra tabla** y sirve para la integridad referencial. Que admita duplicados es cierto, pero no es lo que la distingue (cualquier atributo no clave los admite); y no se usa «solo para consultas». *Se ha quitado de la opción c un resto de maquetación del PDF («de datos.»).*",
    "epigrafe": "2. SGBD relacionales",
    "dificultad": 1,
    "id": "t14-h-006"
@@ -183,10 +183,10 @@
     "d": "Rembrandt."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "**c) Matisse** (clave oficial provisional). Matisse es un SGBD orientado a objetos comercial (Matisse Software). Cézanne, Picasso y Rembrandt son solo pintores: la pregunta juega con el nombre.",
+   "explicacion": "**c) Matisse** (clave oficial definitiva). Matisse es un SGBD orientado a objetos comercial (Matisse Software). Cézanne, Picasso y Rembrandt son solo pintores: la pregunta juega con el nombre.",
    "epigrafe": "5. SGBD orientados a objetos",
    "dificultad": 1,
    "id": "t14-h-007"
@@ -210,10 +210,10 @@
     "d": "Un lenguaje de manipulación de datos."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "**c)** (clave oficial provisional). **OQL** (*Object Query Language*, estándar ODMG) es un **lenguaje de consulta** declarativo con sintaxis parecida a SQL (`SELECT ... FROM ... WHERE`). La definición de esquemas corresponde a **ODL**, y las actualizaciones se hacen con métodos del lenguaje anfitrión, no con OQL.",
+   "explicacion": "**c)** (clave oficial definitiva). **OQL** (*Object Query Language*, estándar ODMG) es un **lenguaje de consulta** declarativo con sintaxis parecida a SQL (`SELECT ... FROM ... WHERE`). La definición de esquemas corresponde a **ODL**, y las actualizaciones se hacen con métodos del lenguaje anfitrión, no con OQL.",
    "epigrafe": "5. SGBD orientados a objetos",
    "dificultad": 1,
    "id": "t14-h-008"
@@ -3181,6 +3181,30 @@
    "explicacion": "Un **objeto-relacional** amplía el modelo relacional con tipos de usuario, herencia y colecciones (SQL:1999). Oracle y PostgreSQL lo son.",
    "epigrafe": "5. SGBD orientados a objetos",
    "dificultad": 3
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Repites un filtro y aparece una fila recién insertada por otra transacción confirmada. ¿Cómo se llama?",
+   "ctx": "Dos usuarios consultan y modifican simultáneamente el inventario.",
+   "op": {
+    "a": "Lectura sucia",
+    "b": "Interbloqueo",
+    "c": "Pérdida de actualización",
+    "d": "Fantasma"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Ha cambiado el conjunto que satisface el predicado. No se leyó información sin confirmar.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t14-rev-n-001",
+   "estilo": "supuesto"
   }
  ],
  "tarjetas": [
@@ -3453,6 +3477,12 @@
    "anverso": "MongoDB en datos",
    "reverso": "Documentos **BSON** en colecciones; `_id` con ObjectId de 12 bytes; replica sets y sharding; transacciones ACID multidocumento desde la **4.0** (4.2 en clústeres fragmentados).",
    "epigrafe": "6. Bases de datos NoSQL"
+  },
+  {
+   "id": "t14-rev-c-001",
+   "anverso": "Repites un filtro y aparece una fila recién insertada por otra transacción confirmada. ¿Cómo se llama?",
+   "reverso": "Fantasma. Ha cambiado el conjunto que satisface el predicado. No se leyó información sin confirmar.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": []

@@ -1,5 +1,5 @@
 export type Letra = 'a' | 'b' | 'c' | 'd';
-export type Clave = 'oficial' | 'oficial-provisional' | 'claude' | 'claude-dudosa';
+export type Clave = 'oficial' | 'oficial-provisional' | 'claude' | 'claude-dudosa' | 'practica';
 
 export interface Tema {
   n: number;

@@ -172,7 +172,7 @@
     "d": "Apache CXF."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d) Apache CXF.** Es un marco de servicios web (implementa JAX-WS y JAX-RS) que, entre otras cosas, genera clientes a partir de un WSDL con `wsdl2java`.\n\n- a) Apache Flink: procesamiento de flujos de datos (streaming).\n- b) Apache Xalan: procesador XSLT.\n- c) Apache Xerces: analizador (parser) XML.",
@@ -222,7 +222,7 @@
     "d": "OpenAPI/Swagger."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b) REST.** REST es un **estilo arquitectónico**, no un formato ni un lenguaje de documentación.\n\nSí sirven para documentar o describir servicios: a) **RAML** (lenguaje YAML para API REST), c) **WSDL** (servicios SOAP) y d) **OpenAPI/Swagger** (API REST, en YAML o JSON).",
@@ -272,7 +272,7 @@
     "d": "XML-Encryption."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a) WS-Security.** Es el estándar OASIS que añade **firma (XML Signature)** y cifrado (XML Encryption) en la cabecera de los mensajes **SOAP**, junto con tokens de seguridad. Es lo que exigen los servicios SOAP de la AGE (GEISER, SCSP, Notifica...).\n\n- b) SAML es un formato de aserciones de identidad; puede viajar como token dentro de WS-Security, pero no firma la petición por sí mismo.\n- c) JWT es propio de REST/OAuth.\n- d) XML Encryption cifra, no firma.",
@@ -322,7 +322,7 @@
     "d": "Comunicación diferencial: usan nodos distintos para comunicarse y sincronizarse a través de redes independientes entre sí."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c) Escalabilidad.** Un sistema distribuido crece añadiendo máquinas (escalado horizontal).\n\nLas otras son inventadas y contrarias a lo que define a un sistema distribuido:\n- a) Buscan la **transparencia** (de acceso, ubicación, replicación...) y los nodos se comunican entre sí.\n- b) Permiten **procesamiento concurrente/paralelo**.\n- d) Los nodos se comunican por una red común mediante paso de mensajes.",
@@ -372,7 +372,7 @@
     "d": "Es una arquitectura no orientada a recursos."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** REST es **sin estado (stateless)**: cada petición lleva toda la información necesaria y el servidor no guarda la sesión del cliente entre peticiones.\n\n- b) Los recursos se identifican con **URI**; no tiene que ver con SOA.\n- c) La interfaz uniforme es **HTTP**; FTP no.\n- d) REST es una arquitectura **orientada a recursos** (ROA).",
@@ -586,7 +586,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 21
+    "n": 22
    },
    "de": null,
    "texto": "reformulado",
@@ -3160,6 +3160,57 @@
    "explicacion": "**WS-ReliableMessaging** (OASIS) asegura la entrega fiable y ordenada mediante secuencias y acuses. WS-Trust emite tokens, WS-Federation federa identidades y WS-Discovery localiza servicios en red local por multicast.",
    "epigrafe": "Seguridad y especificaciones WS-\\*",
    "dificultad": 3
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Se ha aceptado una tarea en cola que aún no ha terminado. ¿Qué código lo expresa?",
+   "ctx": "La API encola una tarea para procesar por lotes.",
+   "op": {
+    "a": "202",
+    "b": "429",
+    "c": "201",
+    "d": "204"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "202 distingue aceptación de finalización. 201 corresponde a creación y 429 a limitación de solicitudes.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t20-rev-n-001",
+   "estilo": "supuesto"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2024-b3-19",
+   "origen": {
+    "anio": 2024,
+    "parte": "b3",
+    "n": 19
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "También el sistema se integrará con la PID (Plataforma de Intermediación de Datos), cuya plataforma actual se define como una arquitectura orientada a servicios (SOA). ¿Cuáles son los componentes principales de esta arquitectura?",
+   "ctx": "El organismo en el que usted presta servicios es el órgano competente para la concesión de unas becas para personas opositoras y,\npor tanto, ha surgido la necesidad de desarrollar un sistema de información que cubra todas las fases que se producen en la concesión\nde las becas.\nA continuación, se expone parte del modelo de datos del sistema, donde los atributos señalados en negrita son claves primarias y los\nseñalados en cursiva, claves foráneas:\nEl sistema, en su parte frontend, permitirá la firma y presentación de solicitudes, subsanaciones y alegaciones por parte de los\ninteresados una vez se autentiquen. También permitirá la descarga de los distintos listados que se publiquen por parte de los empleados\npúblicos del organismo que tramita estas becas.\nPor otra parte, el backend dará el servicio necesario al frontend y, además, permitirá a los empleados públicos del organismo, desde\nuna aplicación de gestión, visualizar la información y documentación de las solicitudes, subsanaciones y alegaciones presentadas, así\ncomo la publicación de los listados mencionados anteriormente.\nPara el desarrollo del frontend se utilizará un framework de desarrollo web con JavaScript, HTML5 y CSS3, mientras que el backend\npodrá desarrollarse con .NET o Java, dependiendo de la experiencia y conocimientos de los desarrolladores del organismo.\nTambién se ha decidido usar GitHub (plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de\nversiones Git) para poder compartir el trabajo entre los desarrolladores en la cual se puede almacenar, compartir y trabajar de forma\nconjunta en el código. De esta forma se permite seguir y administrar los cambios en el código a lo largo del tiempo.\nAdicionalmente, se utilizará un gestor documental para la gestión de la documentación aportada en cada uno de los trámites por los\ninteresados, así como los respectivos servicios del Catálogo de Servicios de Administración Digital que puedan reutilizarse.",
+   "op": {
+    "a": "Servicio, Proveedor de servicios, Consumidor de servicios y Orquestador de servicios.",
+    "b": "Servicio, Proveedor de servicios, Consumidor de servicios y Depurador de servicios.",
+    "c": "Servicio, Proveedor de servicios, Consumidor de servicios y Comparador de servicios.",
+    "d": "Servicio, Proveedor de servicios, Consumidor de servicios y Registro de servicios."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · Servicio, Proveedor de servicios, Consumidor de servicios y Registro de servicios.\n\nEn el modelo clásico de SOA, el proveedor publica el servicio en el registro y el consumidor lo descubre e invoca. Un orquestador no sustituye al registro en ese modelo.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t20-rev-h-053"
   }
  ],
  "tarjetas": [
@@ -3414,6 +3465,12 @@
    "anverso": "gRPC, GraphQL y WebSocket",
    "reverso": "gRPC: HTTP/2 + Protocol Buffers. GraphQL: el cliente elige los campos, un endpoint. WebSocket: full-dúplex (RFC 6455).",
    "epigrafe": "Otros protocolos y estándares de integración"
+  },
+  {
+   "id": "t20-rev-c-001",
+   "anverso": "Se ha aceptado una tarea en cola que aún no ha terminado. ¿Qué código lo expresa?",
+   "reverso": "202. 202 distingue aceptación de finalización. 201 corresponde a creación y 429 a limitación de solicitudes.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [

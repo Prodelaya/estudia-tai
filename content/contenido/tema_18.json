@@ -217,7 +217,7 @@
     "d": "Se representa mediante una línea discontinua que une la superclase y subclase con un rectángulo al lado de la superclase."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "La **generalización** es la herencia en UML: la subclase hereda propiedades, comportamiento y relaciones de la superclase y puede añadir los suyos.\n\n- «Conjunto de enlaces entre instancias» define la **asociación**.\n- «Todo/parte» o «tiene un» es **agregación o composición**.\n- Se dibuja con **línea continua** y **triángulo hueco** junto a la superclase; la línea discontinua es realización y no hay ningún rectángulo.",
@@ -244,7 +244,7 @@
     "d": "Muestra únicamente el modelado estático de un sistema software, que puede utilizarse en las diferentes fases de su ciclo de desarrollo."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Es falsa la que dice que UML muestra **únicamente** el modelado estático: UML modela estructura (clases, componentes...) **y** comportamiento (casos de uso, actividad, secuencia, estados).\n\nLas otras son ciertas: lenguaje gráfico para especificar, visualizar, construir y documentar; independiente de metodología y lenguaje; basado en la orientación a objetos.",
@@ -271,7 +271,7 @@
     "d": "Se recomienda su uso cuando se quiere añadir responsabilidades a objetos concretos de manera dinámica y transparente y sin afectar a otros objetos."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "La incorrecta describe el **Decorator** (añadir responsabilidades a objetos concretos de forma dinámica y transparente).\n\nEl **Composite** sí es estructural, compone objetos en **árboles parte-todo**, construye objetos complejos a partir de otros más simples y similares, y permite tratar igual hojas y compuestos gracias a una interfaz común.",
@@ -298,7 +298,7 @@
     "d": "Diagrama de Entidad/Relación."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Las acciones implican a varios participantes (usuario, frontend, backend, BD, registro) que se pasan mensajes en un **orden temporal**: es un **diagrama de secuencia**. (Un diagrama de actividad también encajaría, pero no estaba entre las opciones.)\n\n- *Paquetes*: organización del modelo en módulos.\n- *Objetos*: foto estática de instancias.\n- *Entidad/Relación*: no es UML; modela datos.",
@@ -663,7 +663,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 25
+    "n": 26
    },
    "de": null,
    "texto": "reformulado",
@@ -690,7 +690,7 @@
    "origen": {
     "anio": 2018,
     "parte": "b3",
-    "n": 27
+    "n": 28
    },
    "de": null,
    "texto": "reformulado",
@@ -4761,6 +4761,30 @@
    "explicacion": "`Observable` y `Observer` están **deprecadas desde Java 9**. El patrón sigue vigente con interfaces propias, `PropertyChangeListener` o `java.util.concurrent.Flow` (programación reactiva).",
    "epigrafe": "4. Patrones de diseño",
    "dificultad": 3
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Se necesitan botones y menús coherentes para dos familias visuales intercambiables. ¿Qué patrón encaja mejor?",
+   "ctx": "Se quiere poder cambiar el aspecto completo de la interfaz sin mezclar familias.",
+   "op": {
+    "a": "Abstract Factory",
+    "b": "Observer",
+    "c": "Adapter",
+    "d": "Iterator"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La decisión se refiere a familias de productos relacionados que se crean juntos.",
+   "epigrafe": "Práctica de examen y ampliación",
+   "dificultad": 2,
+   "id": "t18-rev-n-001",
+   "estilo": "supuesto"
   }
  ],
  "tarjetas": [
@@ -5015,6 +5039,12 @@
    "anverso": "Multiplicidad en UML",
    "reverso": "Se escribe en cada extremo: cuántos objetos de esa clase se relacionan con uno del otro extremo (1, 0..1, *, 1..*).",
    "epigrafe": "5. UML: Lenguaje Unificado de Modelado"
+  },
+  {
+   "id": "t18-rev-c-001",
+   "anverso": "Se necesitan botones y menús coherentes para dos familias visuales intercambiables. ¿Qué patrón encaja mejor?",
+   "reverso": "Abstract Factory. La decisión se refiere a familias de productos relacionados que se crean juntos.",
+   "epigrafe": "Práctica de examen y ampliación"
   }
  ],
  "discrepancias": [

@@ -1,0 +1,1603 @@
+{
+ "tema": 26,
+ "generado": "2026-12-13",
+ "preguntas": [
+  {
+   "tipo": "historica",
+   "ref": "LI2016-ej1_iv-IV-10",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1_iv",
+    "n": 10
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Indique la afirmación verdadera sobre los protocolos de correo electrónico:",
+   "ctx": null,
+   "op": {
+    "a": "SMTP se emplea para gestionar el correo saliente.",
+    "b": "IMAP descarga los mensajes a tu ordenador.",
+    "c": "SMTP descarga los mensajes a tu ordenador.",
+    "d": "IMAP se emplea para gestionar el correo saliente."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · SMTP se emplea para gestionar el correo saliente.\n\nSMTP sirve tanto para enviar desde el cliente al servidor de envío como para transferir entre servidores. POP3 e IMAP son de acceso.",
+   "epigrafe": "Desde el cliente hasta el buzón",
+   "dificultad": 2,
+   "id": "t26-rev-h-001"
+  },
+  {
+   "tipo": "historica",
+   "ref": null,
+   "origen": {
+    "anio": 2019,
+    "parte": "ej1",
+    "n": 62
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Considerando que tanto en el punto de origen como en el punto de destino disponemos de un ordenador de usuario con un cliente de correo electrónico instalado y un servidor de correo electrónico, ¿qué papel juegan los protocolos SMTP, POP3 e IMAP durante el envío de uno de estos correos electrónicos?",
+   "ctx": null,
+   "op": {
+    "a": "SMTP se usa desde el ordenador del usuario de origen al servidor de correo electrónico en el origen. POP3 o IMAP se usan entre el servidor de correo en el origen y el servidor de correo en el destino. SMTP se usa de nuevo entre el servidor de correo de destino y el destinatario, para enviarle el mensaje cuando se conecte.",
+    "b": "POP3 se usa desde el ordenador del usuario de origen al servidor de correo electrónico en el origen. IMAP se usa entre el servidor de correo en el origen y el servidor de correo en el destino. SMTP se usa entre el servidor de correo de destino y el destinatario, para enviarle el mensaje cuando se conecte.",
+    "c": "SMTP se usa desde el ordenador del usuario de origen al servidor de correo electrónico en el origen, así como desde el servidor de origen al servidor de destino. POP3 o IMAP se usan desde el servidor de correo en el destino hasta el ordenador del destinatario, para enviarle el mensaje cuando se conecte.",
+    "d": "POP3 o IMAP se usan desde el ordenador del usuario de origen al servidor de correo electrónico en el origen, así como desde el servidor de origen al servidor de destino. SMTP se usa desde el servidor de correo en el destino hasta el ordenador del destinatario, para enviarle el mensaje cuando se conecte."
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · SMTP se usa desde el ordenador del usuario de origen al servidor de correo electrónico en el origen, así como desde el servidor de origen al servidor de destino. POP3 o IMAP se usan desde el servidor de correo en el destino hasta el ordenador del destinatario, para enviarle el mensaje cuando se conecte.\n\nSMTP sirve tanto para enviar desde el cliente al servidor de envío como para transferir entre servidores. POP3 e IMAP son de acceso.",
+   "epigrafe": "Desde el cliente hasta el buzón",
+   "dificultad": 2,
+   "id": "t26-rev-h-002"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2024-b4-18",
+   "origen": {
+    "anio": 2024,
+    "parte": "b4",
+    "n": 18
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Se ha instalado un servidor de correo con Postfix y se está decidiendo si utilizar POP3 o IMAP en los clientes de correo. ¿Cuál de las siguientes opciones es INCORRECTA?",
+   "ctx": "El Ministerio de Educación, Formación Profesional y Deportes tiene una red asignada en el Plan de Direccionamiento de la AGE\n10.9.0.0/16 y ha creado un organismo para la enseñanza online de formadores, OEOF (en adelante nos referiremos en este supuesto\nsólo como “organismo”), al que le ha correspondido la última de las subredes de las 16 en las que se ha dividido la red ministerial.\nEl sistema de enseñanza online de formadores se fundamenta en un servidor de formación accesible también desde Internet en la URL\nhttps://www.profesores.es. Los servidores de este sistema (web, http, DNS, DHCP, LDAP), se van a instalar con sistema operativo Linux\nUbuntu. El portal web está montado usando Apache Tomcat.\nEl certificado del portal (SSL) estará asociado al dominio profesores.es. Para poder gestionar el correo de los profesores, se ha instalado\nun servidor de correo con tecnología Postfix.\nLos DNS se han instalado usando el software BIND así como la asignación dinámica de direcciones IP mediante DHCP.\nHay un servidor llamado BIBLIOTECA que contiene un compendio de documentos e información de utilidad para los profesores. El\nacceso está permitido por RDP. En los elementos de configuración está permitido el acceso remoto para todos los usuarios que en el\nDirectorio Activo estén en el Grupo de Profesores. El resto no podrán conectarse. No hay elementos de red que impidan la conexión\nlibre por el puerto RDP 389 a dicho servidor, desde su misma VLAN.\nLa base de datos de la biblioteca es MySQL.\nAdemás, sobre servidores Ubuntu, se han instalado herramientas de detección de vulnerabilidades (Tenable Nessus y Nmap) y de\nmonitorización de sistemas y de aplicaciones web (Nagios).\nLos usuarios de la red (profesores) usan escritorios virtuales.\nLos switches para configurar las VLANs son CISCO (usan sistema operativo Cisco IOS).\nEl CPD principal del organismo tiene un respaldo en un CPD secundario, pero no está configurado como activo-activo y los cambios de\nlos servicios tienen que pasarse manualmente. Tiene redundancia de componentes y de suministro eléctrico y de red. El CPD es TIER\nIII.\nSalvo que se indique lo contrario en el enunciado, se supone que usted posee permisos de administrador.",
+   "op": {
+    "a": "Con IMAP, los mensajes se almacenan en un servidor remoto y los usuarios pueden iniciar sesión en varios clientes de correo electrónico y leer los mismos mensajes.",
+    "b": "POP3 solo admite la sincronización de correo unidireccional, lo que solo permite a los usuarios descargar correos electrónicos desde un servidor a un cliente.",
+    "c": "Con IMAP, el correo enviado y recibido se almacena en el servidor hasta que el usuario lo elimina permanentemente.",
+    "d": "Con POP3, si los usuarios organizan sus correos electrónicos en un dispositivo mediante carpetas, ya no tendrán que hacerlo en el resto de dispositivos porque se replica la organización en carpetas."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · Con POP3, si los usuarios organizan sus correos electrónicos en un dispositivo mediante carpetas, ya no tendrán que hacerlo en el resto de dispositivos porque se replica la organización en carpetas.\n\nIMAP mantiene la organización remota. POP3 puede conservar copias pero no sincroniza la estructura.",
+   "epigrafe": "Desde el cliente hasta el buzón",
+   "dificultad": 2,
+   "id": "t26-rev-h-003"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2024-ej1-63",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 63
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Cuál es una ventaja del uso del protocolo IMAP en lugar de POP3?",
+   "ctx": null,
+   "op": {
+    "a": "Permite visualizar los correos directamente en el servidor sin descargarlos.",
+    "b": "Es más sencillo que POP3.",
+    "c": "No requiere autenticación.",
+    "d": "Descarga los correos automáticamente del servidor."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · Permite visualizar los correos directamente en el servidor sin descargarlos.\n\nIMAP mantiene la organización remota. POP3 puede conservar copias pero no sincroniza la estructura.",
+   "epigrafe": "Desde el cliente hasta el buzón",
+   "dificultad": 2,
+   "id": "t26-rev-h-004"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2016-ej1_iv-IV-35",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1_iv",
+    "n": 35
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "El protocolo IMAP4/SSL usa por defecto el puerto:",
+   "ctx": null,
+   "op": {
+    "a": "993 (UDP)",
+    "b": "995 (UDP)",
+    "c": "993 (TCP)",
+    "d": "995 (TCP)"
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · 993 (TCP)\n\nPOP3S usa 995, submissions 465 e IMAPS 993. El 587 se asocia a envío con STARTTLS.",
+   "epigrafe": "Desde el cliente hasta el buzón",
+   "dificultad": 2,
+   "id": "t26-rev-h-005"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2022-b4-10",
+   "origen": {
+    "anio": 2022,
+    "parte": "b4",
+    "n": 10
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "En la subred de DMZ del Modelo B se quiere implementar un servicio de correo seguro. Cuáles, de entre los siguientes, son los puertos seguros para los protocolos POP, SMTP e IMAP:",
+   "ctx": "La Subdirección General de Informática del Organismo en el que recientemente Vd. ha tomado posesión y a través de su departamento\nde Sistemas, Comunicaciones y Seguridad, ha decidido acometer un cambio de diseño en la infraestructura de la red informática del\ndepartamento y Vd. debe colaborar en su implantación.\nSe parte de la situación inicial donde hay una única red con el siguiente direccionamiento IP 10.20.30.0/24 donde residen:\n• Los equipos informáticos de los usuarios\n• Las aplicaciones informáticas\n• Las Bases de Datos Oracle y MySql\n• La conexión a Internet del departamento\nTodo reside en la misma red según el modelo que llamaremos Modelo A:\nDespués de varios estudios se concluye que se debe realizar una segmentación de la red actual en cuatro subredes:\n● Primera Subred para los PCs de usuario\n● Segunda Subred para las Bases de Datos\n● Tercera Subred para las Aplicaciones\n● Cuarta Subred para utilizarla como DMZ\nSe instalará una pareja de Firewalls o Cortafuegos formando un clúster donde se implementarán las reglas necesarias para las\nconectividades y encaminamientos entre Subredes.\nEl modelo al que llamaremos Modelo B pasa a ser el siguiente:\nNota aclaratoria: los PCs de Usuario tienen sistema operativo Windows 10 y tanto los servidores para Aplicaciones, Base de Datos y\nDMZ tienen sistema operativo Linux RedHat RHEL7.4",
+   "op": {
+    "a": "POP:993 / SMTP:465 / IMAP:995",
+    "b": "POP:995 / SMTP:495 / IMAP:963",
+    "c": "POP:995 / SMTP:465 / IMAP:993",
+    "d": "POP:965 / SMTP:495 / IMAP:993"
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · POP:995 / SMTP:465 / IMAP:993\n\nPOP3S usa 995, submissions 465 e IMAPS 993. El 587 se asocia a envío con STARTTLS.",
+   "epigrafe": "Desde el cliente hasta el buzón",
+   "dificultad": 2,
+   "id": "t26-rev-h-006"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025-b4-17",
+   "origen": {
+    "anio": 2025,
+    "parte": "b4",
+    "n": 17
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Se desea reforzar la seguridad en el correo. Para IMAP seguro (IMAPS), ¿qué puerto estándar, indicado por IANA, debe exponerse?",
+   "ctx": "La Subdirección General de Tecnologías de la Información y Comunicaciones (en adelante SGTIC) del Ministerio al que usted se acaba\nde incorporar, mantiene un CPD principal que cuenta con la siguiente infraestructura física y lógica:\n- Servidores Windows Server 2019 para los servicios de Directorio Activo (AD), DNS y DHCP.\n- Servidores Linux Red Hat Enterprise Linux (RHEL) 8.8, basado en Systemd, para los servicios web, base de datos y correo\nelectrónico.\nA nivel de comunicaciones la SGTIC cuenta con switches y routers Cisco IOS 15.x y firewalls de distintos fabricantes para realizar la\nsegmentación de red.\nSe dispone de dos líneas redundadas para la conexión a Internet y otras dos líneas para la conexión a Red SARA.\nLos puestos de trabajo son Windows 11 Enterprise en versión 25H2.\nLa SGTIC cuenta con dos grandes rangos de direccionamiento:\n- La red interna 10.30.16.0/20, que da servicio a usuarios y servidores internos.\n- La DMZ 172.19.50.0/27, que aloja, entre otros servicios, los servidores web01 (Nginx) y mail01 (Postfix).\nEntre otras, la SGTIC cuenta con una VLAN denominada VLAN 10 para usuarios y otra denominada VLAN 20 para servidores.\nEl router de distribución integra DHCP relay hacia el servidor DHCP de la VLAN 20.\nEntre sus tareas como integrante del Servicio de Sistemas, Comunicaciones y Seguridad Informática de la SGTIC se encuentran el\nmantenimiento y operación de los distintos elementos que conforman la infraestructura tecnológica de la SGTIC, así como el diagnóstico\ny resolución de las incidencias que afecten a dichos elementos.\nSalvo indicación expresa, usted dispone de los permisos necesarios para realizar todas las operaciones requeridas y las siguientes\npreguntas están referidas a la infraestructura anteriormente especificada.",
+   "op": {
+    "a": "143",
+    "b": "110",
+    "c": "995",
+    "d": "993"
+   },
+   "ok": "d",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · 993\n\nPOP3S usa 995, submissions 465 e IMAPS 993. El 587 se asocia a envío con STARTTLS.",
+   "epigrafe": "Desde el cliente hasta el buzón",
+   "dificultad": 2,
+   "id": "t26-rev-h-007"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025ext-b4-11",
+   "origen": {
+    "anio": 2025,
+    "parte": "b4",
+    "n": 11,
+    "conv": "extraordinaria"
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "En el organismo se usa como servicio de correo Microsoft 365, y se quiere configurar una aplicación para que envíe correos de manera segura. ¿Cuál es el puerto que se debería usar para poder utilizar el SMTP autenticado con STARTTLS?",
+   "ctx": "La Subdirección General de Tecnologías de la Información y Comunicaciones del Ministerio donde usted trabaja (en adelante\nSGTIC), se encuentra actualmente en un proceso continuo de modernización y mejora de su infraestructura tecnológica,\nincorporando progresivamente nuevas soluciones y sustituyendo aquellas que han quedado más obsoletas, por lo que coexisten\nsoluciones tradicionales con otras más actuales. No obstante, algunas de estas herramientas continúan siendo funcionales y\nválidas en los entornos descritos, por lo que es necesario seguir gestionándolas y manteniéndolas.\nSe le ha encargado la administración de ciertos servidores que alojan diversas bases de datos y aplicaciones web.\nEntre los servidores de bases de datos se encuentran 2 servidores SQL Server 2019 en clúster que funcionan bajo Windows\nServer 2019.\nComo servidores web que publican las aplicaciones web, tenemos:\n- 2 servidores IIS 10.0\n- 2 servidores Tomcat 9\nLos servidores con IIS funcionan bajo Windows Server 2019 y los servidores con Tomcat funcionan bajo Linux RedHat Enterprise\nLinux 8 (en adelante RHEL), donde el servicio Tomcat 9 está registrado como tomcat9.service\nComo servicio de correo se utiliza Exchange Online de Microsoft 365, en cuyo tenant usted tiene permisos de administración\nglobal.\nEn el organismo, además, usted tiene que gestionar switches Cisco IOS 15.x para poder hacer verificaciones post configuración,\ny la DMZ aloja, entre otros servicios, el servidor web01 (Nginx).\nEntre sus tareas como integrante del Servicio de Sistemas, Comunicaciones y Seguridad Informática de la SGTIC también se\nencuentra el mantenimiento y operación de los distintos elementos que conforman la infraestructura tecnológica de la SGTIC, así\ncomo el diagnóstico y resolución de las incidencias que afecten a dichos elementos.\nSalvo indicación expresa, usted dispone de los permisos necesarios para realizar todas las operaciones requeridas y se\nencuentra en los directorios o lugares adecuados para realizar las consultas que se le indican.\nA continuación, se le solicita que responda a las siguientes cuestiones relacionadas con su trabajo en el organismo referidas a\nla infraestructura anteriormente especificada:",
+   "op": {
+    "a": "995",
+    "b": "993",
+    "c": "587",
+    "d": "143"
+   },
+   "ok": "c",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · 587\n\nEl 465 inicia TLS de forma implícita. El 587 permite negociar STARTTLS.",
+   "epigrafe": "Desde el cliente hasta el buzón",
+   "dificultad": 2,
+   "id": "t26-rev-h-008"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-79",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 79
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "El código devuelto por un servidor SMTP para indicar que la transmisión del mensaje ha finalizado es:",
+   "ctx": null,
+   "op": {
+    "a": "250",
+    "b": "220",
+    "c": "450",
+    "d": "200"
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · 250\n\n354 invita a transmitir los datos. 250 indica operación aceptada. Los grupos 4 y 5 expresan fallos temporales y permanentes.",
+   "epigrafe": "Desde el cliente hasta el buzón",
+   "dificultad": 2,
+   "id": "t26-rev-h-009"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2016-ej1_iv-IV-06",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1_iv",
+    "n": 6
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Cuál es el puerto publicado por la IANA para el servicio Quick Mail Transfer Protocol (qmtp)?",
+   "ctx": null,
+   "op": {
+    "a": "698",
+    "b": "214",
+    "c": "456",
+    "d": "209"
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · 209\n\nQMTP es un protocolo diferente de SMTP y no debe desplazar los puertos de uso habitual.",
+   "epigrafe": "Desde el cliente hasta el buzón",
+   "dificultad": 2,
+   "id": "t26-rev-h-010"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2016-ej1_iv-IV-09",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1_iv",
+    "n": 9
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Protocolo de sincronización, basado en HTTP y XML, que permite que dispositivos móviles obtengan acceso a la información de una organización (emails, calendario, etc.) alojada en servidor/es Microsoft Exchange, y permite acceso a éstos cuando trabajan sin conexión:",
+   "ctx": null,
+   "op": {
+    "a": "Exchange Axis",
+    "b": "Exchange zMail",
+    "c": "iPOP",
+    "d": "Exchange ActiveSync"
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · Exchange ActiveSync\n\nActiveSync es protocolo de sincronización. Outlook es un cliente, no un protocolo.",
+   "epigrafe": "Desde el cliente hasta el buzón",
+   "dificultad": 2,
+   "id": "t26-rev-h-011"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2022-ej1-66",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 66
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Cuál de los siguientes NO es un protocolo de correo electrónico?",
+   "ctx": null,
+   "op": {
+    "a": "IMAP",
+    "b": "SMTP",
+    "c": "Outlook",
+    "d": "POP3"
+   },
+   "ok": "c",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · Outlook\n\nActiveSync es protocolo de sincronización. Outlook es un cliente, no un protocolo.",
+   "epigrafe": "Desde el cliente hasta el buzón",
+   "dificultad": 2,
+   "id": "t26-rev-h-012"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025ext-b4-R05",
+   "origen": {
+    "anio": 2025,
+    "parte": "b4",
+    "n": 5,
+    "reserva": true,
+    "conv": "extraordinaria"
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Qué registro DNS dirige el correo entrante al servidor del dominio?",
+   "ctx": "La Subdirección General de Tecnologías de la Información y Comunicaciones del Ministerio donde usted trabaja (en adelante\nSGTIC), se encuentra actualmente en un proceso continuo de modernización y mejora de su infraestructura tecnológica,\nincorporando progresivamente nuevas soluciones y sustituyendo aquellas que han quedado más obsoletas, por lo que coexisten\nsoluciones tradicionales con otras más actuales. No obstante, algunas de estas herramientas continúan siendo funcionales y\nválidas en los entornos descritos, por lo que es necesario seguir gestionándolas y manteniéndolas.\nSe le ha encargado la administración de ciertos servidores que alojan diversas bases de datos y aplicaciones web.\nEntre los servidores de bases de datos se encuentran 2 servidores SQL Server 2019 en clúster que funcionan bajo Windows\nServer 2019.\nComo servidores web que publican las aplicaciones web, tenemos:\n- 2 servidores IIS 10.0\n- 2 servidores Tomcat 9\nLos servidores con IIS funcionan bajo Windows Server 2019 y los servidores con Tomcat funcionan bajo Linux RedHat Enterprise\nLinux 8 (en adelante RHEL), donde el servicio Tomcat 9 está registrado como tomcat9.service\nComo servicio de correo se utiliza Exchange Online de Microsoft 365, en cuyo tenant usted tiene permisos de administración\nglobal.\nEn el organismo, además, usted tiene que gestionar switches Cisco IOS 15.x para poder hacer verificaciones post configuración,\ny la DMZ aloja, entre otros servicios, el servidor web01 (Nginx).\nEntre sus tareas como integrante del Servicio de Sistemas, Comunicaciones y Seguridad Informática de la SGTIC también se\nencuentra el mantenimiento y operación de los distintos elementos que conforman la infraestructura tecnológica de la SGTIC, así\ncomo el diagnóstico y resolución de las incidencias que afecten a dichos elementos.\nSalvo indicación expresa, usted dispone de los permisos necesarios para realizar todas las operaciones requeridas y se\nencuentra en los directorios o lugares adecuados para realizar las consultas que se le indican.\nA continuación, se le solicita que responda a las siguientes cuestiones relacionadas con su trabajo en el organismo referidas a\nla infraestructura anteriormente especificada:",
+   "op": {
+    "a": "A",
+    "b": "CNAME",
+    "c": "MX",
+    "d": "TXT"
+   },
+   "ok": "c",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · MX\n\nMX indica destino de correo entrante. El número inferior tiene preferencia.",
+   "epigrafe": "Administración y autenticación del correo",
+   "dificultad": 2,
+   "id": "t26-rev-h-013"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2016-ej1_iv-IV-07",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1_iv",
+    "n": 7
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Los registros SPF (Sender Policy Framework) son los registros que:",
+   "ctx": null,
+   "op": {
+    "a": "Permiten almacenar los eventos registrados por los filtros anti-spam.",
+    "b": "Permiten configurar ciertas reglas en el IDS (Intrusion Detection System) para evitar ataques de DoS (Denial of Service).",
+    "c": "Almacenan los eventos detectados del acceso a ciertas aplicaciones de correo electrónico.",
+    "d": "Indican los servidores de correo autorizadas a enviar transporte a un dominio determinado."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · Indican los servidores de correo autorizadas a enviar transporte a un dominio determinado.\n\nSPF se publica en DNS mediante TXT. No se basa en el From visible.",
+   "epigrafe": "Administración y autenticación del correo",
+   "dificultad": 2,
+   "id": "t26-rev-h-014"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2016-ej1_iv-IV-08",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1_iv",
+    "n": 8
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Señale la afirmación correcta, el servidor de correo electrónico corporativo según recomendaciones del CCN-CERT debe estar:",
+   "ctx": null,
+   "op": {
+    "a": "ubicado en la red interna de la organización.",
+    "b": "ubicado en una zona desmilitarizada.",
+    "c": "ubicado en la red externa.",
+    "d": "aislado y sin conexión con ninguna red."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · ubicado en una zona desmilitarizada.\n\nLa pasarela pública se separa de la red interna. No implica colocar allí necesariamente todos los buzones.",
+   "epigrafe": "Administración y autenticación del correo",
+   "dificultad": 2,
+   "id": "t26-rev-h-015"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2024-b4-R01",
+   "origen": {
+    "anio": 2024,
+    "parte": "b4",
+    "n": 1,
+    "reserva": true
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Como administrador de correo, quiere cambiar el mensaje HELO que aparece cuando se establecen conexiones al servidor SMTP. Actualmente aparece el nombre del servidor, pero quiere que muestre \"CORREOBIBLIOTECA\" y además, que el cambio se aplique en todos los servidores SMTP que existan, no solo en aquel en el que está trabajando. ¿Cómo lo haría?",
+   "ctx": "El Ministerio de Educación, Formación Profesional y Deportes tiene una red asignada en el Plan de Direccionamiento de la AGE\n10.9.0.0/16 y ha creado un organismo para la enseñanza online de formadores, OEOF (en adelante nos referiremos en este supuesto\nsólo como “organismo”), al que le ha correspondido la última de las subredes de las 16 en las que se ha dividido la red ministerial.\nEl sistema de enseñanza online de formadores se fundamenta en un servidor de formación accesible también desde Internet en la URL\nhttps://www.profesores.es. Los servidores de este sistema (web, http, DNS, DHCP, LDAP), se van a instalar con sistema operativo Linux\nUbuntu. El portal web está montado usando Apache Tomcat.\nEl certificado del portal (SSL) estará asociado al dominio profesores.es. Para poder gestionar el correo de los profesores, se ha instalado\nun servidor de correo con tecnología Postfix.\nLos DNS se han instalado usando el software BIND así como la asignación dinámica de direcciones IP mediante DHCP.\nHay un servidor llamado BIBLIOTECA que contiene un compendio de documentos e información de utilidad para los profesores. El\nacceso está permitido por RDP. En los elementos de configuración está permitido el acceso remoto para todos los usuarios que en el\nDirectorio Activo estén en el Grupo de Profesores. El resto no podrán conectarse. No hay elementos de red que impidan la conexión\nlibre por el puerto RDP 389 a dicho servidor, desde su misma VLAN.\nLa base de datos de la biblioteca es MySQL.\nAdemás, sobre servidores Ubuntu, se han instalado herramientas de detección de vulnerabilidades (Tenable Nessus y Nmap) y de\nmonitorización de sistemas y de aplicaciones web (Nagios).\nLos usuarios de la red (profesores) usan escritorios virtuales.\nLos switches para configurar las VLANs son CISCO (usan sistema operativo Cisco IOS).\nEl CPD principal del organismo tiene un respaldo en un CPD secundario, pero no está configurado como activo-activo y los cambios de\nlos servicios tienen que pasarse manualmente. Tiene redundancia de componentes y de suministro eléctrico y de red. El CPD es TIER\nIII.\nSalvo que se indique lo contrario en el enunciado, se supone que usted posee permisos de administrador.",
+   "op": {
+    "a": "Editando el parámetro $client en el fichero /etc/postfix/main.cf y reiniciando posteriormente el servidor Postfix.",
+    "b": "Accediendo al servidor SMTP y ejecutando EHLO -name CORREOBIBLIOTECA en la consola.",
+    "c": "Editando el parámetro smtp_helo en el fichero /etc/postfix/master.cf y reiniciando posteriormente el servidor Postfix.",
+    "d": "Editando el parámetro $helo_name en /etc/postfix/main.cf y reiniciando posteriormente el servidor Postfix."
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": true,
+   "explicacion": "**D** · Editando el parámetro $helo_name en /etc/postfix/main.cf y reiniciando posteriormente el servidor Postfix.\n\nLa opción oficial de esta reserva no describe una configuración válida de Postfix. Para la identidad HELO saliente se utiliza smtp_helo_name, mientras que smtpd_banner afecta al saludo entrante. No se puede propagar la configuración a otros servidores editando solo uno.",
+   "epigrafe": "Administración y autenticación del correo",
+   "dificultad": 2,
+   "id": "t26-rev-h-016"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2017-b3-b3-16",
+   "origen": {
+    "anio": 2017,
+    "parte": "b3",
+    "n": 16
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Si se deseara automatizar el despliegue de aplicaciones dentro de contenedores de software, usaríamos:",
+   "ctx": "El nuevo Organismo al que pertenece, está revisando una aplicación desarrollada hace varios años para introducir nuevas funcionalidades. Como técnico de informática se le solicitará que ayude en la valoración de los esfuerzos para la inclusión de estas nuevas funcionalidades. Se mostrarán a continuación partes de esta aplicación antigua para que analice la funcionalidad de la misma.\n- El sistema antiguo usaba la versión 6 de Java, pero el nuevo sistema se desarrollará con la versión Java 8.\n- Hay partes de la aplicación desarrolladas en otros lenguajes diferentes a Java como puede ser: PHP, C++, C#, etc.\n- La aplicación antigua dispone de una parte web, el nuevo sistema dispondrá también de una aplicación para dispositivos móviles.\nSe recuperan unos diagramas de la base de datos relacional antigua, las claves primarias están en negrita:\n[[img:OEP2017_b3_modelo.png]]",
+   "op": {
+    "a": "Visual Lombok",
+    "b": "Mockito",
+    "c": "Docker",
+    "d": "Git"
+   },
+   "ok": "c",
+   "clave": "claude",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · Docker\n\nDocker permite desplegar contenedores. run crea y arranca, descargando la imagen si falta por defecto. Podman y containerd también se relacionan con contenedores.",
+   "epigrafe": "Imágenes, instancias y almacenamiento",
+   "dificultad": 2,
+   "id": "t26-rev-h-017"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2024-ej1-64",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 64
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Señale cuáles de las siguientes son tecnologías relacionadas con la contenerización y la gestión de contenedores:",
+   "ctx": null,
+   "op": {
+    "a": "Docker, Containerd y Podman.",
+    "b": "Docker, CRI-O y nginx.",
+    "c": "Podman, Kubernetes y Ubuntu.",
+    "d": "Docker, Kubernetes y Debian."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · Docker, Containerd y Podman.\n\nDocker permite desplegar contenedores. run crea y arranca, descargando la imagen si falta por defecto. Podman y containerd también se relacionan con contenedores.",
+   "epigrafe": "Imágenes, instancias y almacenamiento",
+   "dificultad": 2,
+   "id": "t26-rev-h-018"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025-ej1-64",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 64
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Qué comando de Docker permite crear e iniciar un nuevo contenedor, descargando la imagen si es necesario, y ejecutar en el contenedor un comando especificado?",
+   "ctx": null,
+   "op": {
+    "a": "docker run",
+    "b": "docker start",
+    "c": "docker exec",
+    "d": "docker play"
+   },
+   "ok": "a",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · docker run\n\nDocker permite desplegar contenedores. run crea y arranca, descargando la imagen si falta por defecto. Podman y containerd también se relacionan con contenedores.",
+   "epigrafe": "Imágenes, instancias y almacenamiento",
+   "dificultad": 2,
+   "id": "t26-rev-h-019"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025ext-b4-19",
+   "origen": {
+    "anio": 2025,
+    "parte": "b4",
+    "n": 19,
+    "conv": "extraordinaria"
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Su organismo dispone de un sistema Docker en uno de los servidores RHEL. ¿Qué comando permite listar todos los contenedores, incluidos los detenidos independientemente de su estado?",
+   "ctx": "La Subdirección General de Tecnologías de la Información y Comunicaciones del Ministerio donde usted trabaja (en adelante\nSGTIC), se encuentra actualmente en un proceso continuo de modernización y mejora de su infraestructura tecnológica,\nincorporando progresivamente nuevas soluciones y sustituyendo aquellas que han quedado más obsoletas, por lo que coexisten\nsoluciones tradicionales con otras más actuales. No obstante, algunas de estas herramientas continúan siendo funcionales y\nválidas en los entornos descritos, por lo que es necesario seguir gestionándolas y manteniéndolas.\nSe le ha encargado la administración de ciertos servidores que alojan diversas bases de datos y aplicaciones web.\nEntre los servidores de bases de datos se encuentran 2 servidores SQL Server 2019 en clúster que funcionan bajo Windows\nServer 2019.\nComo servidores web que publican las aplicaciones web, tenemos:\n- 2 servidores IIS 10.0\n- 2 servidores Tomcat 9\nLos servidores con IIS funcionan bajo Windows Server 2019 y los servidores con Tomcat funcionan bajo Linux RedHat Enterprise\nLinux 8 (en adelante RHEL), donde el servicio Tomcat 9 está registrado como tomcat9.service\nComo servicio de correo se utiliza Exchange Online de Microsoft 365, en cuyo tenant usted tiene permisos de administración\nglobal.\nEn el organismo, además, usted tiene que gestionar switches Cisco IOS 15.x para poder hacer verificaciones post configuración,\ny la DMZ aloja, entre otros servicios, el servidor web01 (Nginx).\nEntre sus tareas como integrante del Servicio de Sistemas, Comunicaciones y Seguridad Informática de la SGTIC también se\nencuentra el mantenimiento y operación de los distintos elementos que conforman la infraestructura tecnológica de la SGTIC, así\ncomo el diagnóstico y resolución de las incidencias que afecten a dichos elementos.\nSalvo indicación expresa, usted dispone de los permisos necesarios para realizar todas las operaciones requeridas y se\nencuentra en los directorios o lugares adecuados para realizar las consultas que se le indican.\nA continuación, se le solicita que responda a las siguientes cuestiones relacionadas con su trabajo en el organismo referidas a\nla infraestructura anteriormente especificada:",
+   "op": {
+    "a": "docker ls -a",
+    "b": "docker ps -a",
+    "c": "docker container ls",
+    "d": "docker list -a"
+   },
+   "ok": "b",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · docker ps -a\n\nLa opción -a incluye contenedores que no están ejecutándose. Para detener de forma inmediata se usa docker kill por defecto, para retirar una instancia detenida docker rm y para descargar una imagen docker pull.",
+   "epigrafe": "Imágenes, instancias y almacenamiento",
+   "dificultad": 2,
+   "id": "t26-rev-h-020"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025-b4-07",
+   "origen": {
+    "anio": 2025,
+    "parte": "b4",
+    "n": 7
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "En el servidor web01, un contenedor con ID \"3f7\" está consumiendo demasiados recursos y debe interrumpirse inmediatamente. ¿Cuál es el comando que debe ejecutar?",
+   "ctx": "La Subdirección General de Tecnologías de la Información y Comunicaciones (en adelante SGTIC) del Ministerio al que usted se acaba\nde incorporar, mantiene un CPD principal que cuenta con la siguiente infraestructura física y lógica:\n- Servidores Windows Server 2019 para los servicios de Directorio Activo (AD), DNS y DHCP.\n- Servidores Linux Red Hat Enterprise Linux (RHEL) 8.8, basado en Systemd, para los servicios web, base de datos y correo\nelectrónico.\nA nivel de comunicaciones la SGTIC cuenta con switches y routers Cisco IOS 15.x y firewalls de distintos fabricantes para realizar la\nsegmentación de red.\nSe dispone de dos líneas redundadas para la conexión a Internet y otras dos líneas para la conexión a Red SARA.\nLos puestos de trabajo son Windows 11 Enterprise en versión 25H2.\nLa SGTIC cuenta con dos grandes rangos de direccionamiento:\n- La red interna 10.30.16.0/20, que da servicio a usuarios y servidores internos.\n- La DMZ 172.19.50.0/27, que aloja, entre otros servicios, los servidores web01 (Nginx) y mail01 (Postfix).\nEntre otras, la SGTIC cuenta con una VLAN denominada VLAN 10 para usuarios y otra denominada VLAN 20 para servidores.\nEl router de distribución integra DHCP relay hacia el servidor DHCP de la VLAN 20.\nEntre sus tareas como integrante del Servicio de Sistemas, Comunicaciones y Seguridad Informática de la SGTIC se encuentran el\nmantenimiento y operación de los distintos elementos que conforman la infraestructura tecnológica de la SGTIC, así como el diagnóstico\ny resolución de las incidencias que afecten a dichos elementos.\nSalvo indicación expresa, usted dispone de los permisos necesarios para realizar todas las operaciones requeridas y las siguientes\npreguntas están referidas a la infraestructura anteriormente especificada.",
+   "op": {
+    "a": "docker kill 3f7",
+    "b": "docker end 3f7",
+    "c": "docker interrupt 3f7",
+    "d": "docker block 3f7"
+   },
+   "ok": "a",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · docker kill 3f7\n\nCon la señal predeterminada de kill se interrumpe el proceso de inmediato. stop intenta antes una terminación ordenada. rm retira el contenedor.",
+   "epigrafe": "Imágenes, instancias y almacenamiento",
+   "dificultad": 2,
+   "id": "t26-rev-h-021"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025-b4-08",
+   "origen": {
+    "anio": 2025,
+    "parte": "b4",
+    "n": 8
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Adicionalmente, habiendo comprobado que ya no es necesario, le solicitan eliminarlo también. ¿Cuál es el comando a ejecutar?",
+   "ctx": "La Subdirección General de Tecnologías de la Información y Comunicaciones (en adelante SGTIC) del Ministerio al que usted se acaba\nde incorporar, mantiene un CPD principal que cuenta con la siguiente infraestructura física y lógica:\n- Servidores Windows Server 2019 para los servicios de Directorio Activo (AD), DNS y DHCP.\n- Servidores Linux Red Hat Enterprise Linux (RHEL) 8.8, basado en Systemd, para los servicios web, base de datos y correo\nelectrónico.\nA nivel de comunicaciones la SGTIC cuenta con switches y routers Cisco IOS 15.x y firewalls de distintos fabricantes para realizar la\nsegmentación de red.\nSe dispone de dos líneas redundadas para la conexión a Internet y otras dos líneas para la conexión a Red SARA.\nLos puestos de trabajo son Windows 11 Enterprise en versión 25H2.\nLa SGTIC cuenta con dos grandes rangos de direccionamiento:\n- La red interna 10.30.16.0/20, que da servicio a usuarios y servidores internos.\n- La DMZ 172.19.50.0/27, que aloja, entre otros servicios, los servidores web01 (Nginx) y mail01 (Postfix).\nEntre otras, la SGTIC cuenta con una VLAN denominada VLAN 10 para usuarios y otra denominada VLAN 20 para servidores.\nEl router de distribución integra DHCP relay hacia el servidor DHCP de la VLAN 20.\nEntre sus tareas como integrante del Servicio de Sistemas, Comunicaciones y Seguridad Informática de la SGTIC se encuentran el\nmantenimiento y operación de los distintos elementos que conforman la infraestructura tecnológica de la SGTIC, así como el diagnóstico\ny resolución de las incidencias que afecten a dichos elementos.\nSalvo indicación expresa, usted dispone de los permisos necesarios para realizar todas las operaciones requeridas y las siguientes\npreguntas están referidas a la infraestructura anteriormente especificada.",
+   "op": {
+    "a": "docker delete 3f7",
+    "b": "docker rm 3f7",
+    "c": "docker eliminate 3f7",
+    "d": "docker excise 3f7"
+   },
+   "ok": "b",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · docker rm 3f7\n\nrm elimina una instancia detenida. rmi elimina una imagen y stop se limita a detener el contenedor.",
+   "epigrafe": "Imágenes, instancias y almacenamiento",
+   "dificultad": 2,
+   "id": "t26-rev-h-022"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025-b4-09",
+   "origen": {
+    "anio": 2025,
+    "parte": "b4",
+    "n": 9
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Se necesita descargar una imagen desde Docker Hub, ¿qué comando utilizaría para descargar la imagen “ImagenA” al equipo local?",
+   "ctx": "La Subdirección General de Tecnologías de la Información y Comunicaciones (en adelante SGTIC) del Ministerio al que usted se acaba\nde incorporar, mantiene un CPD principal que cuenta con la siguiente infraestructura física y lógica:\n- Servidores Windows Server 2019 para los servicios de Directorio Activo (AD), DNS y DHCP.\n- Servidores Linux Red Hat Enterprise Linux (RHEL) 8.8, basado en Systemd, para los servicios web, base de datos y correo\nelectrónico.\nA nivel de comunicaciones la SGTIC cuenta con switches y routers Cisco IOS 15.x y firewalls de distintos fabricantes para realizar la\nsegmentación de red.\nSe dispone de dos líneas redundadas para la conexión a Internet y otras dos líneas para la conexión a Red SARA.\nLos puestos de trabajo son Windows 11 Enterprise en versión 25H2.\nLa SGTIC cuenta con dos grandes rangos de direccionamiento:\n- La red interna 10.30.16.0/20, que da servicio a usuarios y servidores internos.\n- La DMZ 172.19.50.0/27, que aloja, entre otros servicios, los servidores web01 (Nginx) y mail01 (Postfix).\nEntre otras, la SGTIC cuenta con una VLAN denominada VLAN 10 para usuarios y otra denominada VLAN 20 para servidores.\nEl router de distribución integra DHCP relay hacia el servidor DHCP de la VLAN 20.\nEntre sus tareas como integrante del Servicio de Sistemas, Comunicaciones y Seguridad Informática de la SGTIC se encuentran el\nmantenimiento y operación de los distintos elementos que conforman la infraestructura tecnológica de la SGTIC, así como el diagnóstico\ny resolución de las incidencias que afecten a dichos elementos.\nSalvo indicación expresa, usted dispone de los permisos necesarios para realizar todas las operaciones requeridas y las siguientes\npreguntas están referidas a la infraestructura anteriormente especificada.",
+   "op": {
+    "a": "docker download ImagenA",
+    "b": "docker get ImagenA",
+    "c": "docker images ImagenA",
+    "d": "docker pull ImagenA"
+   },
+   "ok": "d",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · docker pull ImagenA\n\npull descarga la imagen al equipo local. push hace el recorrido inverso y run crea e inicia un contenedor.",
+   "epigrafe": "Imágenes, instancias y almacenamiento",
+   "dificultad": 2,
+   "id": "t26-rev-h-023"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-72",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 72
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "El término \"kubernetes\" está relacionado con:",
+   "ctx": null,
+   "op": {
+    "a": "Redes de Nueva Generación.",
+    "b": "Gestión de Contenedores.",
+    "c": "Multiple Input Multiple Output.",
+    "d": "Gestión de LUNs en cabinas."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · Gestión de Contenedores.\n\nKubernetes orquesta contenedores y OpenShift lo incorpora como base.",
+   "epigrafe": "Kubernetes, del manifiesto al tráfico",
+   "dificultad": 2,
+   "id": "t26-rev-h-024"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-73",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 73
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "De entre las siguientes, ¿cuál es una plataforma de contenedores?",
+   "ctx": null,
+   "op": {
+    "a": "OpenShift",
+    "b": "Bickbucket",
+    "c": "AMQ",
+    "d": "MDM"
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · OpenShift\n\nKubernetes orquesta contenedores y OpenShift lo incorpora como base.",
+   "epigrafe": "Kubernetes, del manifiesto al tráfico",
+   "dificultad": 2,
+   "id": "t26-rev-h-025"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025ext-ej1-64",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 64,
+    "conv": "extraordinaria"
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿Qué es Kubernetes?",
+   "ctx": null,
+   "op": {
+    "a": "Un emulador para ejecutar aplicaciones sobre arquitecturas de procesador diferentes.",
+    "b": "Una plataforma de orquestación de contenedores de código abierto.",
+    "c": "Un simulador de carga de bases de datos no relacionales.",
+    "d": "Un sistema de virtualización de contenedores a nivel de sistema operativo."
+   },
+   "ok": "b",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · Una plataforma de orquestación de contenedores de código abierto.\n\nKubernetes orquesta contenedores y OpenShift lo incorpora como base.",
+   "epigrafe": "Kubernetes, del manifiesto al tráfico",
+   "dificultad": 2,
+   "id": "t26-rev-h-026"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2022-ej1-23",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 23
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Cuál de los siguientes son los objetos básicos de Kubernetes:",
+   "ctx": null,
+   "op": {
+    "a": "Pod, State, Volume, Namespace.",
+    "b": "Pod, Service, Volume, Namespace.",
+    "c": "Job, Service, Volume, Namespace.",
+    "d": "Job, Pod, Volume, Deployment."
+   },
+   "ok": "b",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**B** · Pod, Service, Volume, Namespace.\n\nmetadata lleva nombre, namespace y labels. Pod, Service, Volume y Namespace son conceptos básicos. spec declara el estado deseado.",
+   "epigrafe": "Kubernetes, del manifiesto al tráfico",
+   "dificultad": 2,
+   "id": "t26-rev-h-027"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2022-ej1-65",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 65
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "¿En qué campo del objeto de Kubernetes hay que incluir los valores que permiten identificar unívocamente al objeto?",
+   "ctx": null,
+   "op": {
+    "a": "kind",
+    "b": "spec",
+    "c": "apiVersion",
+    "d": "metadata"
+   },
+   "ok": "d",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**D** · metadata\n\nmetadata lleva nombre, namespace y labels. Pod, Service, Volume y Namespace son conceptos básicos. spec declara el estado deseado.",
+   "epigrafe": "Kubernetes, del manifiesto al tráfico",
+   "dificultad": 2,
+   "id": "t26-rev-h-028"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2025-ej1-65",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 65
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "De los componentes de Kubernetes que forman el plano de control y que toman decisiones globales sobre el clúster, ¿cuál es responsable de decidir en qué nodo debe ejecutarse un Pod basándose en los recursos disponibles?",
+   "ctx": null,
+   "op": {
+    "a": "kube-apiserver",
+    "b": "etcd",
+    "c": "kube-scheduler",
+    "d": "kube-controller-manager"
+   },
+   "ok": "c",
+   "clave": "oficial-provisional",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**C** · kube-scheduler\n\nEl scheduler selecciona nodo. Kubelet actúa en el nodo asignado. etcd persiste el estado.",
+   "epigrafe": "Kubernetes, del manifiesto al tráfico",
+   "dificultad": 2,
+   "id": "t26-rev-h-029"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2024-b4-13",
+   "origen": {
+    "anio": 2024,
+    "parte": "b4",
+    "n": 13
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Para mejorar la escalabilidad del sistema, está estudiando implantar una arquitectura de microservicios con Kubernetes. ¿Qué protocolos para servicios pueden utilizarse con Kubernetes?",
+   "ctx": "El Ministerio de Educación, Formación Profesional y Deportes tiene una red asignada en el Plan de Direccionamiento de la AGE\n10.9.0.0/16 y ha creado un organismo para la enseñanza online de formadores, OEOF (en adelante nos referiremos en este supuesto\nsólo como “organismo”), al que le ha correspondido la última de las subredes de las 16 en las que se ha dividido la red ministerial.\nEl sistema de enseñanza online de formadores se fundamenta en un servidor de formación accesible también desde Internet en la URL\nhttps://www.profesores.es. Los servidores de este sistema (web, http, DNS, DHCP, LDAP), se van a instalar con sistema operativo Linux\nUbuntu. El portal web está montado usando Apache Tomcat.\nEl certificado del portal (SSL) estará asociado al dominio profesores.es. Para poder gestionar el correo de los profesores, se ha instalado\nun servidor de correo con tecnología Postfix.\nLos DNS se han instalado usando el software BIND así como la asignación dinámica de direcciones IP mediante DHCP.\nHay un servidor llamado BIBLIOTECA que contiene un compendio de documentos e información de utilidad para los profesores. El\nacceso está permitido por RDP. En los elementos de configuración está permitido el acceso remoto para todos los usuarios que en el\nDirectorio Activo estén en el Grupo de Profesores. El resto no podrán conectarse. No hay elementos de red que impidan la conexión\nlibre por el puerto RDP 389 a dicho servidor, desde su misma VLAN.\nLa base de datos de la biblioteca es MySQL.\nAdemás, sobre servidores Ubuntu, se han instalado herramientas de detección de vulnerabilidades (Tenable Nessus y Nmap) y de\nmonitorización de sistemas y de aplicaciones web (Nagios).\nLos usuarios de la red (profesores) usan escritorios virtuales.\nLos switches para configurar las VLANs son CISCO (usan sistema operativo Cisco IOS).\nEl CPD principal del organismo tiene un respaldo en un CPD secundario, pero no está configurado como activo-activo y los cambios de\nlos servicios tienen que pasarse manualmente. Tiene redundancia de componentes y de suministro eléctrico y de red. El CPD es TIER\nIII.\nSalvo que se indique lo contrario en el enunciado, se supone que usted posee permisos de administrador.",
+   "op": {
+    "a": "SCTP, TCP (por defecto) y UDP.",
+    "b": "HTTP (por defecto), HTTPS y FTP.",
+    "c": "SSH, SFTP (por defecto) y UDP.",
+    "d": "UDP (por defecto) y TCP."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · SCTP, TCP (por defecto) y UDP.\n\nTCP es el valor predeterminado. UDP y SCTP son alternativas admitidas con el soporte de red correspondiente.",
+   "epigrafe": "Kubernetes, del manifiesto al tráfico",
+   "dificultad": 2,
+   "id": "t26-rev-h-030"
+  },
+  {
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-58",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 58
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "Señale la respuesta correcta respecto a las arquitecturas de microservicios:",
+   "ctx": null,
+   "op": {
+    "a": "Tienen nombres únicos (como direcciones URL) que se usan para resolver su ubicación.",
+    "b": "Deben ser escritos en lenguajes de programación específicos.",
+    "c": "Interactúan con otros microservicios por medio de protocolos cerrados.",
+    "d": "Service Fabric es la plataforma de microservicios de Apache."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · Tienen nombres únicos (como direcciones URL) que se usan para resolver su ubicación.\n\nSe registra un nombre de servicio estable y se resuelve su ubicación. Las instancias pueden cambiar de dirección sin que los clientes tengan que conocer de antemano cada dirección física.",
+   "epigrafe": "Microservicios",
+   "dificultad": 2,
+   "id": "t26-rev-h-031"
+  },
+  {
+   "tipo": "historica",
+   "ref": null,
+   "origen": {
+    "anio": 2019,
+    "parte": "ej1",
+    "n": 63
+   },
+   "de": null,
+   "texto": "literal",
+   "q": "En las arquitecturas de microservicios las funcionalidades se implementan mediante la composición de distintos microservicios. Existen dos estrategias para gestionar esta composición, que son:",
+   "ctx": null,
+   "op": {
+    "a": "Coreografía y orquestación.",
+    "b": "Coreografía y coordinación.",
+    "c": "Coordinación y orquestación.",
+    "d": "Gestión y orquestación."
+   },
+   "ok": "a",
+   "clave": "oficial",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "**A** · Coreografía y orquestación.\n\nLa coreografía distribuye la coordinación. En orquestación un coordinador dirige el proceso. Los nombres estables permiten descubrir servicios aunque cambie su ubicación.",
+   "epigrafe": "Microservicios",
+   "dificultad": 2,
+   "id": "t26-rev-h-032"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué protocolo lleva normalmente el mensaje entre dos MTA de dominios distintos?",
+   "ctx": null,
+   "op": {
+    "a": "LDAP",
+    "b": "POP3",
+    "c": "IMAP",
+    "d": "SMTP"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "SMTP sirve tanto para enviar desde el cliente al servidor de envío como para transferir entre servidores. POP3 e IMAP son de acceso.",
+   "epigrafe": "Desde el cliente hasta el buzón",
+   "dificultad": 2,
+   "id": "t26-rev-n-001"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué protocolo elegirías para ver la misma organización en carpetas desde dos dispositivos?",
+   "ctx": null,
+   "op": {
+    "a": "POP3 con copia",
+    "b": "SMTP",
+    "c": "MIME",
+    "d": "IMAP"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "IMAP mantiene la organización remota. POP3 puede conservar copias pero no sincroniza la estructura.",
+   "epigrafe": "Desde el cliente hasta el buzón",
+   "dificultad": 2,
+   "id": "t26-rev-n-002"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué trío corresponde a POP3, envío SMTP e IMAP con TLS implícito, en ese orden?",
+   "ctx": null,
+   "op": {
+    "a": "110, 587, 143",
+    "b": "995, 465, 993",
+    "c": "993, 465, 995",
+    "d": "995, 25, 143"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "POP3S usa 995, submissions 465 e IMAPS 993. El 587 se asocia a envío con STARTTLS.",
+   "epigrafe": "Desde el cliente hasta el buzón",
+   "dificultad": 2,
+   "id": "t26-rev-n-003"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Una aplicación usa envío autenticado con STARTTLS en el puerto estándar de submission. ¿Cuál es?",
+   "ctx": null,
+   "op": {
+    "a": "465",
+    "b": "587",
+    "c": "143",
+    "d": "993"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El 465 inicia TLS de forma implícita. El 587 permite negociar STARTTLS.",
+   "epigrafe": "Desde el cliente hasta el buzón",
+   "dificultad": 2,
+   "id": "t26-rev-n-004"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué respuesta positiva es normal tras aceptar el contenido de un mensaje SMTP?",
+   "ctx": null,
+   "op": {
+    "a": "550",
+    "b": "354",
+    "c": "250",
+    "d": "421"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "354 invita a transmitir los datos. 250 indica operación aceptada. Los grupos 4 y 5 expresan fallos temporales y permanentes.",
+   "epigrafe": "Desde el cliente hasta el buzón",
+   "dificultad": 2,
+   "id": "t26-rev-n-005"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué puerto corresponde a QMTP, la referencia histórica del test de 2016?",
+   "ctx": null,
+   "op": {
+    "a": "25",
+    "b": "143",
+    "c": "209",
+    "d": "110"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "QMTP es un protocolo diferente de SMTP y no debe desplazar los puertos de uso habitual.",
+   "epigrafe": "Desde el cliente hasta el buzón",
+   "dificultad": 2,
+   "id": "t26-rev-n-006"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué solución se asocia a sincronización de correo y calendario con HTTP y WBXML?",
+   "ctx": null,
+   "op": {
+    "a": "Exchange ActiveSync",
+    "b": "POP3",
+    "c": "Outlook",
+    "d": "MX"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "ActiveSync es protocolo de sincronización. Outlook es un cliente, no un protocolo.",
+   "epigrafe": "Desde el cliente hasta el buzón",
+   "dificultad": 2,
+   "id": "t26-rev-n-007"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Un dominio tiene dos MX con preferencias 5 y 20. Si ambos están disponibles, ¿cuál se intenta primero?",
+   "ctx": null,
+   "op": {
+    "a": "El de 20",
+    "b": "Se ignora la preferencia",
+    "c": "El que tenga más direcciones",
+    "d": "El de 5"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "MX indica destino de correo entrante. El número inferior tiene preferencia.",
+   "epigrafe": "Administración y autenticación del correo",
+   "dificultad": 2,
+   "id": "t26-rev-n-008"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué mecanismo publica qué servidores pueden enviar por el dominio del sobre?",
+   "ctx": null,
+   "op": {
+    "a": "DMARC por sí solo",
+    "b": "SPF",
+    "c": "IMAP",
+    "d": "MX"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "SPF se publica en DNS mediante TXT. No se basa en el From visible.",
+   "epigrafe": "Administración y autenticación del correo",
+   "dificultad": 2,
+   "id": "t26-rev-n-009"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "SPF falla pero hay una firma DKIM válida y alineada con From. ¿Qué ocurre con DMARC en ese mensaje?",
+   "ctx": null,
+   "op": {
+    "a": "Falla siempre",
+    "b": "Exige dos firmas",
+    "c": "Puede superar DMARC por DKIM",
+    "d": "Solo depende del MX"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Basta un mecanismo válido y alineado. El dominio y la firma deben satisfacer la política de alineación.",
+   "epigrafe": "Administración y autenticación del correo",
+   "dificultad": 2,
+   "id": "t26-rev-n-010"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Dónde ubicarías una pasarela que recibe SMTP externo en el diseño perimetral clásico?",
+   "ctx": null,
+   "op": {
+    "a": "Servidor de impresión",
+    "b": "DMZ",
+    "c": "Equipo de cada usuario",
+    "d": "Red aislada sin conectividad"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La pasarela pública se separa de la red interna. No implica colocar allí necesariamente todos los buzones.",
+   "epigrafe": "Administración y autenticación del correo",
+   "dificultad": 2,
+   "id": "t26-rev-n-011"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué parámetro de Postfix fija el nombre usado por el cliente SMTP saliente en HELO o EHLO?",
+   "ctx": null,
+   "op": {
+    "a": "helo_name",
+    "b": "smtpd_banner",
+    "c": "client",
+    "d": "smtp_helo_name"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La reserva antigua usó una denominación imprecisa. El cliente usa smtp_helo_name y el servidor anuncia smtpd_banner. Cambiar un fichero local no configura todos los equipos.",
+   "epigrafe": "Administración y autenticación del correo",
+   "dificultad": 2,
+   "id": "t26-rev-n-012"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué orden de Docker crea y arranca una instancia nueva si la imagen está disponible?",
+   "ctx": null,
+   "op": {
+    "a": "docker start",
+    "b": "docker create",
+    "c": "docker pull",
+    "d": "docker run"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Docker permite desplegar contenedores. run crea y arranca, descargando la imagen si falta por defecto. Podman y containerd también se relacionan con contenedores.",
+   "epigrafe": "Imágenes, instancias y almacenamiento",
+   "dificultad": 2,
+   "id": "t26-rev-n-013"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué muestra también contenedores detenidos?",
+   "ctx": null,
+   "op": {
+    "a": "docker volume ls",
+    "b": "docker ps",
+    "c": "docker images",
+    "d": "docker ps -a"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La opción -a incluye contenedores que no están ejecutándose. Para detener de forma inmediata se usa docker kill por defecto, para retirar una instancia detenida docker rm y para descargar una imagen docker pull.",
+   "epigrafe": "Imágenes, instancias y almacenamiento",
+   "dificultad": 2,
+   "id": "t26-rev-n-014"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Se publica 8080:80 con docker run. ¿Qué puerto escucha en el anfitrión para ese mapeo?",
+   "ctx": null,
+   "op": {
+    "a": "Ninguno",
+    "b": "Ambos obligatoriamente",
+    "c": "80",
+    "d": "8080"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Se escribe anfitrión primero y destino en el contenedor después.",
+   "epigrafe": "Imágenes, instancias y almacenamiento",
+   "dificultad": 2,
+   "id": "t26-rev-n-015"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Se sustituye el contenedor y se desea mantener datos modificados por la aplicación. ¿Qué usar?",
+   "ctx": null,
+   "op": {
+    "a": "Volumen persistente montado",
+    "b": "Solo capa escribible del contenedor eliminado",
+    "c": "EXPOSE",
+    "d": "Un nuevo CMD"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El volumen tiene ciclo de vida independiente. La capa de la instancia retirada no pasa a la siguiente.",
+   "epigrafe": "Imágenes, instancias y almacenamiento",
+   "dificultad": 2,
+   "id": "t26-rev-n-016"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué plataforma de contenedores se basa en Kubernetes?",
+   "ctx": null,
+   "op": {
+    "a": "Postfix",
+    "b": "Maven",
+    "c": "OpenShift",
+    "d": "Dovecot"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "Kubernetes orquesta contenedores y OpenShift lo incorpora como base.",
+   "epigrafe": "Kubernetes, del manifiesto al tráfico",
+   "dificultad": 2,
+   "id": "t26-rev-n-017"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿En qué campo de un Pod se escriben sus etiquetas?",
+   "ctx": null,
+   "op": {
+    "a": "status",
+    "b": "kind",
+    "c": "metadata",
+    "d": "apiVersion"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "metadata lleva nombre, namespace y labels. Pod, Service, Volume y Namespace son conceptos básicos. spec declara el estado deseado.",
+   "epigrafe": "Kubernetes, del manifiesto al tráfico",
+   "dificultad": 2,
+   "id": "t26-rev-n-018"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Hay un Pod sin nodo asignado. ¿Qué componente decide su destino?",
+   "ctx": null,
+   "op": {
+    "a": "kube-proxy",
+    "b": "etcd",
+    "c": "kubelet",
+    "d": "kube-scheduler"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "El scheduler selecciona nodo. Kubelet actúa en el nodo asignado. etcd persiste el estado.",
+   "epigrafe": "Kubernetes, del manifiesto al tráfico",
+   "dificultad": 2,
+   "id": "t26-rev-n-019"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "¿Qué protocolo usa un puerto de Service si se omite protocol?",
+   "ctx": null,
+   "op": {
+    "a": "TCP",
+    "b": "ICMP",
+    "c": "SCTP",
+    "d": "UDP"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "TCP es el valor predeterminado. UDP y SCTP son alternativas admitidas con el soporte de red correspondiente.",
+   "epigrafe": "Kubernetes, del manifiesto al tráfico",
+   "dificultad": 2,
+   "id": "t26-rev-n-020"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Se quiere excluir temporalmente un Pod del tráfico ordinario sin reiniciarlo. ¿Qué sonda se usa?",
+   "ctx": null,
+   "op": {
+    "a": "Readiness",
+    "b": "Una consulta MX",
+    "c": "Liveness",
+    "d": "Un Job"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La sonda de disponibilidad afecta al tráfico. Liveness puede acabar provocando reinicio.",
+   "epigrafe": "Kubernetes, del manifiesto al tráfico",
+   "dificultad": 2,
+   "id": "t26-rev-n-021"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Cada servicio reacciona a eventos sin un coordinador central. ¿Qué estrategia aplica?",
+   "ctx": null,
+   "op": {
+    "a": "Monolito obligatorio",
+    "b": "Orquestación central",
+    "c": "Replicación física",
+    "d": "Coreografía"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La coreografía distribuye la coordinación. En orquestación un coordinador dirige el proceso. Los nombres estables permiten descubrir servicios aunque cambie su ubicación.",
+   "epigrafe": "Microservicios",
+   "dificultad": 2,
+   "id": "t26-rev-n-022"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "El equipo parchea el sistema operativo de una máquina virtual alquilada. ¿Qué modelo encaja?",
+   "ctx": null,
+   "op": {
+    "a": "Nube híbrida necesariamente",
+    "b": "IaaS",
+    "c": "SaaS",
+    "d": "PaaS"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "En IaaS el cliente sigue administrando el sistema invitado. La ubicación es otra clasificación.",
+   "epigrafe": "Nube, dos decisiones independientes",
+   "dificultad": 2,
+   "id": "t26-rev-n-023"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Subes solo código y el proveedor gestiona el runtime y el sistema. ¿Qué consumes?",
+   "ctx": null,
+   "op": {
+    "a": "IaaS",
+    "b": "PaaS",
+    "c": "SaaS de correo",
+    "d": "Colocación en rack"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "PaaS suministra la plataforma. En SaaS se usa directamente el producto acabado.",
+   "epigrafe": "Nube, dos decisiones independientes",
+   "dificultad": 2,
+   "id": "t26-rev-n-024"
+  },
+  {
+   "tipo": "nueva",
+   "ref": null,
+   "origen": null,
+   "de": null,
+   "texto": "reformulado",
+   "q": "Una nube privada se integra con otra pública y mueve cargas entre ambas. ¿Qué despliegue es?",
+   "ctx": null,
+   "op": {
+    "a": "SaaS necesariamente",
+    "b": "Híbrido",
+    "c": "Privado por definición",
+    "d": "Público por definición"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "anulada": false,
+   "obsoleta": false,
+   "explicacion": "La integración entre infraestructuras distintas que conservan su identidad y permiten portabilidad es la pista decisiva.",
+   "epigrafe": "Nube, dos decisiones independientes",
+   "dificultad": 2,
+   "id": "t26-rev-n-025"
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "t26-rev-c-001",
+   "anverso": "¿Qué protocolo lleva normalmente el mensaje entre dos MTA de dominios distintos?",
+   "reverso": "SMTP. SMTP sirve tanto para enviar desde el cliente al servidor de envío como para transferir entre servidores. POP3 e IMAP son de acceso.",
+   "epigrafe": "Desde el cliente hasta el buzón"
+  },
+  {
+   "id": "t26-rev-c-002",
+   "anverso": "¿Qué protocolo elegirías para ver la misma organización en carpetas desde dos dispositivos?",
+   "reverso": "IMAP. IMAP mantiene la organización remota. POP3 puede conservar copias pero no sincroniza la estructura.",
+   "epigrafe": "Desde el cliente hasta el buzón"
+  },
+  {
+   "id": "t26-rev-c-003",
+   "anverso": "¿Qué trío corresponde a POP3, envío SMTP e IMAP con TLS implícito, en ese orden?",
+   "reverso": "995, 465, 993. POP3S usa 995, submissions 465 e IMAPS 993. El 587 se asocia a envío con STARTTLS.",
+   "epigrafe": "Desde el cliente hasta el buzón"
+  },
+  {
+   "id": "t26-rev-c-004",
+   "anverso": "Una aplicación usa envío autenticado con STARTTLS en el puerto estándar de submission. ¿Cuál es?",
+   "reverso": "587. El 465 inicia TLS de forma implícita. El 587 permite negociar STARTTLS.",
+   "epigrafe": "Desde el cliente hasta el buzón"
+  },
+  {
+   "id": "t26-rev-c-005",
+   "anverso": "¿Qué respuesta positiva es normal tras aceptar el contenido de un mensaje SMTP?",
+   "reverso": "250. 354 invita a transmitir los datos. 250 indica operación aceptada. Los grupos 4 y 5 expresan fallos temporales y permanentes.",
+   "epigrafe": "Desde el cliente hasta el buzón"
+  },
+  {
+   "id": "t26-rev-c-006",
+   "anverso": "¿Qué puerto corresponde a QMTP, la referencia histórica del test de 2016?",
+   "reverso": "209. QMTP es un protocolo diferente de SMTP y no debe desplazar los puertos de uso habitual.",
+   "epigrafe": "Desde el cliente hasta el buzón"
+  },
+  {
+   "id": "t26-rev-c-007",
+   "anverso": "¿Qué solución se asocia a sincronización de correo y calendario con HTTP y WBXML?",
+   "reverso": "Exchange ActiveSync. ActiveSync es protocolo de sincronización. Outlook es un cliente, no un protocolo.",
+   "epigrafe": "Desde el cliente hasta el buzón"
+  },
+  {
+   "id": "t26-rev-c-008",
+   "anverso": "Un dominio tiene dos MX con preferencias 5 y 20. Si ambos están disponibles, ¿cuál se intenta primero?",
+   "reverso": "El de 5. MX indica destino de correo entrante. El número inferior tiene preferencia.",
+   "epigrafe": "Administración y autenticación del correo"
+  },
+  {
+   "id": "t26-rev-c-009",
+   "anverso": "¿Qué mecanismo publica qué servidores pueden enviar por el dominio del sobre?",
+   "reverso": "SPF. SPF se publica en DNS mediante TXT. No se basa en el From visible.",
+   "epigrafe": "Administración y autenticación del correo"
+  },
+  {
+   "id": "t26-rev-c-010",
+   "anverso": "SPF falla pero hay una firma DKIM válida y alineada con From. ¿Qué ocurre con DMARC en ese mensaje?",
+   "reverso": "Puede superar DMARC por DKIM. Basta un mecanismo válido y alineado. El dominio y la firma deben satisfacer la política de alineación.",
+   "epigrafe": "Administración y autenticación del correo"
+  },
+  {
+   "id": "t26-rev-c-011",
+   "anverso": "¿Dónde ubicarías una pasarela que recibe SMTP externo en el diseño perimetral clásico?",
+   "reverso": "DMZ. La pasarela pública se separa de la red interna. No implica colocar allí necesariamente todos los buzones.",
+   "epigrafe": "Administración y autenticación del correo"
+  },
+  {
+   "id": "t26-rev-c-012",
+   "anverso": "¿Qué parámetro de Postfix fija el nombre usado por el cliente SMTP saliente en HELO o EHLO?",
+   "reverso": "smtp_helo_name. La reserva antigua usó una denominación imprecisa. El cliente usa smtp_helo_name y el servidor anuncia smtpd_banner. Cambiar un fichero local no configura todos los equipos.",
+   "epigrafe": "Administración y autenticación del correo"
+  },
+  {
+   "id": "t26-rev-c-013",
+   "anverso": "¿Qué orden de Docker crea y arranca una instancia nueva si la imagen está disponible?",
+   "reverso": "docker run. Docker permite desplegar contenedores. run crea y arranca, descargando la imagen si falta por defecto. Podman y containerd también se relacionan con contenedores.",
+   "epigrafe": "Imágenes, instancias y almacenamiento"
+  },
+  {
+   "id": "t26-rev-c-014",
+   "anverso": "¿Qué muestra también contenedores detenidos?",
+   "reverso": "docker ps -a. La opción -a incluye contenedores que no están ejecutándose. Para detener de forma inmediata se usa docker kill por defecto, para retirar una instancia detenida docker rm y para descargar una imagen docker pull.",
+   "epigrafe": "Imágenes, instancias y almacenamiento"
+  },
+  {
+   "id": "t26-rev-c-015",
+   "anverso": "Se publica 8080:80 con docker run. ¿Qué puerto escucha en el anfitrión para ese mapeo?",
+   "reverso": "8080. Se escribe anfitrión primero y destino en el contenedor después.",
+   "epigrafe": "Imágenes, instancias y almacenamiento"
+  },
+  {
+   "id": "t26-rev-c-016",
+   "anverso": "Se sustituye el contenedor y se desea mantener datos modificados por la aplicación. ¿Qué usar?",
+   "reverso": "Volumen persistente montado. El volumen tiene ciclo de vida independiente. La capa de la instancia retirada no pasa a la siguiente.",
+   "epigrafe": "Imágenes, instancias y almacenamiento"
+  },
+  {
+   "id": "t26-rev-c-017",
+   "anverso": "¿Qué plataforma de contenedores se basa en Kubernetes?",
+   "reverso": "OpenShift. Kubernetes orquesta contenedores y OpenShift lo incorpora como base.",
+   "epigrafe": "Kubernetes, del manifiesto al tráfico"
+  },
+  {
+   "id": "t26-rev-c-018",
+   "anverso": "¿En qué campo de un Pod se escriben sus etiquetas?",
+   "reverso": "metadata. metadata lleva nombre, namespace y labels. Pod, Service, Volume y Namespace son conceptos básicos. spec declara el estado deseado.",
+   "epigrafe": "Kubernetes, del manifiesto al tráfico"
+  },
+  {
+   "id": "t26-rev-c-019",
+   "anverso": "Hay un Pod sin nodo asignado. ¿Qué componente decide su destino?",
+   "reverso": "kube-scheduler. El scheduler selecciona nodo. Kubelet actúa en el nodo asignado. etcd persiste el estado.",
+   "epigrafe": "Kubernetes, del manifiesto al tráfico"
+  },
+  {
+   "id": "t26-rev-c-020",
+   "anverso": "¿Qué protocolo usa un puerto de Service si se omite protocol?",
+   "reverso": "TCP. TCP es el valor predeterminado. UDP y SCTP son alternativas admitidas con el soporte de red correspondiente.",
+   "epigrafe": "Kubernetes, del manifiesto al tráfico"
+  },
+  {
+   "id": "t26-rev-c-021",
+   "anverso": "Se quiere excluir temporalmente un Pod del tráfico ordinario sin reiniciarlo. ¿Qué sonda se usa?",
+   "reverso": "Readiness. La sonda de disponibilidad afecta al tráfico. Liveness puede acabar provocando reinicio.",
+   "epigrafe": "Kubernetes, del manifiesto al tráfico"
+  },
+  {
+   "id": "t26-rev-c-022",
+   "anverso": "Cada servicio reacciona a eventos sin un coordinador central. ¿Qué estrategia aplica?",
+   "reverso": "Coreografía. La coreografía distribuye la coordinación. En orquestación un coordinador dirige el proceso. Los nombres estables permiten descubrir servicios aunque cambie su ubicación.",
+   "epigrafe": "Microservicios"
+  },
+  {
+   "id": "t26-rev-c-023",
+   "anverso": "El equipo parchea el sistema operativo de una máquina virtual alquilada. ¿Qué modelo encaja?",
+   "reverso": "IaaS. En IaaS el cliente sigue administrando el sistema invitado. La ubicación es otra clasificación.",
+   "epigrafe": "Nube, dos decisiones independientes"
+  },
+  {
+   "id": "t26-rev-c-024",
+   "anverso": "Subes solo código y el proveedor gestiona el runtime y el sistema. ¿Qué consumes?",
+   "reverso": "PaaS. PaaS suministra la plataforma. En SaaS se usa directamente el producto acabado.",
+   "epigrafe": "Nube, dos decisiones independientes"
+  },
+  {
+   "id": "t26-rev-c-025",
+   "anverso": "Una nube privada se integra con otra pública y mueve cargas entre ambas. ¿Qué despliegue es?",
+   "reverso": "Híbrido. La integración entre infraestructuras distintas que conservan su identidad y permiten portabilidad es la pista decisiva.",
+   "epigrafe": "Nube, dos decisiones independientes"
+  }
+ ]
+}

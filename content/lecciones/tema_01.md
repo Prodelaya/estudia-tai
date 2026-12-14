@@ -442,3 +442,17 @@ El temario de 2025 ya no incluye estos contenidos en el tema 1. Han salido en ex
 - **"Ciudadanos" frente a "españoles".** Petición (29), sufragio (23) y acceso a cargos públicos: españoles. Igualdad (14): "los españoles". El 53.2 dice "cualquier ciudadano".
 - **"Monarquía constitucional".** Es un distractor: la CE dice "Monarquía parlamentaria".
 - **Indultos.** El Rey ejerce el derecho de gracia, pero la ley no puede autorizar indultos generales.
+
+## Práctica de examen y ampliación
+
+El extraordinario de 2026 combinó la cuenta de reformas y la identificación de derechos. Fija los pares **1992 y 13.2**, **2011 y 135**, **2024 y 49**, **2026 y 69.3**. Todas siguieron el art. 167. La cuarta separa Ibiza y Formentera. Para la Corona, al cambiar el orden de sucesión del título II se activaría el art. 168. No confundas el procedimiento de una reforma ya realizada con el de una hipotética.
+
+**Caso de descarte.** Propiedad privada (33), información veraz (20.1.d) y objeción de conciencia (30.2). Solo las dos últimas permiten amparo. En el art. 55.1 aparece el 20.1.d pero no el 30.2. El estado de alarma no permite esa suspensión general. En excepción el 17.3 queda a salvo y en sitio no opera esa salvedad. En la suspensión individual del 55.2 mira 17.2, 18.2 y 18.3, con ley orgánica, intervención judicial y control parlamentario. Para los decretos del Consejo de Ministros distingue acordarlos y expedirlos, función esta última del Rey.
+
+## Caso resuelto · Amparo y suspensión
+
+**Pregunta.** ¿Permite el recurso de amparo proteger la objeción de conciencia del art. 30.2 CE? ¿Basta con eso para que pueda suspenderse al declarar un estado de excepción?
+
+**Razonamiento.** El art. 53.2 incluye expresamente la objeción de conciencia junto con el art. 14 y la sección primera del capítulo segundo. La lista de suspensión del art. 55.1 es distinta y no incluye el art. 30.2.
+
+**Si cambia el enunciado.** El derecho de reunión del art. 21 sí figura en ambas listas. Su inclusión no implica suspensión automática. La declaración de alarma no habilita la suspensión general de derechos.
