@@ -2150,7 +2150,7 @@
     "d": "Not (a>=d) and not (c>=b)"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Con a=1, b=2, c=3, d=1: a) `(false or true)` and `(false or false)` → **false**. b) `(false or false)` → **false**. c) `Not(1==3)` = true y `3>2` = true → **true**. d) `Not(1>=1)` = false → **false**.",
@@ -2200,7 +2200,7 @@
     "d": "Todo procedimiento debe ejecutar una sentencia de return."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "c) Correcta: el paso **por referencia** permite al subprograma leer y modificar la variable del llamador, así que sirve como parámetro de **entrada/salida**. a) Falsa: un procedimiento no devuelve valor y no puede ser operando de una expresión. b) Falsa: «enviar una copia» describe el paso **por valor**. d) Falsa: un procedimiento no necesita `return`.",
@@ -2250,7 +2250,7 @@
     "d": "Este programa es un bucle infinito."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "En cada vuelta `x` pasa de 0 a 1, se imprime **1** y vuelve a 0. La condición `0 < 100` se cumple siempre: es un **bucle infinito** que imprime 1 indefinidamente. Las opciones a), b) y c) suponen que `x` avanza, y no avanza.",
@@ -2300,7 +2300,7 @@
     "d": "OffsetTime."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "En `java.time` (Java 8), **`LocalDateTime`** representa **fecha y hora** sin zona horaria. `LocalDate` es solo fecha, `LocalTime` solo hora y `OffsetTime` una hora con desfase UTC.",
@@ -2350,7 +2350,7 @@
     "d": "int ?? Telefono"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "En C#, un tipo valor se hace **anulable** con `?`: `int? Telefono` (azúcar sintáctico de `Nullable<int>`). `int|null` es sintaxis de PHP o TypeScript; `int:null` no existe; `??` es el operador de valor por defecto, no sirve para declarar.",

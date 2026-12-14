@@ -172,7 +172,7 @@
     "d": "Apache CXF."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d) Apache CXF.** Es un marco de servicios web (implementa JAX-WS y JAX-RS) que, entre otras cosas, genera clientes a partir de un WSDL con `wsdl2java`.\n\n- a) Apache Flink: procesamiento de flujos de datos (streaming).\n- b) Apache Xalan: procesador XSLT.\n- c) Apache Xerces: analizador (parser) XML.",
@@ -222,7 +222,7 @@
     "d": "OpenAPI/Swagger."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b) REST.** REST es un **estilo arquitectónico**, no un formato ni un lenguaje de documentación.\n\nSí sirven para documentar o describir servicios: a) **RAML** (lenguaje YAML para API REST), c) **WSDL** (servicios SOAP) y d) **OpenAPI/Swagger** (API REST, en YAML o JSON).",
@@ -272,7 +272,7 @@
     "d": "XML-Encryption."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a) WS-Security.** Es el estándar OASIS que añade **firma (XML Signature)** y cifrado (XML Encryption) en la cabecera de los mensajes **SOAP**, junto con tokens de seguridad. Es lo que exigen los servicios SOAP de la AGE (GEISER, SCSP, Notifica...).\n\n- b) SAML es un formato de aserciones de identidad; puede viajar como token dentro de WS-Security, pero no firma la petición por sí mismo.\n- c) JWT es propio de REST/OAuth.\n- d) XML Encryption cifra, no firma.",
@@ -322,7 +322,7 @@
     "d": "Comunicación diferencial: usan nodos distintos para comunicarse y sincronizarse a través de redes independientes entre sí."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c) Escalabilidad.** Un sistema distribuido crece añadiendo máquinas (escalado horizontal).\n\nLas otras son inventadas y contrarias a lo que define a un sistema distribuido:\n- a) Buscan la **transparencia** (de acceso, ubicación, replicación...) y los nodos se comunican entre sí.\n- b) Permiten **procesamiento concurrente/paralelo**.\n- d) Los nodos se comunican por una red común mediante paso de mensajes.",
@@ -372,7 +372,7 @@
     "d": "Es una arquitectura no orientada a recursos."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** REST es **sin estado (stateless)**: cada petición lleva toda la información necesaria y el servidor no guarda la sesión del cliente entre peticiones.\n\n- b) Los recursos se identifican con **URI**; no tiene que ver con SOA.\n- c) La interfaz uniforme es **HTTP**; FTP no.\n- d) REST es una arquitectura **orientada a recursos** (ROA).",

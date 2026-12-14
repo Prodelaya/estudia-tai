@@ -210,7 +210,7 @@
     "d": "<input type=''email'' id=''email'' name=''email'' length=''100''>"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** `maxlength` limita el número de caracteres que se pueden escribir. **a)** `size` solo fija el ancho visible del campo. **b)** `max` es para valores numéricos o fechas, no para longitud. **d)** `length` no es un atributo de `input`.",
@@ -237,7 +237,7 @@
     "d": "Server Side Rendering."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** *Server Side Rendering* genera el HTML en el servidor (luego se «hidrata» en el cliente): primera carga rápida y buen SEO. **a)** Server-Sent Events envía eventos del servidor al cliente. **b)** AJAX son peticiones asíncronas desde el cliente. **c)** WebSocket es un canal bidireccional. Ninguna de ellas renderiza en el servidor.",
@@ -265,7 +265,7 @@
     "d": "1-0-0."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b) 0-1-1.** La especificidad se cuenta como (ids - clases/atributos/pseudoclases - tipos/pseudoelementos). `input:required` tiene una pseudoclase (`:required`, columna B) y un tipo (`input`, columna C): 0-1-1. Los distractores cuentan la pseudoclase como si fuera un id.",
@@ -292,7 +292,7 @@
     "d": "En XHTML es obligatoria la presencia del elemento <head>."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** XHTML es XML y exige escribir explícitamente los elementos estructurales (`html`, `head`, `title`, `body`); en HTML `head` puede inferirse. Las demás invierten las reglas: es **XHTML** quien exige minúsculas (**a**), cerrar todos los elementos no vacíos (**b**) y entrecomillar todos los atributos (**c**).",
@@ -319,7 +319,7 @@
     "d": "onmouseout."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** `onmouseover` salta cuando el puntero entra sobre el elemento. **a)** `onclick` es un clic; **c)** `onmousedown`, pulsar el botón; **d)** `onmouseout`, salir del elemento.",
@@ -347,7 +347,7 @@
     "d": "ch"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** `Q` (cuarto de milímetro) es una unidad **absoluta**, como `px`, `cm`, `mm`, `in`, `pt` y `pc`. `vw` (1 % del ancho de la ventana), `ex` (altura de la x) y `ch` (ancho del «0») son relativas.",

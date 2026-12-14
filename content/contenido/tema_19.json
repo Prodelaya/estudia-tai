@@ -379,7 +379,7 @@
     "d": "Spring Data en .NET e Hibernate en Java."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "ORM de .NET: **Entity Framework (Core)**. ORM de Java: **Hibernate** (implementa JPA).\n\n- JPA es una especificación Java, no existe «en .NET».\n- Hibernate es Java (en .NET está su port NHibernate) y EF no existe en Java.\n- Spring Data es Java y no es un ORM, sino una capa de repositorios.",
@@ -406,7 +406,7 @@
     "d": "JAX-RS."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**JAXB** (Jakarta XML Binding) mapea XML a clases y viceversa (unmarshalling y marshalling).\n\n- *JPA*: persistencia objeto-relacional.\n- *JAXR*: acceso a registros XML (UDDI), eliminada.\n- *JAX-RS*: servicios REST.",
@@ -433,7 +433,7 @@
     "d": "dotnet install iText."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "La CLI de .NET añade un paquete NuGet con **`dotnet add package iText`** (queda como PackageReference en el .csproj). En Visual Studio sería `Install-Package iText`.\n\n`dotnet install package`, `dotnet add iText` y `dotnet install` no existen.",
@@ -460,7 +460,7 @@
     "d": "Es una plataforma para desarrollar aplicaciones móviles que se puede ejecutar en sistema Android solamente."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**.NET MAUI** (Multi-platform App UI): marco multiplataforma para apps **móviles y de escritorio nativas** con C# y XAML (Android, iOS, macOS y Windows). Sucede a Xamarin.Forms.\n\nNo es Java, no es una herramienta de pruebas y no se limita a Android.",
@@ -487,7 +487,7 @@
     "d": "Razor utiliza el @símbolo para realizar la transición de C# a HTML."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**Razor** es la **sintaxis de plantillas** de ASP.NET Core para vistas dinámicas (HTML + C#).\n\n- No es un lenguaje (el lenguaje es C#).\n- Se procesa en el **servidor** (salvo Blazor WebAssembly).\n- La @ hace la transición **de HTML a C#**, no al revés.",
@@ -514,7 +514,7 @@
     "d": "JPA no permite definir relaciones entre entidades del tipo uno a muchos."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "En JPA una **entidad** suele mapear una **tabla** y cada instancia, una **fila**.\n\n- JPA es una especificación: **necesita un proveedor** (Hibernate, EclipseLink).\n- Su lenguaje de consultas es **JPQL**, no «JPSQL».\n- Sí admite relaciones uno a muchos (`@OneToMany`).",

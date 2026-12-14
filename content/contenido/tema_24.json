@@ -914,7 +914,7 @@
     "d": "checkdisk /dev/sda8"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** `fsck -y /dev/sda8` comprueba la partición y responde «sí» a todas las preguntas, es decir, **repara automáticamente**. `mount` (a) no repara y `-T` no es una opción de reparación; `fsck -m` (c) no es la opción de reparación automática; `checkdisk` (d) no existe en Linux (`chkdsk` es de Windows).",
@@ -2025,7 +2025,7 @@
     "d": "kexec -l"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** `uname -r` muestra la **versión (release) del kernel**, por ejemplo 6.8.0-45-generic. `dpkg -i` (a) instala paquetes .deb; `uname -o` (c) muestra el nombre del sistema operativo («GNU/Linux»), no la versión; `kexec -l` (d) carga un kernel para reiniciar en él.",
@@ -2944,7 +2944,7 @@
     "d": "Analizar uno o varios servidores con una directiva generada por SCW."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** `sfc /scannow` (*System File Checker*) examina los ficheros protegidos del sistema y **sustituye los dañados por una copia en caché**. Reparar el entorno de arranque (b) es tarea de `bootrec`/`bcdedit`; la directiva SAN (c) es de `diskpart san`; analizar servidores con una directiva SCW (d) es de `scwcmd`.",

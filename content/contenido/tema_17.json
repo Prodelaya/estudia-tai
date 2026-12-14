@@ -2827,7 +2827,7 @@
     "d": "El comando SELECT es un comando DML."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "d) Correcta: **SELECT es DML** (si no aparece DQL). a) Falsa: es *Data Manipulation Language*. b) Crear bases de datos es DDL. c) TRUNCATE es DDL.",
@@ -2877,7 +2877,7 @@
     "d": "Utiliza WHERE para condiciones de filtrado."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "c) Correcta: **DROP elimina la estructura** de la tabla junto con sus datos. a) Es DDL, no DCL. b) No es lo propio de DROP: un DROP no activa los triggers DML de la tabla y muchos SGBD no permiten DDL dentro de un trigger. d) DROP no admite WHERE.",
@@ -2927,7 +2927,7 @@
     "d": "Un error durante la ejecución de cualquier trigger no cancela automáticamente la operación que lo disparó, la cancelación hay que programarla."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "INCORRECTA d): si el trigger falla, **se cancela automáticamente** la sentencia que lo disparó; no hay que programarlo. a), b) y c) son ciertas: se ejecutan solos ante un evento, los eventos DML son INSERT, UPDATE y DELETE, y pueden ser BEFORE o AFTER.",
@@ -2977,7 +2977,7 @@
     "d": "INSERT INTO CuerpoBecado (Codigo, Denominacion) VALUES ('TAI', 'Técnico Auxiliar de Informática');"
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "d) Correcta: `INSERT INTO` con las cadenas entre **comillas simples** bien cerradas. a) deja una comilla sin cerrar ('TAI,). b) no entrecomilla las cadenas (TAI se tomaría como columna). c) `INSERT TO` no existe.",
@@ -3027,7 +3027,7 @@
     "d": "CREATE TABLE Subsanacion AS (IdSubsanacion bigint, IdSolicitudBeca bigint, TextoFundamento varchar(2000));"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "`CREATE TABLE nombre (col tipo, ...)` (a). b) falta TABLE. c) `CREATE NEW TABLE` no existe. d) `AS` debe ir seguido de un SELECT, no de definiciones de columnas.",
@@ -3078,7 +3078,7 @@
     "d": "SELECT * FROM FicheroAdjunto WHERE Denominacion NOT LIKE 'pdf' AND IdSolicitudBeca = (SELECT IdSolicitudBeca FROM SolicitudBeca WHERE AñoConvocatoria = 2024 AND IdInteresado = (SELECT IdInteresado FROM Interesado WHERE DocumentoIdentidad = '00000000T'));"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "c) usa `NOT LIKE '%.pdf'` (no termina en .pdf) y dos subconsultas anidadas bien formadas: la solicitud de 2024 del interesado con DNI 00000000T. a) usa LIKE (los que sí son PDF) y omite el FROM Interesado. b) no filtra por DNI. d) `NOT LIKE 'pdf'` sin comodín equivale a `<> 'pdf'`.",
@@ -3129,7 +3129,7 @@
     "d": "CREATE TABLE ProfesoresIngles (nombre, apellido);"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "a) Correcta (MySQL): cada columna con su tipo, clave primaria autonumérica con `AUTO_INCREMENT`. b) y d) no indican tipos; c) está en castellano (`CREAR TABLA`).",

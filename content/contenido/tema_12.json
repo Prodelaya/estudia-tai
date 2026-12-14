@@ -243,7 +243,7 @@
     "d": "Las reestructuraciones se realizan desde las hojas hacia la raíz."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "En un árbol **2-3-4** cada nodo interno tiene **2, 3 o 4 hijos** (2-nodo con 1 clave, 3-nodo con 2 claves, 4-nodo con 3 claves). Es un árbol B de orden 4.\n\n- a) Falsa: no es binario, así que no cumple las propiedades del ABB tal cual (las generaliza).\n- b) Falsa: **todas las hojas están al mismo nivel**; es un árbol perfectamente equilibrado.\n- d) Falsa según la clave: en la inserción descendente del 2-3-4 los 4-nodos se dividen al bajar, **de la raíz hacia las hojas**.",
@@ -270,7 +270,7 @@
     "d": "Se pude implementar usando una estructura dinámica."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "La **cola** es FIFO: se inserta por el final y se extrae por el frente. Se puede implementar con un array circular (estática) o con una **lista enlazada (dinámica)**.\n\n- a) LIFO es la pila.\n- b) Insertar y eliminar por ambos extremos es la **bicola** (deque).\n- c) Dos enlaces por nodo describe una **lista doblemente enlazada**.",
@@ -297,7 +297,7 @@
     "d": "En JAVA, una estructura de datos (interface) debe implementar todas las operaciones definidas en su TAD (class)."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "La d) es la incorrecta porque invierte los papeles: en Java el **TAD se especifica con una interface** y la **estructura de datos es la class** que la implementa (por ejemplo, `List` es la interfaz y `ArrayList` la clase).\n\nLas otras tres son ciertas: el TAD se define por una especificación independiente de la representación, encapsula lógica y puede escribirse en lenguaje natural, pseudocódigo o un lenguaje de programación.",

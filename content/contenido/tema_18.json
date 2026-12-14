@@ -217,7 +217,7 @@
     "d": "Se representa mediante una línea discontinua que une la superclase y subclase con un rectángulo al lado de la superclase."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "La **generalización** es la herencia en UML: la subclase hereda propiedades, comportamiento y relaciones de la superclase y puede añadir los suyos.\n\n- «Conjunto de enlaces entre instancias» define la **asociación**.\n- «Todo/parte» o «tiene un» es **agregación o composición**.\n- Se dibuja con **línea continua** y **triángulo hueco** junto a la superclase; la línea discontinua es realización y no hay ningún rectángulo.",
@@ -244,7 +244,7 @@
     "d": "Muestra únicamente el modelado estático de un sistema software, que puede utilizarse en las diferentes fases de su ciclo de desarrollo."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Es falsa la que dice que UML muestra **únicamente** el modelado estático: UML modela estructura (clases, componentes...) **y** comportamiento (casos de uso, actividad, secuencia, estados).\n\nLas otras son ciertas: lenguaje gráfico para especificar, visualizar, construir y documentar; independiente de metodología y lenguaje; basado en la orientación a objetos.",
@@ -271,7 +271,7 @@
     "d": "Se recomienda su uso cuando se quiere añadir responsabilidades a objetos concretos de manera dinámica y transparente y sin afectar a otros objetos."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "La incorrecta describe el **Decorator** (añadir responsabilidades a objetos concretos de forma dinámica y transparente).\n\nEl **Composite** sí es estructural, compone objetos en **árboles parte-todo**, construye objetos complejos a partir de otros más simples y similares, y permite tratar igual hojas y compuestos gracias a una interfaz común.",
@@ -298,7 +298,7 @@
     "d": "Diagrama de Entidad/Relación."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Las acciones implican a varios participantes (usuario, frontend, backend, BD, registro) que se pasan mensajes en un **orden temporal**: es un **diagrama de secuencia**. (Un diagrama de actividad también encajaría, pero no estaba entre las opciones.)\n\n- *Paquetes*: organización del modelo en módulos.\n- *Objetos*: foto estática de instancias.\n- *Entidad/Relación*: no es UML; modela datos.",
