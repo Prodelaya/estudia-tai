@@ -778,7 +778,7 @@
    "origen": null,
    "de": null,
    "texto": "reformulado",
-   "q": "¿Qué isla elige senador propio tras la reforma de 2026 que separa su circunscripción de Ibiza?",
+   "q": "¿Qué isla pasa a tener un senador propio según la redacción del art. 69.3 introducida en 2026?",
    "ctx": null,
    "op": {
     "a": "Formentera",
@@ -790,7 +790,7 @@
    "clave": "practica",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "La reforma del art. 69.3 afecta a la anterior agrupación Ibiza-Formentera.",
+   "explicacion": "Formentera. La nueva redacción del art. 69.3 la separa de Ibiza. Según la disposición transitoria, la separación surte efecto con la convocatoria de las primeras elecciones al Senado posteriores a la entrada en vigor de la reforma.",
    "epigrafe": "Qué hace cada Cámara",
    "dificultad": 2,
    "id": "t2-rev-n-005"
@@ -1283,8 +1283,8 @@
   },
   {
    "id": "t2-rev-c-005",
-   "anverso": "¿Qué isla elige senador propio tras la reforma de 2026 que separa su circunscripción de Ibiza?",
-   "reverso": "Formentera. La reforma del art. 69.3 afecta a la anterior agrupación Ibiza-Formentera.",
+   "anverso": "¿Qué isla pasa a tener un senador propio según la redacción del art. 69.3 introducida en 2026?",
+   "reverso": "Formentera, según la nueva redacción del art. 69.3. La separación de Ibiza surte efecto con la convocatoria de las primeras elecciones al Senado posteriores a la entrada en vigor de la reforma.",
    "epigrafe": "Qué hace cada Cámara"
   },
   {

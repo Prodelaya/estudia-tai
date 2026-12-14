@@ -540,7 +540,7 @@
    "clave": "oficial-provisional",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "**B** · Almacenará información personal del ciudadano derivada de la transacción de intercambio de datos, asegurando para ello la confidencialidad e integridad de la misma a través de los mecanismos correspondientes.\n\nLa plataforma facilita intercambio y trazabilidad sin convertirse en un archivo central permanente de la información personal intercambiada.",
+   "explicacion": "**B** es la afirmación incorrecta: la plataforma no almacena información personal derivada de las transacciones de intercambio (NTI, III.1.3.b). La trazabilidad documenta la operación, sin guardar una copia de su contenido.",
    "epigrafe": "ENI y normas técnicas",
    "dificultad": 2,
    "id": "t8-rev-h-020"
@@ -567,7 +567,7 @@
    "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "**D** · Los intercambios de información se podrán implementar a través de servicios web.\n\nLa plataforma facilita intercambio y trazabilidad sin convertirse en un archivo central permanente de la información personal intercambiada.",
+   "explicacion": "**D** · Los intercambios de información se podrán implementar a través de servicios web. La plataforma no almacena la información personal derivada del intercambio; las trazas documentan la operación y son distintas de su contenido.",
    "epigrafe": "ENI y normas técnicas",
    "dificultad": 2,
    "id": "t8-rev-h-021"
@@ -1200,14 +1200,14 @@
    "op": {
     "a": "Prohibición de trazabilidad",
     "b": "Servicios web",
-    "c": "Depósito permanente de los datos personales en la plataforma",
+    "c": "Almacenamiento en la plataforma de la información personal derivada de la transacción",
     "d": "Solo correo postal"
    },
    "ok": "b",
    "clave": "practica",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "La plataforma facilita intercambio y trazabilidad sin convertirse en un archivo central permanente de la información personal intercambiada.",
+   "explicacion": "La NTI admite servicios web. La plataforma no almacena información personal derivada de las transacciones de intercambio; las trazas documentan la operación, no su contenido.",
    "epigrafe": "ENI y normas técnicas",
    "dificultad": 2,
    "id": "t8-rev-n-023"
@@ -1395,7 +1395,7 @@
   {
    "id": "t8-rev-c-023",
    "anverso": "¿Qué admite la NTI para el intercambio intermediado de datos?",
-   "reverso": "Servicios web. La plataforma facilita intercambio y trazabilidad sin convertirse en un archivo central permanente de la información personal intercambiada.",
+   "reverso": "Servicios web. La plataforma no almacena la información personal derivada del intercambio. Las trazas documentan la operación y no son una copia de su contenido.",
    "epigrafe": "ENI y normas técnicas"
   },
   {

@@ -378,7 +378,7 @@
    "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "**D** · Indican los servidores de correo autorizadas a enviar transporte a un dominio determinado.\n\nSPF se publica en DNS mediante TXT. No se basa en el From visible.",
+   "explicacion": "**D** es la clave histórica, pero la opción confunde remitente y destino. Según el RFC 7208, el dominio publica en DNS (TXT) qué servidores están autorizados a usarlo en el remitente de sobre (`MAIL FROM`) o en `HELO/EHLO`. SPF no autoriza a enviar correo a ese dominio ni comprueba el `From` visible.",
    "epigrafe": "Administración y autenticación del correo",
    "dificultad": 2,
    "id": "t26-rev-h-014"
@@ -623,7 +623,7 @@
    "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "**D** · docker pull ImagenA\n\npull descarga la imagen al equipo local. push hace el recorrido inverso y run crea e inicia un contenedor.",
+   "explicacion": "**D** es la clave histórica: `docker pull` descarga una imagen al equipo local. El nombre del repositorio debe ir en minúsculas, así que `docker pull ImagenA` no se puede ejecutar tal cual. Si la imagen se publica con el nombre `imagena`, el comando sería `docker pull imagena`. `docker push` sube una imagen y `docker run` crea e inicia un contenedor.",
    "epigrafe": "Imágenes, instancias y almacenamiento",
    "dificultad": 2,
    "id": "t26-rev-h-023"

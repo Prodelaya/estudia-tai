@@ -1333,7 +1333,7 @@ def fib(n):
 
 ## Práctica de examen y ampliación
 
-Empieza por comprobar si el código compila. En Java un `int` primitivo no admite invocar métodos como si fuera un objeto. Para comparar texto usa `equals` y para contenido mutable, `StringBuilder`. `LocalDateTime` carece de zona. Un Stream con `filter` conserva los elementos que satisfacen el predicado. La operación terminal desencadena el recorrido. Un bucle do-while ejecuta el cuerpo al menos una vez.
+Empieza por comprobar si el código compila. En Java un `int` primitivo no admite invocar métodos como si fuera un objeto. Para comparar texto usa `equals` y para contenido mutable, `StringBuilder`. `LocalDateTime` carece de zona. Un Stream con `filter` conserva los elementos que satisfacen el predicado. La operación terminal solicita un resultado, pero no garantiza recorrer los elementos: `count()` puede omitir el recorrido cuando puede deducir el tamaño directamente. Un bucle do-while ejecuta el cuerpo al menos una vez.
 
 **Traza.** En Python, `{"notas":[5,8]}["notas"][1]` obtiene 8. En JS o TypeScript, `[...[1,2], ...[2,3]]` da `[1,2,2,3]`. La expansión concatena sin eliminar duplicados y la copia es superficial. En una cadena `"TAI".indexOf("T")` devuelve 0 y `charAt(2)` devuelve I. Para recursión escribe cada llamada y retrasa la operación pendiente hasta volver del caso base. En `f(0)=1` y `f(n)=2*f(n-1)+1`, f(1) es 3 y f(2) es 7.
 

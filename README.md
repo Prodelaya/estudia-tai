@@ -1,12 +1,13 @@
 # Estudia TAI
 
-Web personal de repaso para la oposición TAI (Técnico Auxiliar de Informática de la AGE, acceso libre), centrada en 18 temas: 1, 11–24 (bloque III entero), 28, 29 y 30.
+Web personal de repaso para la oposición TAI (Técnico Auxiliar de Informática de la AGE, acceso libre), con 25 temas. El itinerario prioriza los bloques II y III para el supuesto práctico e incluye refuerzos para el test. La planificación distingue entre primera vuelta y estudio completo.
 
 - **Lecciones** de cada tema con índice lateral.
-- **Tests por tema**: preguntas que han salido en exámenes reales, una variante de cada una y 25 posibles preguntas nuevas, todas con explicación.
+- **Tests por tema**: preguntas de exámenes anteriores, variantes cuando las hay y preguntas nuevas de práctica, todas con explicación. Las anuladas y las obsoletas quedan fuera de los tests ordinarios.
 - **Tarjetas** con repetición espaciada (SM-2).
 - **Repaso diario**: tarjetas que vencen hoy y preguntas falladas o dejadas en blanco, también las de los simulacros aunque sean de temas que no estudias. Una pregunta sale del repaso cuando se acierta dos veces con al menos un día de diferencia (20 h).
-- **Simulacros** con exámenes reales (test + supuesto del bloque III), hoja de respuestas, temporizador, **modo oficial** (120 minutos, el tiempo de la última convocatoria) y **autoguardado** en el navegador del examen en curso. La corrección aplica las bases (−1/3 por error, reservas que sustituyen anuladas) y da aciertos, errores, blancos y puntuación neta directa. La nota sobre 50 es **orientativa**: el 25/50 oficial depende de la puntuación directa mínima que fija la Comisión en cada convocatoria, y solo se muestra un corte o una nota transformada si el examen tiene `criterio` con fuente en su JSON.
+- **Simulacros** con exámenes reales de convocatorias anteriores, hoja de respuestas, temporizador, **modo oficial** y **autoguardado** en el navegador. La corrección aplica las bases (−1/3 por error, reservas que sustituyen anuladas) y da aciertos, errores, blancos y puntuación neta directa. La nota sobre 50 es **orientativa**: el 25/50 oficial depende de la puntuación directa mínima que fija la Comisión en cada convocatoria, y solo se muestra un corte o una nota transformada si el examen tiene `criterio` con fuente en su JSON.
+- **Práctica no oficial**: cuatro simulacros con test y supuesto combinado II+III, adaptados al formato de la [convocatoria de 2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839). La convocatoria permite elegir entre un supuesto II+III y uno II+IV; la web entrena el itinerario II+III.
 - **Práctica frente a simulacro**: cada respuesta guarda su modo (`practica` o `simulacro`) y si era la primera vez que se veía la pregunta. Un examen hecho con la solución a la vista cuenta como práctica.
 - **Estado de guardado** en la cabecera: las escrituras se encolan, se conservan en el navegador si falla la red y se reintentan.
 - **Dudas**: lista de claves que marcas como sospechosas para revisarlas.
