@@ -1,15 +1,14 @@
 import { useState } from 'react';
 import { SesionPractica, SesionTarjetas } from '../components/Sesiones';
-import { datos, desdeExamen, desdeTema, idProgreso, nombreExamen } from '../lib/datos';
+import { datos } from '../lib/datos';
 import { useProgreso } from '../lib/progreso';
-import { motivoEnCola, type MotivoRepaso } from '../lib/repaso';
+import { colaRepaso } from '../lib/colaRepaso';
+import type { MotivoRepaso } from '../lib/repaso';
 import { hoy } from '../lib/srs';
 import { barajar, useCarga } from '../lib/useCarga';
 import type { PreguntaVista, Tarjeta } from '../lib/tipos';
 import { NOMBRE_PARTE } from './Examenes';
 
-/** propia: de tus temas (true), de otro tema (false) o sin tema asignado (null, siempre se incluye). */
-type Pendiente = PreguntaVista & { motivo: MotivoRepaso; propia: boolean | null };
 const MOTIVO: Record<MotivoRepaso, [string, string]> = {
   fallada: ['fallada', 'falladas'], blanco: ['en blanco', 'en blanco'], confirmar: ['para comprobar que la recuerdas', 'para comprobar que las recuerdas'],
 };
@@ -37,37 +36,10 @@ export function Repaso() {
   const [cola, setCola] = useState<{ preguntas: PreguntaVista[]; tarjetas: (Tarjeta & { tema: number })[] } | null>(null);
   if (!carga) return <p className="note">Preparando el repaso…</p>;
 
-  const ahora = Date.now();
-  const pendientes: Pendiente[] = [];
-  const vistas = new Set<string>();
+  const pendientes = colaRepaso(carga, porPregunta, NOMBRE_PARTE);
   const vencidas: (Tarjeta & { tema: number })[] = [];
   for (const c of carga.contenidos) {
-    for (const p of c.preguntas) {
-      const id = idProgreso(p);
-      // Una histórica enlazada desde dos temas comparte progreso: sale una sola vez.
-      if (vistas.has(id)) continue;
-      const motivo = motivoEnCola(p, porPregunta.get(id), ahora);
-      if (!motivo) continue;
-      vistas.add(id);
-      pendientes.push({ ...desdeTema(p, c.tema), motivo, propia: true });
-    }
     for (const t of c.tarjetas) { const s = porTarjeta.get(t.id); if (s && s.vence <= hoy()) vencidas.push({ ...t, tema: c.tema }); }
-  }
-  // Preguntas de examen sin copia en tus temas: se repasan tal como salieron, con su nota de clave si la tienen.
-  for (const ex of carga.examenes) {
-    for (const [parte, datosParte] of Object.entries(ex.partes)) {
-      for (const q of datosParte.preguntas) {
-        if (vistas.has(q.id)) continue;
-        const motivo = motivoEnCola(q, porPregunta.get(q.id), ahora);
-        if (!motivo) continue;
-        vistas.add(q.id);
-        const propia = q.tema === null ? null : carga.temas.has(q.tema);
-        pendientes.push({
-          ...desdeExamen(q, ex, parte), motivo, propia,
-          etiqueta: `${nombreExamen(ex.anio, ex.id)} · ${NOMBRE_PARTE[parte] ?? parte} · ${q.reserva ? 'reserva ' : ''}${q.n}${q.tema === null ? ' · sin tema asignado' : ` · tema ${q.tema}${propia ? '' : ' · fuera de tus temas'}`}`,
-        });
-      }
-    }
   }
 
   const elegidas = pendientes.filter(p => incluirOtros || p.propia !== false);
