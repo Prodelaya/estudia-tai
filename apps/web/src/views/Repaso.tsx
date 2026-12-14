@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { SesionPractica, SesionTarjetas } from '../components/Sesiones';
 import { datos, desdeExamen, desdeTema, idProgreso, nombreExamen } from '../lib/datos';
 import { useProgreso } from '../lib/progreso';
-import { motivoRepaso, type MotivoRepaso } from '../lib/repaso';
+import { motivoEnCola, type MotivoRepaso } from '../lib/repaso';
 import { hoy } from '../lib/srs';
 import { barajar, useCarga } from '../lib/useCarga';
 import type { PreguntaVista, Tarjeta } from '../lib/tipos';
@@ -46,9 +46,10 @@ export function Repaso() {
       const id = idProgreso(p);
       // Una histórica enlazada desde dos temas comparte progreso: sale una sola vez.
       if (vistas.has(id)) continue;
+      const motivo = motivoEnCola(p, porPregunta.get(id), ahora);
+      if (!motivo) continue;
       vistas.add(id);
-      const motivo = motivoRepaso(porPregunta.get(id), ahora);
-      if (motivo) pendientes.push({ ...desdeTema(p, c.tema), motivo, propia: true });
+      pendientes.push({ ...desdeTema(p, c.tema), motivo, propia: true });
     }
     for (const t of c.tarjetas) { const s = porTarjeta.get(t.id); if (s && s.vence <= hoy()) vencidas.push({ ...t, tema: c.tema }); }
   }
@@ -56,10 +57,10 @@ export function Repaso() {
   for (const ex of carga.examenes) {
     for (const [parte, datosParte] of Object.entries(ex.partes)) {
       for (const q of datosParte.preguntas) {
-        if (vistas.has(q.id) || !q.ok || q.anulada) continue;
-        vistas.add(q.id);
-        const motivo = motivoRepaso(porPregunta.get(q.id), ahora);
+        if (vistas.has(q.id)) continue;
+        const motivo = motivoEnCola(q, porPregunta.get(q.id), ahora);
         if (!motivo) continue;
+        vistas.add(q.id);
         const propia = q.tema === null ? null : carga.temas.has(q.tema);
         pendientes.push({
           ...desdeExamen(q, ex, parte), motivo, propia,

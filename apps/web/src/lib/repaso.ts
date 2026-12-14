@@ -1,4 +1,4 @@
-import type { ResumenPregunta } from './tipos';
+import type { PreguntaVista, ResumenPregunta } from './tipos';
 
 /** Separación mínima entre el primer y el último acierto de una racha para dar una pregunta por retenida. */
 export const MARGEN_RETENCION_MS = 20 * 3600 * 1000;
@@ -23,4 +23,14 @@ export function motivoRepaso(p: ResumenPregunta | undefined, ahora = Date.now())
   const inicio = p.ts_racha ?? p.ts;
   if (racha >= 2 && p.ts - inicio >= MARGEN_RETENCION_MS) return null;
   return ahora - p.ts >= MARGEN_RETENCION_MS ? 'confirmar' : null;
+}
+
+/** La clave vigente determina si se puede contestar. El historial queda intacto. */
+export function motivoEnCola(
+  pregunta: Pick<PreguntaVista, 'ok' | 'anulada'>,
+  progreso: ResumenPregunta | undefined,
+  ahora: number,
+): MotivoRepaso | null {
+  if (pregunta.anulada || !pregunta.ok) return null;
+  return motivoRepaso(progreso, ahora);
 }
