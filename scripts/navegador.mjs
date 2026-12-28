@@ -1,0 +1,62 @@
+// Ejecutar contra servidor efímero, nunca contra una cuenta de producción.
+import {chromium} from 'playwright-core';
+import assert from 'node:assert/strict';
+const navegador=await chromium.launch({executablePath:process.env.CHROME_BIN,headless:true});
+const errores=[];
+try {
+ const p=await navegador.newPage({viewport:{width:1360,height:840}});
+ p.setDefaultTimeout(9000);
+ p.on('pageerror',e=>{errores.push(e.message);console.error(e.message)});
+ p.on('dialog',d=>d.accept());
+ p.on('response',r=>{if(r.status()>=400&&r.url().includes('/data/'))errores.push(r.url()+' '+r.status())});
+ const base='http://127.0.0.1:3109';
+ const b=(name)=>p.getByRole('button',{name,exact:true});
+ await p.goto(base);
+ await p.locator('input[type=password]').fill('tai');
+ await b('Entrar').click();
+ await p.getByText('Tu próxima sesión').waitFor();
+ await p.getByLabel('Minutos disponibles hoy').fill('12');
+ await p.getByRole('button',{name:'Para ChatGPT',exact:true}).first().click();
+ await p.getByLabel('Guion de estudio').waitFor();
+ assert.match(await p.getByLabel('Guion de estudio').inputValue(),/PROGRESO.md/);
+ await p.getByText('Traer el punto de lectura',{exact:false}).first().click();
+ await p.locator('input[type=file]').setInputFiles({name:'PROGRESO.md',mimeType:'text/markdown',buffer:Buffer.from('## Retomar aquí\nTema 21\n**Próximo punto.** Listas HTML\n| t21-h-001 | LI2025-b3-10 | HTML | con pista |')});
+ await p.getByText('Listas HTML',{exact:true}).waitFor();
+ await p.getByText('Test del tema',{exact:true}).first().click();
+ await p.getByText('Configura tu test').waitFor();
+ await p.getByLabel('Apartado',{exact:true}).selectOption('HTML');
+ await p.getByLabel('Cantidad',{exact:true}).selectOption('5');
+ await p.getByRole('button',{name:/Empezar · 5 de/}).click();
+ await p.getByRole('radio').nth(0).click();
+ await p.getByRole('radio').nth(2).click();
+ await b('Dejar en blanco').click();
+ await b('Siguiente').click();
+ await p.getByRole('radio').nth(1).click();
+ await p.getByLabel('Revisar',{exact:true}).check();
+ await b('Corregir').click();
+ await p.getByText(/4 blancos/).waitFor();
+ await p.getByText(/Intento guardado/).first().waitFor();
+ await b('Dudas').click();
+ assert.equal(await p.locator('article.q').count(),1);
+ console.log('Traspaso de voz y corrección diferida OK');
+ for(const ruta of ['/','/tema/3','/tema/7/test','/temax','/repaso','/dudas','/examenes']){
+   await p.setViewportSize({width:390,height:844});await p.goto(base+ruta);
+   await p.locator('main:not(:has(>p:only-child))').first().waitFor({timeout:3000}).catch(()=>{});
+   await p.waitForTimeout(300);
+   assert(await p.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+3),'Desbordamiento móvil '+ruta);
+ }
+ await p.setViewportSize({width:1360,height:840});
+ for(const id of ['LI_2024','LI_2025','P2027_1','Control_1']){
+   await p.goto(base+'/examenes/'+id);
+   if(id==='Control_1'&&await p.getByText('No existe el examen',{exact:false}).count()>0)throw Error('Control ausente');
+   await b('Empezar · 120 min').click();
+   await p.getByRole('radio').nth(0).click();
+   await b('Siguiente').click();await p.reload();
+   await b('Continuar').click();
+   await b('Entregar').last().click();
+   await p.getByRole('heading',{name:'Resultado',exact:true}).waitFor();
+   await p.getByText('Intento guardado',{exact:false}).first().waitFor();
+   console.log(id+' · reanudación, envío y nota OK');
+ }
+ assert.deepEqual(errores,[]);
+} finally {await navegador.close()}

@@ -21,3 +21,13 @@ jobs:
       - run: npm run check
       - run: npm test
       - run: npm run build
+      - name: Comprobar la aplicación compilada con Chrome y SQLite temporal
+        run: |
+          npm install --prefix "$RUNNER_TEMP/tai-smoke" --ignore-scripts --no-audit --no-fund playwright-core@1.57.0
+          cp scripts/navegador.mjs "$RUNNER_TEMP/tai-smoke/"
+          export CHROME_BIN="$(command -v google-chrome)"
+          WEB_DIR="$PWD/apps/web/dist" CONTENT_DIR="$PWD/content" DB_PATH="$RUNNER_TEMP/pruebas-tai.db" PORT=3109 node apps/api/dist/server.js > "$RUNNER_TEMP/tai-servidor.log" 2>&1 &
+          servidor=$!
+          trap 'kill "$servidor" || true' EXIT
+          curl -fsS --retry 8 --retry-connrefused --retry-delay 1 http://127.0.0.1:3109/ >/dev/null
+          node "$RUNNER_TEMP/tai-smoke/navegador.mjs"

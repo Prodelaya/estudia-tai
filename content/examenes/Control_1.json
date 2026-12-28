@@ -1,0 +1,2004 @@
+{
+ "id": "Control_1",
+ "anio": 2027,
+ "convocatoria": "Control de práctica 1 · Inscripción en cursos · no oficial",
+ "fuente_clave": "practica",
+ "formato": "2027",
+ "nota_formato": "Preguntas propias. Los dos controles comparten conceptos y algunas alternativas. El reparto II + III es una hipótesis de entrenamiento. Hazlo sin ayuda y reserva el otro para más adelante.",
+ "partes": {
+  "ej1": {
+   "titulo": "Primera parte (test)",
+   "valor": 0.625,
+   "contexto": "",
+   "preguntas": [
+    {
+     "id": "Control_1-ej1-01",
+     "n": 1,
+     "reserva": false,
+     "q": "¿Quién sanciona y promulga las leyes según el artículo 62 CE?",
+     "op": {
+      "a": "El Rey",
+      "b": "El presidente del Gobierno",
+      "c": "El presidente del Senado",
+      "d": "El Consejo de Estado"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 1,
+     "clave": "practica",
+     "nota_clave": "La sanción y promulgación corresponden a la Corona. Las Cortes ejercen la potestad legislativa."
+    },
+    {
+     "id": "Control_1-ej1-02",
+     "n": 2,
+     "reserva": false,
+     "q": "¿Qué institución aprueba definitivamente la reforma de un estatuto de autonomía mediante ley orgánica estatal?",
+     "op": {
+      "a": "Las Cortes Generales",
+      "b": "La Diputación Permanente del Senado",
+      "c": "El Consejo General del Poder Judicial",
+      "d": "El Consejo de Ministros"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 1,
+     "clave": "practica",
+     "nota_clave": "El artículo 147.3 exige aprobación de las Cortes mediante ley orgánica."
+    },
+    {
+     "id": "Control_1-ej1-03",
+     "n": 3,
+     "reserva": false,
+     "q": "¿Qué institución designa al Defensor del Pueblo según la Constitución?",
+     "op": {
+      "a": "Las Cortes Generales",
+      "b": "El Ministerio Fiscal",
+      "c": "El Consejo de Estado",
+      "d": "El Tribunal Constitucional"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 2,
+     "clave": "practica",
+     "nota_clave": "El artículo 54 CE se refiere a la designación parlamentaria."
+    },
+    {
+     "id": "Control_1-ej1-04",
+     "n": 4,
+     "reserva": false,
+     "q": "¿Cuántos miembros del Tribunal Constitucional se nombran a propuesta del Congreso?",
+     "op": {
+      "a": "Seis",
+      "b": "Doce",
+      "c": "Dos",
+      "d": "Cuatro"
+     },
+     "ok": "d",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 2,
+     "clave": "practica",
+     "nota_clave": "El Congreso propone cuatro y el Senado otros cuatro, por mayoría de tres quintos en cada cámara."
+    },
+    {
+     "id": "Control_1-ej1-05",
+     "n": 5,
+     "reserva": false,
+     "q": "¿Quién refrenda la propuesta de candidato a presidente del Gobierno?",
+     "op": {
+      "a": "El ministro de Justicia",
+      "b": "La Presidencia del Tribunal Supremo",
+      "c": "La Presidencia del Congreso",
+      "d": "La Presidencia del Senado"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 3,
+     "clave": "practica",
+     "nota_clave": "El artículo 64 CE establece esta excepción al refrendo ordinario."
+    },
+    {
+     "id": "Control_1-ej1-06",
+     "n": 6,
+     "reserva": false,
+     "q": "Antes de plantear una cuestión de confianza, ¿qué acto exige el art. 112 CE?",
+     "op": {
+      "a": "Autorización del Senado",
+      "b": "Votación del Congreso por dos tercios",
+      "c": "Deliberación del Consejo de Ministros",
+      "d": "Referéndum vinculante"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 3,
+     "clave": "practica",
+     "nota_clave": "La deliberación es previa y la iniciativa corresponde al presidente del Gobierno."
+    },
+    {
+     "id": "Control_1-ej1-07",
+     "n": 7,
+     "reserva": false,
+     "q": "¿Qué situación administrativa corresponde por regla general al funcionario de carrera designado ministro del Gobierno?",
+     "op": {
+      "a": "Suspensión de funciones",
+      "b": "Excedencia por agrupación familiar",
+      "c": "Servicios especiales",
+      "d": "Servicio en otras Administraciones Públicas"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 4,
+     "clave": "practica",
+     "nota_clave": "El artículo 87 del TREBEP enumera los supuestos de servicios especiales."
+    },
+    {
+     "id": "Control_1-ej1-08",
+     "n": 8,
+     "reserva": false,
+     "q": "Una persona solicita información pública bajo la Ley 19/2013. ¿Cuál es el plazo ordinario máximo para notificar la resolución desde su recepción por el órgano competente?",
+     "op": {
+      "a": "Diez días hábiles",
+      "b": "Tres meses",
+      "c": "Un mes",
+      "d": "Quince días naturales"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 4,
+     "clave": "practica",
+     "nota_clave": "El artículo 20 establece un mes y permite otro adicional por volumen o complejidad, previa notificación."
+    },
+    {
+     "id": "Control_1-ej1-09",
+     "n": 9,
+     "reserva": false,
+     "q": "Un criterio laboral aparentemente neutro perjudica especialmente a un sexo y carece de justificación objetiva. ¿Qué figura describe la LO 3/2007?",
+     "op": {
+      "a": "Discriminación indirecta",
+      "b": "Acoso sexual necesariamente",
+      "c": "Discriminación por asociación",
+      "d": "Acción positiva"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 5,
+     "clave": "practica",
+     "nota_clave": "El efecto de la disposición aparentemente neutra es decisivo."
+    },
+    {
+     "id": "Control_1-ej1-10",
+     "n": 10,
+     "reserva": false,
+     "q": "¿Cuál es el grado de dependencia severa de la Ley 39/2006?",
+     "op": {
+      "a": "IV",
+      "b": "I",
+      "c": "II",
+      "d": "III"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 5,
+     "clave": "practica",
+     "nota_clave": "El grado II comprende necesidades de ayuda dos o tres veces al día sin apoyo permanente, en los términos del art. 26."
+    },
+    {
+     "id": "Control_1-ej1-11",
+     "n": 11,
+     "reserva": false,
+     "q": "Una firma electrónica cualificada produce un efecto jurídico equivalente al de…",
+     "op": {
+      "a": "Una firma manuscrita",
+      "b": "Una certificación registral",
+      "c": "Un documento público en todos los casos",
+      "d": "Un poder general de representación"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 6,
+     "clave": "practica",
+     "nota_clave": "El artículo 25.2 de eIDAS regula la equivalencia jurídica de la firma cualificada."
+    },
+    {
+     "id": "Control_1-ej1-12",
+     "n": 12,
+     "reserva": false,
+     "q": "¿Qué componente conserva en secreto el titular para crear su firma electrónica asimétrica?",
+     "op": {
+      "a": "Clave pública",
+      "b": "Identificador del emisor",
+      "c": "Clave privada",
+      "d": "Número de serie"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 6,
+     "clave": "practica",
+     "nota_clave": "La clave privada permite firmar. La pública se emplea para verificar."
+    },
+    {
+     "id": "Control_1-ej1-13",
+     "n": 13,
+     "reserva": false,
+     "q": "¿Quién decide fines y medios del tratamiento en el sentido del RGPD?",
+     "op": {
+      "a": "Responsable del tratamiento",
+      "b": "Autoridad de control",
+      "c": "Encargado por cuenta ajena",
+      "d": "Delegado de protección de datos"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 7,
+     "clave": "practica",
+     "nota_clave": "El artículo 4.7 del RGPD identifica al responsable por su capacidad de decisión."
+    },
+    {
+     "id": "Control_1-ej1-14",
+     "n": 14,
+     "reserva": false,
+     "q": "¿Qué derecho permite obtener datos facilitados en formato estructurado, de uso común y lectura mecánica bajo las condiciones del artículo 20 RGPD?",
+     "op": {
+      "a": "Portabilidad",
+      "b": "Supresión",
+      "c": "Rectificación",
+      "d": "Oposición"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 7,
+     "clave": "practica",
+     "nota_clave": "Se aplica a tratamientos automatizados basados en consentimiento o contrato y puede permitir transmisión directa cuando sea técnicamente posible."
+    },
+    {
+     "id": "Control_1-ej1-15",
+     "n": 15,
+     "reserva": false,
+     "q": "En un procedimiento administrativo, ¿qué unidad se utiliza si un plazo se expresa en días sin precisar y ninguna norma establece otra cosa?",
+     "op": {
+      "a": "Días laborables de la empresa interesada",
+      "b": "Días hábiles",
+      "c": "Períodos de veinticuatro horas",
+      "d": "Días naturales"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 8,
+     "clave": "practica",
+     "nota_clave": "La Ley 39/2015 excluye sábados, domingos y festivos en el cómputo ordinario de días."
+    },
+    {
+     "id": "Control_1-ej1-16",
+     "n": 16,
+     "reserva": false,
+     "q": "¿Qué esquema fija las condiciones de seguridad de los sistemas en el ámbito del Real Decreto 311/2022?",
+     "op": {
+      "a": "ENI",
+      "b": "SIA",
+      "c": "ENS",
+      "d": "DIR3"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 8,
+     "clave": "practica",
+     "nota_clave": "El Esquema Nacional de Seguridad establece la política de seguridad en los medios electrónicos de su ámbito."
+    },
+    {
+     "id": "Control_1-ej1-17",
+     "n": 17,
+     "reserva": false,
+     "q": "¿Qué esquema proporciona el marco de las normas técnicas de interoperabilidad de documento y expediente electrónicos?",
+     "op": {
+      "a": "ENS",
+      "b": "ENI",
+      "c": "DEHú",
+      "d": "Cl@ve"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 8,
+     "clave": "practica",
+     "nota_clave": "Las NTI desarrollan el Esquema Nacional de Interoperabilidad."
+    },
+    {
+     "id": "Control_1-ej1-18",
+     "n": 18,
+     "reserva": false,
+     "q": "¿Dónde buscarías el código oficial de una unidad orgánica de la AGE para identificar un destino administrativo?",
+     "op": {
+      "a": "SIA",
+      "b": "DIR3",
+      "c": "Cl@ve",
+      "d": "DEHú"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 9,
+     "clave": "practica",
+     "nota_clave": "DIR3 es el Directorio Común de unidades orgánicas y oficinas."
+    },
+    {
+     "id": "Control_1-ej1-19",
+     "n": 19,
+     "reserva": false,
+     "q": "¿Qué red interconecta las administraciones públicas españolas y facilita su conexión con redes europeas?",
+     "op": {
+      "a": "ORVE",
+      "b": "SARA",
+      "c": "SIR",
+      "d": "GEISER"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 9,
+     "clave": "practica",
+     "nota_clave": "SARA proporciona conectividad. Los servicios de registro utilizan infraestructuras de comunicación."
+    },
+    {
+     "id": "Control_1-ej1-20",
+     "n": 20,
+     "reserva": false,
+     "q": "¿Cuántos valores diferentes se representan con doce bits sin signo?",
+     "op": {
+      "a": "2048",
+      "b": "4096",
+      "c": "4095",
+      "d": "8192"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 10,
+     "clave": "practica",
+     "nota_clave": "Con n bits existen 2 elevado a n combinaciones. Distingue cantidad de valores de máximo representable."
+    },
+    {
+     "id": "Control_1-ej1-21",
+     "n": 21,
+     "reserva": false,
+     "q": "¿Qué unidad interpreta instrucciones y coordina las señales de ejecución de un procesador clásico?",
+     "op": {
+      "a": "Unidad de control",
+      "b": "Unidad aritmético-lógica",
+      "c": "Controlador gráfico",
+      "d": "Memoria secundaria"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 10,
+     "clave": "practica",
+     "nota_clave": "La unidad de control dirige el ciclo de ejecución y coordina los componentes."
+    },
+    {
+     "id": "Control_1-ej1-22",
+     "n": 22,
+     "reserva": false,
+     "q": "¿Qué interfaz permite aprovechar una cámara USB compatible sin recurrir a un protocolo propietario de vídeo?",
+     "op": {
+      "a": "MIDI",
+      "b": "Mass Storage",
+      "c": "UVC",
+      "d": "HID"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 11,
+     "clave": "practica",
+     "nota_clave": "USB Video Class define la clase de dispositivo de vídeo."
+    },
+    {
+     "id": "Control_1-ej1-23",
+     "n": 23,
+     "reserva": false,
+     "q": "¿Qué magnitud se expresa habitualmente en ppm en la ficha de una impresora?",
+     "op": {
+      "a": "Profundidad de color",
+      "b": "Consumo en reposo",
+      "c": "Velocidad de impresión",
+      "d": "Resolución óptica"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 11,
+     "clave": "practica",
+     "nota_clave": "En este contexto ppm significa páginas por minuto."
+    },
+    {
+     "id": "Control_1-ej1-24",
+     "n": 24,
+     "reserva": false,
+     "q": "¿Qué técnica permite concentrar la captación de un conjunto de micrófonos en una dirección?",
+     "op": {
+      "a": "Beamforming",
+      "b": "Corrección gamma",
+      "c": "Interpolación espacial de píxeles",
+      "d": "Duplexación"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 11,
+     "clave": "practica",
+     "nota_clave": "El conformado de haces combina señales de varios micrófonos para favorecer una dirección."
+    },
+    {
+     "id": "Control_1-ej1-25",
+     "n": 25,
+     "reserva": false,
+     "q": "¿Qué estructura auxiliar usa habitualmente un recorrido en anchura de un grafo sin ponderar?",
+     "op": {
+      "a": "Árbol AVL obligatorio",
+      "b": "Montículo máximo",
+      "c": "Pila LIFO",
+      "d": "Cola FIFO"
+     },
+     "ok": "d",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 12,
+     "clave": "practica",
+     "nota_clave": "La cola extrae primero el elemento insertado antes y permite explorar por niveles."
+    },
+    {
+     "id": "Control_1-ej1-26",
+     "n": 26,
+     "reserva": false,
+     "q": "¿Cuál es la cota asintótica ajustada del peor caso de búsqueda binaria en un vector ordenado con acceso directo?",
+     "op": {
+      "a": "O(n²)",
+      "b": "O(1)",
+      "c": "O(log n)",
+      "d": "O(n)"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 12,
+     "clave": "practica",
+     "nota_clave": "En cada comparación se reduce aproximadamente a la mitad el intervalo de búsqueda."
+    },
+    {
+     "id": "Control_1-ej1-27",
+     "n": 27,
+     "reserva": false,
+     "q": "¿Cuál es un formato de serialización textual en el que los nombres de miembros de un objeto deben ser cadenas entre comillas dobles?",
+     "op": {
+      "a": "CBOR",
+      "b": "CSV",
+      "c": "Protobuf binario",
+      "d": "JSON"
+     },
+     "ok": "d",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 12,
+     "clave": "practica",
+     "nota_clave": "JSON usa nombres de miembros de tipo string y no admite comentarios en la gramática estándar."
+    },
+    {
+     "id": "Control_1-ej1-28",
+     "n": 28,
+     "reserva": false,
+     "q": "¿Qué mecanismo proporciona memoria virtual utilizando unidades de tamaño fijo?",
+     "op": {
+      "a": "Exclusión mutua",
+      "b": "Paginación",
+      "c": "Planificación por prioridad",
+      "d": "Segmentación pura de longitud variable"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 13,
+     "clave": "practica",
+     "nota_clave": "El espacio virtual se divide en páginas y la memoria física en marcos."
+    },
+    {
+     "id": "Control_1-ej1-29",
+     "n": 29,
+     "reserva": false,
+     "q": "En Linux, ¿qué directorio contiene normalmente la configuración del sistema específica del equipo?",
+     "op": {
+      "a": "/proc",
+      "b": "/etc",
+      "c": "/tmp",
+      "d": "/bin"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 13,
+     "clave": "practica",
+     "nota_clave": "El estándar de jerarquía reserva /etc para esta configuración."
+    },
+    {
+     "id": "Control_1-ej1-30",
+     "n": 30,
+     "reserva": false,
+     "q": "¿Qué algoritmo de planificación reparte un cuanto de CPU y vuelve a encolar al proceso si no ha terminado?",
+     "op": {
+      "a": "FCFS",
+      "b": "Round Robin",
+      "c": "Prioridad estática sin desalojo",
+      "d": "SJF no expropiativo"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 13,
+     "clave": "practica",
+     "nota_clave": "El reparto circular por cuantos evita que un proceso conserve indefinidamente la CPU."
+    },
+    {
+     "id": "Control_1-ej1-31",
+     "n": 31,
+     "reserva": false,
+     "q": "¿Qué propiedad ACID asegura que una transacción confirmada persista tras un fallo recuperable?",
+     "op": {
+      "a": "Consistencia",
+      "b": "Aislamiento",
+      "c": "Atomicidad",
+      "d": "Durabilidad"
+     },
+     "ok": "d",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 14,
+     "clave": "practica",
+     "nota_clave": "La durabilidad preserva el resultado confirmado, con mecanismos como el registro persistente."
+    },
+    {
+     "id": "Control_1-ej1-32",
+     "n": 32,
+     "reserva": false,
+     "q": "¿Qué clase de base de datos modela de forma nativa nodos, aristas y recorridos?",
+     "op": {
+      "a": "Relacional sin extensiones",
+      "b": "De grafos",
+      "c": "Clave-valor simple",
+      "d": "Serie temporal exclusivamente"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 14,
+     "clave": "practica",
+     "nota_clave": "Las relaciones son elementos explícitos en el modelo de grafos."
+    },
+    {
+     "id": "Control_1-ej1-33",
+     "n": 33,
+     "reserva": false,
+     "q": "Una sesión observa cambios sin confirmar de otra transacción. ¿Cómo se denomina esta anomalía?",
+     "op": {
+      "a": "Lectura sucia",
+      "b": "Pérdida de actualización",
+      "c": "Lectura fantasma",
+      "d": "Interbloqueo"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 14,
+     "clave": "practica",
+     "nota_clave": "La lectura sucia permite ver datos que aún podrían revertirse."
+    },
+    {
+     "id": "Control_1-ej1-34",
+     "n": 34,
+     "reserva": false,
+     "q": "¿Qué aprendizaje utiliza ejemplos de entrada junto a la etiqueta objetivo para ajustar el modelo?",
+     "op": {
+      "a": "Reducción de dimensión sin objetivo",
+      "b": "Agrupación sin etiquetas",
+      "c": "Supervisado",
+      "d": "No supervisado"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 34,
+     "clave": "practica",
+     "nota_clave": "La etiqueta proporciona una señal de aprendizaje para clasificación o regresión."
+    },
+    {
+     "id": "Control_1-ej1-35",
+     "n": 35,
+     "reserva": false,
+     "q": "En un cubo OLAP, ¿qué operación desciende del agregado anual al detalle mensual?",
+     "op": {
+      "a": "Roll-up",
+      "b": "Pivot sin cambiar granularidad",
+      "c": "Drill-down",
+      "d": "Slice de una sola región"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 34,
+     "clave": "practica",
+     "nota_clave": "Drill-down navega hacia niveles de mayor detalle."
+    },
+    {
+     "id": "Control_1-ej1-36",
+     "n": 36,
+     "reserva": false,
+     "q": "¿Qué conjunto se debe reservar para evaluar al final un modelo sin usarlo para escoger hiperparámetros?",
+     "op": {
+      "a": "Validación usada para ajustar",
+      "b": "Entrenamiento",
+      "c": "Datos sintéticos de entrenamiento",
+      "d": "Prueba independiente"
+     },
+     "ok": "d",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 34,
+     "clave": "practica",
+     "nota_clave": "La evaluación independiente evita elegir el modelo a partir de las mismas observaciones con que se informa el resultado."
+    },
+    {
+     "id": "Control_1-ej1-37",
+     "n": 37,
+     "reserva": false,
+     "q": "¿Cómo se llama una clave mínima que identifica cada fila y puede elegirse como primaria?",
+     "op": {
+      "a": "Atributo multivaluado",
+      "b": "Dominio",
+      "c": "Clave candidata",
+      "d": "Clave externa"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 15,
+     "clave": "practica",
+     "nota_clave": "La candidata identifica sin atributos sobrantes. La externa referencia otra clave declarada."
+    },
+    {
+     "id": "Control_1-ej1-38",
+     "n": 38,
+     "reserva": false,
+     "q": "¿Qué forma normal elimina dependencias parciales de atributos no primos respecto de una clave candidata compuesta en una relación en 1FN?",
+     "op": {
+      "a": "Segunda",
+      "b": "Quinta",
+      "c": "Primera",
+      "d": "Cuarta"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 15,
+     "clave": "practica",
+     "nota_clave": "La primera forma normal exige valores atómicos. La segunda añade dependencia completa."
+    },
+    {
+     "id": "Control_1-ej1-39",
+     "n": 39,
+     "reserva": false,
+     "q": "¿Qué estructura se utiliza habitualmente para trasladar una asociación N:M entre dos entidades al modelo relacional?",
+     "op": {
+      "a": "Columna calculada",
+      "b": "Archivo de transacciones",
+      "c": "Tabla intermedia",
+      "d": "Índice de texto completo"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 15,
+     "clave": "practica",
+     "nota_clave": "Una tabla de enlace recoge claves de ambas entidades. Una columna calculada deriva un valor."
+    },
+    {
+     "id": "Control_1-ej1-40",
+     "n": 40,
+     "reserva": false,
+     "q": "Una función factorial se invoca a sí misma hasta llegar al caso base. ¿Qué técnica utiliza?",
+     "op": {
+      "a": "Iteración explícita",
+      "b": "Recursividad",
+      "c": "Encapsulación",
+      "d": "Herencia múltiple"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 16,
+     "clave": "practica",
+     "nota_clave": "La recursividad usa llamadas a sí misma. La iteración explícita expresa la repetición con bucles."
+    },
+    {
+     "id": "Control_1-ej1-41",
+     "n": 41,
+     "reserva": false,
+     "q": "En Java, ¿cuánto vale 17 % 5?",
+     "op": {
+      "a": "3,4",
+      "b": "2",
+      "c": "5",
+      "d": "3"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 16,
+     "clave": "practica",
+     "nota_clave": "La división entera de 17 entre 5 tiene cociente 3 y resto 2."
+    },
+    {
+     "id": "Control_1-ej1-42",
+     "n": 42,
+     "reserva": false,
+     "q": "¿Qué cláusula SQL permite seleccionar solo grupos con SUM(importe) mayor que cien?",
+     "op": {
+      "a": "HAVING",
+      "b": "WHERE",
+      "c": "ORDER BY",
+      "d": "DISTINCT"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 17,
+     "clave": "practica",
+     "nota_clave": "WHERE filtra filas antes de agrupar y HAVING filtra grupos."
+    },
+    {
+     "id": "Control_1-ej1-43",
+     "n": 43,
+     "reserva": false,
+     "q": "En SQL, ¿qué operación de conjuntos elimina filas repetidas al unir resultados compatibles por defecto?",
+     "op": {
+      "a": "UNION ALL",
+      "b": "CROSS JOIN",
+      "c": "FULL JOIN",
+      "d": "UNION"
+     },
+     "ok": "d",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 17,
+     "clave": "practica",
+     "nota_clave": "UNION elimina duplicados y ALL conserva las multiplicidades."
+    },
+    {
+     "id": "Control_1-ej1-44",
+     "n": 44,
+     "reserva": false,
+     "q": "¿Qué objeto ejecuta automáticamente una acción al producirse un evento de modificación de una tabla?",
+     "op": {
+      "a": "Vista ordinaria",
+      "b": "Disparador",
+      "c": "Índice compuesto",
+      "d": "Clave primaria"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 17,
+     "clave": "practica",
+     "nota_clave": "El disparador reacciona al evento. Una vista ordinaria define una consulta reutilizable."
+    },
+    {
+     "id": "Control_1-ej1-45",
+     "n": 45,
+     "reserva": false,
+     "q": "¿Qué patrón de diseño permite avisar a varios suscriptores cuando cambia el estado de un objeto?",
+     "op": {
+      "a": "Builder",
+      "b": "Strategy",
+      "c": "Observer",
+      "d": "Prototype"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 18,
+     "clave": "practica",
+     "nota_clave": "Observer notifica a suscriptores. Strategy encapsula algoritmos intercambiables."
+    },
+    {
+     "id": "Control_1-ej1-46",
+     "n": 46,
+     "reserva": false,
+     "q": "En UML, ¿qué representa un rombo relleno en el extremo del todo?",
+     "op": {
+      "a": "Dependencia",
+      "b": "Agregación compartida",
+      "c": "Generalización",
+      "d": "Composición"
+     },
+     "ok": "d",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 18,
+     "clave": "practica",
+     "nota_clave": "La composición se representa con rombo lleno. El rombo hueco indica agregación compartida."
+    },
+    {
+     "id": "Control_1-ej1-47",
+     "n": 47,
+     "reserva": false,
+     "q": "En Java, dos métodos de la misma clase comparten nombre y difieren en los parámetros. ¿Qué mecanismo se usa?",
+     "op": {
+      "a": "Sobrescritura",
+      "b": "Serialización",
+      "c": "Sobrecarga",
+      "d": "Inyección de dependencias"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 18,
+     "clave": "practica",
+     "nota_clave": "La sobrecarga cambia la firma. La sobrescritura redefine un método heredado de instancia."
+    },
+    {
+     "id": "Control_1-ej1-48",
+     "n": 48,
+     "reserva": false,
+     "q": "¿Qué API de Jakarta EE trata la persistencia de entidades relacionales?",
+     "op": {
+      "a": "Jakarta Messaging",
+      "b": "Jakarta Persistence",
+      "c": "Jakarta Mail",
+      "d": "Jakarta Servlet"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 19,
+     "clave": "practica",
+     "nota_clave": "Persistence permite el mapeo objeto-relacional. Servlet trata peticiones y respuestas en un contenedor web."
+    },
+    {
+     "id": "Control_1-ej1-49",
+     "n": 49,
+     "reserva": false,
+     "q": "¿Qué componente de .NET ejecuta código administrado y ofrece recolección de basura?",
+     "op": {
+      "a": "Razor",
+      "b": "CIL",
+      "c": "CLR",
+      "d": "NuGet"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 19,
+     "clave": "practica",
+     "nota_clave": "CLR es el entorno de ejecución. CIL es el lenguaje intermedio habitual."
+    },
+    {
+     "id": "Control_1-ej1-50",
+     "n": 50,
+     "reserva": false,
+     "q": "¿Qué anotación de Jakarta Persistence marca una clase como entidad persistente?",
+     "op": {
+      "a": "@Entity",
+      "b": "@Path",
+      "c": "@Id",
+      "d": "@Override"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 19,
+     "clave": "practica",
+     "nota_clave": "Entity identifica una entidad e Id marca el atributo de identificación simple."
+    },
+    {
+     "id": "Control_1-ej1-51",
+     "n": 51,
+     "reserva": false,
+     "q": "En servicios web clásicos, ¿qué lenguaje describe operaciones, mensajes y enlaces de un servicio?",
+     "op": {
+      "a": "SOAP",
+      "b": "XPath",
+      "c": "WSDL",
+      "d": "SMTP"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 20,
+     "clave": "practica",
+     "nota_clave": "WSDL describe el contrato. SOAP define el intercambio de mensajes estructurados con un sobre XML."
+    },
+    {
+     "id": "Control_1-ej1-52",
+     "n": 52,
+     "reserva": false,
+     "q": "¿Qué propiedad CSS cambia el tamaño de la caja para incluir relleno y borde en la anchura declarada mediante border-box?",
+     "op": {
+      "a": "box-shadow",
+      "b": "border-collapse",
+      "c": "outline-offset",
+      "d": "box-sizing"
+     },
+     "ok": "d",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 21,
+     "clave": "practica",
+     "nota_clave": "box-sizing altera el modelo de caja. box-shadow dibuja sombras sin reservar espacio en el flujo."
+    },
+    {
+     "id": "Control_1-ej1-53",
+     "n": 53,
+     "reserva": false,
+     "q": "¿Qué método JavaScript construye un nuevo array transformando cada elemento sin filtrar por el resultado?",
+     "op": {
+      "a": "find",
+      "b": "every",
+      "c": "map",
+      "d": "filter"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 21,
+     "clave": "practica",
+     "nota_clave": "map aplica una función a cada elemento presente. filter conserva los que cumplen un predicado."
+    },
+    {
+     "id": "Control_1-ej1-54",
+     "n": 54,
+     "reserva": false,
+     "q": "Al validar XML, ¿qué tecnología permite definir tipos complejos y cardinalidades mediante minOccurs?",
+     "op": {
+      "a": "XSL-FO",
+      "b": "XPath",
+      "c": "XLink",
+      "d": "XML Schema"
+     },
+     "ok": "d",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 21,
+     "clave": "practica",
+     "nota_clave": "XML Schema expresa restricciones de estructura y tipos. XPath permite localizar nodos."
+    },
+    {
+     "id": "Control_1-ej1-55",
+     "n": 55,
+     "reserva": false,
+     "q": "¿A qué principio WCAG pertenece que el contenido no textual tenga alternativa textual?",
+     "op": {
+      "a": "Perceptible",
+      "b": "Operable",
+      "c": "Comprensible",
+      "d": "Robusto"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 22,
+     "clave": "practica",
+     "nota_clave": "Alternativas textuales pertenece al principio perceptible. El acceso por teclado pertenece a operable."
+    },
+    {
+     "id": "Control_1-ej1-56",
+     "n": 56,
+     "reserva": false,
+     "q": "¿Qué medida separa datos e instrucciones en una consulta SQL con entradas variables?",
+     "op": {
+      "a": "Parámetros enlazados",
+      "b": "Compresión gzip",
+      "c": "Codificación HTML de salida",
+      "d": "Uso de índices únicos"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 22,
+     "clave": "practica",
+     "nota_clave": "La parametrización separa valores de sintaxis SQL. En un nodo de texto HTML se aplica una codificación específica del contexto."
+    },
+    {
+     "id": "Control_1-ej1-57",
+     "n": 57,
+     "reserva": false,
+     "q": "En Scrum, ¿quién responde de maximizar el valor del producto?",
+     "op": {
+      "a": "Patrocinador externo",
+      "b": "Product Owner",
+      "c": "Comité de cambios",
+      "d": "Scrum Master"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 23,
+     "clave": "practica",
+     "nota_clave": "El Product Owner responde del valor y el Scrum Master de la eficacia del equipo Scrum."
+    },
+    {
+     "id": "Control_1-ej1-58",
+     "n": 58,
+     "reserva": false,
+     "q": "¿Qué comando de Git prepara cambios seleccionados en el índice para la próxima confirmación?",
+     "op": {
+      "a": "git add",
+      "b": "git log",
+      "c": "git status",
+      "d": "git fetch"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 23,
+     "clave": "practica",
+     "nota_clave": "add actualiza el índice. fetch descarga objetos y referencias sin fusionar la rama actual."
+    },
+    {
+     "id": "Control_1-ej1-59",
+     "n": 59,
+     "reserva": false,
+     "q": "Una prueba ejecuta una función aislada sustituyendo una dependencia externa por un doble. ¿A qué nivel se dirige?",
+     "op": {
+      "a": "Componente",
+      "b": "Integración de componentes",
+      "c": "Aceptación por el usuario",
+      "d": "Sistema completo"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 23,
+     "clave": "practica",
+     "nota_clave": "Se prueba el componente aislado. La prueba de integración verifica interfaces entre componentes."
+    },
+    {
+     "id": "Control_1-ej1-60",
+     "n": 60,
+     "reserva": false,
+     "q": "En systemd, ¿qué orden muestra el estado actual de una unidad concreta?",
+     "op": {
+      "a": "systemctl mask",
+      "b": "systemctl enable",
+      "c": "systemctl daemon-reload",
+      "d": "systemctl status"
+     },
+     "ok": "d",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 24,
+     "clave": "practica",
+     "nota_clave": "status informa del estado y enable instala los enlaces de habilitación configurados."
+    },
+    {
+     "id": "Control_1-ej1-61",
+     "n": 61,
+     "reserva": false,
+     "q": "En Windows, ¿qué herramienta gráfica centraliza la consulta de los registros de sucesos del sistema?",
+     "op": {
+      "a": "Administrador de dispositivos",
+      "b": "Administración de discos",
+      "c": "Visor de eventos",
+      "d": "Programador de tareas"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 24,
+     "clave": "practica",
+     "nota_clave": "Los eventos se consultan en el visor. El administrador de dispositivos muestra hardware y controladores."
+    },
+    {
+     "id": "Control_1-ej1-62",
+     "n": 62,
+     "reserva": false,
+     "q": "Un servidor utiliza cuatro discos idénticos y requiere sobrevivir a cualquier par de fallos. ¿Qué nivel lo garantiza?",
+     "op": {
+      "a": "RAID 0",
+      "b": "RAID 6",
+      "c": "RAID 10 de dos parejas",
+      "d": "RAID 5"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 25,
+     "clave": "practica",
+     "nota_clave": "RAID 6 tiene doble paridad. RAID 5 reserva el equivalente de un disco para paridad distribuida."
+    },
+    {
+     "id": "Control_1-ej1-63",
+     "n": 63,
+     "reserva": false,
+     "q": "Una sede necesita limitar el tiempo admisible de recuperación del servicio después de un incidente. ¿Qué objetivo define?",
+     "op": {
+      "a": "SLA de latencia",
+      "b": "RTO",
+      "c": "MTBF",
+      "d": "RPO"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 25,
+     "clave": "practica",
+     "nota_clave": "RTO limita el tiempo objetivo de recuperación y RPO la pérdida temporal de información tolerable."
+    },
+    {
+     "id": "Control_1-ej1-64",
+     "n": 64,
+     "reserva": false,
+     "q": "¿Qué protocolo de correo sincroniza carpetas y estado de mensajes en el servidor?",
+     "op": {
+      "a": "SNMP",
+      "b": "IMAP",
+      "c": "LDAP",
+      "d": "SMTP"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 26,
+     "clave": "practica",
+     "nota_clave": "IMAP permite gestionar buzones remotos. SMTP transfiere correo entre servidores."
+    },
+    {
+     "id": "Control_1-ej1-65",
+     "n": 65,
+     "reserva": false,
+     "q": "El cliente gestiona el sistema operativo de una máquina virtual alquilada al proveedor. ¿Qué modelo es el típico?",
+     "op": {
+      "a": "BaaS de copias exclusivamente",
+      "b": "FaaS",
+      "c": "SaaS",
+      "d": "IaaS"
+     },
+     "ok": "d",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 26,
+     "clave": "practica",
+     "nota_clave": "En IaaS se administran los sistemas invitados. En SaaS se consume una aplicación terminada."
+    },
+    {
+     "id": "Control_1-ej1-66",
+     "n": 66,
+     "reserva": false,
+     "q": "¿Qué operación SNMP permite consultar la siguiente instancia según el orden lexicográfico de los OID?",
+     "op": {
+      "a": "GetNext",
+      "b": "Trap",
+      "c": "Inform",
+      "d": "Set"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 27,
+     "clave": "practica",
+     "nota_clave": "GetNext recorre el árbol de identificadores. Set solicita cambiar el valor de objetos escribibles."
+    },
+    {
+     "id": "Control_1-ej1-67",
+     "n": 67,
+     "reserva": false,
+     "q": "En una política de calidad de servicio, ¿qué mecanismo almacena temporalmente para suavizar ráfagas?",
+     "op": {
+      "a": "Resolución de nombres",
+      "b": "Traducción de direcciones",
+      "c": "Shaping",
+      "d": "Policing"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 27,
+     "clave": "practica",
+     "nota_clave": "Shaping puede introducir espera. Policing comprueba el perfil y puede remarcar o descartar inmediatamente el exceso."
+    },
+    {
+     "id": "Control_1-ej1-68",
+     "n": 68,
+     "reserva": false,
+     "q": "¿Qué propiedad de seguridad persigue que un servicio esté accesible cuando lo requieren usuarios autorizados?",
+     "op": {
+      "a": "Trazabilidad",
+      "b": "Confidencialidad",
+      "c": "Disponibilidad",
+      "d": "Integridad"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 28,
+     "clave": "practica",
+     "nota_clave": "La disponibilidad protege el acceso oportuno. La integridad protege frente a cambios indebidos."
+    },
+    {
+     "id": "Control_1-ej1-69",
+     "n": 69,
+     "reserva": false,
+     "q": "En un CPD, ¿qué equipo suministra alimentación inmediata durante una interrupción eléctrica hasta que arranque el generador?",
+     "op": {
+      "a": "Bastidor",
+      "b": "SAI",
+      "c": "KVM",
+      "d": "PDU pasiva"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 28,
+     "clave": "practica",
+     "nota_clave": "Un SAI proporciona respaldo temporal de energía. Una PDU pasiva la distribuye sin suministrar respaldo."
+    },
+    {
+     "id": "Control_1-ej1-70",
+     "n": 70,
+     "reserva": false,
+     "q": "¿Qué técnica comparte un medio asignando ranuras de tiempo a distintos canales?",
+     "op": {
+      "a": "NRZ",
+      "b": "TDM",
+      "c": "PCM",
+      "d": "FDM"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 29,
+     "clave": "practica",
+     "nota_clave": "TDM separa en el tiempo y FDM en bandas de frecuencia."
+    },
+    {
+     "id": "Control_1-ej1-71",
+     "n": 71,
+     "reserva": false,
+     "q": "¿Cómo se denomina el medio que transmite luz guiada mediante un núcleo óptico?",
+     "op": {
+      "a": "Par trenzado",
+      "b": "Enlace de microondas en espacio libre",
+      "c": "Fibra óptica",
+      "d": "Cable coaxial"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 29,
+     "clave": "practica",
+     "nota_clave": "La fibra guía luz y el par trenzado transmite sobre conductores de cobre organizados por parejas."
+    },
+    {
+     "id": "Control_1-ej1-72",
+     "n": 72,
+     "reserva": false,
+     "q": "¿Qué prefijo IPv4 corresponde a 255.255.255.224?",
+     "op": {
+      "a": "/26",
+      "b": "/25",
+      "c": "/27",
+      "d": "/28"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 30,
+     "clave": "practica",
+     "nota_clave": "El último octeto 224 contiene tres unos contiguos. El 192 contiene dos."
+    },
+    {
+     "id": "Control_1-ej1-73",
+     "n": 73,
+     "reserva": false,
+     "q": "¿Qué protocolo resuelve una dirección IPv4 local en una dirección de enlace Ethernet?",
+     "op": {
+      "a": "NTP",
+      "b": "DHCP",
+      "c": "ARP",
+      "d": "DNS"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 30,
+     "clave": "practica",
+     "nota_clave": "ARP relaciona IPv4 con direcciones de enlace. DHCP asigna parámetros de red."
+    },
+    {
+     "id": "Control_1-ej1-74",
+     "n": 74,
+     "reserva": false,
+     "q": "¿Qué capa del modelo OSI decide el encaminamiento entre redes IP?",
+     "op": {
+      "a": "Transporte",
+      "b": "Red",
+      "c": "Sesión",
+      "d": "Física"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 30,
+     "clave": "practica",
+     "nota_clave": "La capa de red encamina paquetes. La de transporte proporciona comunicación entre extremos y multiplexación de procesos."
+    },
+    {
+     "id": "Control_1-ej1-75",
+     "n": 75,
+     "reserva": false,
+     "q": "¿Qué código HTTP representa una creación realizada con éxito?",
+     "op": {
+      "a": "409",
+      "b": "201",
+      "c": "304",
+      "d": "202"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 31,
+     "clave": "practica",
+     "nota_clave": "201 indica creación y 202 aceptación sin garantizar que el procesamiento haya terminado."
+    },
+    {
+     "id": "Control_1-ej1-76",
+     "n": 76,
+     "reserva": false,
+     "q": "¿Qué método HTTP permite pedir los metadatos de GET sin el contenido de respuesta?",
+     "op": {
+      "a": "OPTIONS",
+      "b": "POST",
+      "c": "DELETE",
+      "d": "HEAD"
+     },
+     "ok": "d",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 31,
+     "clave": "practica",
+     "nota_clave": "HEAD omite el cuerpo. OPTIONS consulta posibilidades de comunicación para el recurso destino."
+    },
+    {
+     "id": "Control_1-ej1-77",
+     "n": 77,
+     "reserva": false,
+     "q": "¿Qué solución se sitúa en línea y puede bloquear tráfico de red que reconoce como intrusión?",
+     "op": {
+      "a": "Servidor de inventario",
+      "b": "IPS",
+      "c": "Recolector de métricas",
+      "d": "IDS pasivo"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 32,
+     "clave": "practica",
+     "nota_clave": "Un IPS aplica prevención en línea. El IDS pasivo observa y alerta sin interponerse en el tráfico."
+    },
+    {
+     "id": "Control_1-ej1-78",
+     "n": 78,
+     "reserva": false,
+     "q": "En IPsec, ¿qué modo encapsula el paquete IP original completo en un paquete nuevo?",
+     "op": {
+      "a": "Acceso al medio",
+      "b": "Túnel",
+      "c": "Transporte",
+      "d": "Resolución inversa"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 32,
+     "clave": "practica",
+     "nota_clave": "En modo túnel se añade una cabecera IP exterior. En transporte se conserva la cabecera IP del paquete como cabecera de encaminamiento."
+    },
+    {
+     "id": "Control_1-ej1-79",
+     "n": 79,
+     "reserva": false,
+     "q": "¿Qué mecanismo de capa 2 evita bucles lógicos en una red con puentes redundantes?",
+     "op": {
+      "a": "STP",
+      "b": "NTP",
+      "c": "NAT",
+      "d": "LACP"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 33,
+     "clave": "practica",
+     "nota_clave": "STP mantiene una topología lógica sin bucles. LACP coordina la agregación de enlaces."
+    },
+    {
+     "id": "Control_1-ej1-80",
+     "n": 80,
+     "reserva": false,
+     "q": "¿Qué topología suele conectar cada estación a un punto central mediante un enlace propio?",
+     "op": {
+      "a": "Malla completa",
+      "b": "Bus",
+      "c": "Anillo simple",
+      "d": "Estrella"
+     },
+     "ok": "d",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 33,
+     "clave": "practica",
+     "nota_clave": "Una estrella tiene un nodo central. Un bus clásico comparte el medio lineal con terminaciones."
+    },
+    {
+     "id": "Control_1-ej1-81",
+     "n": 1,
+     "reserva": true,
+     "q": "¿Qué valor decimal tiene el número binario sin signo 101010?",
+     "op": {
+      "a": "44",
+      "b": "42",
+      "c": "40",
+      "d": "43"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 10,
+     "clave": "practica",
+     "nota_clave": "Los pesos activos son 32, 8 y 2, con una unidad adicional si el bit menos significativo vale uno."
+    },
+    {
+     "id": "Control_1-ej1-82",
+     "n": 2,
+     "reserva": true,
+     "q": "¿Qué función SQL cuenta todas las filas resultantes aunque una columna contenga NULL?",
+     "op": {
+      "a": "COUNT(*)",
+      "b": "COUNT(campo)",
+      "c": "SUM(campo)",
+      "d": "AVG(campo)"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 17,
+     "clave": "practica",
+     "nota_clave": "COUNT(*) cuenta filas y COUNT(campo) descarta valores nulos del campo."
+    },
+    {
+     "id": "Control_1-ej1-83",
+     "n": 3,
+     "reserva": true,
+     "q": "¿Qué ceremonia de Scrum se dedica a inspeccionar la calidad del trabajo y adaptar la forma de trabajar del equipo al cerrar el sprint?",
+     "op": {
+      "a": "Sprint Review",
+      "b": "Sprint Retrospective",
+      "c": "Daily Scrum",
+      "d": "Sprint Planning"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 23,
+     "clave": "practica",
+     "nota_clave": "La retrospectiva busca mejorar la forma de trabajar. La revisión inspecciona el resultado junto con interesados."
+    },
+    {
+     "id": "Control_1-ej1-84",
+     "n": 4,
+     "reserva": true,
+     "q": "¿Qué protocolo de transporte ofrece un flujo de bytes fiable y ordenado?",
+     "op": {
+      "a": "ARP",
+      "b": "TCP",
+      "c": "ICMP",
+      "d": "UDP"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 30,
+     "clave": "practica",
+     "nota_clave": "TCP ofrece flujo ordenado. UDP proporciona datagramas sin garantizar entrega ni orden."
+    },
+    {
+     "id": "Control_1-ej1-85",
+     "n": 5,
+     "reserva": true,
+     "q": "En un script clásico externo, ¿qué atributo pospone la ejecución hasta terminar el análisis del documento y respeta el orden entre los de su clase?",
+     "op": {
+      "a": "autofocus",
+      "b": "defer",
+      "c": "loading",
+      "d": "async"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 21,
+     "clave": "practica",
+     "nota_clave": "defer conserva el orden. async ejecuta al estar listo sin garantizar ese orden entre scripts."
+    }
+   ]
+  },
+  "b23": {
+   "titulo": "Supuesto de los bloques II y III",
+   "valor": 2.5,
+   "contexto": "Una escuela pública gestiona cursos con un portal web y una app móvil. En PostgreSQL, Curso(id, libres) usa id como clave primaria y libres es entero no negativo. Inscripcion(persona, curso, estado) exige persona y curso no nulos, admite una inscripción por pareja y referencia Curso(id). Al confirmar se consume una plaza. El gestor usa READ COMMITTED. Un mismo usuario puede solicitar varios cursos.",
+   "preguntas": [
+    {
+     "id": "Control_1-b23-01",
+     "n": 1,
+     "reserva": false,
+     "q": "Dos sesiones leen simultáneamente que queda una plaza. ¿Qué operación permite adjudicarla en PostgreSQL con una sola modificación condicional y verificar el éxito por las filas afectadas?",
+     "op": {
+      "a": "UPDATE curso SET libres=0",
+      "b": "SELECT libres FROM curso WHERE id=7",
+      "c": "UPDATE curso SET libres=libres-1 WHERE id=7 AND libres>0",
+      "d": "DELETE FROM curso WHERE libres=0"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 14,
+     "clave": "practica",
+     "nota_clave": "La condición forma parte del UPDATE y se vuelve a evaluar tras esperar la modificación concurrente en READ COMMITTED. Solo se acepta si cambia una fila."
+    },
+    {
+     "id": "Control_1-b23-02",
+     "n": 2,
+     "reserva": false,
+     "q": "¿Con qué estructura servir las solicitudes pendientes respetando estrictamente el turno de alta?",
+     "op": {
+      "a": "Una cola",
+      "b": "Una pila",
+      "c": "Un árbol ordenado por apellidos",
+      "d": "Una tabla de dispersión sin orden"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 12,
+     "clave": "practica",
+     "nota_clave": "La cola extrae del frente por orden de entrada."
+    },
+    {
+     "id": "Control_1-b23-03",
+     "n": 3,
+     "reserva": false,
+     "q": "Cada identificador ocupa cuatro bytes. ¿Cuánto ocupan 1024 identificadores sin cabeceras ni relleno?",
+     "op": {
+      "a": "1 KiB",
+      "b": "4 KiB",
+      "c": "4 kbit",
+      "d": "32 KiB"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 10,
+     "clave": "practica",
+     "nota_clave": "Son 4096 bytes y cada kibibyte contiene 1024."
+    },
+    {
+     "id": "Control_1-b23-04",
+     "n": 4,
+     "reserva": false,
+     "q": "El proceso servidor abre un hilo por petición. ¿Qué recurso pertenece a cada hilo de forma independiente?",
+     "op": {
+      "a": "Tabla de descriptores del proceso",
+      "b": "Espacio global del proceso",
+      "c": "Pila de ejecución",
+      "d": "Código del proceso"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 13,
+     "clave": "practica",
+     "nota_clave": "La pila guarda marcos y variables de cada ejecución. Los hilos comparten espacio de direcciones."
+    },
+    {
+     "id": "Control_1-b23-05",
+     "n": 5,
+     "reserva": false,
+     "q": "Se predice si cada solicitante asistirá usando ejemplos históricos marcados sí o no. ¿Qué tarea se plantea?",
+     "op": {
+      "a": "Reducción de dimensionalidad",
+      "b": "Clasificación binaria",
+      "c": "Regresión del importe",
+      "d": "Agrupación sin etiquetas"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 34,
+     "clave": "practica",
+     "nota_clave": "La salida es una de dos categorías conocidas en el entrenamiento."
+    },
+    {
+     "id": "Control_1-b23-06",
+     "n": 6,
+     "reserva": false,
+     "q": "Si la inserción de una inscripción falla tras descontar plaza dentro de la misma transacción, ¿cómo deshacer ambos cambios sin puntos de salvaguarda?",
+     "op": {
+      "a": "COMMIT",
+      "b": "CHECKPOINT",
+      "c": "GRANT",
+      "d": "ROLLBACK"
+     },
+     "ok": "d",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 14,
+     "clave": "practica",
+     "nota_clave": "ROLLBACK revierte la transacción abierta. COMMIT confirmaría los cambios si no hubiera error."
+    },
+    {
+     "id": "Control_1-b23-07",
+     "n": 7,
+     "reserva": false,
+     "q": "Se sustituye la impresora de justificantes. ¿Qué parámetro compara la densidad de puntos que imprime?",
+     "op": {
+      "a": "ppp o dpi",
+      "b": "Lux",
+      "c": "Hz",
+      "d": "ppm"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 11,
+     "clave": "practica",
+     "nota_clave": "Dpi son puntos por pulgada. Ppm mide velocidad en páginas por minuto."
+    },
+    {
+     "id": "Control_1-b23-08",
+     "n": 8,
+     "reserva": false,
+     "q": "¿Cuál es la clave candidata natural de Inscripcion si cada persona solo puede apuntarse una vez a cada curso y ambos pueden repetirse por separado?",
+     "op": {
+      "a": "persona",
+      "b": "(persona, curso)",
+      "c": "curso",
+      "d": "estado"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 15,
+     "clave": "practica",
+     "nota_clave": "La pareja identifica unívocamente y ningún subconjunto propio basta."
+    },
+    {
+     "id": "Control_1-b23-09",
+     "n": 9,
+     "reserva": false,
+     "q": "¿Qué restricción impide que una inscripción apunte a un curso inexistente?",
+     "op": {
+      "a": "UNIQUE (curso)",
+      "b": "DEFAULT 7",
+      "c": "CHECK (curso>0)",
+      "d": "FOREIGN KEY (curso) REFERENCES Curso(id)"
+     },
+     "ok": "d",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 15,
+     "clave": "practica",
+     "nota_clave": "La clave externa exige la existencia de la fila padre para valores no nulos."
+    },
+    {
+     "id": "Control_1-b23-10",
+     "n": 10,
+     "reserva": false,
+     "q": "Se quiere listar todo curso, incluso vacío. ¿Qué operación aplicar desde Curso c hacia Inscripcion i usando la igualdad de los identificadores?",
+     "op": {
+      "a": "LEFT JOIN",
+      "b": "INNER JOIN",
+      "c": "CROSS JOIN",
+      "d": "INTERSECT"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 17,
+     "clave": "practica",
+     "nota_clave": "La combinación externa izquierda conserva los cursos sin pareja con atributos derechos nulos."
+    },
+    {
+     "id": "Control_1-b23-11",
+     "n": 11,
+     "reserva": false,
+     "q": "Tras esa combinación externa, ¿qué expresión cuenta cero personas si el curso no tiene inscripciones, agrupando por c.id?",
+     "op": {
+      "a": "COUNT(i.persona)",
+      "b": "COUNT(*)",
+      "c": "COUNT(c.id)",
+      "d": "SUM(1)"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 17,
+     "clave": "practica",
+     "nota_clave": "COUNT de una columna derecha ignora el NULL que aporta el LEFT JOIN sin pareja."
+    },
+    {
+     "id": "Control_1-b23-12",
+     "n": 12,
+     "reserva": false,
+     "q": "Partiendo de libres=5, el programa ejecuta dos veces la instrucción Java libres -= 2. ¿Qué valor queda?",
+     "op": {
+      "a": "3",
+      "b": "1",
+      "c": "0",
+      "d": "5"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 16,
+     "clave": "practica",
+     "nota_clave": "Cada ejecución resta dos. Cinco menos cuatro es uno."
+    },
+    {
+     "id": "Control_1-b23-13",
+     "n": 13,
+     "reserva": false,
+     "q": "Se quiere reutilizar una sola operación de inscripción desde la web y la app. ¿Dónde situar la regla sobre plazas para evitar su duplicación?",
+     "op": {
+      "a": "Control de formulario exclusivo de la web",
+      "b": "Hoja de estilos",
+      "c": "Vista móvil",
+      "d": "Servicio de aplicación común"
+     },
+     "ok": "d",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 18,
+     "clave": "practica",
+     "nota_clave": "Ambas entradas deben pasar por la misma operación que protege las reglas y la transacción."
+    },
+    {
+     "id": "Control_1-b23-14",
+     "n": 14,
+     "reserva": false,
+     "q": "En una entidad Jakarta Persistence para Inscripcion, ¿qué anotación identifica un objeto que contiene la clave compuesta embebida?",
+     "op": {
+      "a": "@Version",
+      "b": "@EmbeddedId",
+      "c": "@Transient",
+      "d": "@OneToMany"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 19,
+     "clave": "practica",
+     "nota_clave": "EmbeddedId marca una clave primaria representada por un valor embebible."
+    },
+    {
+     "id": "Control_1-b23-15",
+     "n": 15,
+     "reserva": false,
+     "q": "El API crea una inscripción de identificador generado por el servidor al enviar sus datos a la colección. ¿Qué método es convencional?",
+     "op": {
+      "a": "POST",
+      "b": "TRACE",
+      "c": "GET",
+      "d": "HEAD"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 20,
+     "clave": "practica",
+     "nota_clave": "POST permite que la colección procese los datos y asigne la URI del nuevo recurso."
+    },
+    {
+     "id": "Control_1-b23-16",
+     "n": 16,
+     "reserva": false,
+     "q": "En el selector HTML de cursos se necesita permitir varias selecciones simultáneas. ¿Qué atributo booleano de select se usa?",
+     "op": {
+      "a": "several",
+      "b": "multiple",
+      "c": "checked",
+      "d": "placeholder"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 21,
+     "clave": "practica",
+     "nota_clave": "Multiple habilita más de una opción en el control."
+    },
+    {
+     "id": "Control_1-b23-17",
+     "n": 17,
+     "reserva": false,
+     "q": "¿Qué produce en JavaScript [0,2,4].filter(x => x>0).length al contar cursos con plazas?",
+     "op": {
+      "a": "2",
+      "b": "0",
+      "c": "3",
+      "d": "6"
+     },
+     "ok": "a",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 21,
+     "clave": "practica",
+     "nota_clave": "Solo se conservan 2 y 4. La longitud del resultado es dos."
+    },
+    {
+     "id": "Control_1-b23-18",
+     "n": 18,
+     "reserva": false,
+     "q": "En el formulario, ¿cómo asociar explícitamente la etiqueta «Correo» al input con id igual a email?",
+     "op": {
+      "a": "p con class=\"email\"",
+      "b": "label con for=\"email\"",
+      "c": "span con name=\"email\"",
+      "d": "div con alt=\"email\""
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 22,
+     "clave": "practica",
+     "nota_clave": "El atributo for referencia el id único del control y proporciona un nombre accesible."
+    },
+    {
+     "id": "Control_1-b23-19",
+     "n": 19,
+     "reserva": false,
+     "q": "Un usuario cambia en el navegador la persona enviada al servicio. ¿Dónde debe comprobarse su autorización para inscribir a esa persona?",
+     "op": {
+      "a": "En una cookie editable que indique el rol",
+      "b": "Solo en el botón de envío",
+      "c": "En el servidor en cada solicitud",
+      "d": "En el CSS del formulario"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 22,
+     "clave": "practica",
+     "nota_clave": "La autorización sobre el recurso debe comprobarse a partir de la identidad autenticada y de los permisos."
+    },
+    {
+     "id": "Control_1-b23-20",
+     "n": 20,
+     "reserva": false,
+     "q": "¿Qué prueba detecta mejor una doble adjudicación de la última plaza?",
+     "op": {
+      "a": "Dos solicitudes secuenciales en cursos distintos",
+      "b": "Dos solicitudes simultáneas sobre un curso con una plaza y comprobar una sola confirmación",
+      "c": "Revisar el contraste de la pantalla",
+      "d": "Probar el icono de impresión"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 23,
+     "clave": "practica",
+     "nota_clave": "Se debe forzar la concurrencia sobre el mismo recurso y comprobar la invariante en base de datos."
+    },
+    {
+     "id": "Control_1-b23-21",
+     "n": 1,
+     "reserva": true,
+     "q": "Para cancelar la última edición local de una lista, ¿qué estructura permite sacar primero el cambio más reciente?",
+     "op": {
+      "a": "Conjunto sin orden",
+      "b": "Cola FIFO",
+      "c": "Matriz de adyacencia",
+      "d": "Pila"
+     },
+     "ok": "d",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 12,
+     "clave": "practica",
+     "nota_clave": "La pila recupera en orden inverso."
+    },
+    {
+     "id": "Control_1-b23-22",
+     "n": 2,
+     "reserva": true,
+     "q": "¿Qué cláusula muestra primero los cursos con más plazas y desempata por id creciente?",
+     "op": {
+      "a": "HAVING libres DESC",
+      "b": "ORDER BY libres, id DESC",
+      "c": "GROUP BY libres, id",
+      "d": "ORDER BY libres DESC, id ASC"
+     },
+     "ok": "d",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 17,
+     "clave": "practica",
+     "nota_clave": "DESC invierte el primer criterio y ASC ordena el segundo cuando hay empate."
+    },
+    {
+     "id": "Control_1-b23-23",
+     "n": 3,
+     "reserva": true,
+     "q": "Si una búsqueda revisa los n cursos uno a uno hasta el final en el peor caso, ¿qué orden ajustado tiene el tiempo con coste constante por curso?",
+     "op": {
+      "a": "Constante",
+      "b": "Cuadrático",
+      "c": "Lineal",
+      "d": "Logarítmico"
+     },
+     "ok": "c",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 16,
+     "clave": "practica",
+     "nota_clave": "El trabajo del peor caso es proporcional a n."
+    },
+    {
+     "id": "Control_1-b23-24",
+     "n": 4,
+     "reserva": true,
+     "q": "¿Qué regla CSS se aplica al campo cuyo id es email cuando recibe el foco?",
+     "op": {
+      "a": "#email::after",
+      "b": "email:visited",
+      "c": ".email:hover",
+      "d": "#email:focus"
+     },
+     "ok": "d",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 21,
+     "clave": "practica",
+     "nota_clave": "La almohadilla selecciona por id y focus corresponde al foco actual."
+    },
+    {
+     "id": "Control_1-b23-25",
+     "n": 5,
+     "reserva": true,
+     "q": "Se corrige el cálculo de plazas. ¿Qué prueba ayuda a detectar si el cambio estropea la cancelación que funcionaba antes?",
+     "op": {
+      "a": "Revisión de licencia",
+      "b": "Regresión",
+      "c": "Medición de brillo",
+      "d": "Aceptación visual de un logotipo"
+     },
+     "ok": "b",
+     "anulada": false,
+     "obsoleta": false,
+     "tema": 23,
+     "clave": "practica",
+     "nota_clave": "Las pruebas de regresión buscan efectos secundarios en funciones existentes."
+    }
+   ]
+  }
+ }
+}

@@ -133,5 +133,25 @@
    "ej1",
    "b23"
   ]
+ },
+ {
+  "id": "Control_1",
+  "anio": 2027,
+  "convocatoria": "Control de práctica 1 · Inscripción en cursos · no oficial",
+  "fuente_clave": "practica",
+  "partes": [
+   "ej1",
+   "b23"
+  ]
+ },
+ {
+  "id": "Control_2",
+  "anio": 2027,
+  "convocatoria": "Control de práctica 2 · Archivo digital · no oficial",
+  "fuente_clave": "practica",
+  "partes": [
+   "ej1",
+   "b23"
+  ]
  }
 ]
