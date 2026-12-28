@@ -3,6 +3,7 @@ on:
   push:
     branches: [main, codex/tai-estudio-adaptativo]
   pull_request:
+  workflow_dispatch:
 permissions:
   contents: read
 jobs:
@@ -21,6 +22,9 @@ jobs:
       - run: npm run check
       - run: npm test
       - run: npm run build
+      - name: Comparar con la portada previa de producción
+        if: github.event_name == 'pull_request' && github.repository == 'Prodelaya/estudia-tai'
+        run: node scripts/comprobar-publicacion.mjs --previo
       - name: Comprobar la aplicación compilada con Chrome y SQLite temporal
         run: |
           npm install --prefix "$RUNNER_TEMP/tai-smoke" --ignore-scripts --no-audit --no-fund playwright-core@1.57.0
@@ -32,7 +36,7 @@ jobs:
           curl -fsS --retry 8 --retry-connrefused --retry-delay 1 http://127.0.0.1:3109/ >/dev/null
           node "$RUNNER_TEMP/tai-smoke/navegador.mjs"
   publicacion:
-    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'Prodelaya/estudia-tai'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && github.repository == 'Prodelaya/estudia-tai'
     needs: validar
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -40,16 +44,17 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build -w apps/web
       - name: Verificar la versión pública tras el despliegue automático
         run: |
-          version=$(grep -o 'name="tai-version" content="[^"]*"' apps/web/index.html)
-          for vuelta in $(seq 1 12); do
-            if curl -fsS --max-time 8 -H 'Cache-Control: no-cache' "https://tai.prodelaya.dev/?revision=$GITHUB_SHA" -o "$RUNNER_TEMP/portada" &&
-              grep -Fq "$version" "$RUNNER_TEMP/portada"; then
-              echo "Portada pública verificada · $version"
-              exit 0
-            fi
-            sleep 10
+          for vuelta in $(seq 1 6); do
+            if node scripts/comprobar-publicacion.mjs; then exit 0; fi
+            sleep 12
           done
-          echo "::error::No se ha podido confirmar la versión de la portada pública. Comprueba el despliegue y el acceso al dominio."
+          echo "::error::Publicación sin confirmar. Comprueba el despliegue y el acceso al dominio."
           exit 1
