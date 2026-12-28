@@ -292,7 +292,7 @@
      "ok": "d",
      "anulada": false,
      "tema": 7,
-     "obsoleta": true,
+     "obsoleta": false,
      "csv": 14,
      "sim": 0.5
     },

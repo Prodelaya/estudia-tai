@@ -23,7 +23,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «RAID 2.». Con n discos de capacidad C, RAID 0 distribuye datos y ofrece nC sin tolerancia a fallos. RAID 1 en pareja mantiene dos copias y ofrece C. RAID 5 distribuye paridad simple, admite un fallo y ofrece (n−1)C. RAID 6 usa doble paridad, admite dos y ofrece (n−2)C. RAID 10 distribuye entre espejos y ofrece nC/2 en parejas."
+   "explicacion": "El nivel teórico RAID 2 usa bandas a nivel de bit y códigos de Hamming. El espejo corresponde a RAID 1 y la paridad distribuida simple a RAID 5."
   },
   {
    "id": "t25-h-002",
@@ -47,7 +47,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Que proporciona el apoyo técnico necesario para poner en práctica las decisiones estratégicas y de política con respecto a la información de la empresa.». El administrador de bases de datos asigna permisos y cuotas, vigila planes de ejecución, bloqueos y espacio, mantiene índices y estadísticas y comprueba la recuperación. Ante una consulta lenta, compara el plan, la selectividad y las lecturas antes de crear índices. Cada índice añade coste a la escritura. Un registro de transacciones permite rehacer cambios confirmados según la política del motor."
+   "explicacion": "El administrador de bases de datos se ocupa de la operación técnica, acceso, rendimiento y recuperación. Distingue esas funciones de las de desarrollo de la aplicación."
   },
   {
    "id": "t25-h-003",
@@ -71,7 +71,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «RAID 1». Con n discos de capacidad C, RAID 0 distribuye datos y ofrece nC sin tolerancia a fallos. RAID 1 en pareja mantiene dos copias y ofrece C. RAID 5 distribuye paridad simple, admite un fallo y ofrece (n−1)C. RAID 6 usa doble paridad, admite dos y ofrece (n−2)C. RAID 10 distribuye entre espejos y ofrece nC/2 en parejas."
+   "explicacion": "Mirroring es la duplicación del mismo dato en discos diferentes. Permite seguir leyendo cuando falla una de las copias."
   },
   {
    "id": "t25-h-004",
@@ -95,7 +95,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «RAID 0». Con n discos de capacidad C, RAID 0 distribuye datos y ofrece nC sin tolerancia a fallos. RAID 1 en pareja mantiene dos copias y ofrece C. RAID 5 distribuye paridad simple, admite un fallo y ofrece (n−1)C. RAID 6 usa doble paridad, admite dos y ofrece (n−2)C. RAID 10 distribuye entre espejos y ofrece nC/2 en parejas."
+   "explicacion": "El reparto en bandas sin paridad ni espejo maximiza la capacidad útil y carece de redundancia. Perder un disco puede inutilizar el conjunto."
   },
   {
    "id": "t25-h-005",
@@ -119,7 +119,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «RAID 1». Con n discos de capacidad C, RAID 0 distribuye datos y ofrece nC sin tolerancia a fallos. RAID 1 en pareja mantiene dos copias y ofrece C. RAID 5 distribuye paridad simple, admite un fallo y ofrece (n−1)C. RAID 6 usa doble paridad, admite dos y ofrece (n−2)C. RAID 10 distribuye entre espejos y ofrece nC/2 en parejas."
+   "explicacion": "El espejo conserva réplicas completas. Con dos discos de igual tamaño, la capacidad útil habitual equivale a uno."
   },
   {
    "id": "t25-h-006",
@@ -143,7 +143,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Azure». El administrador de bases de datos asigna permisos y cuotas, vigila planes de ejecución, bloqueos y espacio, mantiene índices y estadísticas y comprueba la recuperación. Ante una consulta lenta, compara el plan, la selectividad y las lecturas antes de crear índices. Cada índice añade coste a la escritura. Un registro de transacciones permite rehacer cambios confirmados según la política del motor."
+   "explicacion": "Azure es la plataforma de nube de Microsoft. El proveedor y el modelo contratado son dos dimensiones distintas."
   },
   {
    "id": "t25-h-007",
@@ -167,7 +167,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Requiere aumentar la inversión en hardware específico para la virtualización.». El hipervisor de tipo 1 funciona sobre el hardware, como VMware ESXi. El de tipo 2 funciona sobre un sistema anfitrión, como VirtualBox en su uso habitual. Cada máquina virtual puede tener su propio sistema invitado. Un contenedor comparte el núcleo del sistema que lo ejecuta. En VDI los escritorios se ejecutan en infraestructura central y los usuarios acceden remotamente."
+   "explicacion": "La afirmación es falsa porque consolidar varias máquinas virtuales puede reducir el número de servidores físicos. La capacidad necesaria depende de las cargas."
   },
   {
    "id": "t25-h-008",
@@ -191,7 +191,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Partiendo de una copia de backup completa, realiza una copia de todos los datos modificados desde que se hizo ese backup completo.». Una copia completa sirve de base. La incremental guarda cambios desde la copia de referencia precedente, normalmente la última incremental o completa. La diferencial acumula cambios desde la última completa. Para recuperar un jueves con completa del domingo e incrementales diarios se aplican todas hasta el jueves. Con diferenciales se usa la última diferencial tras la completa."
+   "explicacion": "La diferencial acumula cambios desde la última completa. Para restaurar suelen bastar esa completa y la última diferencial correspondiente."
   },
   {
    "id": "t25-h-009",
@@ -215,7 +215,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Conservar 3 copias de los datos, en 2 medios diferentes con 1 copia almacenada en un lugar externo a la organización.». Una copia completa sirve de base. La incremental guarda cambios desde la copia de referencia precedente, normalmente la última incremental o completa. La diferencial acumula cambios desde la última completa. Para recuperar un jueves con completa del domingo e incrementales diarios se aplican todas hasta el jueves. Con diferenciales se usa la última diferencial tras la completa."
+   "explicacion": "Cuenta tres ejemplares en total, repartidos en dos tipos de soporte y con uno fuera de la ubicación primaria. Un espejo local comparte el riesgo físico de la sede."
   },
   {
    "id": "t25-h-010",
@@ -239,7 +239,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «NAS es un dispositivo de almacenamiento compartido basado en archivos.». El administrador de bases de datos asigna permisos y cuotas, vigila planes de ejecución, bloqueos y espacio, mantiene índices y estadísticas y comprueba la recuperación. Ante una consulta lenta, compara el plan, la selectividad y las lecturas antes de crear índices. Cada índice añade coste a la escritura. Un registro de transacciones permite rehacer cambios confirmados según la política del motor."
+   "explicacion": "NAS suele servir archivos mediante protocolos como SMB o NFS. Una SAN proporciona normalmente acceso por bloques a los equipos que montan los volúmenes."
   },
   {
    "id": "t25-h-011",
@@ -263,7 +263,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Los backups pueden almacenarse en localizaciones y medios distintos.». Una copia completa sirve de base. La incremental guarda cambios desde la copia de referencia precedente, normalmente la última incremental o completa. La diferencial acumula cambios desde la última completa. Para recuperar un jueves con completa del domingo e incrementales diarios se aplican todas hasta el jueves. Con diferenciales se usa la última diferencial tras la completa."
+   "explicacion": "Una copia puede guardarse localmente o fuera de la sede. Separar ubicaciones limita el impacto de incidentes físicos y exige verificar la restauración."
   },
   {
    "id": "t25-h-012",
@@ -287,7 +287,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Ejecutarse directamente sobre el hardware físico sin necesidad de un sistema operativo anfitrión.». El hipervisor de tipo 1 funciona sobre el hardware, como VMware ESXi. El de tipo 2 funciona sobre un sistema anfitrión, como VirtualBox en su uso habitual. Cada máquina virtual puede tener su propio sistema invitado. Un contenedor comparte el núcleo del sistema que lo ejecuta. En VDI los escritorios se ejecutan en infraestructura central y los usuarios acceden remotamente."
+   "explicacion": "Un hipervisor de tipo 1 controla el hardware como capa de virtualización. En el tipo 2 hay un sistema operativo anfitrión de propósito general por debajo."
   },
   {
    "id": "t25-h-013",
@@ -311,7 +311,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Un snapshot es una captura del estado completo de un sistema o conjunto de datos en un momento específico, mientras que un backup consiste en crear una réplica exacta de los datos originales con el propósito de restaurarlos en caso de pérdida, daño o error.». Una copia completa sirve de base. La incremental guarda cambios desde la copia de referencia precedente, normalmente la última incremental o completa. La diferencial acumula cambios desde la última completa. Para recuperar un jueves con completa del domingo e incrementales diarios se aplican todas hasta el jueves. Con diferenciales se usa la última diferencial tras la completa."
+   "explicacion": "Un snapshot registra un estado en un instante y puede depender del almacenamiento original. Antes de considerarlo copia de seguridad, comprueba si sobreviviría a la pérdida de ese almacenamiento."
   },
   {
    "id": "t25-h-014",
@@ -336,7 +336,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Se ejecuta directamente sobre el hardware físico y permite ejecutar sistemas operativos invitados.». El hipervisor de tipo 1 funciona sobre el hardware, como VMware ESXi. El de tipo 2 funciona sobre un sistema anfitrión, como VirtualBox en su uso habitual. Cada máquina virtual puede tener su propio sistema invitado. Un contenedor comparte el núcleo del sistema que lo ejecuta. En VDI los escritorios se ejecutan en infraestructura central y los usuarios acceden remotamente."
+   "explicacion": "La ubicación del hipervisor es la pista decisiva. El tipo 1 se sitúa directamente en el servidor físico."
   },
   {
    "id": "t25-h-015",
@@ -361,7 +361,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «VMware ESXi.». El hipervisor de tipo 1 funciona sobre el hardware, como VMware ESXi. El de tipo 2 funciona sobre un sistema anfitrión, como VirtualBox en su uso habitual. Cada máquina virtual puede tener su propio sistema invitado. Un contenedor comparte el núcleo del sistema que lo ejecuta. En VDI los escritorios se ejecutan en infraestructura central y los usuarios acceden remotamente."
+   "explicacion": "ESXi es un hipervisor de tipo 1. Distingue esta arquitectura de los programas de virtualización de escritorio instalados sobre otro sistema operativo."
   },
   {
    "id": "t25-h-016",
@@ -386,7 +386,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «VDI es el alojamiento de entornos de escritorio en un servidor central.». El hipervisor de tipo 1 funciona sobre el hardware, como VMware ESXi. El de tipo 2 funciona sobre un sistema anfitrión, como VirtualBox en su uso habitual. Cada máquina virtual puede tener su propio sistema invitado. Un contenedor comparte el núcleo del sistema que lo ejecuta. En VDI los escritorios se ejecutan en infraestructura central y los usuarios acceden remotamente."
+   "explicacion": "En VDI los escritorios se ejecutan en infraestructura central y se accede a ellos desde los terminales. El equipo local presenta la sesión."
   },
   {
    "id": "t25-h-017",
@@ -411,7 +411,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «RMAN> list script names;». Una copia completa sirve de base. La incremental guarda cambios desde la copia de referencia precedente, normalmente la última incremental o completa. La diferencial acumula cambios desde la última completa. Para recuperar un jueves con completa del domingo e incrementales diarios se aplican todas hasta el jueves. Con diferenciales se usa la última diferencial tras la completa."
+   "explicacion": "En RMAN, LIST SCRIPT NAMES enumera los nombres disponibles para la base de destino incluidos los globales accesibles. PRINT SCRIPT sirve para ver el contenido de uno."
   },
   {
    "id": "t25-n-001",

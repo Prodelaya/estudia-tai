@@ -23,7 +23,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Un programa o dispositivo que realiza una acción en representación de otro.». La conmutación de paquetes y la interconexión de redes heterogéneas preceden a la Web. ARPANET fue un antecedente y adoptó TCP/IP en 1983. La Web, iniciada después en el CERN, usa identificadores de recursos, documentos enlazados y protocolos de transferencia. La IETF desarrolla especificaciones de Internet difundidas como RFC. No toda RFC tiene categoría de estándar."
+   "explicacion": "Un proxy actúa como intermediario. Recibe una petición y realiza otra en representación del cliente o de un sistema al que da servicio."
   },
   {
    "id": "t31-h-002",
@@ -47,7 +47,7 @@
    "anulada": false,
    "obsoleta": true,
    "clave": "oficial",
-   "explicacion": "Solo archivo. Contrasta la norma o versión aplicable antes de trasladar la solución al programa vigente. La plantilla de esta convocatoria selecciona «SSL versión 3 es compatible con el estandar desarrollado por IETF conocido como TLS (Transport Layer Security).». HTTPS protege HTTP mediante un canal seguro. El cliente valida la cadena de certificados, la identidad del servidor y el período de validez. El certificado vincula identidad y clave pública. El servidor conserva la privada. El canal proporciona confidencialidad e integridad en tránsito. No certifica que el contenido de la página sea fiable."
+   "explicacion": "Solo archivo. La pregunta se refiere a versiones históricas de SSL. Para despliegues actuales debe consultarse la normativa vigente sobre TLS. SSLv3 está retirado."
   },
   {
    "id": "t31-h-003",
@@ -71,7 +71,7 @@
    "anulada": false,
    "obsoleta": true,
    "clave": "oficial",
-   "explicacion": "Solo archivo. Contrasta la norma o versión aplicable antes de trasladar la solución al programa vigente. La plantilla de esta convocatoria selecciona «Un protocolo que garantiza la autenticidad del contenido Web.». HTTPS protege HTTP mediante un canal seguro. El cliente valida la cadena de certificados, la identidad del servidor y el período de validez. El certificado vincula identidad y clave pública. El servidor conserva la privada. El canal proporciona confidencialidad e integridad en tránsito. No certifica que el contenido de la página sea fiable."
+   "explicacion": "Solo archivo. La plantilla refleja la terminología histórica de SSL. Para proteger comunicaciones actuales se emplea TLS con validación adecuada del certificado."
   },
   {
    "id": "t31-h-004",
@@ -95,7 +95,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «OPTIONS». GET recupera una representación. HEAD pide metadatos sin el cuerpo de GET. POST solicita procesamiento. PUT crea o reemplaza el estado del recurso identificado. DELETE solicita eliminar la asociación. Un método seguro tiene intención de lectura. La idempotencia implica que repetir una petición idéntica tiene el mismo efecto previsto, aunque la respuesta cambie. PUT y DELETE son idempotentes, sin ser seguros."
+   "explicacion": "OPTIONS consulta las opciones de comunicación disponibles. También lo utiliza el navegador en determinadas verificaciones previas de CORS."
   },
   {
    "id": "t31-h-005",
@@ -119,7 +119,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «HSTS». La conmutación de paquetes y la interconexión de redes heterogéneas preceden a la Web. ARPANET fue un antecedente y adoptó TCP/IP en 1983. La Web, iniciada después en el CERN, usa identificadores de recursos, documentos enlazados y protocolos de transferencia. La IETF desarrolla especificaciones de Internet difundidas como RFC. No toda RFC tiene categoría de estándar."
+   "explicacion": "Strict-Transport-Security permite que un navegador recuerde la política de uso de HTTPS para el host durante el periodo indicado."
   },
   {
    "id": "t31-h-006",
@@ -143,7 +143,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «408 Request Timeout.». GET recupera una representación. HEAD pide metadatos sin el cuerpo de GET. POST solicita procesamiento. PUT crea o reemplaza el estado del recurso identificado. DELETE solicita eliminar la asociación. Un método seguro tiene intención de lectura. La idempotencia implica que repetir una petición idéntica tiene el mismo efecto previsto, aunque la respuesta cambie. PUT y DELETE son idempotentes, sin ser seguros."
+   "explicacion": "408 se refiere a la espera del servidor para recibir la solicitud. El 504 describe el tiempo de espera agotado por una pasarela ante otro servidor."
   },
   {
    "id": "t31-h-007",
@@ -167,7 +167,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «La clave pública del certificado del sitio web, para que el navegador descifre los mensajes enviados por ese sitio web.». HTTPS protege HTTP mediante un canal seguro. El cliente valida la cadena de certificados, la identidad del servidor y el período de validez. El certificado vincula identidad y clave pública. El servidor conserva la privada. El canal proporciona confidencialidad e integridad en tránsito. No certifica que el contenido de la página sea fiable."
+   "explicacion": "El navegador valida la identidad del servidor y la confianza en el certificado. La clave privada del servidor permanece custodiada por su titular."
   },
   {
    "id": "t31-h-008",
@@ -191,7 +191,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «403». GET recupera una representación. HEAD pide metadatos sin el cuerpo de GET. POST solicita procesamiento. PUT crea o reemplaza el estado del recurso identificado. DELETE solicita eliminar la asociación. Un método seguro tiene intención de lectura. La idempotencia implica que repetir una petición idéntica tiene el mismo efecto previsto, aunque la respuesta cambie. PUT y DELETE son idempotentes, sin ser seguros."
+   "explicacion": "403 expresa rechazo del servidor a atender una solicitud entendida. El 401 indica que faltan credenciales de autenticación válidas."
   },
   {
    "id": "t31-h-009",
@@ -215,7 +215,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Es un organismo creador de estándares en Internet.». La conmutación de paquetes y la interconexión de redes heterogéneas preceden a la Web. ARPANET fue un antecedente y adoptó TCP/IP en 1983. La Web, iniciada después en el CERN, usa identificadores de recursos, documentos enlazados y protocolos de transferencia. La IETF desarrolla especificaciones de Internet difundidas como RFC. No toda RFC tiene categoría de estándar."
+   "explicacion": "El IETF desarrolla especificaciones de Internet mediante grupos de trabajo. Muchos estándares se publican como RFC, aunque también existen RFC informativos."
   },
   {
    "id": "t31-h-010",
@@ -239,7 +239,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «El tipo ASCII es adecuado para transferir archivos de texto plano.». La conmutación de paquetes y la interconexión de redes heterogéneas preceden a la Web. ARPANET fue un antecedente y adoptó TCP/IP en 1983. La Web, iniciada después en el CERN, usa identificadores de recursos, documentos enlazados y protocolos de transferencia. La IETF desarrolla especificaciones de Internet difundidas como RFC. No toda RFC tiene categoría de estándar."
+   "explicacion": "En FTP el modo ASCII permite adaptar representaciones de texto entre sistemas. Para preservar exactamente los bytes de una imagen o ejecutable se usa transferencia binaria."
   },
   {
    "id": "t31-h-011",
@@ -263,7 +263,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Permite completar el handshake en un solo viaje de ida y vuelta (1-RTT), reduciendo la latencia.». HTTPS protege HTTP mediante un canal seguro. El cliente valida la cadena de certificados, la identidad del servidor y el período de validez. El certificado vincula identidad y clave pública. El servidor conserva la privada. El canal proporciona confidencialidad e integridad en tránsito. No certifica que el contenido de la página sea fiable."
+   "explicacion": "La negociación completa habitual de TLS 1.3 requiere un viaje de ida y vuelta antes de que el cliente pueda enviar datos de aplicación. Distingue la negociación de TLS del establecimiento previo de TCP."
   },
   {
    "id": "t31-h-012",
@@ -287,7 +287,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Códigos 4xx». GET recupera una representación. HEAD pide metadatos sin el cuerpo de GET. POST solicita procesamiento. PUT crea o reemplaza el estado del recurso identificado. DELETE solicita eliminar la asociación. Un método seguro tiene intención de lectura. La idempotencia implica que repetir una petición idéntica tiene el mismo efecto previsto, aunque la respuesta cambie. PUT y DELETE son idempotentes, sin ser seguros."
+   "explicacion": "La familia 4xx indica problemas atribuibles a la solicitud del cliente. La familia 5xx corresponde a errores del servidor."
   },
   {
    "id": "t31-n-001",

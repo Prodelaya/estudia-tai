@@ -31,6 +31,13 @@
    "nombre": "Derechos y garantías",
    "historicas": [
     [
+     "t7-h-002",
+     29,
+     "LI2017-ej1-ej1-14",
+     "oficial",
+     "literal"
+    ],
+    [
      "t7-h-004",
      77,
      "LI2022-ej1-14",
@@ -49,11 +56,6 @@
     [
      "t7-h-001",
      5,
-     "obsoleta"
-    ],
-    [
-     "t7-h-002",
-     29,
      "obsoleta"
     ]
    ]

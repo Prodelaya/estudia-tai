@@ -23,7 +23,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Garantizará el acceso a los servicios de todos los portales de los Departamentos ministeriales y Organismos públicos.». Un portal ofrece en Internet acceso a información y en su caso a la sede. Una sede electrónica es una dirección electrónica cuya titularidad corresponde a una Administración o a las entidades y organismos previstos en la ley. El titular responde de la integridad, veracidad y actualización de la información y servicios accesibles a través de ella, con las reglas específicas para enlaces. Busca en la sede titular, identificación, fecha y hora oficial y mecanismos de comprobación."
+   "explicacion": "La opción amplía indebidamente el alcance del punto de entrada. Distingue el acceso centralizado a información y portales de la garantía individual de todos los servicios de cada portal."
   },
   {
    "id": "t9-h-002",
@@ -47,7 +47,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Se entiende por portal de internet el punto de acceso electrónico cuya titularidad corresponda a una Administración Pública, organismo público o entidad de Derecho Público que permite el acceso a través de internet a la información publicada y, en su caso, a la sede electrónica correspondiente.». Un portal ofrece en Internet acceso a información y en su caso a la sede. Una sede electrónica es una dirección electrónica cuya titularidad corresponde a una Administración o a las entidades y organismos previstos en la ley. El titular responde de la integridad, veracidad y actualización de la información y servicios accesibles a través de ella, con las reglas específicas para enlaces. Busca en la sede titular, identificación, fecha y hora oficial y mecanismos de comprobación."
+   "explicacion": "El art. 39 de la Ley 40/2015 describe un acceso en Internet a información y, en su caso, a la sede correspondiente. La titularidad de la sede conlleva responsabilidades específicas del art. 38."
   },
   {
    "id": "t9-h-003",
@@ -71,7 +71,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Dispone de tres sistemas de identificación: de Cl@ve Ocasional, de Cl@ve Diaria y de Cl@ve Permanente.». Identificarse permite acreditar quién actúa. Firmar acredita además voluntad y consentimiento, integridad e inalterabilidad en los términos de la ley. El artículo 11 de la Ley 39/2015 exige firma para formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir de acciones y renunciar a derechos. Para otras actuaciones basta en general la identificación."
+   "explicacion": "«Cl@ve Diaria» es el distractor. La convocatoria distingue uso ocasional y permanente. Los nombres comerciales de las aplicaciones pueden cambiar con el tiempo."
   },
   {
    "id": "t9-h-004",
@@ -96,7 +96,7 @@
    "anulada": false,
    "obsoleta": true,
    "clave": "oficial",
-   "explicacion": "Solo archivo. Contrasta la norma o versión aplicable antes de trasladar la solución al programa vigente. La plantilla de esta convocatoria selecciona «https://sede.administracion.gob.es». Un portal ofrece en Internet acceso a información y en su caso a la sede. Una sede electrónica es una dirección electrónica cuya titularidad corresponde a una Administración o a las entidades y organismos previstos en la ley. El titular responde de la integridad, veracidad y actualización de la información y servicios accesibles a través de ella, con las reglas específicas para enlaces. Busca en la sede titular, identificación, fecha y hora oficial y mecanismos de comprobación."
+   "explicacion": "Solo archivo. Se preguntaba por la dirección de referencia de la sede del PAG bajo la orden de aquella convocatoria. Las direcciones pueden cambiar y deben comprobarse en el directorio vigente."
   },
   {
    "id": "t9-h-005",
@@ -120,7 +120,7 @@
    "anulada": false,
    "obsoleta": true,
    "clave": "oficial",
-   "explicacion": "Solo archivo. Contrasta la norma o versión aplicable antes de trasladar la solución al programa vigente. La plantilla de esta convocatoria selecciona «Fábrica Nacional de Moneda y Timbre (FNMT).». Un portal ofrece en Internet acceso a información y en su caso a la sede. Una sede electrónica es una dirección electrónica cuya titularidad corresponde a una Administración o a las entidades y organismos previstos en la ley. El titular responde de la integridad, veracidad y actualización de la información y servicios accesibles a través de ella, con las reglas específicas para enlaces. Busca en la sede titular, identificación, fecha y hora oficial y mecanismos de comprobación."
+   "explicacion": "Solo archivo. La pregunta alude al prestador de la antigua Dirección Electrónica Habilitada. Distingue ese servicio histórico de la actual DEHú."
   },
   {
    "id": "t9-h-006",
@@ -144,7 +144,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «FIRe». Identificarse permite acreditar quién actúa. Firmar acredita además voluntad y consentimiento, integridad e inalterabilidad en los términos de la ley. El artículo 11 de la Ley 39/2015 exige firma para formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir de acciones y renunciar a derechos. Para otras actuaciones basta en general la identificación."
+   "explicacion": "FIRe integra distintas modalidades de firma. La identificación del usuario y la validación posterior de la firma son operaciones diferentes."
   },
   {
    "id": "t9-h-007",
@@ -168,7 +168,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «CIRCAB poderosa herramienta de trabajo en grupo para intercambio de información y trabajo colaborativo.». DIR3 es el Directorio Común de unidades orgánicas y oficinas. SIA inventaría procedimientos y servicios. SIR permite el intercambio de asientos registrales. La red SARA interconecta administraciones. La Plataforma de Intermediación de Datos permite que una Administración consulte datos a otra en los supuestos habilitados. SCSP se relaciona con sustitución de certificados en soporte papel."
+   "explicacion": "La colaboración e intercambio documental entre grupos son la pista. Los servicios de intermediación de datos y de registro cumplen otras funciones."
   },
   {
    "id": "t9-h-008",
@@ -192,7 +192,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Permitirá también el acceso a servicios de firma electrónica, en particular, a servicios de firma de documentos electrónicos mediante certificados electrónicos centralizados.». Un portal ofrece en Internet acceso a información y en su caso a la sede. Una sede electrónica es una dirección electrónica cuya titularidad corresponde a una Administración o a las entidades y organismos previstos en la ley. El titular responde de la integridad, veracidad y actualización de la información y servicios accesibles a través de ella, con las reglas específicas para enlaces. Busca en la sede titular, identificación, fecha y hora oficial y mecanismos de comprobación."
+   "explicacion": "El acuerdo regulador prevé el acceso a servicios de firma además de la identificación. Autenticarse y expresar voluntad mediante firma son operaciones distintas."
   },
   {
    "id": "t9-h-009",
@@ -216,7 +216,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Normativa reguladora del Registro al que se acceda a través de la sede electrónica.». Un portal ofrece en Internet acceso a información y en su caso a la sede. Una sede electrónica es una dirección electrónica cuya titularidad corresponde a una Administración o a las entidades y organismos previstos en la ley. El titular responde de la integridad, veracidad y actualización de la información y servicios accesibles a través de ella, con las reglas específicas para enlaces. Busca en la sede titular, identificación, fecha y hora oficial y mecanismos de comprobación."
+   "explicacion": "El art. 11 del RD 203/2021 incluye entre los contenidos mínimos de una sede la norma reguladora del registro accesible desde ella."
   },
   {
    "id": "t9-h-010",
@@ -240,7 +240,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Utiliza un sistema de intercambio de mensajes conforme al estándar SAML 2.0.». Identificarse permite acreditar quién actúa. Firmar acredita además voluntad y consentimiento, integridad e inalterabilidad en los términos de la ley. El artículo 11 de la Ley 39/2015 exige firma para formular solicitudes, presentar declaraciones responsables o comunicaciones, interponer recursos, desistir de acciones y renunciar a derechos. Para otras actuaciones basta en general la identificación."
+   "explicacion": "SAML 2.0 permite representar e intercambiar aserciones de identidad entre participantes. El nodo sirve a la interoperabilidad de la identificación transfronteriza."
   },
   {
    "id": "t9-h-011",
@@ -264,7 +264,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Consulta de datos de patrimonio.». DIR3 es el Directorio Común de unidades orgánicas y oficinas. SIA inventaría procedimientos y servicios. SIR permite el intercambio de asientos registrales. La red SARA interconecta administraciones. La Plataforma de Intermediación de Datos permite que una Administración consulte datos a otra en los supuestos habilitados. SCSP se relaciona con sustitución de certificados en soporte papel."
+   "explicacion": "La pregunta está en negativo. La plantilla excluye esa consulta genérica entre las propuestas de esta convocatoria. Los catálogos de datos intermediados evolucionan."
   },
   {
    "id": "t9-h-012",
@@ -289,7 +289,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Cita previa.». Un portal ofrece en Internet acceso a información y en su caso a la sede. Una sede electrónica es una dirección electrónica cuya titularidad corresponde a una Administración o a las entidades y organismos previstos en la ley. El titular responde de la integridad, veracidad y actualización de la información y servicios accesibles a través de ella, con las reglas específicas para enlaces. Busca en la sede titular, identificación, fecha y hora oficial y mecanismos de comprobación."
+   "explicacion": "El art. 4 del RD 203/2021 enumera vías de asistencia. La cita previa organiza la atención y no es por sí misma uno de esos canales."
   },
   {
    "id": "t9-h-013",
@@ -314,7 +314,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Es accesible a través de la sede electrónica del PAGe de la Administración General del Estado.». Un portal ofrece en Internet acceso a información y en su caso a la sede. Una sede electrónica es una dirección electrónica cuya titularidad corresponde a una Administración o a las entidades y organismos previstos en la ley. El titular responde de la integridad, veracidad y actualización de la información y servicios accesibles a través de ella, con las reglas específicas para enlaces. Busca en la sede titular, identificación, fecha y hora oficial y mecanismos de comprobación."
+   "explicacion": "La Carpeta Ciudadana del sector público estatal está vinculada al Punto de Acceso General electrónico. Su sede da acceso personalizado a la persona interesada."
   },
   {
    "id": "t9-h-014",
@@ -339,7 +339,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «SCSP – SOAP.». DIR3 es el Directorio Común de unidades orgánicas y oficinas. SIA inventaría procedimientos y servicios. SIR permite el intercambio de asientos registrales. La red SARA interconecta administraciones. La Plataforma de Intermediación de Datos permite que una Administración consulte datos a otra en los supuestos habilitados. SCSP se relaciona con sustitución de certificados en soporte papel."
+   "explicacion": "La pregunta solicita un producto concreto. SOAP es un protocolo de mensajería y su mención junto a SCSP no crea un nombre de producto del catálogo."
   },
   {
    "id": "t9-n-001",

@@ -31,3 +31,25 @@ jobs:
           trap 'kill "$servidor" || true' EXIT
           curl -fsS --retry 8 --retry-connrefused --retry-delay 1 http://127.0.0.1:3109/ >/dev/null
           node "$RUNNER_TEMP/tai-smoke/navegador.mjs"
+  publicacion:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'Prodelaya/estudia-tai'
+    needs: validar
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verificar la versión pública tras el despliegue automático
+        run: |
+          version=$(grep -o 'name="tai-version" content="[^"]*"' apps/web/index.html)
+          for vuelta in $(seq 1 12); do
+            if curl -fsS --max-time 8 -H 'Cache-Control: no-cache' "https://tai.prodelaya.dev/?revision=$GITHUB_SHA" -o "$RUNNER_TEMP/portada" &&
+              grep -Fq "$version" "$RUNNER_TEMP/portada"; then
+              echo "Portada pública verificada · $version"
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "::error::No se ha podido confirmar la versión de la portada pública. Comprueba el despliegue y el acceso al dominio."
+          exit 1

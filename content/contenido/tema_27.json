@@ -23,7 +23,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Árboles.». Un directorio como Active Directory Domain Services almacena objetos de usuarios, grupos y equipos. LDAP permite consultar y modificar entradas en un directorio. Kerberos proporciona autenticación mediante tickets. DNS localiza servicios. Las unidades organizativas permiten delegación y aplicar directivas. Los grupos de seguridad sirven para conceder permisos."
+   "explicacion": "Un directorio LDAP organiza sus entradas jerárquicamente en un árbol de información. El nombre distinguido identifica cada entrada dentro de esa jerarquía."
   },
   {
    "id": "t27-h-002",
@@ -47,7 +47,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «SNMP». Un directorio como Active Directory Domain Services almacena objetos de usuarios, grupos y equipos. LDAP permite consultar y modificar entradas en un directorio. Kerberos proporciona autenticación mediante tickets. DNS localiza servicios. Las unidades organizativas permiten delegación y aplicar directivas. Los grupos de seguridad sirven para conceder permisos."
+   "explicacion": "SNMP permite al gestor consultar objetos de agentes y recibir notificaciones. Una MIB organiza los objetos gestionables."
   },
   {
    "id": "t27-h-003",
@@ -71,7 +71,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «CMIP». En SNMP un gestor consulta a agentes. La MIB organiza los objetos administrados y un OID los identifica. GET consulta una instancia, GETNEXT recorre el siguiente identificador, GETBULK recupera conjuntos y SET solicita un cambio. Un trap es una notificación sin confirmación y un inform requiere confirmación. Se emplean habitualmente UDP 161 para consultas y 162 para notificaciones."
+   "explicacion": "CMIP es el protocolo de información de gestión del entorno OSI. Aunque SNMP sea más conocido, la pregunta obliga a reconocer el protocolo de gestión entre las opciones ofrecidas."
   },
   {
    "id": "t27-h-004",
@@ -95,7 +95,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «GET BULK». En SNMP un gestor consulta a agentes. La MIB organiza los objetos administrados y un OID los identifica. GET consulta una instancia, GETNEXT recorre el siguiente identificador, GETBULK recupera conjuntos y SET solicita un cambio. Un trap es una notificación sin confirmación y un inform requiere confirmación. Se emplean habitualmente UDP 161 para consultas y 162 para notificaciones."
+   "explicacion": "GetBulk permite obtener varios sucesores en una petición SNMPv2 o posterior. Reduce intercambios al recorrer una tabla grande."
   },
   {
    "id": "t27-h-005",
@@ -119,7 +119,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Password Settings Object (PSO).». Un directorio como Active Directory Domain Services almacena objetos de usuarios, grupos y equipos. LDAP permite consultar y modificar entradas en un directorio. Kerberos proporciona autenticación mediante tickets. DNS localiza servicios. Las unidades organizativas permiten delegación y aplicar directivas. Los grupos de seguridad sirven para conceder permisos."
+   "explicacion": "Las directivas de contraseña granulares usan objetos PSO aplicables a usuarios y grupos de seguridad globales. Permiten diferenciar requisitos dentro del mismo dominio."
   },
   {
    "id": "t27-h-006",
@@ -143,7 +143,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Es una dirección aprendida dinámicamente que se convierte en parte de la configuración en ejecución y puede guardarse de forma permanente.». El caudal es el volumen transmitido por unidad de tiempo. La latencia mide retardo. El jitter mide variación del retardo. En voz importa evitar esa variación además de controlar pérdidas. Diferencia monitorización de contadores, análisis de flujos y registro de eventos."
+   "explicacion": "En seguridad de puertos, sticky permite incorporar al conjunto de direcciones seguras las MAC aprendidas. La persistencia tras reiniciar depende de guardar la configuración."
   },
   {
    "id": "t27-h-007",
@@ -168,7 +168,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Un servicio que almacena información sobre los objetos de la red y facilita a los administradores y usuarios la búsqueda y uso.». Un directorio como Active Directory Domain Services almacena objetos de usuarios, grupos y equipos. LDAP permite consultar y modificar entradas en un directorio. Kerberos proporciona autenticación mediante tickets. DNS localiza servicios. Las unidades organizativas permiten delegación y aplicar directivas. Los grupos de seguridad sirven para conceder permisos."
+   "explicacion": "Active Directory Domain Services mantiene información de objetos del dominio y presta servicios de autenticación y directorio. Un servidor de nombres resuelve nombres de red."
   },
   {
    "id": "t27-h-008",
@@ -193,7 +193,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Datadog.». En SNMP un gestor consulta a agentes. La MIB organiza los objetos administrados y un OID los identifica. GET consulta una instancia, GETNEXT recorre el siguiente identificador, GETBULK recupera conjuntos y SET solicita un cambio. Un trap es una notificación sin confirmación y un inform requiere confirmación. Se emplean habitualmente UDP 161 para consultas y 162 para notificaciones."
+   "explicacion": "La monitorización del rendimiento de aplicaciones se abrevia APM. Datadog incluye observabilidad de trazas, tiempos de respuesta y errores."
   },
   {
    "id": "t27-h-009",
@@ -218,7 +218,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Jamf Now.». Un directorio como Active Directory Domain Services almacena objetos de usuarios, grupos y equipos. LDAP permite consultar y modificar entradas en un directorio. Kerberos proporciona autenticación mediante tickets. DNS localiza servicios. Las unidades organizativas permiten delegación y aplicar directivas. Los grupos de seguridad sirven para conceder permisos."
+   "explicacion": "Jamf Now está orientado a gestionar dispositivos del ecosistema Apple. La clave pide una solución específica de esa plataforma."
   },
   {
    "id": "t27-h-010",
@@ -243,7 +243,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Gestión del Almacenamiento (Storage).». En SNMP un gestor consulta a agentes. La MIB organiza los objetos administrados y un OID los identifica. GET consulta una instancia, GETNEXT recorre el siguiente identificador, GETBULK recupera conjuntos y SET solicita un cambio. Un trap es una notificación sin confirmación y un inform requiere confirmación. Se emplean habitualmente UDP 161 para consultas y 162 para notificaciones."
+   "explicacion": "FCAPS agrupa fallos, configuración, contabilidad, rendimiento y seguridad. La S corresponde a Security. Almacenamiento queda fuera de esas cinco áreas."
   },
   {
    "id": "t27-n-001",

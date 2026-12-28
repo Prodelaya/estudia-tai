@@ -4,7 +4,15 @@ import { evaluable } from './repaso';
 
 export const apartado = (q: PreguntaTema) => q.epigrafe?.trim() || 'General';
 export const estricta = (q: PreguntaTema) => q.tipo === 'historica' && !!q.ref && q.texto === 'literal' && q.clave === 'oficial' && q.origen?.anio !== 2007;
-export const aptas = (c: ContenidoTema) => [...new Map(c.preguntas.filter(evaluable).map(q => [idProgreso(q),q])).values()];
+export function aptas(c:ContenidoTema){
+  const validas=new Map<string,PreguntaTema>();
+  const retiradas=new Set(c.preguntas.filter(p=>!evaluable(p)).map(idProgreso));
+  for (const q of c.preguntas) {
+    const id=idProgreso(q);
+    if(!retiradas.has(id)&&!validas.has(id))validas.set(id,q);
+  }
+  return [...validas.values()];
+}
 export const retenida = (r?: ResumenPregunta, ahora=Date.now()) =>
   !!r && r.ultima===1 && (r.racha??0)>=2 && r.ts - (r.ts_racha??r.ts)>=86400000 && ahora-r.ts<=30*86400000;
 export type Ficha = Tema & { banco: ContenidoTema };

@@ -23,7 +23,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Un dispositivo utilizado para concentrar y organizar el cableado en una red de área local.». El repetidor regenera señales. El concentrador replica bits. Un puente o switch aprende direcciones MAC de origen y reenvía según el destino. Un router interconecta redes IP. El punto de acceso conecta estaciones inalámbricas a una red. El switch separa dominios de colisión, pero un dominio de difusión puede abarcar varios puertos."
+   "explicacion": "Un concentrador repite señales a los demás puertos en la capa física. Un conmutador aprende direcciones MAC y toma decisiones de reenvío en la capa de enlace."
   },
   {
    "id": "t33-h-002",
@@ -47,7 +47,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Acceso múltiple con detección de portadora y detección de colisiones.». Ethernet clásico sobre medio compartido y semidúplex emplea CSMA/CD, con detección de colisiones. Ethernet conmutado dúplex completo no necesita ese mecanismo. Wi-Fi emplea CSMA/CA, que intenta evitarlas. En el acceso por paso de testigo se espera el turno de transmisión."
+   "explicacion": "Carrier Sense Multiple Access with Collision Detection describe Ethernet compartida en semidúplex. En enlaces conmutados de dúplex completo desaparece esa contienda."
   },
   {
    "id": "t33-h-003",
@@ -72,7 +72,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Small Office, Home Office.». En bus se comparte un medio lineal. Los terminadores de un bus coaxial reducen reflexiones en sus extremos. En estrella cada equipo se conecta al punto central. En anillo se cierra un recorrido entre nodos. Una malla completa de n nodos tiene n(n−1)/2 enlaces bidireccionales. SOHO designa redes de pequeña oficina u oficina en casa."
+   "explicacion": "SOHO identifica entornos de pequeña oficina o despacho doméstico. La expresión describe la escala de la red."
   },
   {
    "id": "t33-h-004",
@@ -96,7 +96,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «9.000 bytes.». Ethernet clásico sobre medio compartido y semidúplex emplea CSMA/CD, con detección de colisiones. Ethernet conmutado dúplex completo no necesita ese mecanismo. Wi-Fi emplea CSMA/CA, que intenta evitarlas. En el acceso por paso de testigo se espera el turno de transmisión."
+   "explicacion": "La plantilla adopta la convención habitual de 9000 bytes de carga útil. El soporte real y el tamaño máximo dependen del equipo y de la configuración del trayecto."
   },
   {
    "id": "t33-h-005",
@@ -120,7 +120,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Estrella.». En bus se comparte un medio lineal. Los terminadores de un bus coaxial reducen reflexiones en sus extremos. En estrella cada equipo se conecta al punto central. En anillo se cierra un recorrido entre nodos. Una malla completa de n nodos tiene n(n−1)/2 enlaces bidireccionales. SOHO designa redes de pequeña oficina u oficina en casa."
+   "explicacion": "Cada nodo tiene un enlace propio hacia el punto central. Un fallo del elemento central puede afectar a toda la estrella."
   },
   {
    "id": "t33-h-006",
@@ -144,7 +144,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «El último estándar de PoE activo es el IEEE 802.3at.». Ethernet clásico sobre medio compartido y semidúplex emplea CSMA/CD, con detección de colisiones. Ethernet conmutado dúplex completo no necesita ese mecanismo. Wi-Fi emplea CSMA/CA, que intenta evitarlas. En el acceso por paso de testigo se espera el turno de transmisión."
+   "explicacion": "El enunciado pide localizar la afirmación incorrecta. IEEE 802.3bt es posterior a 802.3at y amplía la alimentación mediante los cuatro pares."
   },
   {
    "id": "t33-h-007",
@@ -169,7 +169,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «802.1w.». El repetidor regenera señales. El concentrador replica bits. Un puente o switch aprende direcciones MAC de origen y reenvía según el destino. Un router interconecta redes IP. El punto de acceso conecta estaciones inalámbricas a una red. El switch separa dominios de colisión, pero un dominio de difusión puede abarcar varios puertos."
+   "explicacion": "La enmienda 802.1w introdujo Rapid Spanning Tree. La pista es la convergencia más rápida respecto de STP clásico."
   },
   {
    "id": "t33-h-008",
@@ -193,7 +193,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Absorber la energía de la señal al final de la transmisión y evitar interferencias causadas por la reflexión de la señal.». En bus se comparte un medio lineal. Los terminadores de un bus coaxial reducen reflexiones en sus extremos. En estrella cada equipo se conecta al punto central. En anillo se cierra un recorrido entre nodos. Una malla completa de n nodos tiene n(n−1)/2 enlaces bidireccionales. SOHO designa redes de pequeña oficina u oficina en casa."
+   "explicacion": "En un medio compartido con extremos, los terminadores adaptan la impedancia y limitan reflexiones de la señal."
   },
   {
    "id": "t33-h-009",
@@ -217,7 +217,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «PCP (Priority Code Point).». El repetidor regenera señales. El concentrador replica bits. Un puente o switch aprende direcciones MAC de origen y reenvía según el destino. Un router interconecta redes IP. El punto de acceso conecta estaciones inalámbricas a una red. El switch separa dominios de colisión, pero un dominio de difusión puede abarcar varios puertos."
+   "explicacion": "En una etiqueta 802.1Q, el campo PCP ocupa tres bits. Sus ocho combinaciones permiten marcar prioridades del 0 al 7."
   },
   {
    "id": "t33-n-001",

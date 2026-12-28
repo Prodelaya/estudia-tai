@@ -23,7 +23,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Seguridad de Red.». Un cortafuegos filtra tráfico con una política. Un cortafuegos con estado recuerda conexiones. Un proxy inverso recibe solicitudes en nombre de servidores. Un WAF se especializa en tráfico de aplicaciones web. Una DMZ permite separar servicios expuestos de la red interna. Colocar un servidor web en una DMZ no le da permiso general para acceder a las bases de datos."
+   "explicacion": "Las reglas del cortafuegos controlan comunicaciones autorizadas. Dentro de la gestión de red es una función de seguridad."
   },
   {
    "id": "t32-h-002",
@@ -47,7 +47,7 @@
    "anulada": false,
    "obsoleta": true,
    "clave": "oficial",
-   "explicacion": "Solo archivo. Contrasta la norma o versión aplicable antes de trasladar la solución al programa vigente. La plantilla de esta convocatoria selecciona «La comunicación o cesión de los datos de carácter personal, fuera de los casos en que estén permitidas.». Un cortafuegos filtra tráfico con una política. Un cortafuegos con estado recuerda conexiones. Un proxy inverso recibe solicitudes en nombre de servidores. Un WAF se especializa en tráfico de aplicaciones web. Una DMZ permite separar servicios expuestos de la red interna. Colocar un servidor web en una DMZ no le da permiso general para acceder a las bases de datos."
+   "explicacion": "Solo archivo. Se preguntaba por la clasificación sancionadora de una ley anterior. Evita trasladar las categorías de esa norma al régimen vigente de protección de datos."
   },
   {
    "id": "t32-h-003",
@@ -71,7 +71,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «utiliza alguna herramienta (normalmente antenas de gran alcance) para capturar de forma pasiva el tráfico inalámbrico.». Una VPN puede unir dos sedes o un cliente remoto y la red corporativa. IPsec opera en la capa IP. En modo túnel encapsula el paquete IP original y añade una cabecera exterior. En transporte conserva la cabecera IP original y protege principalmente la carga. Existen además soluciones de acceso remoto basadas en TLS. El túnel completo y el dividido se distinguen por el tráfico que se encamina hacia la organización."
+   "explicacion": "El término describe una escucha no autorizada. Su rasgo distintivo es la observación de comunicaciones y afecta a la confidencialidad."
   },
   {
    "id": "t32-h-004",
@@ -95,7 +95,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Consiste en la suplantación de una dirección MAC.». Un cortafuegos filtra tráfico con una política. Un cortafuegos con estado recuerda conexiones. Un proxy inverso recibe solicitudes en nombre de servidores. Un WAF se especializa en tráfico de aplicaciones web. Una DMZ permite separar servicios expuestos de la red interna. Colocar un servidor web en una DMZ no le da permiso general para acceder a las bases de datos."
+   "explicacion": "La suplantación afecta al identificador de enlace de la interfaz. Una dirección MAC aislada ofrece una señal de identidad insuficiente para autorizar el acceso."
   },
   {
    "id": "t32-h-005",
@@ -119,7 +119,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «DNS sinkholing». Una VPN puede unir dos sedes o un cliente remoto y la red corporativa. IPsec opera en la capa IP. En modo túnel encapsula el paquete IP original y añade una cabecera exterior. En transporte conserva la cabecera IP original y protege principalmente la carga. Existen además soluciones de acceso remoto basadas en TLS. El túnel completo y el dividido se distinguen por el tráfico que se encamina hacia la organización."
+   "explicacion": "Un sumidero DNS defensivo dirige consultas a dominios bloqueados a una respuesta controlada. Permite observar equipos que solicitan esos destinos y aplicar medidas de protección."
   },
   {
    "id": "t32-h-006",
@@ -143,7 +143,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Una página web que gestiona el acceso de los usuarios a una red, generalmente inalámbrica.». Una VPN puede unir dos sedes o un cliente remoto y la red corporativa. IPsec opera en la capa IP. En modo túnel encapsula el paquete IP original y añade una cabecera exterior. En transporte conserva la cabecera IP original y protege principalmente la carga. Existen además soluciones de acceso remoto basadas en TLS. El túnel completo y el dividido se distinguen por el tráfico que se encamina hacia la organización."
+   "explicacion": "El portal cautivo presenta una página de identificación o aceptación de condiciones antes de conceder acceso ordinario a la red."
   },
   {
    "id": "t32-h-007",
@@ -167,7 +167,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «KSEC 1.1». Una VPN puede unir dos sedes o un cliente remoto y la red corporativa. IPsec opera en la capa IP. En modo túnel encapsula el paquete IP original y añade una cabecera exterior. En transporte conserva la cabecera IP original y protege principalmente la carga. Existen además soluciones de acceso remoto basadas en TLS. El túnel completo y el dividido se distinguen por el tráfico que se encamina hacia la organización."
+   "explicacion": "La pregunta pide detectar la denominación ficticia entre las propuestas de tecnologías para redes privadas virtuales."
   },
   {
    "id": "t32-h-008",
@@ -191,7 +191,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Honeypot.». Un cortafuegos filtra tráfico con una política. Un cortafuegos con estado recuerda conexiones. Un proxy inverso recibe solicitudes en nombre de servidores. Un WAF se especializa en tráfico de aplicaciones web. Una DMZ permite separar servicios expuestos de la red interna. Colocar un servidor web en una DMZ no le da permiso general para acceder a las bases de datos."
+   "explicacion": "Un honeypot es un recurso señuelo aislado y monitorizado para estudiar actividad sospechosa. Debe mantenerse separado de los activos reales."
   },
   {
    "id": "t32-h-009",
@@ -215,7 +215,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «EMMA.». Un cortafuegos filtra tráfico con una política. Un cortafuegos con estado recuerda conexiones. Un proxy inverso recibe solicitudes en nombre de servidores. Un WAF se especializa en tráfico de aplicaciones web. Una DMZ permite separar servicios expuestos de la red interna. Colocar un servidor web en una DMZ no le da permiso general para acceder a las bases de datos."
+   "explicacion": "La solución EMMA del CCN está orientada a la visibilidad y el control del acceso de dispositivos a redes corporativas."
   },
   {
    "id": "t32-h-010",
@@ -239,7 +239,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «En la alteración del proceso de resolución de nombres (fichero hosts o caché DNS) para redirigir al usuario a una página web falsa, incluso si este escribe la dirección correcta en el navegador.». Separa parches de sistema y aplicaciones, gestión de privilegios, cifrado de dispositivo, protección del puesto y copias recuperables. Un EDR recoge telemetría y facilita detectar e investigar incidentes en equipos finales. Un antivirus y un cortafuegos local tienen cometidos complementarios."
+   "explicacion": "Pharming designa el desvío de usuarios hacia un destino falso pese a utilizar aparentemente el nombre correcto. La verificación del dominio y de certificados es una medida de prevención."
   },
   {
    "id": "t32-h-011",
@@ -263,7 +263,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «La creación de una zona desmilitarizada (DMZ) mediante el uso de cortafuegos que segmenten el tráfico.». Un cortafuegos filtra tráfico con una política. Un cortafuegos con estado recuerda conexiones. Un proxy inverso recibe solicitudes en nombre de servidores. Un WAF se especializa en tráfico de aplicaciones web. Una DMZ permite separar servicios expuestos de la red interna. Colocar un servidor web en una DMZ no le da permiso general para acceder a las bases de datos."
+   "explicacion": "Una zona desmilitarizada separa servicios expuestos de la red interna mediante controles de tráfico entre zonas. Limita la propagación de incidentes."
   },
   {
    "id": "t32-n-001",

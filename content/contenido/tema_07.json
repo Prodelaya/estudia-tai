@@ -23,7 +23,7 @@
    "anulada": false,
    "obsoleta": true,
    "clave": "oficial",
-   "explicacion": "Solo archivo. Contrasta la norma o versión aplicable antes de trasladar la solución al programa vigente. La plantilla de esta convocatoria selecciona «Grave.». Separa acceso, rectificación, supresión, limitación, oposición y portabilidad. La portabilidad exige tratamiento automatizado basado en contrato o consentimiento y afecta a datos facilitados por el interesado. El plazo ordinario para informar de la actuación ante una solicitud de derechos es un mes. Puede ampliarse otros dos por complejidad o número de solicitudes, informando dentro del primer mes."
+   "explicacion": "Solo archivo. La clasificación correspondía al régimen sancionador de la anterior Ley Orgánica 15/1999. Para hechos actuales se debe consultar el RGPD y la LO 3/2018."
   },
   {
    "id": "t7-h-002",
@@ -45,9 +45,9 @@
    },
    "ok": "d",
    "anulada": false,
-   "obsoleta": true,
+   "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "Solo archivo. Contrasta la norma o versión aplicable antes de trasladar la solución al programa vigente. La plantilla de esta convocatoria selecciona «Será tan fácil de revocar el consentimiento como de darlo.». Separa acceso, rectificación, supresión, limitación, oposición y portabilidad. La portabilidad exige tratamiento automatizado basado en contrato o consentimiento y afecta a datos facilitados por el interesado. El plazo ordinario para informar de la actuación ante una solicitud de derechos es un mes. Puede ampliarse otros dos por complejidad o número de solicitudes, informando dentro del primer mes."
+   "explicacion": "El artículo 7.3 RGPD exige que retirar el consentimiento sea tan sencillo como prestarlo. La retirada respeta la licitud del tratamiento anterior realizado con ese consentimiento."
   },
   {
    "id": "t7-h-003",
@@ -71,7 +71,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Derecho a la igualdad y a la no discriminación en el entorno digital.». El título X incluye neutralidad y acceso universal a Internet, seguridad, educación digital, protección de menores, rectificación, actualización y olvido. El derecho a la desconexión protege el descanso fuera del tiempo de trabajo tanto de trabajadores como de empleados públicos. Distingue el uso de dispositivos digitales del control por videovigilancia y geolocalización, que tienen garantías específicas."
+   "explicacion": "La pregunta exige el nombre específico de un derecho del título X. El art. 79 extiende a Internet los derechos constitucionales, incluida la igualdad, sin crear con esa denominación un derecho autónomo en el listado."
   },
   {
    "id": "t7-h-004",
@@ -95,7 +95,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «10 días.». Separa acceso, rectificación, supresión, limitación, oposición y portabilidad. La portabilidad exige tratamiento automatizado basado en contrato o consentimiento y afecta a datos facilitados por el interesado. El plazo ordinario para informar de la actuación ante una solicitud de derechos es un mes. Puede ampliarse otros dos por complejidad o número de solicitudes, informando dentro del primer mes."
+   "explicacion": "El art. 34.3 de la LO 3/2018 fija diez días para comunicar designaciones, nombramientos y ceses a la autoridad de control. Evita confundir este plazo con el de las brechas de seguridad."
   },
   {
    "id": "t7-h-005",
@@ -119,7 +119,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Minimización de datos.». Un dato personal identifica o permite identificar a una persona física. La seudonimización deja abierta la reidentificación con información adicional. Los datos seudonimizados siguen protegidos. El responsable determina fines y medios. El encargado trata por cuenta del responsable siguiendo instrucciones bajo el correspondiente instrumento jurídico."
+   "explicacion": "El art. 5.1.c RGPD limita cantidad y pertinencia a la finalidad. Limitar el tiempo de conservación es otro principio."
   },
   {
    "id": "t7-h-006",
@@ -143,7 +143,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Al acceso a contenidos gestionados por prestadores de servicios de la sociedad de la información sobre personas fallecidas.». El título X incluye neutralidad y acceso universal a Internet, seguridad, educación digital, protección de menores, rectificación, actualización y olvido. El derecho a la desconexión protege el descanso fuera del tiempo de trabajo tanto de trabajadores como de empleados públicos. Distingue el uso de dispositivos digitales del control por videovigilancia y geolocalización, que tienen garantías específicas."
+   "explicacion": "El art. 96 de la LO 3/2018 regula los contenidos digitales de personas fallecidas. La legitimación y las instrucciones del fallecido determinan el acceso, destino o supresión."
   },
   {
    "id": "t7-h-007",
@@ -167,7 +167,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Son plenamente aplicables en Internet, con la colaboración de los prestadores de servicios de la sociedad de la información.». El título X incluye neutralidad y acceso universal a Internet, seguridad, educación digital, protección de menores, rectificación, actualización y olvido. El derecho a la desconexión protege el descanso fuera del tiempo de trabajo tanto de trabajadores como de empleados públicos. Distingue el uso de dispositivos digitales del control por videovigilancia y geolocalización, que tienen garantías específicas."
+   "explicacion": "El art. 79 de la LO 3/2018 extiende a Internet las garantías constitucionales y convencionales. La prestación por medios digitales no reduce su alcance."
   },
   {
    "id": "t7-h-008",
@@ -192,7 +192,7 @@
    "anulada": false,
    "obsoleta": false,
    "clave": "oficial",
-   "explicacion": "La plantilla de esta convocatoria selecciona «Los trabajadores y los empleados públicos tendrán derecho a la desconexión digital a fin de garantizar, fuera del tiempo de trabajo legal o convencionalmente establecido, el respeto de su tiempo de descanso, permisos y vacaciones, así como de su intimidad personal y familiar.». El título X incluye neutralidad y acceso universal a Internet, seguridad, educación digital, protección de menores, rectificación, actualización y olvido. El derecho a la desconexión protege el descanso fuera del tiempo de trabajo tanto de trabajadores como de empleados públicos. Distingue el uso de dispositivos digitales del control por videovigilancia y geolocalización, que tienen garantías específicas."
+   "explicacion": "La desconexión del art. 88 protege a trabajadores y empleados públicos fuera de su jornada y comprende intimidad, descansos, permisos y vacaciones."
   },
   {
    "id": "t7-n-001",
