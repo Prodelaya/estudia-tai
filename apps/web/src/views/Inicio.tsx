@@ -67,6 +67,7 @@ function Panel({fichas,cuenta}:{fichas:Ficha[];cuenta:string}){
       setVoz(v);guardar(clave,v);
     }catch(e){setAviso(e instanceof Error?e.message:'No se pudo leer el archivo.');}
   }
+  const foco=ranking.find(r=>r.t.n===voz.tema&&voz.punto.toLocaleLowerCase('es').includes(r.nombre.toLocaleLowerCase('es')));
   const grupos=fichas.map(t=>{
     const filas=ranking.filter(r=>r.t.n===t.n);
     const total=(k:'total'|'reales'|'seguras'|'estrictas')=>filas.reduce((a,r)=>a+r.s[k],0);
@@ -76,6 +77,9 @@ function Panel({fichas,cuenta}:{fichas:Ficha[];cuenta:string}){
   return <div className="stack">
     <div><div className="ta-etiqueta">Ingreso libre · Itinerario II + III</div><h1>Tu próxima sesión</h1>
     <p className="lead">Continúa la lectura en el proyecto TAI o elige un apartado para practicar. Puedes empezar sin fijar una duración.</p></div>
+    {voz.tema>0&&<div className="panel stack"><span className="ta-etiqueta">Continuar en el proyecto TAI · {tema(voz.tema)}</span><b>{voz.punto}</b>
+      <div className="row">{foco&&<><button className="btn" onClick={()=>preparar(foco,min?Math.min(480,Math.max(1,Math.floor(+min))):undefined)}>Continuar por voz</button><Link className="btn ghost" to={url(foco)}>Test de {foco.nombre}</Link></>}
+      <Link to={'/tema/'+voz.tema}>Abrir lección</Link></div></div>}
     <div className="panel sesion-ta">
       <div className="panel-ta">
         <label>Minutos disponibles hoy<input type="number" min="1" max="480" placeholder="Sin límite prefijado" value={min} onChange={e=>setMin(e.target.value)}/></label>
@@ -88,13 +92,13 @@ function Panel({fichas,cuenta}:{fichas:Ficha[];cuenta:string}){
         <div className="row"><button className="btn ghost" onClick={()=>preparar(r,min?tiempo:undefined)}>Para ChatGPT</button><Link className="btn" to={url(r)}>Hacer test</Link></div>
       </div>)}
       <details><summary>Cómo se calcula la prioridad</summary>
-      <p>El índice reparte el peso estimado de cada tema entre sus apartados según preguntas ordinarias literales con clave definitiva desde la OEP 2022. Suaviza los recuentos para incluir novedades sin historial. La hipótesis de reparto cambia el peso del supuesto. Los errores, los blancos y las dudas de voz elevan la prioridad. Los controles inéditos refuerzan la parte con menos margen frente a objetivos de entrenamiento de 40 y 13 netas.</p>
+      <p>El índice reparte el peso estimado de cada tema entre sus apartados según preguntas ordinarias literales cotejadas cotejadas con clave definitiva desde la OEP 2022. Para incluir novedades sin historial se añaden dos observaciones por tema y parte, repartidas en proporción al número de preguntas vigentes del apartado. El desglose histórico distingue las extraordinarias. La hipótesis de reparto cambia el peso del supuesto. Los errores, los blancos y las dudas de voz elevan la prioridad. Los controles inéditos refuerzan la parte con menos margen frente a objetivos de entrenamiento de 40 y 13 netas.</p>
       <p>Se divide por el tiempo de estudio estimado, que puedes ajustar en cada apartado. El índice sirve para ordenar. No equivale a puntos garantizados. Una pregunta se considera retenida tras dos aciertos seguidos separados por al menos 24 horas, con el último dentro de 30 días. Es una señal de memoria, no una prueba de dominio de todo el apartado.</p></details>
     </div>
     <div id="tutor" className="panel stack profe-ta"><h2>Estudiar por voz con ChatGPT</h2>
       <p className="note">En el proyecto TAI puedes decir «Continuemos estudiando». El profesor retoma el registro privado. Para elegir otro apartado usa «Para ChatGPT». La web no necesita acceso a tu micrófono.</p>
       {texto&&<div><p role="status">{copia}</p><textarea aria-label="Guion de estudio" readOnly value={texto} onFocus={e=>e.target.select()}/></div>}
-      {voz.tema>0&&<div className="ta-clave"><b>{tema(voz.tema)} · {voz.titulo}</b><p>{voz.punto}</p><p>{voz.vistos.length} revisadas en voz · {voz.repetir.length} para comprobar sin ayuda</p>
+      {voz.tema>0&&<div className="ta-clave"><b>{tema(voz.tema)} · {voz.titulo}</b><p>{voz.vistos.length} revisadas en voz · {voz.repetir.length} para comprobar sin ayuda</p>
         <div className="row"><Link className="btn" to={'/tema/'+voz.tema+'/test'}>Test del tema</Link><button className="btn ghost" onClick={()=>{setVoz(sinLectura);guardar(clave,sinLectura)}}>Quitar referencia local</button></div></div>}
       <details><summary>Traer el punto de lectura desde PROGRESO.md</summary><p>Opcional. Se leen el próximo punto y los identificadores de las tablas de intentos del tema activo. Las filas con señales de duda o ayuda se proponen para repetir. No se asignan aciertos ni errores. El texto completo no se guarda ni se envía al servidor. En un equipo compartido quita la referencia al acabar.</p>
       <input type="file" accept=".md,text/markdown" aria-label="Cargar PROGRESO.md" onChange={e=>{const f=e.target.files?.[0];if(f)void cargar(f);e.target.value=''}}/></details>
@@ -110,13 +114,16 @@ function Panel({fichas,cuenta}:{fichas:Ficha[];cuenta:string}){
     <p className="note">Cada fila cuenta preguntas dentro de su tema. Las referencias compartidas entre temas constituyen una sola pregunta en tu historial. Las cifras de test y supuesto por apartado excluyen reservas, ejercicios propios y claves sin confirmar.</p>
     {grupos.map(({t,filas,total})=><section className="panel sesion-ta" key={t.n}>
       <div className="fila" style={{border:0,padding:0}}><div><span className="ta-etiqueta">{tema(t.n)} · {t.boe} {t.sintesis?'· Síntesis':''}</span>
-      <b><Link to={'/tema/'+t.n}>{t.titulo}</Link></b><small>{total('reales')} históricas · {total('estrictas')} literales con clave definitiva · {total('seguras')} de {total('total')} retenidas</small></div>
+      <b><Link to={'/tema/'+t.n}>{t.titulo}</Link></b><small>{total('reales')} históricas · {total('estrictas')} literales cotejadas con clave definitiva · {total('seguras')} de {total('total')} retenidas</small></div>
       <Link className="btn ghost" to={'/tema/'+t.n+'/test'}>Test del tema</Link></div>
-      <details open={activo===String(t.n)} onToggle={e=>{if(e.currentTarget.open)setActivo(String(t.n));else if(activo===String(t.n))setActivo('')}}>
+      <details open={activo===String(t.n)} onToggle={e=>{if(e.target!==e.currentTarget)return;if(e.currentTarget.open)setActivo(String(t.n));else if(activo===String(t.n))setActivo('')}}>
         <summary>{filas.length} apartados · {filas[0]?.nombre} primero</summary>
         {filas.map(r=><div key={r.clave} className="fila">
           <div><b>{r.nombre}</b><small>Índice {decimal(r.valor)} · {r.s.test} test y {r.s.sup} supuesto III desde OEP 2022 · {r.s.reservas} reservas históricas</small>
-          <small>{r.s.reales} históricas vigentes · {r.s.leidas} vistas en voz · {r.s.aciertos}/{r.s.primeros} aciertos iniciales con letra · {r.s.fallos} fallos o blancos · {r.s.seguras} retenidas</small></div>
+          <small>{r.s.reales} históricas vigentes · {r.s.leidas} vistas en voz · {r.s.aciertos}/{r.s.primeros} aciertos iniciales con letra · {r.s.fallos} fallos o blancos · {r.s.seguras} retenidas</small>
+          {r.s.serie.length>0&&<details><summary>Histórico por convocatoria</summary>
+          {r.s.serie.map(([o,g])=><small key={o}>OEP {o} · {g.test} test · {g.supuesto} supuesto · {g.reserva} reservas · {g.otras} sin cotejo literal definitivo</small>)}
+          <small>Preguntas vigentes. Las reservas se cuentan aparte, cualquiera que sea su clave.</small></details>}</div>
           <div className="row"><label>Min <input key={r.minutos} type="number" min={5} max={1440} aria-label={'Minutos para '+r.nombre} defaultValue={r.minutos} onBlur={e=>{const v=+e.target.value;if(v>=5&&v<=1440&&Number.isInteger(v)&&r.minutos!==v){const s={...tiempos,[r.clave]:v};setTiempos(s);guardar(clave+':tiempos',s);}else e.target.value=String(r.minutos)}}/></label><button className="btn ghost" onClick={()=>preparar(r)}>Para ChatGPT</button><Link className="btn" to={url(r)}>Test</Link></div>
         </div>)}
       </details>

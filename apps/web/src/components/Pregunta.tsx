@@ -1,4 +1,6 @@
 import { useState } from 'react';
+import { datos } from '../lib/datos';
+import { useCarga } from '../lib/useCarga';
 import { Markdown } from './Markdown';
 import { useProgreso } from '../lib/progreso';
 import type { Clave, Letra, PreguntaVista } from '../lib/tipos';
@@ -62,6 +64,7 @@ export function Pregunta({ q, elegida, corregida, onElegir, cabecera, mostrarCon
         <div className="expl">
           {!q.ok ? <p><b>Pregunta anulada:</b> no puntúa.</p> : <p><b>Correcta: {q.ok})</b>{elegida ? (elegida === q.ok ? ' Has acertado.' : ` Marcaste ${elegida}).`) : ' La dejaste en blanco.'}</p>}
           {q.explicacion ? <Markdown texto={q.explicacion} /> : <p className="note">Justificación pendiente. Consulta la fuente antes de memorizar la respuesta.</p>}
+          {(q.clave==='oficial'||q.clave==='oficial-provisional'||q.anulada)&&<Plantilla id={q.identidad??q.id}/>}
           <BotonDuda q={{ ...q, id: q.identidad ?? q.id }} />
         </div>
       )}
@@ -70,6 +73,14 @@ export function Pregunta({ q, elegida, corregida, onElegir, cabecera, mostrarCon
 }
 
 /** Los enunciados son texto literal (pueden llevar código); solo se interpreta **negrita**. */
+function Plantilla({id}:{id:string}){
+  const fuentes=useCarga(()=>datos.fuentes(),[]);
+  const ref=fuentes?.claves[id]?.[0];
+  const doc=ref&&fuentes?.documentos[ref];
+  if(!doc)return <p className="meta">{id} · {fuentes===undefined?'Consultando fuente…':fuentes===null?'Fuente no disponible':'Sin cotejo directo en el registro de plantillas'}</p>;
+  return <p className="meta">{id} · <a target="_blank" rel="noopener noreferrer" href={doc.url}>Ver plantilla de origen</a></p>;
+}
+
 function Negritas({ texto }: { texto: string }) {
   return <>{texto.split(/\*\*([^*\s](?:[^*\n]*?[^*\s])?)\*\*/g).map((t, i) => (i % 2 ? <b key={i}>{t}</b> : t))}</>;
 }

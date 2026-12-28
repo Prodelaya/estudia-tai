@@ -175,8 +175,8 @@ Se completa con la etiqueta `meta viewport` y el enfoque **mobile first** (estil
 </html>
 ```
 
-- **DOCTYPE**: va **en la primera línea, antes del elemento raíz `html`** **[Salió 2025]**. En HTML5 es simplemente `<!DOCTYPE html>`, no distingue mayúsculas. Sin él, el navegador entra en **modo quirks** (compatibilidad con errores antiguos).
-- Solo puede ir precedido de comentarios, espacios o la marca BOM.
+- El **DOCTYPE** se coloca antes del elemento raíz `html` **[Salió 2025]**. Por convención suele ocupar la primera línea. En HTML5 es simplemente `<!DOCTYPE html>`, no distingue mayúsculas. Sin él, el navegador entra en **modo quirks** (compatibilidad con errores antiguos).
+- El [estándar HTML](https://html.spec.whatwg.org/multipage/syntax.html) permite una marca BOM inicial, espacios ASCII y comentarios antes de la declaración. Por ejemplo, un comentario en la primera línea seguido del DOCTYPE en la segunda es conforme.
 - **[Salió 2025, supuesto]** Estructura HTML5 válida → la que lleva `<!DOCTYPE html>`, `html`, `head` con `title` y `body`. Los distractores eran: sin DOCTYPE, `<html version="5">` con una etiqueta inventada `container`, y `<!HTML5>`.
 - `title` es el único elemento obligatorio dentro de `head` (salvo que el protocolo de transporte aporte el título).
 - **DOCTYPE de HTML 4.01 Strict** (para reconocerlo): `<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">`.
@@ -604,6 +604,8 @@ Precedencia de orígenes (de mayor a menor):
 **Herencia**: algunas propiedades pasan de padres a hijos (`color`, `font-*`, `line-height`, `text-align`, `visibility`, `list-style`). Otras no (`margin`, `padding`, `border`, `background`, `width`, `display`). Valores globales: `inherit`, `initial`, `unset`, `revert`, `revert-layer`.
 
 ### Modelo de caja, display y posicionamiento
+
+**Sombra de la caja.** En `box-shadow: inset 3px 4px 8px 2px #333` la sombra es interior. Los dos primeros valores desplazan en horizontal y vertical. El tercero difumina y el cuarto expande. Si se omite `inset` aparece por fuera. La sombra no reserva sitio ni modifica la anchura de la caja. `text-shadow` se aplica a los caracteres. [Referencia CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/box-shadow).
 
 Cada elemento es una caja: **contenido + `padding` (relleno) + `border` (borde) + `margin` (margen)**.
 
@@ -1256,6 +1258,8 @@ class Alumno extends Persona {
 - Otras funciones globales: `parseInt()`, `parseFloat()`, `isNaN()`, `encodeURIComponent()`, `setTimeout()`, `setInterval()`.
 
 ### Arrays y cadenas
+
+**Expresiones regulares.** En JavaScript `/^[A-Z]{2}[0-9]{3}$/.test("AB027")` da verdadero. Los anclajes exigen cubrir la entrada completa, los corchetes fijan el conjunto admitido y las llaves indican cuántas repeticiones se esperan. "AB27" falla por longitud y "XAB027" por el prefijo. Sin anclajes el segundo caso podría coincidir parcialmente. Con la bandera `i` se ignora la distinción de mayúsculas y minúsculas. [Guía de referencia](https://developer.mozilla.org/es/docs/Web/JavaScript/Guide/Regular_expressions).
 
 ```javascript
 const a = [3, 1, 2];

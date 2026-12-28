@@ -2691,7 +2691,7 @@
    "origen": null,
    "de": "t17-h-055",
    "texto": "reformulado",
-   "q": "Señale la diferencia correcta entre DELETE y TRUNCATE:",
+   "q": "En SQL Server con una columna IDENTITY, señale la diferencia correcta entre DELETE y TRUNCATE.",
    "ctx": null,
    "op": {
     "a": "TRUNCATE no admite WHERE y reinicia los contadores IDENTITY/AUTO_INCREMENT; DELETE admite WHERE.",
@@ -2703,7 +2703,7 @@
    "clave": "claude",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "TRUNCATE (DDL) vacía la tabla entera sin WHERE, reinicia la identidad y **no** dispara triggers DML. DELETE (DML) borra fila a fila, admite WHERE y sí dispara triggers.",
+   "explicacion": "En SQL Server, TRUNCATE (DDL) vacía la tabla entera sin WHERE, reinicia la identidad y **no** dispara triggers DML. DELETE (DML) borra fila a fila, admite WHERE y sí dispara triggers.",
    "epigrafe": "2. DDL: definición de datos",
    "dificultad": 2
   },
@@ -4758,7 +4758,7 @@
    "clave": "claude",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "Solo **SERIALIZABLE** evita lecturas sucias, no repetibles y fantasma. READ COMMITTED es el nivel por defecto en Oracle, SQL Server y PostgreSQL; REPEATABLE READ en MySQL InnoDB.",
+   "explicacion": "Solo **SERIALIZABLE** garantiza por el mínimo del estándar evitar lecturas sucias, no repetibles y fantasma. PostgreSQL ofrece protección adicional frente a fantasmas en REPEATABLE READ. READ COMMITTED es el nivel por defecto en Oracle, SQL Server y PostgreSQL; REPEATABLE READ en MySQL InnoDB.",
    "epigrafe": "10. Transacciones (TCL)",
    "dificultad": 2
   },

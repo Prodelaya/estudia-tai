@@ -837,7 +837,7 @@
    "origen": null,
    "de": null,
    "texto": "reformulado",
-   "q": "Según el Reglamento europeo de IA, un sistema de puntuación social de los ciudadanos por parte de las autoridades es:",
+   "q": "Una IA clasifica durante meses a personas por su comportamiento social y la puntuación causa un trato perjudicial en un contexto ajeno a aquel en que se obtuvieron los datos. Según el Reglamento europeo de IA, se trata de…",
    "ctx": null,
    "op": {
     "a": "Una práctica prohibida (riesgo inaceptable)",
@@ -849,7 +849,7 @@
    "clave": "claude",
    "anulada": false,
    "obsoleta": false,
-   "explicacion": "La **puntuación social** está en las **prácticas prohibidas** (artículo 5), aplicables desde el 2 de febrero de 2025. Es una trampa habitual confundirla con el alto riesgo.",
+   "explicacion": "La puntuación ciudadana con ese efecto perjudicial en un contexto ajeno encaja en las **prácticas prohibidas** (artículo 5.1.c), aplicables desde el 2 de febrero de 2025. Es una trampa habitual confundirla con el alto riesgo.",
    "epigrafe": "Uso responsable y riesgos",
    "dificultad": 2
   },
@@ -2800,7 +2800,7 @@
   {
    "id": "t34-c-029",
    "anverso": "Ejemplos de prácticas prohibidas",
-   "reverso": "Puntuación social, manipulación subliminal, emociones en el trabajo o la escuela, extracción masiva de caras, biometría remota en tiempo real (con excepciones).",
+   "reverso": "Puntuación social con los efectos del art. 5.1.c, manipulación subliminal perjudicial, emociones en el trabajo o la escuela, extracción masiva de caras, biometría remota en tiempo real (con excepciones).",
    "epigrafe": "Uso responsable y riesgos"
   },
   {

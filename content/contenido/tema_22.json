@@ -3814,7 +3814,7 @@
   {
    "id": "t22-c-040",
    "anverso": "CORS",
-   "reverso": "Configuración del servidor que indica qué orígenes pueden llamar a la API desde scripts (Access-Control-Allow-Origin).",
+   "reverso": "Indica al navegador a qué orígenes puede exponer la respuesta (Access-Control-Allow-Origin). La API comprueba los permisos por separado.",
    "epigrafe": "Seguridad en el desarrollo de aplicaciones"
   },
   {

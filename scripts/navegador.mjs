@@ -23,6 +23,7 @@ try {
  await p.getByText('Traer el punto de lectura',{exact:false}).first().click();
  await p.locator('input[type=file]').setInputFiles({name:'PROGRESO.md',mimeType:'text/markdown',buffer:Buffer.from('## Retomar aquí\nTema 21\n**Próximo punto.** Listas HTML\n| t21-h-001 | LI2025-b3-10 | HTML | con pista |')});
  await p.getByText('Listas HTML',{exact:true}).waitFor();
+ await p.getByText('Test de HTML',{exact:true}).waitFor();
  await p.getByText('Test del tema',{exact:true}).first().click();
  await p.getByText('Configura tu test').waitFor();
  await p.getByRole('combobox',{name:'Apartado',exact:true}).waitFor();

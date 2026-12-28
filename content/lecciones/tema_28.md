@@ -86,7 +86,7 @@ Definiciones según MAGERIT v3 (metodología del Ministerio, herramienta PILAR) 
 | Norma | Qué es |
 |---|---|
 | ENS, Real Decreto 311/2022 | Esquema Nacional de Seguridad. Obligatorio para el sector público y sus proveedores. Categorías BÁSICA, MEDIA y ALTA. Niveles BAJO, MEDIO y ALTO por dimensión |
-| RGPD (UE) 2016/679 y LOPDGDD 3/2018 | Protección de datos. Brechas a la AEPD en **72 horas** (art. 33 RGPD) |
+| RGPD (UE) 2016/679 y LOPDGDD 3/2018 | Protección de datos. El encargado avisa al responsable sin dilación indebida. Salvo riesgo improbable, el responsable notifica a la autoridad competente sin dilación indebida y, si es posible, dentro de **72 horas** desde que tiene constancia. Debe justificar retrasos. Si hay alto riesgo comunica además al afectado, con las excepciones del art. 34. [Arts. 33 y 34 RGPD](https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807) |
 | Directiva NIS2 (UE) 2022/2555 | Ciberseguridad de entidades esenciales e importantes. Sustituye a NIS1. Notificación: alerta temprana 24 h, notificación 72 h, informe final en un mes |
 | RD-ley 12/2018 y RD 43/2021 | Transposición de NIS1 en España. La ley que transpone NIS2 ha estado en tramitación; comprueba su estado antes del examen |
 | ISO/IEC 27001:2022 | Requisitos del SGSI, certificable. Anexo A con **93 controles** en 4 temas: organizacionales (37), personas (8), físicos (14) y tecnológicos (34) |

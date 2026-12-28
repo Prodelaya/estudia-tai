@@ -18,59 +18,59 @@
    "2. DDL: definición de datos"
   ],
   [
-   302,
+   304,
    "3. DML: modificación de datos"
   ],
   [
-   382,
+   384,
    "4. Consultas con SELECT"
   ],
   [
-   489,
+   491,
    "5. Agregados, GROUP BY y HAVING"
   ],
   [
-   583,
+   585,
    "6. Combinación de tablas (JOIN)"
   ],
   [
-   661,
+   663,
    "7. Subconsultas, CTE y funciones de ventana"
   ],
   [
-   772,
+   774,
    "8. Funciones escalares"
   ],
   [
-   829,
+   831,
    "9. DCL: seguridad y privilegios"
   ],
   [
-   894,
+   896,
    "10. Transacciones (TCL)"
   ],
   [
-   948,
+   950,
    "11. Procedimientos y funciones almacenadas"
   ],
   [
-   1100,
+   1102,
    "12. Disparadores (triggers)"
   ],
   [
-   1248,
+   1250,
    "13. Eventos"
   ],
   [
-   1299,
+   1301,
    "Trampas y respuestas desactualizadas"
   ],
   [
-   1327,
+   1329,
    "Práctica de examen y ampliación"
   ],
   [
-   1333,
+   1335,
    "Caso resuelto · Agregación y registros ausentes"
   ]
  ],

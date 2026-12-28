@@ -9,7 +9,7 @@ import { barajar } from '../lib/useCarga';
 import { nuevoId } from '../lib/cola';
 import type { ContenidoTema, Letra, PreguntaTema, PreguntaVista } from '../lib/tipos';
 
-const TIPOS = ['Todas','Históricas','Plantilla definitiva y literal','Nuevas','Variantes','Supuestos','Mixto'] as const;
+const TIPOS = ['Todas','Históricas','Literal con plantilla definitiva cotejada','Nuevas','Variantes','Supuestos','Mixto'] as const;
 type Tipo=typeof TIPOS[number];
 const cumple=(p:PreguntaTema,t:Tipo)=>t==='Históricas'?p.tipo==='historica':t===TIPOS[2]?estricta(p):t==='Nuevas'?p.tipo==='nueva':t==='Variantes'?p.tipo==='variante':t==='Supuestos'?esDeSupuesto(p):true;
 
@@ -53,7 +53,7 @@ export function TestTema({c}:{c:ContenidoTema}){
       <label>Corrección<select aria-label="Corrección" value={Number(inmediata)} onChange={e=>setInmediata(e.target.value==='1')}><option value={0}>Al final</option><option value={1}>Pregunta a pregunta</option></select></label>
     </div>
     <label className="chk"><input type="checkbox" checked={sinDudosas} onChange={e=>setSinDudosas(e.target.checked)}/> Excluir claves marcadas como dudosas</label>
-    <p className="note">{stats.reales} históricas vigentes · {stats.estrictas} con texto literal y clave definitiva · {stats.reservas} reservas. El modo mixto alterna históricas, nuevas y variantes disponibles.</p>
+    <p className="note">{stats.reales} históricas vigentes · {stats.estrictas} literales cotejadas con clave definitiva · {stats.reservas} reservas. El modo mixto alterna históricas, nuevas y variantes disponibles.</p>
     <div className="row"><button className="btn" disabled={!candidatas.length} onClick={empezar}>Empezar · {Math.min(n||Infinity,candidatas.length)} de {candidatas.length}</button>
     <button className="btn ghost" onClick={()=>{setTipo('Históricas');setEstado('Todas');setN(0);setSinDudosas(false);setInmediata(false)}}>Preparar todas las históricas</button></div>
     {!candidatas.length&&<p role="status">No hay preguntas con estos filtros. Prueba otro apartado o cambia el tipo.</p>}

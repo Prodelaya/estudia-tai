@@ -51,6 +51,8 @@ Un proyecto del Gobierno pasa por el Consejo de Ministros y se remite al Congres
 
 Es el intérprete supremo de la Constitución, independiente de los demás órganos constitucionales. Está fuera del Poder Judicial. El Rey nombra a **12** magistrados a propuesta del Congreso (4 por tres quintos), Senado (4 por tres quintos), Gobierno (2) y Consejo General del Poder Judicial (2). Deben ser juristas de reconocida competencia con **más de 15 años** de ejercicio profesional, entre las categorías del art. 159.2. Mandato de nueve años con renovación por tercios cada tres. El Pleno propone a uno de sus miembros como presidente y el Rey lo nombra por tres años.
 
+En los nombramientos a los que se aplica la reforma de paridad, cada órgano proponente debe incorporar al menos un 40 % de cada sexo en su propuesta. Localiza la regla en el [art. 16.1 LOTC](https://www.boe.es/buscar/act.php?id=BOE-A-1979-23709#a16) y comprueba el régimen transitorio de la LO 2/2024. El artículo 159 CE regula el reparto de los doce puestos.
+
 | Si el enunciado pide… | Vía | Quién y cuándo |
 |---|---|---|
 | Impugnar una ley directamente | Recurso de inconstitucionalidad | Presidente del Gobierno, Defensor, 50 diputados o 50 senadores. También órganos colegiados ejecutivos y asambleas autonómicas en los términos de la LOTC. Regla de 3 meses desde publicación, excepcionalmente 9 en la negociación del art. 33.2 LOTC |

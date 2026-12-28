@@ -9257,7 +9257,7 @@
   {
    "id": "t21-c-001",
    "anverso": "¿Dónde va el DOCTYPE en HTML5 y cómo se escribe?",
-   "reverso": "En la primera línea, antes de `<html>`: `<!DOCTYPE html>`. Sin él, el navegador entra en modo *quirks*.",
+   "reverso": "Antes de `<html>` se escribe `<!DOCTYPE html>`. Puede ir tras la marca BOM inicial, espacios ASCII y comentarios. Sin él, el navegador entra en modo *quirks*.",
    "epigrafe": "HTML"
   },
   {

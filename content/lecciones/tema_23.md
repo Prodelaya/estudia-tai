@@ -654,7 +654,7 @@ Git es un almacén de objetos direccionado por contenido. Cada objeto se identif
 | **commit** | Puntero a un tree raíz, a su commit o commits padre, autor, confirmador, fecha y mensaje |
 | **tag** (anotado) | Puntero a un objeto (normalmente un commit), con nombre, autor, fecha, mensaje y firma opcional |
 
-Además están las **referencias** (*refs*), que son punteros con nombre a un commit:
+Las **referencias** (*refs*) dan nombre a objetos de Git. Una rama apunta a un commit. Una etiqueta ligera puede referenciar directamente ese commit y una etiqueta anotada apunta primero a un objeto de tipo tag con metadatos. Compruébalo con `git cat-file -t` sobre cada nombre. [Referencias de Git](https://git-scm.com/book/en/v2/Git-Internals-Git-References).
 
 - Ramas: `.git/refs/heads/main`. Una rama es solo un puntero móvil al último commit.
 - Etiquetas: `.git/refs/tags/v1.0`.

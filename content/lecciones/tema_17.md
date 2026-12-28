@@ -235,7 +235,9 @@ Comparativa que siempre cae:
 | WHERE | Sí | No | No |
 | Dispara triggers DML | Sí | No | No |
 | ROLLBACK | Sí | No en Oracle y MySQL (commit implícito). Sí en SQL Server y PostgreSQL dentro de transacción | No en Oracle y MySQL |
-| Reinicia IDENTITY o AUTO_INCREMENT | No | Sí | Desaparece |
+| Efecto sobre el contador | Lo conserva | Depende del gestor | Desaparece la tabla |
+
+**Caso.** Una tabla recién creada generó 1, 2 y 3. En [SQL Server](https://learn.microsoft.com/es-es/sql/t-sql/statements/truncate-table-transact-sql) con IDENTITY(1,1), tras TRUNCATE el siguiente es 1. En [PostgreSQL](https://www.postgresql.org/docs/current/sql-truncate.html) con una secuencia propia de la columna es 4 por defecto (CONTINUE IDENTITY). Con RESTART IDENTITY vuelve a 1. DELETE admite una condición WHERE y conserva el contador en ambos gestores.
 
 - Para borrar los datos **sin borrar la definición** de la tabla: **DELETE** (o TRUNCATE) **[Salió 2022]**. DROP TABLE se lleva la estructura. REMOVE y ERASE no existen.
 - **DROP** elimina la estructura de la tabla junto con sus datos **[Salió 2024]**. No es DCL, no usa WHERE.
@@ -940,7 +942,7 @@ SET TRANSACTION ISOLATION LEVEL SERIALIZABLE;
 |---|---|---|---|
 | READ UNCOMMITTED | Posible | Posible | Posible |
 | READ COMMITTED | No | Posible | Posible |
-| REPEATABLE READ | No | No | Posible |
+| REPEATABLE READ | No | No | Posible según el estándar mínimo. [PostgreSQL](https://www.postgresql.org/docs/current/transaction-iso.html) también lo evita en este nivel |
 | SERIALIZABLE | No | No | No |
 
 Por defecto: READ COMMITTED en Oracle, SQL Server y PostgreSQL; REPEATABLE READ en MySQL InnoDB. Oracle solo implementa READ COMMITTED y SERIALIZABLE.

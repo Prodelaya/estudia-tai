@@ -1,5 +1,7 @@
 import type { ContenidoTema, Examen, ExamenIndice, PreguntaExamen, PreguntaTema, PreguntaVista, Tema } from './tipos';
 
+export interface Fuentes {documentos:Record<string,{url:string;sha256:string}>;claves:Record<string,[string,Letra|null]>}
+import type { Letra } from './tipos';
 const cache = new Map<string, Promise<unknown>>();
 
 function cargar<T>(ruta: string, como: 'json' | 'text' = 'json'): Promise<T | null> {
@@ -17,6 +19,7 @@ function cargar<T>(ruta: string, como: 'json' | 'text' = 'json'): Promise<T | nu
 const dos = (n: number) => String(n).padStart(2, '0');
 
 export const datos = {
+  fuentes: () => cargar<Fuentes>('fuentes.json'),
   temas: () => cargar<Tema[]>('temas.json').then(t => t ?? []),
   leccion: (n: number) => cargar<string>(`lecciones/tema_${dos(n)}.md`, 'text'),
   contenido: (n: number) => cargar<ContenidoTema>(`contenido/tema_${dos(n)}.json`),

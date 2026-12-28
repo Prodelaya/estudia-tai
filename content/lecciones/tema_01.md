@@ -71,9 +71,9 @@ Ha habido **cuatro** reformas, todas por el procedimiento ordinario del art. 167
 
 ### Reforma constitucional (Título X)
 
-- **Iniciativa (art. 166):** la de los apartados 1 y 2 del art. 87. Es decir, Gobierno, Congreso, Senado y Asambleas de las CCAA. **No cabe la iniciativa popular** (art. 87.3 la excluye).
+- **Iniciativa (art. 166):** la de los apartados 1 y 2 del art. 87. Es decir, Gobierno, Congreso, Senado y Asambleas de las CCAA. **No cabe la iniciativa popular** (el art. 166 remite a los apartados 1 y 2 del 87 y deja fuera el tercero).
 - **Procedimiento ordinario (art. 167):** mayoría de **tres quintos** de cada Cámara. Si no hay acuerdo, una Comisión mixta paritaria propone un texto. Si aún falla, basta mayoría absoluta del Senado y **dos tercios** del Congreso. Referéndum solo si lo pide **una décima parte** de los miembros de cualquier Cámara en los **15 días** siguientes.
-- **Procedimiento agravado (art. 168):** para revisión total o parcial que afecte al **Título preliminar, la Sección 1.ª del Capítulo II del Título I o el Título II**. Exige dos tercios de cada Cámara, disolución inmediata de las Cortes, ratificación por las nuevas Cámaras por dos tercios y **referéndum obligatorio**.
+- **Procedimiento agravado (art. 168):** para revisión total o parcial que afecte al **Título preliminar, la Sección 1.ª del Capítulo II del Título I o el Título II**. Exige dos tercios de cada Cámara, disolución inmediata de las Cortes, ratificación de la decisión por las nuevas Cámaras, estudio y aprobación del nuevo texto por dos tercios de cada Cámara y **referéndum obligatorio**.
 - **Límite temporal (art. 169):** no se puede iniciar la reforma en tiempo de guerra ni durante los estados del art. 116.
 
 ## Título Preliminar: principios
@@ -102,7 +102,7 @@ Son cuatro valores superiores, no cinco. Distractores típicos: "solidaridad", "
 - **9.2:** corresponde a los poderes públicos promover las condiciones para que la libertad y la igualdad sean **reales y efectivas**. Deben remover los obstáculos y facilitar la participación de todos en la vida política, económica, cultural y social.
 - **9.3:** "La Constitución garantiza **el principio de legalidad, la jerarquía normativa, la publicidad de las normas, la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, la seguridad jurídica, la responsabilidad y la interdicción de la arbitrariedad de los poderes públicos**." **[Salió 2025]**
 
-Memoriza los ocho principios del 9.3 en orden: legalidad, jerarquía, publicidad, irretroactividad (solo de lo sancionador desfavorable), seguridad jurídica, responsabilidad e interdicción de la arbitrariedad. Trampa habitual: "irretroactividad de todas las normas" o "de las disposiciones favorables".
+Agrupa las siete garantías del art. 9.3. La irretroactividad incluye dos supuestos, el de sanciones desfavorables y el de disposiciones restrictivas de derechos individuales. Una restricción puede entrar en la segunda categoría aunque carezca de carácter sancionador. Una sanción posterior más favorable queda fuera de esta prohibición.
 
 ### Jerarquía normativa (fuera del epígrafe actual)
 
@@ -258,7 +258,7 @@ Lo desarrolla la LO 3/1981. Se elige por mayoría de tres quintos de cada Cámar
 | 19 | Residencia y circulación |
 | 20.1.a | Libertad de expresión |
 | 20.1.d | Información veraz |
-| 20.5 | Secuestro de publicaciones sin resolución judicial |
+| 20.5 | Garantía de resolución judicial para secuestrar publicaciones. La suspensión de esta garantía requiere habilitación específica |
 | 21 | Reunión y manifestación |
 | 28.2 | Huelga |
 | 37.2 | Medidas de conflicto colectivo |
@@ -268,7 +268,7 @@ Ideas clave:
 - **El estado de alarma no permite suspender derechos.** Solo limitarlos.
 - **El art. 18.1 (honor, intimidad e imagen) nunca se puede suspender** **[Salió 2005]**.
 - Tampoco se suspenden la vida (15), la libertad ideológica (16), la tutela judicial (24), la asociación (22) ni la sindicación (28.1).
-- El 17.3 (información de derechos y asistencia de abogado al detenido) se mantiene en excepción. Solo cae en el estado de sitio.
+- El 17.3 (información de derechos y asistencia de abogado al detenido) se mantiene en excepción. En el estado de sitio se puede suspender si así se dispone en la declaración.
 
 ### Artículo 55.2: suspensión individual
 
@@ -300,7 +300,7 @@ Reglas comunes (art. 116.5 y 116.6):
 
 Supuestos según la LO 4/1981:
 
-- **Alarma:** catástrofes, crisis sanitarias (epidemias), paralización de servicios esenciales, desabastecimiento.
+- **Alarma:** catástrofes, crisis sanitarias (epidemias), desabastecimiento de productos de primera necesidad. La paralización de servicios públicos esenciales solo habilita la alarma si faltan las garantías de los arts. 28.2 y 37.2 CE y concurre además otro supuesto del [art. 4 de la LO 4/1981](https://www.boe.es/buscar/act.php?id=BOE-A-1981-12774#a4).
 - **Excepción:** grave alteración del libre ejercicio de derechos, del funcionamiento de las instituciones o de los servicios públicos esenciales.
 - **Sitio:** insurrección o acto de fuerza contra la soberanía, la integridad territorial o el ordenamiento constitucional.
 
