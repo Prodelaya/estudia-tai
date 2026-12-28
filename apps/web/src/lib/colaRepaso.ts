@@ -36,11 +36,12 @@ export function colaRepaso(
   for (const ex of carga.examenes) {
     for (const [parte, datosParte] of Object.entries(ex.partes)) {
       for (const q of datosParte.preguntas) {
-        const motivo = seleccionar(q.id, q);
+        const id = q.de ?? q.id;
+        const motivo = seleccionar(id, q);
         if (!motivo) continue;
         const propia = q.tema === null ? null : carga.temas.has(q.tema);
-        pendientes.set(q.id, {
-          ...desdeExamen(q, ex, parte), motivo, propia,
+        pendientes.set(id, {
+          ...desdeExamen(q, ex, parte), id, motivo, propia,
           etiqueta: `${nombreExamen(ex.anio, ex.id)} · ${nombres[parte] ?? parte} · ${q.reserva ? 'reserva ' : ''}${q.n}${q.tema === null ? ' · sin tema asignado' : ` · tema ${q.tema}${propia ? '' : ' · fuera de tus temas'}`}`,
         });
       }

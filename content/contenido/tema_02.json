@@ -49,7 +49,7 @@
     "d": "El Congreso de los Diputados, el Senado y el Consejo de Estado."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**A** · El Congreso de los Diputados y el Senado.\n\nEl art. 66.1 CE establece la composición bicameral. El Gobierno y el Tribunal Constitucional no integran las Cortes.",
@@ -131,7 +131,7 @@
     "d": "Los miembros de las Cortes Generales no estarán ligados por mandato imperativo."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**D** · Los miembros de las Cortes Generales no estarán ligados por mandato imperativo.\n\nEl voto es personal e indelegable y el mandato imperativo está prohibido.",
@@ -482,7 +482,7 @@
     "d": "cuatro años y se renovarán por terceras partes cada dos."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**B** · nueve años y se renovarán por terceras partes cada tres.\n\nUn tercio de doce es cuatro. El mandato individual es de nueve años.",
@@ -564,7 +564,7 @@
     "d": "Produce la suspensión cautelar solo si el Tribunal Constitucional la ratifica expresamente en el plazo de tres meses."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**C** · Produce la suspensión de la disposición o resolución recurrida; el Tribunal Constitucional deberá ratificarla o levantarla en un plazo no superior a cinco meses.\n\nLa impugnación por el Gobierno en ese cauce suspende la disposición o resolución autonómica y obliga al TC a pronunciarse sobre la suspensión.",

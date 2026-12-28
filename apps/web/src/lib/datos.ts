@@ -30,6 +30,7 @@ const FUENTE: Record<string, string> = { ej1: 'test', ej1_iv: 'test bloque IV', 
 export const nombreExamen = (anio: number, id: string) => {
   const practica = /^P2027_(\d+)$/.exec(id);
   if (practica) return `Práctica 2027 n.º ${practica[1]}`;
+  if (id.startsWith('Control_')) return 'Control inédito ' + id.slice(8);
   return id === 'LI_2025' ? 'Mayo 2026' : id === 'LI_2025ext' ? 'Extraordinario 2026' : `OEP ${anio}`;
 };
 
@@ -63,7 +64,7 @@ export function desdeExamen(q: PreguntaExamen, ex: Examen, parte: string): Pregu
   const p = ex.partes[parte];
   const clave = q.clave ?? q.fiab ?? p.fuente_clave ?? ex.fuente_clave;
   return {
-    id: q.id, tema: q.tema, q: q.q, op: q.op, ok: q.ok, anulada: q.anulada, obsoleta: q.obsoleta,
+    id: q.id, identidad: q.de ?? q.id, tema: q.tema, q: q.q, op: q.op, ok: q.ok, anulada: q.anulada, obsoleta: q.obsoleta,
     clave: q.dudosa ? 'claude-dudosa' : clave, ctx: parte === 'ej1' ? null : p.contexto || null, subctx: q.ctx2 ?? q.ctx ?? null,
     explicacion: q.nota_clave,
   };

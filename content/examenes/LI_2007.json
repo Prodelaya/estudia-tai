@@ -332,7 +332,7 @@
      "ok": "a",
      "anulada": false,
      "tema": null,
-     "obsoleta": false,
+     "obsoleta": true,
      "csv": null,
      "sim": 0
     },
@@ -2720,7 +2720,7 @@
      "ok": "d",
      "anulada": false,
      "tema": 13,
-     "obsoleta": false,
+     "obsoleta": true,
      "csv": 28,
      "sim": 0.8
     },

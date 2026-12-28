@@ -24,13 +24,13 @@ it('una copia obsoleta veta el id de examen sin borrar el fallo ni duplicar otra
   const resolver = (...preguntas: ContenidoTema['preguntas']) =>
     colaRepaso({ ...carga, contenidos: [{ ...tema, preguntas }] }, historial, {}, 2);
 
-  expect(original.obsoleta).toBe(false);
+  expect(original.obsoleta).toBe(true);
   expect(copia.obsoleta).toBe(true);
-  expect(resolver().map(p => p.id)).toEqual([id, otra]);
+  expect(resolver().map(p => p.id)).toEqual([otra]);
   const resultado = resolver(copia, vigente);
   expect(resultado.map(p => p.id)).toEqual([otra]);
   expect(resultado[0].explicacion).toBe(vigente.explicacion);
   expect(resolver({ ...copia, obsoleta: false }, copia).map(p => p.id)).toEqual([otra]);
   expect([...historial]).toEqual(antes);
-  expect(original.obsoleta).toBe(false);
+  expect(original.obsoleta).toBe(true);
 });

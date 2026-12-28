@@ -4,7 +4,7 @@
  "convocatoria": "Práctica con el formato de la convocatoria de 2026 · no es un examen oficial",
  "fuente_clave": "claude",
  "formato": "2027",
- "nota_formato": "Simulacro de práctica. Test: 80 + 5 preguntas reales de exámenes anteriores, repartidas según el peso estimado de cada tema con el programa de 2026 (las del tema 34, nuevo, son de Claude). Supuesto: caso nuevo escrito por Claude con preguntas de los bloques II y III; el BOE no fija el reparto entre bloques.",
+ "nota_formato": "Práctica mixta con preguntas reutilizadas y ejercicios propios. El reparto II + III es una hipótesis didáctica.",
  "partes": {
   "ej1": {
    "titulo": "Primera parte (test)",
@@ -64,7 +64,7 @@
      "anulada": false,
      "tema": 1,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-I-II-01",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 1.*\n\n**c)** Art. 21: el derecho de reunión pacífica y sin armas **no necesita autorización previa**; en lugares de tránsito público y manifestaciones se da **comunicación previa** a la autoridad, que solo puede prohibirlas por razones fundadas de alteración del orden público con peligro para personas o bienes. **d)** es falsa porque sí hay que comunicar en esos casos."
     },
@@ -102,7 +102,7 @@
      "anulada": false,
      "tema": 2,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-04",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 4.*"
     },
@@ -121,7 +121,7 @@
      "anulada": false,
      "tema": 3,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-I-II-05",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 5.*"
     },
@@ -202,42 +202,40 @@
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 11.*"
     },
     {
-     "id": "P2027_3-ej1-11",
+     "id": "P2027_3-ej1-11-v2",
      "n": 11,
      "reserva": false,
-     "q": "Indique la respuesta correcta sobre la vigencia que tienen los certificados electrónicos reconocidos incorporados al documento nacional de identidad, según la legislación vigente:",
+     "q": "¿Qué credencial del DNIe se utiliza para acreditar la identidad al iniciar una sesión electrónica?",
      "op": {
-      "a": "No podrá ser superior a tres años.",
-      "b": "No podrá ser superior a cuatro años.",
-      "c": "No podrá ser superior a cinco años.",
-      "d": "No podrá ser superior a seis años."
+      "a": "El certificado de firma del fabricante",
+      "b": "El certificado de autenticación",
+      "c": "Un sello de tiempo",
+      "d": "La clave pública de la autoridad raíz"
      },
-     "ok": "c",
+     "ok": "b",
      "anulada": false,
      "tema": 6,
      "obsoleta": false,
-     "clave": "oficial-provisional",
-     "de": "LI2024-ej1-13",
-     "nota_clave": "*Pregunta real: OEP 2024, n.º 13.*"
+     "clave": "practica",
+     "nota_clave": "La autenticación identifica al titular. La firma permite firmar un documento."
     },
     {
-     "id": "P2027_3-ej1-12",
+     "id": "P2027_3-ej1-12-v2",
      "n": 12,
      "reserva": false,
-     "q": "Según el Real Decreto 414/2015, por el que se modifica el RD 1553/2005, por el que se regula la expedición del DNI y sus certificados de firma electrónica, en relación con la vigencia de los certificados electrónicos reconocidos incorporados al DNI electrónico:",
+     "q": "¿Qué sucede al verificar una firma de un documento si se altera después uno de los bytes firmados?",
      "op": {
-      "a": "Es de 30 meses.",
-      "b": "No podrá ser superior a 4 años.",
-      "c": "No podrá ser superior a 5 años.",
-      "d": "Es de 2 años."
+      "a": "Se renueva el certificado",
+      "b": "La firma se actualiza automáticamente",
+      "c": "Falla la comprobación de integridad",
+      "d": "Solo cambia la fecha"
      },
      "ok": "c",
      "anulada": false,
      "tema": 6,
      "obsoleta": false,
-     "clave": "oficial",
-     "de": "LI2016-ej1-I-II-17",
-     "nota_clave": "*Pregunta real: OEP 2016, n.º 17.*"
+     "clave": "practica",
+     "nota_clave": "La verificación vincula la firma con el contenido firmado."
     },
     {
      "id": "P2027_3-ej1-13",
@@ -330,7 +328,7 @@
      "anulada": false,
      "tema": 10,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-20",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 20.*\n\nUn número hexadecimal solo admite **0–9 y A–F**. **ACCEDA** solo usa A, C, D y E (c).\n\n- a) EBOCA lleva una O, que no es un cero.\n- b) BECADAS lleva una S.\n- d) CEGADA lleva una G."
     },
@@ -425,7 +423,7 @@
      "anulada": false,
      "tema": 12,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-23",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 23.*\n\nEn un árbol **2-3-4** cada nodo interno tiene **2, 3 o 4 hijos** (2-nodo con 1 clave, 3-nodo con 2 claves, 4-nodo con 3 claves). Es un árbol B de orden 4.\n\n- a) Falsa: no es binario, así que no cumple las propiedades del ABB tal cual (las generaliza).\n- b) Falsa: **todas las hojas están al mismo nivel**; es un árbol perfectamente equilibrado.\n- d) Falsa según la clave: en la inserción descendente del 2-3-4 los 4-nodos se dividen al bajar, **de la raíz hacia las hojas**."
     },
@@ -444,7 +442,7 @@
      "anulada": false,
      "tema": 12,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-I-II-32",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 32.*\n\nPila y lista son TAD **lineales con orden** (posición o llegada). El **mapa** guarda pares clave-valor y se accede por clave, sin orden definido entre elementos: es la clave oficial.\n\nOjo: **diccionario y mapa son prácticamente sinónimos** (Java `Map`, Python `dict`), así que la c) también podría defenderse. La pregunta es ambigua; en el examen marca la oficial (d). Ver discrepancias."
     },
@@ -463,7 +461,7 @@
      "anulada": false,
      "tema": 12,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-25",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 25.*\n\nLa d) es la incorrecta porque invierte los papeles: en Java el **TAD se especifica con una interface** y la **estructura de datos es la class** que la implementa (por ejemplo, `List` es la interfaz y `ArrayList` la clase).\n\nLas otras tres son ciertas: el TAD se define por una especificación independiente de la representación, encapsula lógica y puede escribirse en lenguaje natural, pseudocódigo o un lenguaje de programación."
     },
@@ -501,7 +499,7 @@
      "anulada": false,
      "tema": 13,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-R05",
      "nota_clave": "*Pregunta real: OEP 2024, reserva n.º 5.*\n\n**c)** **SwiftUI** (2019) es el framework declarativo de interfaz de Apple para **todas** sus plataformas: iOS, iPadOS, macOS, watchOS, tvOS y visionOS.\n\n- a) Falsa: Xcode sirve para desarrollar para todas las plataformas Apple, no solo iOS.\n- b) Falsa: **Xcode Cloud** existe desde 2022 (CI/CD de Apple en la nube).\n- d) Falsa: el iOS SDK es para iOS; cada plataforma tiene su propio SDK (macOS SDK, watchOS SDK...)."
     },
@@ -520,7 +518,7 @@
      "anulada": false,
      "tema": 13,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-I-II-39",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 39.*\n\n**b)** El **nombre del fichero NO está en el inodo**: está en la **entrada de directorio**, que asocia nombre y número de inodo. Por eso un fichero puede tener varios nombres (enlaces duros).\n\n- a) El propietario (UID) sí está en el inodo.\n- c) El tipo de fichero sí está.\n- d) Los permisos sí están."
     },
@@ -558,7 +556,7 @@
      "anulada": false,
      "tema": 14,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-III-07",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 57.*\n\n**c)** Atomicidad, consistencia, **aislamiento** y **persistencia** (persistencia es otra forma de traducir la D de *Durability*). Los distractores meten «cohesión» (diseño de software), «polimorfismo», «encapsulación» y «herencia» (orientación a objetos)."
     },
@@ -748,7 +746,7 @@
      "anulada": false,
      "tema": 17,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-III-21",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 71.*\n\nUna columna nueva cambia la estructura: **`ALTER TABLE tabla ADD columna tipo`**. `add column` no es una sentencia por sí sola (es una cláusula dentro de ALTER TABLE); `insert column` y `modify table` no existen."
     },
@@ -843,7 +841,7 @@
      "anulada": false,
      "tema": 18,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-41",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 41.*\n\nEs falsa la que dice que UML muestra **únicamente** el modelado estático: UML modela estructura (clases, componentes...) **y** comportamiento (casos de uso, actividad, secuencia, estados).\n\nLas otras son ciertas: lenguaje gráfico para especificar, visualizar, construir y documentar; independiente de metodología y lenguaje; basado en la orientación a objetos."
     },
@@ -976,7 +974,7 @@
      "anulada": false,
      "tema": 21,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-III-44",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 94.*\n\n**d)** `<base target=\"_blank\">` fija el destino por defecto de todos los enlaces: nueva ventana o pestaña. `_self` es el mismo marco (valor por defecto), `_parent` el marco padre y `_top` la ventana completa."
     },
@@ -1014,7 +1012,7 @@
      "anulada": false,
      "tema": 22,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-50",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 50.*\n\n**b)** El RD 1112/2018 fija **veinte días hábiles** para responder a solicitudes de información accesible y quejas.\n\nLas demás opciones cambian el número (diez) o el tipo de días (naturales)."
     },
@@ -1128,7 +1126,7 @@
      "anulada": false,
      "tema": 24,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-I-II-42",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 42.*\n\n**b)** Cada dígito octal es u, g, o y se suma r=4, w=2, x=1: **7** = rwx (total al dueño), **5** = r-x (lectura y ejecución al grupo), **4** = r-- (lectura al resto). a) intercambia propietario y grupo; c) intercambia grupo y otros; d) lee el número al revés."
     },
@@ -1185,7 +1183,7 @@
      "anulada": false,
      "tema": 26,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-I-II-17",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 17.*"
     },
@@ -1228,23 +1226,22 @@
      "nota_clave": "*Pregunta real: OEP 2022, n.º 67.*"
     },
     {
-     "id": "P2027_3-ej1-65",
+     "id": "P2027_3-ej1-65-v2",
      "n": 65,
      "reserva": false,
-     "q": "Según la Ley 59/2003, de firma electrónica, los certificados electrónicos de personas jurídicas:",
+     "q": "¿Qué servicio permite consultar en línea el estado de revocación de un certificado?",
      "op": {
-      "a": "Pueden afectar al régimen de representación orgánica o voluntaria regulado por la legislación civil o mercantil aplicable a cada persona jurídica.",
-      "b": "Siempre deben incluir una identificación de persona física.",
-      "c": "No pueden incluir límites de uso por cuantía.",
-      "d": "No pueden incluir límites de uso por materia."
+      "a": "SMTP",
+      "b": "NTP",
+      "c": "DHCP",
+      "d": "OCSP"
      },
-     "ok": "b",
+     "ok": "d",
      "anulada": false,
      "tema": 28,
      "obsoleta": false,
-     "clave": "oficial",
-     "de": "LI2008-ej1-I-II-09",
-     "nota_clave": "*Pregunta real: OEP 2008, n.º 9.*\n\n**b)** Según la **Ley 59/2003** (art. 7), los certificados de personas jurídicas debían incluir la identificación de la **persona física** que custodia los datos de creación de firma.\n\n- a) Falso: la ley decía expresamente que **no** afectan al régimen de representación orgánica o voluntaria.\n- c) y d) Falso: sí podían incluir límites de uso por cuantía o materia.\n\n**Obsoleta:** la Ley 59/2003 fue derogada por la **Ley 6/2020**, de servicios electrónicos de confianza, y el marco es el Reglamento eIDAS, que separa la firma (personas físicas) del **sello electrónico** (personas jurídicas)."
+     "clave": "practica",
+     "nota_clave": "El servicio OCSP responde sobre el estado de un certificado."
     },
     {
      "id": "P2027_3-ej1-66",
@@ -1299,7 +1296,7 @@
      "anulada": false,
      "tema": 29,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-71",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 71.*\n\n**b) Bluetooth LE** no es LPWAN: es una tecnología de **área personal (WPAN)** y corto alcance (decenas de metros).\n\nLas LPWAN (*Low Power Wide Area Network*) combinan bajo consumo y **kilómetros** de alcance: **LoRaWAN** y **Sigfox** (espectro sin licencia, 868 MHz en Europa) y **NB-IoT** (3GPP, espectro con licencia de la red móvil)."
     },
@@ -1413,7 +1410,7 @@
      "anulada": false,
      "tema": 30,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-73",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 73.*\n\n**d)** **ICMP** pertenece a la **capa de Internet** junto con IP. a) TCP/IP (RFC 1122) tiene **cuatro** capas y **no** tiene capa de sesión; b) TCP y UDP son de **transporte**; c) Telnet es de **aplicación** (en TCP/IP no hay capa de sesión)."
     },
@@ -1508,7 +1505,7 @@
      "anulada": false,
      "tema": 33,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-R03",
      "nota_clave": "*Pregunta real: OEP 2024, reserva n.º 3.*"
     },

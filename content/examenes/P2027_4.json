@@ -4,7 +4,7 @@
  "convocatoria": "Práctica con el formato de la convocatoria de 2026 · no es un examen oficial",
  "fuente_clave": "claude",
  "formato": "2027",
- "nota_formato": "Simulacro de práctica. Test: 80 + 5 preguntas reales de exámenes anteriores, repartidas según el peso estimado de cada tema con el programa de 2026 (las del tema 34, nuevo, son de Claude). Supuesto: caso nuevo escrito por Claude con preguntas de los bloques II y III; el BOE no fija el reparto entre bloques.",
+ "nota_formato": "Práctica mixta con preguntas reutilizadas y ejercicios propios. El reparto II + III es una hipótesis didáctica.",
  "partes": {
   "ej1": {
    "titulo": "Primera parte (test)",
@@ -45,7 +45,7 @@
      "anulada": false,
      "tema": 1,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-03",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 3.*\n\n**a)** es la incorrecta: el art. 62.c dice solo «Convocar a referéndum en los casos previstos en la Constitución», sin «previa autorización de las Cortes Generales» (en el referéndum consultivo del art. 92 la autorización previa es del **Congreso** y la propuesta del Presidente del Gobierno). Las demás son literales del art. 62.b, d y e."
     },
@@ -202,23 +202,22 @@
      "nota_clave": "*Pregunta real: OEP 2022, n.º 10.*"
     },
     {
-     "id": "P2027_4-ej1-11",
+     "id": "P2027_4-ej1-11-v2",
      "n": 11,
      "reserva": false,
-     "q": "La ley 59/2003, de firma electrónica, establece en el artículo 32 la cuantía para las sanciones a aplicar por la comisión de infracciones, siendo las cuantías a aplicar:",
+     "q": "En un trámite electrónico, ¿qué acredita principalmente un sello cualificado de tiempo?",
      "op": {
-      "a": "Infracciones leves: hasta 3.000 euros, graves: de 3.001 a 150.000 euros, muy graves: de 150.001 a 600.000 euros.",
-      "b": "Infracciones leves: hasta 30.000 euros, graves: de 30.001 a 150.000 euros, muy graves: de 150.001 a 600.000 euros.",
-      "c": "Infracciones leves: hasta 30.000 euros, graves: de 30.001 a 300.000 euros, muy graves: de 300.001 a 600.000 euros.",
-      "d": "Infracciones leves: hasta 60.000 euros, graves: de 60.001 a 300.000 euros, muy graves: de 300.001 a 600.000 euros."
+      "a": "La existencia de los datos en un instante con garantías de integridad",
+      "b": "La representación de otra persona",
+      "c": "La solvencia del titular",
+      "d": "La nacionalidad del firmante"
      },
-     "ok": "b",
+     "ok": "a",
      "anulada": false,
      "tema": 6,
      "obsoleta": false,
-     "clave": "oficial",
-     "de": "LI2016-ej1-I-II-14",
-     "nota_clave": "*Pregunta real: OEP 2016, n.º 14.*"
+     "clave": "practica",
+     "nota_clave": "El sello vincula datos y momento temporal, según los artículos 41 y 42 de eIDAS."
     },
     {
      "id": "P2027_4-ej1-12",
@@ -273,7 +272,7 @@
      "anulada": false,
      "tema": 8,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-I-II-19",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 19.*"
     },
@@ -311,7 +310,7 @@
      "anulada": false,
      "tema": 9,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-11",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 11.*"
     },
@@ -482,7 +481,7 @@
      "anulada": false,
      "tema": 13,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-I-II-43",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 43.*\n\n**a)** **Selfish Round Robin** usa **dos colas**: una de procesos nuevos y otra de aceptados. La prioridad de los nuevos crece más deprisa que la de los aceptados; cuando un nuevo la iguala, pasa a la cola RR.\n\n- b) 32 colas de prioridad (0 a 31) describe el planificador de **Windows**.\n- c) y d) Describen variantes de quantum dinámico, no SRR."
     },
@@ -501,7 +500,7 @@
      "anulada": false,
      "tema": 13,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-55",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 55.*\n\n**d)** Los **hilos** (threads) permiten que un mismo proceso ejecute varias tareas concurrentes. Comparten código, datos, montículo y ficheros; cada hilo tiene su pila, registros y contador de programa.\n\n- a) La segmentación divide la memoria en segmentos lógicos (código, datos, pila).\n- b) La paginación divide la memoria en páginas de tamaño fijo.\n- c) El *prepaging* (prepaginación) carga páginas por adelantado.\n\nLas tres son técnicas de **memoria**, no de concurrencia."
     },
@@ -672,7 +671,7 @@
      "anulada": false,
      "tema": 15,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-III-05",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 55.*\n\n**d)** Es FALSA: el modelo conceptual **no** representa la estructura física; eso es tarea del modelo físico.\n\na), b) y c) son ciertas: representa la visión estática del dominio, ayuda a recoger las necesidades del usuario y representa toda la información que tratará el sistema."
     },
@@ -710,7 +709,7 @@
      "anulada": false,
      "tema": 16,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-34",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 34.*\n\nCon a=1, b=2, c=3, d=1: a) `(false or true)` and `(false or false)` → **false**. b) `(false or false)` → **false**. c) `Not(1==3)` = true y `3>2` = true → **true**. d) `Not(1>=1)` = false → **false**."
     },
@@ -862,7 +861,7 @@
      "anulada": false,
      "tema": 19,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-45",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 45.*\n\nEn JPA una **entidad** suele mapear una **tabla** y cada instancia, una **fila**.\n\n- JPA es una especificación: **necesita un proveedor** (Hibernate, EclipseLink).\n- Su lenguaje de consultas es **JPQL**, no «JPSQL».\n- Sí admite relaciones uno a muchos (`@OneToMany`)."
     },
@@ -919,7 +918,7 @@
      "anulada": false,
      "tema": 20,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-III-40",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 90.*\n\n**c)** **Apache Axis2** es un motor (*core engine*) de servicios web SOAP y REST, sucesor de Apache Axis, con implementaciones en Java y C.\n\n- a) No es una base de datos NoSQL.\n- b) No es un motor de búsqueda (sería Lucene/Solr).\n- d) Automatizar compilación y despliegue es Ant, Maven o Gradle."
     },
@@ -962,23 +961,22 @@
      "nota_clave": "*Pregunta real: OEP 2017, n.º 64.*\n\n**b)** `count()` devuelve el número de elementos (mostraría 3). `strlen` (sin guion) es para cadenas; `size()` y `length()` no existen en PHP."
     },
     {
-     "id": "P2027_4-ej1-51",
+     "id": "P2027_4-ej1-51-v2",
      "n": 51,
      "reserva": false,
-     "q": "Uno de los valores posibles que puede tener el atributo keytype de la etiqueta keygen en HTML5 es:",
+     "q": "¿Qué atributo de HTML asocia explícitamente un elemento label con el id de su control?",
      "op": {
-      "a": "handshake",
-      "b": "ltr",
-      "c": "ec",
-      "d": "down"
+      "a": "form",
+      "b": "for",
+      "c": "name",
+      "d": "list"
      },
-     "ok": "c",
+     "ok": "b",
      "anulada": false,
      "tema": 21,
      "obsoleta": false,
-     "clave": "oficial",
-     "de": "LI2016-ej1-III-40",
-     "nota_clave": "*Pregunta real: OEP 2016, n.º 90.*\n\n**c)** `keytype` admitía `rsa` (por defecto), `dsa` y `ec` (curva elíptica). `ltr` es un valor de `dir`. **Obsoleta:** `keygen` se eliminó de la especificación HTML (2017-2018) y de los navegadores; hoy se usa la Web Crypto API."
+     "clave": "practica",
+     "nota_clave": "El valor de for coincide con el id del control etiquetable."
     },
     {
      "id": "P2027_4-ej1-52",
@@ -1052,7 +1050,7 @@
      "anulada": false,
      "tema": 23,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-54",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 54.*\n\n**b)** Es la definición de Métrica v3 de **pruebas de integración**: componentes o subsistemas que interactúan correctamente **a través de sus interfaces, internas y externas**.\n\n- a) Las unitarias verifican cada componente **individualmente**.\n- c) Las del sistema prueban el **sistema completo** y su relación con otros sistemas.\n- d) Las pruebas de migración (carga inicial de datos) no responden a esa definición."
     },
@@ -1090,7 +1088,7 @@
      "anulada": false,
      "tema": 24,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-56",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 56.*\n\n**a)** `sfc /scannow` (*System File Checker*) examina los ficheros protegidos del sistema y **sustituye los dañados por una copia en caché**. Reparar el entorno de arranque (b) es tarea de `bootrec`/`bcdedit`; la directiva SAN (c) es de `diskpart san`; analizar servidores con una directiva SCW (d) es de `scwcmd`."
     },
@@ -1166,7 +1164,7 @@
      "anulada": false,
      "tema": 25,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-61",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 61.*"
     },
@@ -1413,7 +1411,7 @@
      "anulada": false,
      "tema": 30,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-74",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 74.*\n\n**b)** es la INCORRECTA: con 255.255.255.192 (/26, bloques de 64) .71 cae en la subred **.64** (.64-.127) y .133 en la **.128** (.128-.191): **no** están en la misma red. Las demás son ciertas: 172.16.52.63 es clase B (a), la máscara por defecto de la A es 255.0.0.0 (c) y una clase C admite 254 hosts (d)."
     },
@@ -1470,7 +1468,7 @@
      "anulada": false,
      "tema": 32,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-80",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 80.*"
     },
@@ -1527,7 +1525,7 @@
      "anulada": false,
      "tema": 33,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-59",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 59.*"
     },
@@ -1622,7 +1620,7 @@
      "anulada": false,
      "tema": 11,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-I-II-31",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 31.*\n\nLas tres primeras son ciertas, así que la respuesta es d). Los SSD tienen más ancho de banda y menos latencia que los HDD (a), son más caros por GB (b) y se basan en memoria flash **no volátil** (c)."
     }

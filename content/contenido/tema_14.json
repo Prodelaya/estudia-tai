@@ -121,7 +121,7 @@
    "de": null,
    "texto": "literal",
    "q": "Se espera un alto volumen de concurrencia en el sistema. ¿Qué nivel de aislamiento de base de datos debería configurar para que no se produzcan lecturas sucias ni lecturas no repetibles, pero sí lecturas fantasmas?",
-   "ctx": null,
+   "ctx": "El organismo en el que usted presta servicios es el órgano competente para la concesión de unas becas para personas opositoras y,\npor tanto, ha surgido la necesidad de desarrollar un sistema de información que cubra todas las fases que se producen en la concesión\nde las becas.\nA continuación, se expone parte del modelo de datos del sistema, donde los atributos señalados en negrita son claves primarias y los\nseñalados en cursiva, claves foráneas:\nEl sistema, en su parte frontend, permitirá la firma y presentación de solicitudes, subsanaciones y alegaciones por parte de los\ninteresados una vez se autentiquen. También permitirá la descarga de los distintos listados que se publiquen por parte de los empleados\npúblicos del organismo que tramita estas becas.\nPor otra parte, el backend dará el servicio necesario al frontend y, además, permitirá a los empleados públicos del organismo, desde\nuna aplicación de gestión, visualizar la información y documentación de las solicitudes, subsanaciones y alegaciones presentadas, así\ncomo la publicación de los listados mencionados anteriormente.\nPara el desarrollo del frontend se utilizará un framework de desarrollo web con JavaScript, HTML5 y CSS3, mientras que el backend\npodrá desarrollarse con .NET o Java, dependiendo de la experiencia y conocimientos de los desarrolladores del organismo.\nTambién se ha decidido usar GitHub (plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de\nversiones Git) para poder compartir el trabajo entre los desarrolladores en la cual se puede almacenar, compartir y trabajar de forma\nconjunta en el código. De esta forma se permite seguir y administrar los cambios en el código a lo largo del tiempo.\nAdicionalmente, se utilizará un gestor documental para la gestión de la documentación aportada en cada uno de los trámites por los\ninteresados, así como los respectivos servicios del Catálogo de Servicios de Administración Digital que puedan reutilizarse.\n\n[[img:OEP2024_A_supuesto_I_p08.png]]\nInteresado, CuerpoBecado y Estado se relacionan individualmente con SolicitudBeca. Cada una de esas tres entidades tiene una barra de unidad y el extremo SolicitudBeca lleva un círculo y pata de cuervo. FicheroAdjunto tiene clave primaria IdFicheroAdjunto y clave externa IdSolicitudBeca. En la unión de ambas tablas hay una barra de unidad junto a SolicitudBeca y un círculo y pata de cuervo junto a FicheroAdjunto. Las claves primarias son bigint. Codigo y Denominacion de CuerpoBecado son varchar(10) y varchar(100). En el lado de SolicitudBeca constan las claves externas IdInteresado, IdCuerpoBecado e IdEstado y el entero AñoConvocatoria. DocumentoIdentidad de Interesado es varchar(9).\n",
    "op": {
     "a": "Serializable.",
     "b": "Read committed.",
@@ -481,7 +481,7 @@
     "d": "MariaDB."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c) Zope** (clave oficial provisional). Zope es un servidor de aplicaciones en Python cuya base de datos, **ZODB** (*Zope Object Database*), almacena objetos Python de forma nativa. MySQL, SQLite y MariaDB son relacionales.",
@@ -508,7 +508,7 @@
     "d": "CouchDB."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a) PostgreSQL** (clave oficial provisional). Es un SGBD relacional (objeto-relacional) libre. **Datawarehouse** es un concepto (almacén de datos), no un producto concreto, y **CouchDB** es NoSQL documental. **Snowflake** se refería probablemente al esquema en copo de nieve; el producto Snowflake es un almacén de datos en la nube que habla SQL, pero se presenta como plataforma analítica, no como «el» gestor relacional que pide la pregunta.",
@@ -535,7 +535,7 @@
     "d": "Atomicidad, encapsulación, herencia y persistencia."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** Atomicidad, consistencia, **aislamiento** y **persistencia** (persistencia es otra forma de traducir la D de *Durability*). Los distractores meten «cohesión» (diseño de software), «polimorfismo», «encapsulación» y «herencia» (orientación a objetos).",
@@ -562,7 +562,7 @@
     "d": "Conceptual."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c) Sintáctico** (clave oficial provisional). La arquitectura ANSI/X3/SPARC define tres niveles de abstracción: **interno**, **conceptual** y **externo**. «Sintáctico» no existe.",
@@ -995,7 +995,7 @@
     "d": "Las bases de datos relacionales utilizan un método simple de clave-valor para almacenar datos."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** (clave oficial provisional). Es la incorrecta: los SGBD relacionales guardan los datos en **tablas** (relaciones) de filas y columnas, con claves y restricciones. El «método simple de clave-valor» describe a las bases de datos NoSQL **clave-valor** (Redis, DynamoDB). Las definiciones de clave primaria, dominio y superclave son correctas (la superclave no tiene por qué ser mínima; la candidata sí).",
@@ -1023,7 +1023,7 @@
     "d": "HBase."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c) JanusGraph** (clave oficial provisional). Es una base de datos de **grafos** distribuida, de la Linux Foundation, que usa Gremlin (Apache TinkerPop). DynamoDB es clave-valor/documental, CouchDB documental y HBase columnar sobre HDFS.",
@@ -1051,7 +1051,7 @@
     "d": "Clave compuesta."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c) Clave foránea** (clave ajena) (clave oficial provisional). Es la columna o grupo de columnas cuyos valores coinciden con la clave primaria de otra tabla. «Clave primaria externa» y «clave referencia» no son términos estándar, y una **clave compuesta** es la formada por varias columnas, sea primaria o no.",
@@ -1079,7 +1079,7 @@
     "d": "Serializable protege contra la lectura sucia y la lectura fantasma, pero no contra la lectura no repetible."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** (clave oficial provisional). REPEATABLE READ evita lecturas sucias y no repetibles, pero **no** fantasmas. Las demás fallan: READ UNCOMMITTED **no** protege ni contra las sucias (b); READ COMMITTED **sí** protege contra las sucias (c); y SERIALIZABLE protege contra **todas**, también la no repetible (d).",

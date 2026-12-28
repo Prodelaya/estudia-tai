@@ -21,7 +21,7 @@
     "d": "Su dirección de correo electrónico."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**A** · Los prestadores de servicios de intermediación que presten colaboración con la entidad.\n\nEl acceso gratuito y permanente identifica al prestador. No exige enumerar sus colaboradores.",
@@ -130,7 +130,7 @@
     "d": "Nivel 1, nivel 2 y nivel 3."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**C** · Bajo, sustancial y alto.\n\nArt. 8. Bajo, sustancial y alto califican identificación. Avanzada y cualificada se utilizan en firma y sello.",
@@ -590,7 +590,7 @@
     "d": "La ciberseguridad."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**B** · El eLearning y la Universidad Digital.\n\nCompetencias y derechos son ejes. eLearning y Universidad Digital no es el título de uno de los doce.",

@@ -4,10 +4,10 @@
  "convocatoria": "OEP 2025 · examen del 23/05/2026 · modelo A (plantilla definitiva)",
  "fuente_clave": "oficial",
  "fuente": {
-  "cuestionario": "INAP: cuestionario modelo A (OEP 2025, 23/05/2026)",
+  "cuestionario": "https://sede.inap.gob.es/sites/sede/files/public/2026-05/Cuestionario%20TAI-L-ModeloA.pdf",
   "plantilla": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PlantillarespuestasDefTAI-L-A_G4WN8WY1M8_154AB89SD658.pdf",
-  "modelo": "A",
-  "version_plantilla": "definitiva"
+  "version_plantilla": "definitiva",
+  "modelo": "A"
  },
  "partes": {
   "ej1": {
@@ -1545,12 +1545,19 @@
      "csv": 85,
      "sim": 0.67
     }
-   ]
+   ],
+   "criterio": {
+    "corte_directa": 24,
+    "transformacion_lineal": true,
+    "fuente": "CPS · 29/10/2026 · sistema general",
+    "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PUNTUACIONESMINIMASEJERUNICOTAIL_9YTKWZN8GR_154AB89SD658.pdf",
+    "oficial": true
+   }
   },
   "b3": {
    "titulo": "Supuesto práctico Bloque III",
    "valor": 2.5,
-   "contexto": "El Ministerio de Educación, Formación Profesional y Deportes ha puesto en marcha el proyecto EDUCA-DATA 2030, cuyo objetivo es\ndiseñar, desarrollar e implantar un sistema integral para el seguimiento, análisis y toma de decisiones estratégicas sobre los diferentes\nprogramas educativos.\nEl sistema permitirá la visualización de indicadores clave de rendimiento (KPI) relativos a centros educativos, programas formativos y\nalumnado, entre otros muchos. La solución se integrará con los sistemas corporativos existentes mediante servicios REST y\nprocesamientos ETL, y almacenará la información en una base de datos Oracle Database 19c Enterprise Edition.\nEl desarrollo se realizará utilizando Java SE Development Kit (JDK) 17, Spring Boot 3.2.2, Apache Maven 3.9.6, un servidor de\naplicaciones Apache Tomcat 10.1.18 y un frontend basado en HTML5, CSS3 y JavaScript ECMAScript 2022. El control de versiones se\nrealizará con Git 2.43 y la integración continua mediante Jenkins 2.426.\nAsimismo, el sistema incorporará funcionalidades de inteligencia artificial basadas en modelos de predicción implementados con Python\n3.11 y TensorFlow 2.15 para anticipar riesgos de abandono escolar.\nAdemás, la aplicación se integrará con una aplicación desarrollada en C# 14 y .NET 10 para obtener otros indicadores relevantes para\nel sistema.\nUna propuesta de parte del modelo de datos de EDUCA-DATA 2030 es el siguiente:\nUsted forma parte del equipo técnico responsable del diseño, desarrollo, implantación y soporte de este proyecto y deberá responder a\nlas cuestiones que se le plantean a continuación.\nPara responder a estas, suponga que tiene todos los permisos necesarios en las diferentes tecnologías empleadas y que, salvo que se\nespecifique lo contrario, se utilizan las librerías nativas que ya han sido declaradas de cada lenguaje de programación utilizado.",
+   "contexto": "El Ministerio de Educación, Formación Profesional y Deportes ha puesto en marcha el proyecto EDUCA-DATA 2030, cuyo objetivo es\ndiseñar, desarrollar e implantar un sistema integral para el seguimiento, análisis y toma de decisiones estratégicas sobre los diferentes\nprogramas educativos.\nEl sistema permitirá la visualización de indicadores clave de rendimiento (KPI) relativos a centros educativos, programas formativos y\nalumnado, entre otros muchos. La solución se integrará con los sistemas corporativos existentes mediante servicios REST y\nprocesamientos ETL, y almacenará la información en una base de datos Oracle Database 19c Enterprise Edition.\nEl desarrollo se realizará utilizando Java SE Development Kit (JDK) 17, Spring Boot 3.2.2, Apache Maven 3.9.6, un servidor de\naplicaciones Apache Tomcat 10.1.18 y un frontend basado en HTML5, CSS3 y JavaScript ECMAScript 2022. El control de versiones se\nrealizará con Git 2.43 y la integración continua mediante Jenkins 2.426.\nAsimismo, el sistema incorporará funcionalidades de inteligencia artificial basadas en modelos de predicción implementados con Python\n3.11 y TensorFlow 2.15 para anticipar riesgos de abandono escolar.\nAdemás, la aplicación se integrará con una aplicación desarrollada en C# 14 y .NET 10 para obtener otros indicadores relevantes para\nel sistema.\nUna propuesta de parte del modelo de datos de EDUCA-DATA 2030 es el siguiente:\nUsted forma parte del equipo técnico responsable del diseño, desarrollo, implantación y soporte de este proyecto y deberá responder a\nlas cuestiones que se le plantean a continuación.\nPara responder a estas, suponga que tiene todos los permisos necesarios en las diferentes tecnologías empleadas y que, salvo que se\nespecifique lo contrario, se utilizan las librerías nativas que ya han sido declaradas de cada lenguaje de programación utilizado.\n\n[[img:OEP2025_A_supuesto_I_p08.png]]\nCENTRO_EDUCATIVO tiene clave primaria id_centro y se relaciona con PROGRAMA_FORMATIVO por id_centro. ALUMNO tiene clave primaria id_alumno y atributos dni, fecha_nacimiento, nombre y email. MATRICULA tiene clave primaria id_matricula, claves externas id_alumno e id_programa y el atributo estado. La unión con ALUMNO lleva 1,1 junto a alumno y 1,N junto a matrícula. La unión con PROGRAMA_FORMATIVO lleva 1,1 junto a programa y 0,N junto a matrícula. INDICADOR contiene referencias a centro, programa y alumno.",
    "preguntas": [
     {
      "id": "LI2025-b3-01",
@@ -2002,7 +2009,14 @@
      "csv": 25,
      "sim": 0.75
     }
-   ]
+   ],
+   "criterio": {
+    "corte_directa": 9.67,
+    "transformacion_lineal": true,
+    "fuente": "CPS · 29/10/2026 · sistema general",
+    "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PUNTUACIONESMINIMASEJERUNICOTAIL_9YTKWZN8GR_154AB89SD658.pdf",
+    "oficial": true
+   }
   },
   "b4": {
    "titulo": "Supuesto práctico Bloque IV",
@@ -2426,7 +2440,14 @@
      "tema": null,
      "obsoleta": false
     }
-   ]
+   ],
+   "criterio": {
+    "corte_directa": 9.67,
+    "transformacion_lineal": true,
+    "fuente": "CPS · 29/10/2026 · sistema general",
+    "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PUNTUACIONESMINIMASEJERUNICOTAIL_9YTKWZN8GR_154AB89SD658.pdf",
+    "oficial": true
+   }
   }
  }
 }

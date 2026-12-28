@@ -211,7 +211,7 @@
     "d": "143"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**C** · 587\n\nEl 465 inicia TLS de forma implícita. El 587 permite negociar STARTTLS.",
@@ -348,7 +348,7 @@
     "d": "TXT"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**C** · MX\n\nMX indica destino de correo entrante. El número inferior tiene preferencia.",
@@ -449,7 +449,7 @@
    "de": null,
    "texto": "literal",
    "q": "Si se deseara automatizar el despliegue de aplicaciones dentro de contenedores de software, usaríamos:",
-   "ctx": "El nuevo Organismo al que pertenece, está revisando una aplicación desarrollada hace varios años para introducir nuevas funcionalidades. Como técnico de informática se le solicitará que ayude en la valoración de los esfuerzos para la inclusión de estas nuevas funcionalidades. Se mostrarán a continuación partes de esta aplicación antigua para que analice la funcionalidad de la misma.\n- El sistema antiguo usaba la versión 6 de Java, pero el nuevo sistema se desarrollará con la versión Java 8.\n- Hay partes de la aplicación desarrolladas en otros lenguajes diferentes a Java como puede ser: PHP, C++, C#, etc.\n- La aplicación antigua dispone de una parte web, el nuevo sistema dispondrá también de una aplicación para dispositivos móviles.\nSe recuperan unos diagramas de la base de datos relacional antigua, las claves primarias están en negrita:\n[[img:OEP2017_b3_modelo.png]]",
+   "ctx": "El nuevo Organismo al que pertenece, está revisando una aplicación desarrollada hace varios años para introducir nuevas funcionalidades. Como técnico de informática se le solicitará que ayude en la valoración de los esfuerzos para la inclusión de estas nuevas funcionalidades. Se mostrarán a continuación partes de esta aplicación antigua para que analice la funcionalidad de la misma.\n- El sistema antiguo usaba la versión 6 de Java, pero el nuevo sistema se desarrollará con la versión Java 8.\n- Hay partes de la aplicación desarrolladas en otros lenguajes diferentes a Java como puede ser: PHP, C++, C#, etc.\n- La aplicación antigua dispone de una parte web, el nuevo sistema dispondrá también de una aplicación para dispositivos móviles.\nSe recuperan unos diagramas de la base de datos relacional antigua, las claves primarias están en negrita:\n[[img:OEP2017_b3_modelo.png]]\n",
    "op": {
     "a": "Visual Lombok",
     "b": "Mockito",
@@ -539,7 +539,7 @@
     "d": "docker list -a"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**B** · docker ps -a\n\nLa opción -a incluye contenedores que no están ejecutándose. Para detener de forma inmediata se usa docker kill por defecto, para retirar una instancia detenida docker rm y para descargar una imagen docker pull.",
@@ -702,7 +702,7 @@
     "d": "Un sistema de virtualización de contenedores a nivel de sistema operativo."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**B** · Una plataforma de orquestación de contenedores de código abierto.\n\nKubernetes orquesta contenedores y OpenShift lo incorpora como base.",

@@ -590,7 +590,7 @@
     "d": "192.168.0.59"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** 2.17.39.162 empieza por 2, que está en el rango **0-127**: clase A. 142.250.200.131 es clase B (128-191); 239.255.255.255 está en la D (224-239, multicast); 192.168.0.59 es clase C (192-223, y además privada).",
@@ -969,7 +969,7 @@
     "d": "Es una solución que permite la creación de una red de área extensa definida por software."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** **CG-NAT** (*Carrier-Grade NAT*) es NAT a gran escala que aplica el **operador**: muchos clientes comparten la misma dirección IPv4 pública (usa el espacio 100.64.0.0/10). b) dice lo contrario (varias IP por cliente); c) describe NAT genérico, no lo propio de CG-NAT; d) describe SD-WAN.",
@@ -2321,7 +2321,7 @@
     "d": "FC00::/7"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** FF00::/8 es multicast. b) FEC0::/10 eran las **site-local**, ya obsoletas (RFC 3879); c) FE80::/10 es **enlace local**; d) FC00::/7 son las **ULA**.",
@@ -2781,7 +2781,7 @@
     "d": "TELNET."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** El puerto **23/TCP** es Telnet. FTP usa 21 (control) y 20 (datos), SMTP 25 y SSH 22.",
@@ -3026,7 +3026,7 @@
     "d": "TXT"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** El registro **MX** indica los servidores que reciben el correo del dominio. A da una IPv4, CNAME es un alias y TXT es texto libre (usado para SPF, DKIM y DMARC).",
@@ -3595,7 +3595,7 @@
     "d": "/28"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** Con /25 quedan 7 bits de host: 2⁷ − 2 = **126** hosts útiles, que cubre los 100 pedidos. /26 solo da 62, /27 da 30 y /28 da 14.",
@@ -7121,7 +7121,7 @@
     "d": "6050 tanto en TCP como en UDP."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**C** · 5060 tanto en TCP como en UDP.\n\nSIP utiliza por defecto 5060 por UDP o TCP. Para señalización segura sobre TLS la referencia es 5061.",

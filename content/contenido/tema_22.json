@@ -14,7 +14,7 @@
    "de": null,
    "texto": "literal",
    "q": "Se debe implementar correctamente la estructura del contenido principal del aplicativo, garantizando accesibilidad a usuarios que utilizan tecnologías de asistencia como lectores de pantalla. ¿Qué actuación se recomienda en las pautas de accesibilidad WCAG 2.1?",
-   "ctx": null,
+   "ctx": "El Ministerio de Educación, Formación Profesional y Deportes ha puesto en marcha el proyecto EDUCA-DATA 2030, cuyo objetivo es\ndiseñar, desarrollar e implantar un sistema integral para el seguimiento, análisis y toma de decisiones estratégicas sobre los diferentes\nprogramas educativos.\nEl sistema permitirá la visualización de indicadores clave de rendimiento (KPI) relativos a centros educativos, programas formativos y\nalumnado, entre otros muchos. La solución se integrará con los sistemas corporativos existentes mediante servicios REST y\nprocesamientos ETL, y almacenará la información en una base de datos Oracle Database 19c Enterprise Edition.\nEl desarrollo se realizará utilizando Java SE Development Kit (JDK) 17, Spring Boot 3.2.2, Apache Maven 3.9.6, un servidor de\naplicaciones Apache Tomcat 10.1.18 y un frontend basado en HTML5, CSS3 y JavaScript ECMAScript 2022. El control de versiones se\nrealizará con Git 2.43 y la integración continua mediante Jenkins 2.426.\nAsimismo, el sistema incorporará funcionalidades de inteligencia artificial basadas en modelos de predicción implementados con Python\n3.11 y TensorFlow 2.15 para anticipar riesgos de abandono escolar.\nAdemás, la aplicación se integrará con una aplicación desarrollada en C# 14 y .NET 10 para obtener otros indicadores relevantes para\nel sistema.\nUna propuesta de parte del modelo de datos de EDUCA-DATA 2030 es el siguiente:\nUsted forma parte del equipo técnico responsable del diseño, desarrollo, implantación y soporte de este proyecto y deberá responder a\nlas cuestiones que se le plantean a continuación.\nPara responder a estas, suponga que tiene todos los permisos necesarios en las diferentes tecnologías empleadas y que, salvo que se\nespecifique lo contrario, se utilizan las librerías nativas que ya han sido declaradas de cada lenguaje de programación utilizado.\n\n[[img:OEP2025_A_supuesto_I_p08.png]]\nCENTRO_EDUCATIVO tiene clave primaria id_centro y se relaciona con PROGRAMA_FORMATIVO por id_centro. ALUMNO tiene clave primaria id_alumno y atributos dni, fecha_nacimiento, nombre y email. MATRICULA tiene clave primaria id_matricula, claves externas id_alumno e id_programa y el atributo estado. La unión con ALUMNO lleva 1,1 junto a alumno y 1,N junto a matrícula. La unión con PROGRAMA_FORMATIVO lleva 1,1 junto a programa y 0,N junto a matrícula. INDICADOR contiene referencias a centro, programa y alumno.\n",
    "op": {
     "a": "Utilizar tablas HTML <table> para estructurar todo el contenido.",
     "b": "Utilizar únicamente etiquetas <div> con atributos class para facilitar el diseño visual.",
@@ -41,7 +41,7 @@
    "de": null,
    "texto": "literal",
    "q": "Se quiere desarrollar un menú desplegable personalizado para el frontend de la aplicación. ¿Qué atributo es imprescindible para que un lector de pantalla informe al usuario de que el menú está desplegado?",
-   "ctx": null,
+   "ctx": "El Ministerio de Educación, Formación Profesional y Deportes ha puesto en marcha el proyecto EDUCA-DATA 2030, cuyo objetivo es\ndiseñar, desarrollar e implantar un sistema integral para el seguimiento, análisis y toma de decisiones estratégicas sobre los diferentes\nprogramas educativos.\nEl sistema permitirá la visualización de indicadores clave de rendimiento (KPI) relativos a centros educativos, programas formativos y\nalumnado, entre otros muchos. La solución se integrará con los sistemas corporativos existentes mediante servicios REST y\nprocesamientos ETL, y almacenará la información en una base de datos Oracle Database 19c Enterprise Edition.\nEl desarrollo se realizará utilizando Java SE Development Kit (JDK) 17, Spring Boot 3.2.2, Apache Maven 3.9.6, un servidor de\naplicaciones Apache Tomcat 10.1.18 y un frontend basado en HTML5, CSS3 y JavaScript ECMAScript 2022. El control de versiones se\nrealizará con Git 2.43 y la integración continua mediante Jenkins 2.426.\nAsimismo, el sistema incorporará funcionalidades de inteligencia artificial basadas en modelos de predicción implementados con Python\n3.11 y TensorFlow 2.15 para anticipar riesgos de abandono escolar.\nAdemás, la aplicación se integrará con una aplicación desarrollada en C# 14 y .NET 10 para obtener otros indicadores relevantes para\nel sistema.\nUna propuesta de parte del modelo de datos de EDUCA-DATA 2030 es el siguiente:\nUsted forma parte del equipo técnico responsable del diseño, desarrollo, implantación y soporte de este proyecto y deberá responder a\nlas cuestiones que se le plantean a continuación.\nPara responder a estas, suponga que tiene todos los permisos necesarios en las diferentes tecnologías empleadas y que, salvo que se\nespecifique lo contrario, se utilizan las librerías nativas que ya han sido declaradas de cada lenguaje de programación utilizado.\n\n[[img:OEP2025_A_supuesto_I_p08.png]]\nCENTRO_EDUCATIVO tiene clave primaria id_centro y se relaciona con PROGRAMA_FORMATIVO por id_centro. ALUMNO tiene clave primaria id_alumno y atributos dni, fecha_nacimiento, nombre y email. MATRICULA tiene clave primaria id_matricula, claves externas id_alumno e id_programa y el atributo estado. La unión con ALUMNO lleva 1,1 junto a alumno y 1,N junto a matrícula. La unión con PROGRAMA_FORMATIVO lleva 1,1 junto a programa y 0,N junto a matrícula. INDICADOR contiene referencias a centro, programa y alumno.\n",
    "op": {
     "a": "aria-expanded=\"true\"",
     "b": "role=\"dropdown-status\"",
@@ -68,7 +68,7 @@
    "de": null,
    "texto": "literal",
    "q": "¿Cuál de estas opciones recomienda OWASP para prevenir ataques XSS en la aplicación?",
-   "ctx": null,
+   "ctx": "El Ministerio de Educación, Formación Profesional y Deportes ha puesto en marcha el proyecto EDUCA-DATA 2030, cuyo objetivo es\ndiseñar, desarrollar e implantar un sistema integral para el seguimiento, análisis y toma de decisiones estratégicas sobre los diferentes\nprogramas educativos.\nEl sistema permitirá la visualización de indicadores clave de rendimiento (KPI) relativos a centros educativos, programas formativos y\nalumnado, entre otros muchos. La solución se integrará con los sistemas corporativos existentes mediante servicios REST y\nprocesamientos ETL, y almacenará la información en una base de datos Oracle Database 19c Enterprise Edition.\nEl desarrollo se realizará utilizando Java SE Development Kit (JDK) 17, Spring Boot 3.2.2, Apache Maven 3.9.6, un servidor de\naplicaciones Apache Tomcat 10.1.18 y un frontend basado en HTML5, CSS3 y JavaScript ECMAScript 2022. El control de versiones se\nrealizará con Git 2.43 y la integración continua mediante Jenkins 2.426.\nAsimismo, el sistema incorporará funcionalidades de inteligencia artificial basadas en modelos de predicción implementados con Python\n3.11 y TensorFlow 2.15 para anticipar riesgos de abandono escolar.\nAdemás, la aplicación se integrará con una aplicación desarrollada en C# 14 y .NET 10 para obtener otros indicadores relevantes para\nel sistema.\nUna propuesta de parte del modelo de datos de EDUCA-DATA 2030 es el siguiente:\nUsted forma parte del equipo técnico responsable del diseño, desarrollo, implantación y soporte de este proyecto y deberá responder a\nlas cuestiones que se le plantean a continuación.\nPara responder a estas, suponga que tiene todos los permisos necesarios en las diferentes tecnologías empleadas y que, salvo que se\nespecifique lo contrario, se utilizan las librerías nativas que ya han sido declaradas de cada lenguaje de programación utilizado.\n\n[[img:OEP2025_A_supuesto_I_p08.png]]\nCENTRO_EDUCATIVO tiene clave primaria id_centro y se relaciona con PROGRAMA_FORMATIVO por id_centro. ALUMNO tiene clave primaria id_alumno y atributos dni, fecha_nacimiento, nombre y email. MATRICULA tiene clave primaria id_matricula, claves externas id_alumno e id_programa y el atributo estado. La unión con ALUMNO lleva 1,1 junto a alumno y 1,N junto a matrícula. La unión con PROGRAMA_FORMATIVO lleva 1,1 junto a programa y 0,N junto a matrícula. INDICADOR contiene referencias a centro, programa y alumno.\n",
    "op": {
     "a": "Validar y escapar correctamente los datos antes de mostrarlos en el navegador.",
     "b": "Utilizar conexiones HTTP entre cliente y servidor.",
@@ -158,7 +158,7 @@
     "d": "Content-Security-Policy: default-src https:"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** `X-Content-Type-Options: nosniff` impide que el navegador **adivine** (*MIME sniffing*) el tipo de contenido y ejecute como script algo servido con otro tipo.\n\n- a) `X-Frame-Options: DENY` protege frente a **clickjacking**.\n- c) `X-XSS-Protection: 0` desactiva el antiguo filtro XSS del navegador (cabecera obsoleta).\n- d) CSP limita los orígenes de los recursos; mitiga XSS en general, pero no es la cabecera específica del rastreo MIME.",
@@ -186,7 +186,7 @@
     "d": "Falta un elemento <div> para contener a todos los demás elementos."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** Se salta de `<h1>` a `<h3>` sin `<h2>`: la **jerarquía de encabezados** debe ser ordenada para que los lectores de pantalla transmitan bien la estructura (criterio 1.3.1).\n\n- a) Usar `<strong>` es correcto: aporta importancia semántica (mejor que `<b>`).\n- b) `<span>` dentro del flujo no es en sí un fallo de accesibilidad grave.\n- d) No hace falta un `<div>` contenedor.",
@@ -214,7 +214,7 @@
     "d": "Minimizar el número de ventanas abiertas durante el desarrollo."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** La **validación y el saneamiento de las entradas** (junto con consultas parametrizadas y codificación de la salida) previenen directamente la inyección SQL y el XSS.\n\n- a) Las contraseñas complejas protegen frente a ataques de fuerza bruta, no frente a la inyección.\n- c) Un antivirus en el servidor no detecta peticiones con SQL o scripts maliciosos.\n- d) No tiene relación con la seguridad del código.",
@@ -242,7 +242,7 @@
     "d": "La Directiva incluye en su ámbito de aplicación el contenido multimedia en directo de base temporal publicado después del 23 de septiembre de 2020."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** La Directiva (UE) 2016/2102 define el **diseño universal** como el que permite que todas las personas usen productos y servicios, en la mayor medida posible, sin adaptación ni diseño especializado, pero **sin excluir** los productos de apoyo cuando se necesiten.\n\n- b) Es falso: el diseño universal no elimina las ayudas técnicas.\n- c) Los prestadores del servicio público de **radiodifusión** están **excluidos** de su ámbito.\n- d) El contenido multimedia **en directo** está excluido.",
@@ -270,7 +270,7 @@
     "d": "Establece que la cookie debe eliminarse automáticamente al cerrar el navegador."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** `HttpOnly` impide que los scripts del cliente (`document.cookie`) lean la cookie, de modo que un XSS no puede robar la sesión.\n\n- a) Enviar la cookie solo por TLS es el atributo **Secure**.\n- c) El ámbito de dominios lo fija **Domain**.\n- d) Una cookie sin Expires ni Max-Age es de sesión y se borra al cerrar el navegador; no lo hace HttpOnly.",
@@ -289,7 +289,7 @@
    "de": null,
    "texto": "literal",
    "q": "A este sistema le es de aplicación la normativa vigente de accesibilidad de sitios web. ¿Qué herramienta automatizada utilizaría para probar que la aplicación cumple con los estándares de accesibilidad?",
-   "ctx": null,
+   "ctx": "El organismo en el que usted presta servicios es el órgano competente para la concesión de unas becas para personas opositoras y,\npor tanto, ha surgido la necesidad de desarrollar un sistema de información que cubra todas las fases que se producen en la concesión\nde las becas.\nA continuación, se expone parte del modelo de datos del sistema, donde los atributos señalados en negrita son claves primarias y los\nseñalados en cursiva, claves foráneas:\nEl sistema, en su parte frontend, permitirá la firma y presentación de solicitudes, subsanaciones y alegaciones por parte de los\ninteresados una vez se autentiquen. También permitirá la descarga de los distintos listados que se publiquen por parte de los empleados\npúblicos del organismo que tramita estas becas.\nPor otra parte, el backend dará el servicio necesario al frontend y, además, permitirá a los empleados públicos del organismo, desde\nuna aplicación de gestión, visualizar la información y documentación de las solicitudes, subsanaciones y alegaciones presentadas, así\ncomo la publicación de los listados mencionados anteriormente.\nPara el desarrollo del frontend se utilizará un framework de desarrollo web con JavaScript, HTML5 y CSS3, mientras que el backend\npodrá desarrollarse con .NET o Java, dependiendo de la experiencia y conocimientos de los desarrolladores del organismo.\nTambién se ha decidido usar GitHub (plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de\nversiones Git) para poder compartir el trabajo entre los desarrolladores en la cual se puede almacenar, compartir y trabajar de forma\nconjunta en el código. De esta forma se permite seguir y administrar los cambios en el código a lo largo del tiempo.\nAdicionalmente, se utilizará un gestor documental para la gestión de la documentación aportada en cada uno de los trámites por los\ninteresados, así como los respectivos servicios del Catálogo de Servicios de Administración Digital que puedan reutilizarse.\n\n[[img:OEP2024_A_supuesto_I_p08.png]]\nInteresado, CuerpoBecado y Estado se relacionan individualmente con SolicitudBeca. Cada una de esas tres entidades tiene una barra de unidad y el extremo SolicitudBeca lleva un círculo y pata de cuervo. FicheroAdjunto tiene clave primaria IdFicheroAdjunto y clave externa IdSolicitudBeca. En la unión de ambas tablas hay una barra de unidad junto a SolicitudBeca y un círculo y pata de cuervo junto a FicheroAdjunto. Las claves primarias son bigint. Codigo y Denominacion de CuerpoBecado son varchar(10) y varchar(100). En el lado de SolicitudBeca constan las claves externas IdInteresado, IdCuerpoBecado e IdEstado y el entero AñoConvocatoria. DocumentoIdentidad de Interesado es varchar(9).\n",
    "op": {
     "a": "QualWeb.",
     "b": "Equal Automatic Checker.",
@@ -317,7 +317,7 @@
    "de": null,
    "texto": "literal",
    "q": "Se quiere facilitar el uso de herramientas de asistencia en la página. ¿Qué atributo utilizaría para indicar que un elemento se actualizará?",
-   "ctx": null,
+   "ctx": "El organismo en el que usted presta servicios es el órgano competente para la concesión de unas becas para personas opositoras y,\npor tanto, ha surgido la necesidad de desarrollar un sistema de información que cubra todas las fases que se producen en la concesión\nde las becas.\nA continuación, se expone parte del modelo de datos del sistema, donde los atributos señalados en negrita son claves primarias y los\nseñalados en cursiva, claves foráneas:\nEl sistema, en su parte frontend, permitirá la firma y presentación de solicitudes, subsanaciones y alegaciones por parte de los\ninteresados una vez se autentiquen. También permitirá la descarga de los distintos listados que se publiquen por parte de los empleados\npúblicos del organismo que tramita estas becas.\nPor otra parte, el backend dará el servicio necesario al frontend y, además, permitirá a los empleados públicos del organismo, desde\nuna aplicación de gestión, visualizar la información y documentación de las solicitudes, subsanaciones y alegaciones presentadas, así\ncomo la publicación de los listados mencionados anteriormente.\nPara el desarrollo del frontend se utilizará un framework de desarrollo web con JavaScript, HTML5 y CSS3, mientras que el backend\npodrá desarrollarse con .NET o Java, dependiendo de la experiencia y conocimientos de los desarrolladores del organismo.\nTambién se ha decidido usar GitHub (plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de\nversiones Git) para poder compartir el trabajo entre los desarrolladores en la cual se puede almacenar, compartir y trabajar de forma\nconjunta en el código. De esta forma se permite seguir y administrar los cambios en el código a lo largo del tiempo.\nAdicionalmente, se utilizará un gestor documental para la gestión de la documentación aportada en cada uno de los trámites por los\ninteresados, así como los respectivos servicios del Catálogo de Servicios de Administración Digital que puedan reutilizarse.\n\n[[img:OEP2024_A_supuesto_I_p08.png]]\nInteresado, CuerpoBecado y Estado se relacionan individualmente con SolicitudBeca. Cada una de esas tres entidades tiene una barra de unidad y el extremo SolicitudBeca lleva un círculo y pata de cuervo. FicheroAdjunto tiene clave primaria IdFicheroAdjunto y clave externa IdSolicitudBeca. En la unión de ambas tablas hay una barra de unidad junto a SolicitudBeca y un círculo y pata de cuervo junto a FicheroAdjunto. Las claves primarias son bigint. Codigo y Denominacion de CuerpoBecado son varchar(10) y varchar(100). En el lado de SolicitudBeca constan las claves externas IdInteresado, IdCuerpoBecado e IdEstado y el entero AñoConvocatoria. DocumentoIdentidad de Interesado es varchar(9).\n",
    "op": {
     "a": "aria-live.",
     "b": "aria-cheked.",
@@ -345,7 +345,7 @@
    "de": null,
    "texto": "literal",
    "q": "¿Qué tendrá que configurar en el backend si quiere restringir que las únicas peticiones HTTP de origen cruzado iniciadas desde scripts que se acepten procedan del frontend?",
-   "ctx": null,
+   "ctx": "El organismo en el que usted presta servicios es el órgano competente para la concesión de unas becas para personas opositoras y,\npor tanto, ha surgido la necesidad de desarrollar un sistema de información que cubra todas las fases que se producen en la concesión\nde las becas.\nA continuación, se expone parte del modelo de datos del sistema, donde los atributos señalados en negrita son claves primarias y los\nseñalados en cursiva, claves foráneas:\nEl sistema, en su parte frontend, permitirá la firma y presentación de solicitudes, subsanaciones y alegaciones por parte de los\ninteresados una vez se autentiquen. También permitirá la descarga de los distintos listados que se publiquen por parte de los empleados\npúblicos del organismo que tramita estas becas.\nPor otra parte, el backend dará el servicio necesario al frontend y, además, permitirá a los empleados públicos del organismo, desde\nuna aplicación de gestión, visualizar la información y documentación de las solicitudes, subsanaciones y alegaciones presentadas, así\ncomo la publicación de los listados mencionados anteriormente.\nPara el desarrollo del frontend se utilizará un framework de desarrollo web con JavaScript, HTML5 y CSS3, mientras que el backend\npodrá desarrollarse con .NET o Java, dependiendo de la experiencia y conocimientos de los desarrolladores del organismo.\nTambién se ha decidido usar GitHub (plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de\nversiones Git) para poder compartir el trabajo entre los desarrolladores en la cual se puede almacenar, compartir y trabajar de forma\nconjunta en el código. De esta forma se permite seguir y administrar los cambios en el código a lo largo del tiempo.\nAdicionalmente, se utilizará un gestor documental para la gestión de la documentación aportada en cada uno de los trámites por los\ninteresados, así como los respectivos servicios del Catálogo de Servicios de Administración Digital que puedan reutilizarse.\n\n[[img:OEP2024_A_supuesto_I_p08.png]]\nInteresado, CuerpoBecado y Estado se relacionan individualmente con SolicitudBeca. Cada una de esas tres entidades tiene una barra de unidad y el extremo SolicitudBeca lleva un círculo y pata de cuervo. FicheroAdjunto tiene clave primaria IdFicheroAdjunto y clave externa IdSolicitudBeca. En la unión de ambas tablas hay una barra de unidad junto a SolicitudBeca y un círculo y pata de cuervo junto a FicheroAdjunto. Las claves primarias son bigint. Codigo y Denominacion de CuerpoBecado son varchar(10) y varchar(100). En el lado de SolicitudBeca constan las claves externas IdInteresado, IdCuerpoBecado e IdEstado y el entero AñoConvocatoria. DocumentoIdentidad de Interesado es varchar(9).\n",
    "op": {
     "a": "HSTS.",
     "b": "CSP.",
@@ -426,7 +426,7 @@
    "de": null,
    "texto": "literal",
    "q": "¿Cuál es la normativa que define los requisitos de accesibilidad de los sitios web y aplicaciones móviles de los organismos del sector público?",
-   "ctx": null,
+   "ctx": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su\nnombre ante la Administración en un determinado trámite. El sistema contará con los siguientes módulos:\n• Un frontal web (Punto de Acceso General) que recoge todos los trámites de la Administración y donde el interesado puede\notorgar la representación.\n• Un proceso que tramita las peticiones de representación, envía notificaciones PUSH a los representantes y recaba los\nconsentimientos producidos.\n• Un módulo de gestión para el personal funcionario de atención al público.\nCuando el interesado pulse el botón Otorgar representación en un trámite, el sistema generará un enlace único con caducidad, que\nserá enviado por notificación PUSH al representante.\nEn el momento en que el representante acceda al enlace tendrá disponible la acción Obtener PIN y deberá usar la aplicación móvil\nCl@ve PIN para obtener un PIN válido.\nEl funcionario, en el módulo de gestión, podrá comparar el PIN generado para la operación con el que le ofrece el representante,\npermitiendo el trámite si estos coinciden.\nUn interesado podrá solicitar representación para tantos trámites como considere y cada trámite podrá ser solicitado por un número\ncualquiera de interesados, pero una representación solo es válida para un trámite a la vez. Asimismo, cada representante podrá obtener\npermisos en cualquier número de trámites.\n\n[[img:OEP2022_supuesto_I_p08.png]]\nDos clases, Solicitud Representación a la izquierda y Trámite a la derecha, unidas por asociación. La caja SR>T está junto al extremo Solicitud Representación. T>SR está junto a Trámite. La clase Notificación conecta por debajo con Solicitud Representación y la multiplicidad marcada en los extremos es 0..1 junto a Notificación y 1 junto a Solicitud Representación.\n",
    "op": {
     "a": "Orden Ministerial 1112/2018, de 7 de septiembre.",
     "b": "Ley Orgánica 1112/2018, de 7 de septiembre.",
@@ -453,7 +453,7 @@
    "de": null,
    "texto": "literal",
    "q": "¿A qué corresponde el ataque conocido por el acrónimo CSRF, que permite al atacante forzar al usuario a ejecutar acciones no deseadas en la aplicación web en la que está actualmente autenticado?",
-   "ctx": null,
+   "ctx": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su\nnombre ante la Administración en un determinado trámite. El sistema contará con los siguientes módulos:\n• Un frontal web (Punto de Acceso General) que recoge todos los trámites de la Administración y donde el interesado puede\notorgar la representación.\n• Un proceso que tramita las peticiones de representación, envía notificaciones PUSH a los representantes y recaba los\nconsentimientos producidos.\n• Un módulo de gestión para el personal funcionario de atención al público.\nCuando el interesado pulse el botón Otorgar representación en un trámite, el sistema generará un enlace único con caducidad, que\nserá enviado por notificación PUSH al representante.\nEn el momento en que el representante acceda al enlace tendrá disponible la acción Obtener PIN y deberá usar la aplicación móvil\nCl@ve PIN para obtener un PIN válido.\nEl funcionario, en el módulo de gestión, podrá comparar el PIN generado para la operación con el que le ofrece el representante,\npermitiendo el trámite si estos coinciden.\nUn interesado podrá solicitar representación para tantos trámites como considere y cada trámite podrá ser solicitado por un número\ncualquiera de interesados, pero una representación solo es válida para un trámite a la vez. Asimismo, cada representante podrá obtener\npermisos en cualquier número de trámites.\n\n[[img:OEP2022_supuesto_I_p08.png]]\nDos clases, Solicitud Representación a la izquierda y Trámite a la derecha, unidas por asociación. La caja SR>T está junto al extremo Solicitud Representación. T>SR está junto a Trámite. La clase Notificación conecta por debajo con Solicitud Representación y la multiplicidad marcada en los extremos es 0..1 junto a Notificación y 1 junto a Solicitud Representación.\n",
    "op": {
     "a": "Cross Site Request Forgery",
     "b": "Cross Site Repeat Forgery",
@@ -481,7 +481,7 @@
    "de": null,
    "texto": "literal",
    "q": "¿Qué característica o atributo de seguridad de las cookies, permite que el navegador solo envíe la cookie al servidor si ésta se originó en el mismo sitio web al que estamos intentando contactar?",
-   "ctx": null,
+   "ctx": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su\nnombre ante la Administración en un determinado trámite. El sistema contará con los siguientes módulos:\n• Un frontal web (Punto de Acceso General) que recoge todos los trámites de la Administración y donde el interesado puede\notorgar la representación.\n• Un proceso que tramita las peticiones de representación, envía notificaciones PUSH a los representantes y recaba los\nconsentimientos producidos.\n• Un módulo de gestión para el personal funcionario de atención al público.\nCuando el interesado pulse el botón Otorgar representación en un trámite, el sistema generará un enlace único con caducidad, que\nserá enviado por notificación PUSH al representante.\nEn el momento en que el representante acceda al enlace tendrá disponible la acción Obtener PIN y deberá usar la aplicación móvil\nCl@ve PIN para obtener un PIN válido.\nEl funcionario, en el módulo de gestión, podrá comparar el PIN generado para la operación con el que le ofrece el representante,\npermitiendo el trámite si estos coinciden.\nUn interesado podrá solicitar representación para tantos trámites como considere y cada trámite podrá ser solicitado por un número\ncualquiera de interesados, pero una representación solo es válida para un trámite a la vez. Asimismo, cada representante podrá obtener\npermisos en cualquier número de trámites.\n\n[[img:OEP2022_supuesto_I_p08.png]]\nDos clases, Solicitud Representación a la izquierda y Trámite a la derecha, unidas por asociación. La caja SR>T está junto al extremo Solicitud Representación. T>SR está junto a Trámite. La clase Notificación conecta por debajo con Solicitud Representación y la multiplicidad marcada en los extremos es 0..1 junto a Notificación y 1 junto a Solicitud Representación.\n",
    "op": {
     "a": "Domain",
     "b": "SameSite",
@@ -751,7 +751,7 @@
    "de": null,
    "texto": "literal",
    "q": "Para el desarrollo de la nueva aplicación, en relación a los posibles ataques de Cross-Site Request Forgery (CSRF), el Organismo debe desarrollar una de las siguientes medidas con la que podrá incrementar la seguridad frente a estos ataques:",
-   "ctx": null,
+   "ctx": "El nuevo Organismo al que pertenece, está revisando una aplicación desarrollada hace varios años para introducir nuevas funcionalidades. Como técnico de informática se le solicitará que ayude en la valoración de los esfuerzos para la inclusión de estas nuevas funcionalidades. Se mostrarán a continuación partes de esta aplicación antigua para que analice la funcionalidad de la misma.\n- El sistema antiguo usaba la versión 6 de Java, pero el nuevo sistema se desarrollará con la versión Java 8.\n- Hay partes de la aplicación desarrolladas en otros lenguajes diferentes a Java como puede ser: PHP, C++, C#, etc.\n- La aplicación antigua dispone de una parte web, el nuevo sistema dispondrá también de una aplicación para dispositivos móviles.\nSe recuperan unos diagramas de la base de datos relacional antigua, las claves primarias están en negrita:\n[[img:OEP2017_b3_modelo.png]]\n",
    "op": {
     "a": "Redirigir las peticiones del puerto 80 al puerto 443 para que sean atendidas por HTTPs.",
     "b": "Utilizar del campo \"Referer\" no mutable (de la cabecera HTTP) de las peticiones de los usuarios para verificar su validez.",
@@ -778,7 +778,7 @@
    "de": null,
    "texto": "literal",
    "q": "El desarrollo web del proyecto debe seguir las pautas de accesibilidad web WCAG 2.0, para el principio \"Operable\", indique cuál de las siguientes es una de sus pautas asociadas:",
-   "ctx": null,
+   "ctx": "El nuevo Organismo al que pertenece, está revisando una aplicación desarrollada hace varios años para introducir nuevas funcionalidades. Como técnico de informática se le solicitará que ayude en la valoración de los esfuerzos para la inclusión de estas nuevas funcionalidades. Se mostrarán a continuación partes de esta aplicación antigua para que analice la funcionalidad de la misma.\n- El sistema antiguo usaba la versión 6 de Java, pero el nuevo sistema se desarrollará con la versión Java 8.\n- Hay partes de la aplicación desarrolladas en otros lenguajes diferentes a Java como puede ser: PHP, C++, C#, etc.\n- La aplicación antigua dispone de una parte web, el nuevo sistema dispondrá también de una aplicación para dispositivos móviles.\nSe recuperan unos diagramas de la base de datos relacional antigua, las claves primarias están en negrita:\n[[img:OEP2017_b3_modelo.png]]\n",
    "op": {
     "a": "Facilitar a los usuarios ver y oír el contenido, incluyendo la separación entre el primer plano y el fondo.",
     "b": "Proporcionar acceso a toda la funcionalidad mediante el teclado.",
@@ -806,7 +806,7 @@
    "de": null,
    "texto": "literal",
    "q": "Según el WCAG 2.0, ¿cuál entre los siguientes es un criterio de conformidad de nivel A?",
-   "ctx": null,
+   "ctx": "El nuevo Organismo al que pertenece, está revisando una aplicación desarrollada hace varios años para introducir nuevas funcionalidades. Como técnico de informática se le solicitará que ayude en la valoración de los esfuerzos para la inclusión de estas nuevas funcionalidades. Se mostrarán a continuación partes de esta aplicación antigua para que analice la funcionalidad de la misma.\n- El sistema antiguo usaba la versión 6 de Java, pero el nuevo sistema se desarrollará con la versión Java 8.\n- Hay partes de la aplicación desarrolladas en otros lenguajes diferentes a Java como puede ser: PHP, C++, C#, etc.\n- La aplicación antigua dispone de una parte web, el nuevo sistema dispondrá también de una aplicación para dispositivos móviles.\nSe recuperan unos diagramas de la base de datos relacional antigua, las claves primarias están en negrita:\n[[img:OEP2017_b3_modelo.png]]\n",
    "op": {
     "a": "Se proporciona una interpretación en lengua de señas para todo el contenido de audio grabado dentro de contenido multimedia sincronizado.",
     "b": "Se usan encabezados de sección para organizar el contenido.",
@@ -1022,7 +1022,7 @@
    "de": null,
    "texto": "literal",
    "q": "En uno de los formularios HTML5 de la aplicación existe una tabla y se le pide hacerla accesible adaptándola a los navegadores no visuales basados en Braille, para ello se decide añadir un título a la misma, señale la opción que utilizaría para ello:",
-   "ctx": null,
+   "ctx": "Usted trabaja como analista programador en un Museo de Ciencia vinculado a un organismo público y le asignan la construcción de un sistema de información para gestionar las reservas que hacen los grupos escolares en determinadas actividades que se organizan en el Museo. La arquitectura de la aplicación será un modelo en tres capas siguiendo el patrón MVC y se utilizará la siguiente tecnología para su desarrollo:\n- Java EE 7\n- IDE NetBeans 8.1\n- Servidor GlassFish Server 4.1.\n- Motor de Base de Datos PostgreSQL 9.5\nEl modelo de datos de la aplicación se resume en:\n[[img:OEP2015_b3_modelo.png]]\nA modo de resumen:\n- Espacios: son las diferentes salas del Museo donde se organizan actividades, en una sala se pueden impartir diferentes actividades.\n- Actividades: Son las diferentes actividades que se organizan en los espacios del Museo y pueden ser reservadas por grupos escolares (clientes). La mayoría de veces son organizadas por alguna entidad externa. Una entidad externa puede estar organizando varias actividades en un determinado momento. Las actividades pueden tener una o varias sesiones sobre las que se realizan las reservas.\n- Entidades Externas: son empresas externas al Museo y se encargan de organizar actividades para los grupos escolares.\n- Clientes: representan todos los grupos escolares que hacen reservas en alguna sesión de alguna actividad.\n- Reservas: Los clientes reservan las actividades en una sesión. Nunca existe solapamiento de reservas.\n",
    "op": {
     "a": "<table><title>Título de la tabla</title> ... </table>",
     "b": "<table caption=\"título de la tabla\"> ... </table>",
@@ -1049,7 +1049,7 @@
    "de": null,
    "texto": "literal",
    "q": "Dentro del proyecto en cuanto a desarrollo web se refiere se pretende seguir las pautas de accesibilidad al contenido web (WCAG) 2.0, señale cuál de las siguientes pautas NO está asociada al principio \"comprensible\" de las WCAG 2.0:",
-   "ctx": null,
+   "ctx": "Usted trabaja como analista programador en un Museo de Ciencia vinculado a un organismo público y le asignan la construcción de un sistema de información para gestionar las reservas que hacen los grupos escolares en determinadas actividades que se organizan en el Museo. La arquitectura de la aplicación será un modelo en tres capas siguiendo el patrón MVC y se utilizará la siguiente tecnología para su desarrollo:\n- Java EE 7\n- IDE NetBeans 8.1\n- Servidor GlassFish Server 4.1.\n- Motor de Base de Datos PostgreSQL 9.5\nEl modelo de datos de la aplicación se resume en:\n[[img:OEP2015_b3_modelo.png]]\nA modo de resumen:\n- Espacios: son las diferentes salas del Museo donde se organizan actividades, en una sala se pueden impartir diferentes actividades.\n- Actividades: Son las diferentes actividades que se organizan en los espacios del Museo y pueden ser reservadas por grupos escolares (clientes). La mayoría de veces son organizadas por alguna entidad externa. Una entidad externa puede estar organizando varias actividades en un determinado momento. Las actividades pueden tener una o varias sesiones sobre las que se realizan las reservas.\n- Entidades Externas: son empresas externas al Museo y se encargan de organizar actividades para los grupos escolares.\n- Clientes: representan todos los grupos escolares que hacen reservas en alguna sesión de alguna actividad.\n- Reservas: Los clientes reservan las actividades en una sesión. Nunca existe solapamiento de reservas.\n",
    "op": {
     "a": "Ayudar a los usuarios a evitar y corregir los errores.",
     "b": "Hacer que los contenidos textuales resulten legibles y comprensibles.",
@@ -1084,7 +1084,7 @@
     "d": "WGML."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** **ATAG** son las pautas de accesibilidad para **herramientas de autor**.\n\n- a) UAAG: agentes de usuario.\n- c) WCAG: contenido web.\n- d) WGML no es una pauta de la WAI.",
@@ -1111,7 +1111,7 @@
     "d": "WebCT."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** **WebCT** era una plataforma de e-learning, no una herramienta de accesibilidad.\n\nSortSite (a), WAVE (b) y AChecker (c) sí evalúan automáticamente la accesibilidad.",
@@ -1138,7 +1138,7 @@
     "d": "Ninguno de los anteriores son principios para las directrices de las WCAG 2.0"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** WCAG 2.0 se organiza en cuatro principios: **perceptible, operable, comprensible y robusto** (POUR), con 12 pautas (13 desde WCAG 2.1).",
@@ -1166,7 +1166,7 @@
     "d": "Web Accessibility Interconnection."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** WAI = **Web Accessibility Initiative**, la iniciativa de accesibilidad del W3C.\n\nLas demás opciones cambian la última palabra.",

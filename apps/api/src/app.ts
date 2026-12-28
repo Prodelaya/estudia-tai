@@ -1,3 +1,5 @@
+import identidades from './identidades.json' with { type: 'json' };
+const mapaPreguntas = JSON.stringify(identidades);
 import Fastify, { type FastifyReply, type FastifyRequest } from 'fastify';
 import cookie from '@fastify/cookie';
 import rateLimit from '@fastify/rate-limit';
@@ -145,10 +147,15 @@ export async function crearApp(o: Opciones) {
     // primera vez que se contestó.
     priv.get('/api/progreso', async req => ({
       preguntas: db.prepare(`
-        WITH r AS (
-          SELECT pregunta_id, tema, acierto, blanco, primera, ts,
+        WITH originales AS (
+          SELECT id, COALESCE(a.value, p.pregunta_id) AS pregunta_id, tema, acierto, blanco, ts
+          FROM respuestas p LEFT JOIN json_each(?) a ON a.key = p.pregunta_id
+          WHERE usuario_id = ?
+        ), r AS (
+          SELECT pregunta_id, tema, acierto, blanco, ts,
+                 CASE WHEN blanco = 0 AND ROW_NUMBER() OVER (PARTITION BY pregunta_id ORDER BY blanco, ts, id) = 1 THEN 1 ELSE 0 END AS primera,
                  ROW_NUMBER() OVER (PARTITION BY pregunta_id ORDER BY ts DESC, id DESC) AS k
-          FROM respuestas WHERE usuario_id = ?
+          FROM originales
         ), f AS (
           SELECT pregunta_id, COALESCE(MIN(CASE WHEN acierto = 0 THEN k END), COUNT(*) + 1) - 1 AS racha FROM r GROUP BY pregunta_id
         )
@@ -157,7 +164,7 @@ export async function crearApp(o: Opciones) {
                MAX(CASE WHEN k = 1 THEN acierto END) AS ultima, MAX(CASE WHEN k = 1 THEN blanco END) AS blanco,
                f.racha, MAX(CASE WHEN k = f.racha THEN ts END) AS ts_racha,
                MAX(CASE WHEN primera = 1 THEN acierto END) AS primera, MAX(ts) AS ts
-        FROM r JOIN f ON f.pregunta_id = r.pregunta_id GROUP BY r.pregunta_id`).all(req.usuario!.id),
+        FROM r JOIN f ON f.pregunta_id = r.pregunta_id GROUP BY r.pregunta_id`).all(mapaPreguntas, req.usuario!.id),
       srs: db.prepare('SELECT tarjeta_id, tema, facilidad, intervalo, repeticiones, vence FROM srs WHERE usuario_id = ?').all(req.usuario!.id),
       marcas: db.prepare('SELECT pregunta_id, tema, nota, resuelta, ts FROM marcas WHERE usuario_id = ? ORDER BY ts DESC').all(req.usuario!.id),
       intentos: db.prepare('SELECT id, examen_id, partes, notas, segundos, modo, limite, ts FROM intentos WHERE usuario_id = ? ORDER BY ts DESC').all(req.usuario!.id)

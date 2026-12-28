@@ -7,7 +7,7 @@ const LETRAS: Letra[] = ['a', 'b', 'c', 'd'];
 
 const CLAVE: Record<Clave, [string, string]> = {
   'oficial': ['Clave oficial', 'ok'],
-  'oficial-provisional': ['Clave oficial provisional', 'ok'],
+  'oficial-provisional': ['Clave oficial provisional', 'warn'],
   'practica': ['Práctica no oficial', 'warn'],
   'claude': ['Resuelta por Claude', 'warn'],
   'claude-dudosa': ['Clave dudosa', 'ko'],
@@ -36,7 +36,7 @@ export function Pregunta({ q, elegida, corregida, onElegir, cabecera, mostrarCon
         {q.estilo === 'supuesto' && <span className="chip" title="Pregunta nueva escrita al estilo del supuesto práctico">Estilo supuesto</span>}
         {q.texto === 'reformulado' && q.tipo !== 'variante' && q.tipo !== 'nueva' && <span className="chip warn" title="Texto reconstruido, no literal del examen">Reformulada</span>}
         {q.anulada && <span className="chip ko">Anulada</span>}
-        {q.obsoleta && <span className="chip warn">Normativa cambiada</span>}
+        {q.obsoleta && <span className="chip warn">Solo archivo</span>}
         {corregida && <span className={`chip ${tono}`}>{clave}</span>}
       </div>
       {mostrarContexto && q.ctx && (
@@ -61,8 +61,8 @@ export function Pregunta({ q, elegida, corregida, onElegir, cabecera, mostrarCon
       {corregida && (
         <div className="expl">
           {!q.ok ? <p><b>Pregunta anulada:</b> no puntúa.</p> : <p><b>Correcta: {q.ok})</b>{elegida ? (elegida === q.ok ? ' Has acertado.' : ` Marcaste ${elegida}).`) : ' La dejaste en blanco.'}</p>}
-          {q.explicacion ? <Markdown texto={q.explicacion} /> : <p className="note">Sin explicación: solo las tienen las preguntas de tus temas de estudio.</p>}
-          <BotonDuda q={q} />
+          {q.explicacion ? <Markdown texto={q.explicacion} /> : <p className="note">Justificación pendiente. Consulta la fuente antes de memorizar la respuesta.</p>}
+          <BotonDuda q={{ ...q, id: q.identidad ?? q.id }} />
         </div>
       )}
     </article>

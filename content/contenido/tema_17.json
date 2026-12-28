@@ -676,7 +676,7 @@
     "d": "INSIDE, OUTSIDE y LEFT / RIGHT /FULL [OUTER]."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "El estándar (SQL-92) define **INNER, LEFT / RIGHT / FULL [OUTER] y CROSS** JOIN (más NATURAL y USING). COMPLETE, BOTH, ACROSS, INSIDE y OUTSIDE no existen.",
@@ -726,7 +726,7 @@
     "d": "modify table"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Una columna nueva cambia la estructura: **`ALTER TABLE tabla ADD columna tipo`**. `add column` no es una sentencia por sí sola (es una cláusula dentro de ALTER TABLE); `insert column` y `modify table` no existen.",
@@ -776,7 +776,7 @@
     "d": "no está implementado en gestores de bases de datos menores como Microsoft Access."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Clave oficial a), «la menos mala»: SQL se basa en el **álgebra relacional** (y el cálculo relacional), pero en rigor es un estándar **de iure** (ANSI 1986, ISO 1987, hoy ISO/IEC 9075), no solo de facto. b) Falsa: SQL es relacional, no para BD jerárquicas o en red. c) Falsa: SQL también define (DDL) y controla. d) Falsa: Access implementa un dialecto de SQL.",
@@ -826,7 +826,7 @@
     "d": "Le indica al dueño todos los modelos cuyo número de Bastidor es menor o igual a 1."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Agrupa por modelo y color y deja los grupos con **una unidad o ninguna** (`COUNT <= 1`): avisa de combinaciones con pocas existencias, que quizá convenga reponer (a). b) y c) describirían la consulta sin HAVING. d) confunde: no compara el número de bastidor, sino cuántos hay.",
@@ -876,7 +876,7 @@
     "d": "REVOKE"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Clave oficial: **ROLLBACK**, porque deshacer una transacción incompleta preserva la consistencia (integridad) de los datos. GRANT y REVOKE son de **seguridad** (control de acceso) y CREATE INDEX es de rendimiento. Pregunta de redacción ambigua: piensa en «integridad = consistencia ante fallos».",
@@ -926,7 +926,7 @@
     "d": "Definir la estructura lógica de una base de datos."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "El **DDL** sirve para **definir la estructura lógica** (esquema) de la base de datos: tablas, vistas, índices, restricciones. Leer y escribir datos es DML.",
@@ -976,7 +976,7 @@
     "d": "DELETE"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**CREATE** es DDL. UPDATE y DELETE son DML; SELECT también se clasifica como DML (o DQL).",
@@ -1026,7 +1026,7 @@
     "d": "HAVING"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**LIKE** compara con un patrón usando comodines (`%` cualquier secuencia, `_` un carácter). IN compara con una lista, BETWEEN con un rango y HAVING filtra grupos.",
@@ -1068,7 +1068,7 @@
    "de": null,
    "texto": "literal",
    "q": "Indique la cláusula necesaria para crear el esquema de la base de datos y hacer que todos los objetos creados en el mismo tengan como propietario al usuario museo:",
-   "ctx": "Supuesto 2015: sistema de reservas de un museo (Java EE 7, PostgreSQL 9.5) con tablas ESPACIOS, ACTIVIDADES, ENTIDADES_EXTERNAS, CLIENTES, SESIONES y RESERVAS.",
+   "ctx": "Usted trabaja como analista programador en un Museo de Ciencia vinculado a un organismo público y le asignan la construcción de un sistema de información para gestionar las reservas que hacen los grupos escolares en determinadas actividades que se organizan en el Museo. La arquitectura de la aplicación será un modelo en tres capas siguiendo el patrón MVC y se utilizará la siguiente tecnología para su desarrollo:\n- Java EE 7\n- IDE NetBeans 8.1\n- Servidor GlassFish Server 4.1.\n- Motor de Base de Datos PostgreSQL 9.5\nEl modelo de datos de la aplicación se resume en:\n[[img:OEP2015_b3_modelo.png]]\nA modo de resumen:\n- Espacios: son las diferentes salas del Museo donde se organizan actividades, en una sala se pueden impartir diferentes actividades.\n- Actividades: Son las diferentes actividades que se organizan en los espacios del Museo y pueden ser reservadas por grupos escolares (clientes). La mayoría de veces son organizadas por alguna entidad externa. Una entidad externa puede estar organizando varias actividades en un determinado momento. Las actividades pueden tener una o varias sesiones sobre las que se realizan las reservas.\n- Entidades Externas: son empresas externas al Museo y se encargan de organizar actividades para los grupos escolares.\n- Clientes: representan todos los grupos escolares que hacen reservas en alguna sesión de alguna actividad.\n- Reservas: Los clientes reservan las actividades en una sesión. Nunca existe solapamiento de reservas.\n",
    "op": {
     "a": "CREATE SCHEMA MUSEOCDLC ON ROLE museo;",
     "b": "CREATE SCHEMA museoCdlC ON USER museo;",
@@ -1118,7 +1118,7 @@
    "de": null,
    "texto": "literal",
    "q": "En un momento determinado del proyecto se crea el usuario de la base de datos \"museo_consulta\" y se necesita que se le asignen permisos de SELECT en la tabla ENTIDADES_EXTERNAS. La sentencia para ello sería:",
-   "ctx": "Supuesto 2015: sistema de reservas de un museo (Java EE 7, PostgreSQL 9.5) con tablas ESPACIOS, ACTIVIDADES, ENTIDADES_EXTERNAS, CLIENTES, SESIONES y RESERVAS.",
+   "ctx": "Usted trabaja como analista programador en un Museo de Ciencia vinculado a un organismo público y le asignan la construcción de un sistema de información para gestionar las reservas que hacen los grupos escolares en determinadas actividades que se organizan en el Museo. La arquitectura de la aplicación será un modelo en tres capas siguiendo el patrón MVC y se utilizará la siguiente tecnología para su desarrollo:\n- Java EE 7\n- IDE NetBeans 8.1\n- Servidor GlassFish Server 4.1.\n- Motor de Base de Datos PostgreSQL 9.5\nEl modelo de datos de la aplicación se resume en:\n[[img:OEP2015_b3_modelo.png]]\nA modo de resumen:\n- Espacios: son las diferentes salas del Museo donde se organizan actividades, en una sala se pueden impartir diferentes actividades.\n- Actividades: Son las diferentes actividades que se organizan en los espacios del Museo y pueden ser reservadas por grupos escolares (clientes). La mayoría de veces son organizadas por alguna entidad externa. Una entidad externa puede estar organizando varias actividades en un determinado momento. Las actividades pueden tener una o varias sesiones sobre las que se realizan las reservas.\n- Entidades Externas: son empresas externas al Museo y se encargan de organizar actividades para los grupos escolares.\n- Clientes: representan todos los grupos escolares que hacen reservas en alguna sesión de alguna actividad.\n- Reservas: Los clientes reservan las actividades en una sesión. Nunca existe solapamiento de reservas.\n",
    "op": {
     "a": "GRANT SELECT IN TABLE ENTIDADES_EXTERNAS TO museo_consulta;",
     "b": "GRANT SELECT ON ENTIDADES_EXTERNAS TO museo_consulta;",
@@ -1168,7 +1168,7 @@
    "de": null,
    "texto": "literal",
    "q": "La sentencia para crear la tabla ACTIV_ESPAC es la siguiente:\nCREATE TABLE ACTIV_ESPAC\n(\n  idactividad bigint NOT NULL,\n  idespacio bigint NOT NULL\n)\nSe quiere añadir una sentencia SQL constraint para habilitar los dos campos como clave primaria, para ello:",
-   "ctx": "Supuesto 2015: sistema de reservas de un museo (Java EE 7, PostgreSQL 9.5) con tablas ESPACIOS, ACTIVIDADES, ENTIDADES_EXTERNAS, CLIENTES, SESIONES y RESERVAS.",
+   "ctx": "Usted trabaja como analista programador en un Museo de Ciencia vinculado a un organismo público y le asignan la construcción de un sistema de información para gestionar las reservas que hacen los grupos escolares en determinadas actividades que se organizan en el Museo. La arquitectura de la aplicación será un modelo en tres capas siguiendo el patrón MVC y se utilizará la siguiente tecnología para su desarrollo:\n- Java EE 7\n- IDE NetBeans 8.1\n- Servidor GlassFish Server 4.1.\n- Motor de Base de Datos PostgreSQL 9.5\nEl modelo de datos de la aplicación se resume en:\n[[img:OEP2015_b3_modelo.png]]\nA modo de resumen:\n- Espacios: son las diferentes salas del Museo donde se organizan actividades, en una sala se pueden impartir diferentes actividades.\n- Actividades: Son las diferentes actividades que se organizan en los espacios del Museo y pueden ser reservadas por grupos escolares (clientes). La mayoría de veces son organizadas por alguna entidad externa. Una entidad externa puede estar organizando varias actividades en un determinado momento. Las actividades pueden tener una o varias sesiones sobre las que se realizan las reservas.\n- Entidades Externas: son empresas externas al Museo y se encargan de organizar actividades para los grupos escolares.\n- Clientes: representan todos los grupos escolares que hacen reservas en alguna sesión de alguna actividad.\n- Reservas: Los clientes reservan las actividades en una sesión. Nunca existe solapamiento de reservas.\n",
    "op": {
     "a": "ALTER TABLE ACTIV_ESPAC CREATE PRIMARY KEY(idactividad,idespacio);",
     "b": "ALTER TABLE ACTIV_ESPAC USING PRIMARY KEY(idactividad,idespacio);",
@@ -1218,7 +1218,7 @@
    "de": null,
    "texto": "literal",
    "q": "Con objeto de optimizar las consultas a la base de datos le solicitan crear un índice en la tabla ACTIVIDADES para la columna identidadexterna, además le especifican que el índice debe ser tipo B-TREE y estará en el tablespace t_indices (ya creado previamente). La consulta para el PostgreSQL será:",
-   "ctx": "Supuesto 2015: sistema de reservas de un museo (Java EE 7, PostgreSQL 9.5) con tablas ESPACIOS, ACTIVIDADES, ENTIDADES_EXTERNAS, CLIENTES, SESIONES y RESERVAS.",
+   "ctx": "Usted trabaja como analista programador en un Museo de Ciencia vinculado a un organismo público y le asignan la construcción de un sistema de información para gestionar las reservas que hacen los grupos escolares en determinadas actividades que se organizan en el Museo. La arquitectura de la aplicación será un modelo en tres capas siguiendo el patrón MVC y se utilizará la siguiente tecnología para su desarrollo:\n- Java EE 7\n- IDE NetBeans 8.1\n- Servidor GlassFish Server 4.1.\n- Motor de Base de Datos PostgreSQL 9.5\nEl modelo de datos de la aplicación se resume en:\n[[img:OEP2015_b3_modelo.png]]\nA modo de resumen:\n- Espacios: son las diferentes salas del Museo donde se organizan actividades, en una sala se pueden impartir diferentes actividades.\n- Actividades: Son las diferentes actividades que se organizan en los espacios del Museo y pueden ser reservadas por grupos escolares (clientes). La mayoría de veces son organizadas por alguna entidad externa. Una entidad externa puede estar organizando varias actividades en un determinado momento. Las actividades pueden tener una o varias sesiones sobre las que se realizan las reservas.\n- Entidades Externas: son empresas externas al Museo y se encargan de organizar actividades para los grupos escolares.\n- Clientes: representan todos los grupos escolares que hacen reservas en alguna sesión de alguna actividad.\n- Reservas: Los clientes reservan las actividades en una sesión. Nunca existe solapamiento de reservas.\n",
    "op": {
     "a": "CREATE BTREE INDEX nuevo_indice USING ACTIVIDADES (identidadexterna) ON t_indices;",
     "b": "CREATE INDEX nuevo_indice ON ACTIVIDADES USING btree (identidadexterna) TABLESPACE t_indices;",
@@ -1268,7 +1268,7 @@
    "de": null,
    "texto": "literal",
    "q": "Insertar una constraint en la clausula SQL de creación de la tabla RESERVAS para el campo de clave ajena 'idcliente', de forma que NO ejecute ninguna acción en la tabla referenciada en los casos de UPDATE o DELETE:",
-   "ctx": "Supuesto 2015: sistema de reservas de un museo (Java EE 7, PostgreSQL 9.5) con tablas ESPACIOS, ACTIVIDADES, ENTIDADES_EXTERNAS, CLIENTES, SESIONES y RESERVAS.",
+   "ctx": "Usted trabaja como analista programador en un Museo de Ciencia vinculado a un organismo público y le asignan la construcción de un sistema de información para gestionar las reservas que hacen los grupos escolares en determinadas actividades que se organizan en el Museo. La arquitectura de la aplicación será un modelo en tres capas siguiendo el patrón MVC y se utilizará la siguiente tecnología para su desarrollo:\n- Java EE 7\n- IDE NetBeans 8.1\n- Servidor GlassFish Server 4.1.\n- Motor de Base de Datos PostgreSQL 9.5\nEl modelo de datos de la aplicación se resume en:\n[[img:OEP2015_b3_modelo.png]]\nA modo de resumen:\n- Espacios: son las diferentes salas del Museo donde se organizan actividades, en una sala se pueden impartir diferentes actividades.\n- Actividades: Son las diferentes actividades que se organizan en los espacios del Museo y pueden ser reservadas por grupos escolares (clientes). La mayoría de veces son organizadas por alguna entidad externa. Una entidad externa puede estar organizando varias actividades en un determinado momento. Las actividades pueden tener una o varias sesiones sobre las que se realizan las reservas.\n- Entidades Externas: son empresas externas al Museo y se encargan de organizar actividades para los grupos escolares.\n- Clientes: representan todos los grupos escolares que hacen reservas en alguna sesión de alguna actividad.\n- Reservas: Los clientes reservan las actividades en una sesión. Nunca existe solapamiento de reservas.\n",
    "op": {
     "a": "CONSTRAINT con_fk FOREIGN KEY (idcliente) ON CLIENTES (id) MATCH SIMPLE WITH NO ACTION;",
     "b": "CONSTRAINT con_fk FOREIGN KEY ON idcliente MATCH SIMPLE WITH CLIENTES (id) ON UPDATE NO ACTION ON DELETE NO ACTION;",
@@ -1318,7 +1318,7 @@
    "de": null,
    "texto": "literal",
    "q": "La opción MATCH SIMPLE no tiene mucho sentido en la consulta de la pregunta anterior ya que sirve para que, en caso de que la clave ajena esté formada por varios campos, permitir que alguno de ellos tenga valores nulos aunque los otros no lo tengan. Suponga que en un momento determinado del ciclo de vida del proyecto aparece una nueva tabla con una clave ajena formada por varios campos y quisiéramos restringir para que no se permita que un campo tenga valor nulo hasta que los demás campos de la clave ajena sean nulos, usaríamos la opción:",
-   "ctx": "Supuesto 2015: sistema de reservas de un museo (Java EE 7, PostgreSQL 9.5) con tablas ESPACIOS, ACTIVIDADES, ENTIDADES_EXTERNAS, CLIENTES, SESIONES y RESERVAS.",
+   "ctx": "Usted trabaja como analista programador en un Museo de Ciencia vinculado a un organismo público y le asignan la construcción de un sistema de información para gestionar las reservas que hacen los grupos escolares en determinadas actividades que se organizan en el Museo. La arquitectura de la aplicación será un modelo en tres capas siguiendo el patrón MVC y se utilizará la siguiente tecnología para su desarrollo:\n- Java EE 7\n- IDE NetBeans 8.1\n- Servidor GlassFish Server 4.1.\n- Motor de Base de Datos PostgreSQL 9.5\nEl modelo de datos de la aplicación se resume en:\n[[img:OEP2015_b3_modelo.png]]\nA modo de resumen:\n- Espacios: son las diferentes salas del Museo donde se organizan actividades, en una sala se pueden impartir diferentes actividades.\n- Actividades: Son las diferentes actividades que se organizan en los espacios del Museo y pueden ser reservadas por grupos escolares (clientes). La mayoría de veces son organizadas por alguna entidad externa. Una entidad externa puede estar organizando varias actividades en un determinado momento. Las actividades pueden tener una o varias sesiones sobre las que se realizan las reservas.\n- Entidades Externas: son empresas externas al Museo y se encargan de organizar actividades para los grupos escolares.\n- Clientes: representan todos los grupos escolares que hacen reservas en alguna sesión de alguna actividad.\n- Reservas: Los clientes reservan las actividades en una sesión. Nunca existe solapamiento de reservas.\n",
    "op": {
     "a": "MATCH ALL",
     "b": "MATCH FULL",
@@ -1368,7 +1368,7 @@
    "de": null,
    "texto": "literal",
    "q": "La sentencia de creación de la tabla CLIENTE para el proyecto es la siguiente:\nCREATE TABLE CLIENTE\n(\n  id bigint NOT NULL DEFAULT nextval(('seq_clientes'::text)::regclass),\n  nombre text NOT NULL,\n  cif text NOT NULL,\n  grupoedad text NOT NULL,\n  direccion text NOT NULL,\n  activo varchar(1) NOT NULL,\n  CONSTRAINT con_c_cli_activo CHECK (activo::text = 's'::text OR activo::text = 'n'::text)\n)\nPreviamente se ha creado una secuencia de nombre seq_clientes. En este caso por motivos de funcionamiento interno se ha decidido que los valores del campo 'id' comiencen a partir del número 150, incrementando su valor en 1. La sentencia para crear dicha secuencia es:",
-   "ctx": "Supuesto 2015: sistema de reservas de un museo (Java EE 7, PostgreSQL 9.5) con tablas ESPACIOS, ACTIVIDADES, ENTIDADES_EXTERNAS, CLIENTES, SESIONES y RESERVAS.",
+   "ctx": "Usted trabaja como analista programador en un Museo de Ciencia vinculado a un organismo público y le asignan la construcción de un sistema de información para gestionar las reservas que hacen los grupos escolares en determinadas actividades que se organizan en el Museo. La arquitectura de la aplicación será un modelo en tres capas siguiendo el patrón MVC y se utilizará la siguiente tecnología para su desarrollo:\n- Java EE 7\n- IDE NetBeans 8.1\n- Servidor GlassFish Server 4.1.\n- Motor de Base de Datos PostgreSQL 9.5\nEl modelo de datos de la aplicación se resume en:\n[[img:OEP2015_b3_modelo.png]]\nA modo de resumen:\n- Espacios: son las diferentes salas del Museo donde se organizan actividades, en una sala se pueden impartir diferentes actividades.\n- Actividades: Son las diferentes actividades que se organizan en los espacios del Museo y pueden ser reservadas por grupos escolares (clientes). La mayoría de veces son organizadas por alguna entidad externa. Una entidad externa puede estar organizando varias actividades en un determinado momento. Las actividades pueden tener una o varias sesiones sobre las que se realizan las reservas.\n- Entidades Externas: son empresas externas al Museo y se encargan de organizar actividades para los grupos escolares.\n- Clientes: representan todos los grupos escolares que hacen reservas en alguna sesión de alguna actividad.\n- Reservas: Los clientes reservan las actividades en una sesión. Nunca existe solapamiento de reservas.\n",
    "op": {
     "a": "CREATE SEQUENCE seq_clientes INCREASE 1 INIT 150;",
     "b": "CREATE SEQUENCE seq_clientes INIT 150;",
@@ -1418,7 +1418,7 @@
    "de": null,
    "texto": "literal",
    "q": "Seleccione la opción correcta para sustituir por **P38** teniendo en cuenta la descripción de lo que se quiere tener por cada entidad externa:",
-   "ctx": "PREGUNTAS 38-40: Algunas actividades organizadas por entidades externas llevan un canon que luego el Museo le cobra a la entidad, para registrar esto, en la tabla ACTIVIDADES existe el campo \"llevacanon\" que en caso de tener el valor 'S' significará que todas las reservas existentes de esa actividad se tendrán en cuenta para calcular el canon final a la entidad externa. El importe total de cada reserva se calcula multiplicando el importe unitario al total de asistentes. Le piden hacer una consulta para saber cuánto hay que cobrarle a cada empresa externa teniendo en cuenta que se le cobra el 20% de la suma de los importes de las reservas en actividades organizadas por ellas (que llevan canon) y que se han organizado desde el 1 enero de 2016 hasta la fecha actual:\nSELECT E.id,E.razonsocial, **P38** CANON\nFROM ACTIVIDADES A, ENTIDADES_EXTERNAS E, SESIONES S,RESERVAS R\nWHERE A.identidadexterna=E.id\nAND S.idactividad = A.id\nAND S.idreserva = R.id\nAND A.llevacanon='S'\nAND A.fecha_inicio >= **P39**\nAND A.fecha_fin<= **P40**\nGROUP BY E.id,E.razonsocial",
+   "ctx": "Usted trabaja como analista programador en un Museo de Ciencia vinculado a un organismo público y le asignan la construcción de un sistema de información para gestionar las reservas que hacen los grupos escolares en determinadas actividades que se organizan en el Museo. La arquitectura de la aplicación será un modelo en tres capas siguiendo el patrón MVC y se utilizará la siguiente tecnología para su desarrollo:\n- Java EE 7\n- IDE NetBeans 8.1\n- Servidor GlassFish Server 4.1.\n- Motor de Base de Datos PostgreSQL 9.5\nEl modelo de datos de la aplicación se resume en:\n[[img:OEP2015_b3_modelo.png]]\nA modo de resumen:\n- Espacios: son las diferentes salas del Museo donde se organizan actividades, en una sala se pueden impartir diferentes actividades.\n- Actividades: Son las diferentes actividades que se organizan en los espacios del Museo y pueden ser reservadas por grupos escolares (clientes). La mayoría de veces son organizadas por alguna entidad externa. Una entidad externa puede estar organizando varias actividades en un determinado momento. Las actividades pueden tener una o varias sesiones sobre las que se realizan las reservas.\n- Entidades Externas: son empresas externas al Museo y se encargan de organizar actividades para los grupos escolares.\n- Clientes: representan todos los grupos escolares que hacen reservas en alguna sesión de alguna actividad.\n- Reservas: Los clientes reservan las actividades en una sesión. Nunca existe solapamiento de reservas.\nPREGUNTAS 38-40: Algunas actividades organizadas por entidades externas llevan un canon que luego el Museo le cobra a la entidad, para registrar esto, en la tabla ACTIVIDADES existe el campo \"llevacanon\" que en caso de tener el valor 'S' significará que todas las reservas existentes de esa actividad se tendrán en cuenta para calcular el canon final a la entidad externa. El importe total de cada reserva se calcula multiplicando el importe unitario al total de asistentes. Le piden hacer una consulta para saber cuánto hay que cobrarle a cada empresa externa teniendo en cuenta que se le cobra el 20% de la suma de los importes de las reservas en actividades organizadas por ellas (que llevan canon) y que se han organizado desde el 1 enero de 2016 hasta la fecha actual:\nSELECT E.id,E.razonsocial, **P38** CANON\nFROM ACTIVIDADES A, ENTIDADES_EXTERNAS E, SESIONES S,RESERVAS R\nWHERE A.identidadexterna=E.id\nAND S.idactividad = A.id\nAND S.idreserva = R.id\nAND A.llevacanon='S'\nAND A.fecha_inicio >= **P39**\nAND A.fecha_fin<= **P40**\nGROUP BY E.id,E.razonsocial",
    "op": {
     "a": "PRODUCT(SUM(R.importe_as),R.asistentes)*0.2",
     "b": "(SUM(R.asistentes)*R.importe_as)*0.2",
@@ -1468,7 +1468,7 @@
    "de": null,
    "texto": "literal",
    "q": "Teniendo en cuenta el enunciado anterior, sustituya **P39** por la opción que nos permita comparar que la fecha inicio de la actividad sea mayor o igual al 1 enero de 2016:",
-   "ctx": "PREGUNTAS 38-40: Algunas actividades organizadas por entidades externas llevan un canon que luego el Museo le cobra a la entidad, para registrar esto, en la tabla ACTIVIDADES existe el campo \"llevacanon\" que en caso de tener el valor 'S' significará que todas las reservas existentes de esa actividad se tendrán en cuenta para calcular el canon final a la entidad externa. El importe total de cada reserva se calcula multiplicando el importe unitario al total de asistentes. Le piden hacer una consulta para saber cuánto hay que cobrarle a cada empresa externa teniendo en cuenta que se le cobra el 20% de la suma de los importes de las reservas en actividades organizadas por ellas (que llevan canon) y que se han organizado desde el 1 enero de 2016 hasta la fecha actual:\nSELECT E.id,E.razonsocial, **P38** CANON\nFROM ACTIVIDADES A, ENTIDADES_EXTERNAS E, SESIONES S,RESERVAS R\nWHERE A.identidadexterna=E.id\nAND S.idactividad = A.id\nAND S.idreserva = R.id\nAND A.llevacanon='S'\nAND A.fecha_inicio >= **P39**\nAND A.fecha_fin<= **P40**\nGROUP BY E.id,E.razonsocial",
+   "ctx": "Usted trabaja como analista programador en un Museo de Ciencia vinculado a un organismo público y le asignan la construcción de un sistema de información para gestionar las reservas que hacen los grupos escolares en determinadas actividades que se organizan en el Museo. La arquitectura de la aplicación será un modelo en tres capas siguiendo el patrón MVC y se utilizará la siguiente tecnología para su desarrollo:\n- Java EE 7\n- IDE NetBeans 8.1\n- Servidor GlassFish Server 4.1.\n- Motor de Base de Datos PostgreSQL 9.5\nEl modelo de datos de la aplicación se resume en:\n[[img:OEP2015_b3_modelo.png]]\nA modo de resumen:\n- Espacios: son las diferentes salas del Museo donde se organizan actividades, en una sala se pueden impartir diferentes actividades.\n- Actividades: Son las diferentes actividades que se organizan en los espacios del Museo y pueden ser reservadas por grupos escolares (clientes). La mayoría de veces son organizadas por alguna entidad externa. Una entidad externa puede estar organizando varias actividades en un determinado momento. Las actividades pueden tener una o varias sesiones sobre las que se realizan las reservas.\n- Entidades Externas: son empresas externas al Museo y se encargan de organizar actividades para los grupos escolares.\n- Clientes: representan todos los grupos escolares que hacen reservas en alguna sesión de alguna actividad.\n- Reservas: Los clientes reservan las actividades en una sesión. Nunca existe solapamiento de reservas.\nPREGUNTAS 38-40: Algunas actividades organizadas por entidades externas llevan un canon que luego el Museo le cobra a la entidad, para registrar esto, en la tabla ACTIVIDADES existe el campo \"llevacanon\" que en caso de tener el valor 'S' significará que todas las reservas existentes de esa actividad se tendrán en cuenta para calcular el canon final a la entidad externa. El importe total de cada reserva se calcula multiplicando el importe unitario al total de asistentes. Le piden hacer una consulta para saber cuánto hay que cobrarle a cada empresa externa teniendo en cuenta que se le cobra el 20% de la suma de los importes de las reservas en actividades organizadas por ellas (que llevan canon) y que se han organizado desde el 1 enero de 2016 hasta la fecha actual:\nSELECT E.id,E.razonsocial, **P38** CANON\nFROM ACTIVIDADES A, ENTIDADES_EXTERNAS E, SESIONES S,RESERVAS R\nWHERE A.identidadexterna=E.id\nAND S.idactividad = A.id\nAND S.idreserva = R.id\nAND A.llevacanon='S'\nAND A.fecha_inicio >= **P39**\nAND A.fecha_fin<= **P40**\nGROUP BY E.id,E.razonsocial",
    "op": {
     "a": "TO_DATE('2016-01-01','YYYY-MM-DD')",
     "b": "DATE('2016-01-01','YYYY-MM-DD')",
@@ -1518,7 +1518,7 @@
    "de": null,
    "texto": "literal",
    "q": "En **P40** debemos comparar que la fecha fin de la actividad sea inferior o igual a la fecha del momento de ejecución de la consulta, para ello utilizaremos:",
-   "ctx": "PREGUNTAS 38-40: Algunas actividades organizadas por entidades externas llevan un canon que luego el Museo le cobra a la entidad, para registrar esto, en la tabla ACTIVIDADES existe el campo \"llevacanon\" que en caso de tener el valor 'S' significará que todas las reservas existentes de esa actividad se tendrán en cuenta para calcular el canon final a la entidad externa. El importe total de cada reserva se calcula multiplicando el importe unitario al total de asistentes. Le piden hacer una consulta para saber cuánto hay que cobrarle a cada empresa externa teniendo en cuenta que se le cobra el 20% de la suma de los importes de las reservas en actividades organizadas por ellas (que llevan canon) y que se han organizado desde el 1 enero de 2016 hasta la fecha actual:\nSELECT E.id,E.razonsocial, **P38** CANON\nFROM ACTIVIDADES A, ENTIDADES_EXTERNAS E, SESIONES S,RESERVAS R\nWHERE A.identidadexterna=E.id\nAND S.idactividad = A.id\nAND S.idreserva = R.id\nAND A.llevacanon='S'\nAND A.fecha_inicio >= **P39**\nAND A.fecha_fin<= **P40**\nGROUP BY E.id,E.razonsocial",
+   "ctx": "Usted trabaja como analista programador en un Museo de Ciencia vinculado a un organismo público y le asignan la construcción de un sistema de información para gestionar las reservas que hacen los grupos escolares en determinadas actividades que se organizan en el Museo. La arquitectura de la aplicación será un modelo en tres capas siguiendo el patrón MVC y se utilizará la siguiente tecnología para su desarrollo:\n- Java EE 7\n- IDE NetBeans 8.1\n- Servidor GlassFish Server 4.1.\n- Motor de Base de Datos PostgreSQL 9.5\nEl modelo de datos de la aplicación se resume en:\n[[img:OEP2015_b3_modelo.png]]\nA modo de resumen:\n- Espacios: son las diferentes salas del Museo donde se organizan actividades, en una sala se pueden impartir diferentes actividades.\n- Actividades: Son las diferentes actividades que se organizan en los espacios del Museo y pueden ser reservadas por grupos escolares (clientes). La mayoría de veces son organizadas por alguna entidad externa. Una entidad externa puede estar organizando varias actividades en un determinado momento. Las actividades pueden tener una o varias sesiones sobre las que se realizan las reservas.\n- Entidades Externas: son empresas externas al Museo y se encargan de organizar actividades para los grupos escolares.\n- Clientes: representan todos los grupos escolares que hacen reservas en alguna sesión de alguna actividad.\n- Reservas: Los clientes reservan las actividades en una sesión. Nunca existe solapamiento de reservas.\nPREGUNTAS 38-40: Algunas actividades organizadas por entidades externas llevan un canon que luego el Museo le cobra a la entidad, para registrar esto, en la tabla ACTIVIDADES existe el campo \"llevacanon\" que en caso de tener el valor 'S' significará que todas las reservas existentes de esa actividad se tendrán en cuenta para calcular el canon final a la entidad externa. El importe total de cada reserva se calcula multiplicando el importe unitario al total de asistentes. Le piden hacer una consulta para saber cuánto hay que cobrarle a cada empresa externa teniendo en cuenta que se le cobra el 20% de la suma de los importes de las reservas en actividades organizadas por ellas (que llevan canon) y que se han organizado desde el 1 enero de 2016 hasta la fecha actual:\nSELECT E.id,E.razonsocial, **P38** CANON\nFROM ACTIVIDADES A, ENTIDADES_EXTERNAS E, SESIONES S,RESERVAS R\nWHERE A.identidadexterna=E.id\nAND S.idactividad = A.id\nAND S.idreserva = R.id\nAND A.llevacanon='S'\nAND A.fecha_inicio >= **P39**\nAND A.fecha_fin<= **P40**\nGROUP BY E.id,E.razonsocial",
    "op": {
     "a": "NOWADAYS",
     "b": "TODAY",
@@ -2469,7 +2469,7 @@
    "de": null,
    "texto": "literal",
    "q": "Para la nueva aplicación se desea añadir una funcionalidad que le permita obtener un listado de cada uno de los trabajadores con el nombre del director de su centro de trabajo. Deberá tener en cuenta que el campo \"Director\" de la Tabla \"Ubicaciones\" contiene el código de trabajador del Director. Para obtener el listado se ejecutará la sentencia:",
-   "ctx": "Supuesto 2017: tablas Trabajadores (codTrabajador, nombre, edad, ubicacion...), Ubicaciones (ubicacion, director...) y usuarios (nombre...). El campo Director de Ubicaciones guarda el codTrabajador del director.",
+   "ctx": "El nuevo Organismo al que pertenece, está revisando una aplicación desarrollada hace varios años para introducir nuevas funcionalidades. Como técnico de informática se le solicitará que ayude en la valoración de los esfuerzos para la inclusión de estas nuevas funcionalidades. Se mostrarán a continuación partes de esta aplicación antigua para que analice la funcionalidad de la misma.\n- El sistema antiguo usaba la versión 6 de Java, pero el nuevo sistema se desarrollará con la versión Java 8.\n- Hay partes de la aplicación desarrolladas en otros lenguajes diferentes a Java como puede ser: PHP, C++, C#, etc.\n- La aplicación antigua dispone de una parte web, el nuevo sistema dispondrá también de una aplicación para dispositivos móviles.\nSe recuperan unos diagramas de la base de datos relacional antigua, las claves primarias están en negrita:\n[[img:OEP2017_b3_modelo.png]]\n",
    "op": {
     "a": "SELECT j.nombre as \"Director Centro\", t.nombre as \"Empleado\" FROM Trabajadores as t, Ubicaciones as u, Trabajadores as j where t.ubicacion = u.ubicacion and u.director = j.codTrabajador",
     "b": "SELECT t.nombre as \"Director Centro\", t.nombre as \"Empleado\" FROM Trabajadores as t, Ubicaciones as u where t.ubicacion = u.ubicacion",
@@ -2519,7 +2519,7 @@
    "de": null,
    "texto": "literal",
    "q": "En el antiguo modelo de datos de la aplicación existe una vista para poder visualizar el número trabajadores por grupos de edad, la vista fue creada ejecutando una sentencia SQL, seleccione la correcta:",
-   "ctx": "Supuesto 2017: tablas Trabajadores (codTrabajador, nombre, edad, ubicacion...), Ubicaciones (ubicacion, director...) y usuarios (nombre...). El campo Director de Ubicaciones guarda el codTrabajador del director.",
+   "ctx": "El nuevo Organismo al que pertenece, está revisando una aplicación desarrollada hace varios años para introducir nuevas funcionalidades. Como técnico de informática se le solicitará que ayude en la valoración de los esfuerzos para la inclusión de estas nuevas funcionalidades. Se mostrarán a continuación partes de esta aplicación antigua para que analice la funcionalidad de la misma.\n- El sistema antiguo usaba la versión 6 de Java, pero el nuevo sistema se desarrollará con la versión Java 8.\n- Hay partes de la aplicación desarrolladas en otros lenguajes diferentes a Java como puede ser: PHP, C++, C#, etc.\n- La aplicación antigua dispone de una parte web, el nuevo sistema dispondrá también de una aplicación para dispositivos móviles.\nSe recuperan unos diagramas de la base de datos relacional antigua, las claves primarias están en negrita:\n[[img:OEP2017_b3_modelo.png]]\n",
    "op": {
     "a": "CREATE VIEW edades AS SELECT edad, count(*) FROM Trabajadores GROUP BY edad;",
     "b": "CREATE VIEW edades AS SELECT edad, sum(*) FROM Trabajadores GROUP BY edad;",
@@ -2569,7 +2569,7 @@
    "de": null,
    "texto": "literal",
    "q": "Para impedir que pueda haber dos usuarios con el mismo nombre deberá ejecutar la siguiente consulta:",
-   "ctx": "Supuesto 2017: tablas Trabajadores (codTrabajador, nombre, edad, ubicacion...), Ubicaciones (ubicacion, director...) y usuarios (nombre...). El campo Director de Ubicaciones guarda el codTrabajador del director.",
+   "ctx": "El nuevo Organismo al que pertenece, está revisando una aplicación desarrollada hace varios años para introducir nuevas funcionalidades. Como técnico de informática se le solicitará que ayude en la valoración de los esfuerzos para la inclusión de estas nuevas funcionalidades. Se mostrarán a continuación partes de esta aplicación antigua para que analice la funcionalidad de la misma.\n- El sistema antiguo usaba la versión 6 de Java, pero el nuevo sistema se desarrollará con la versión Java 8.\n- Hay partes de la aplicación desarrolladas en otros lenguajes diferentes a Java como puede ser: PHP, C++, C#, etc.\n- La aplicación antigua dispone de una parte web, el nuevo sistema dispondrá también de una aplicación para dispositivos móviles.\nSe recuperan unos diagramas de la base de datos relacional antigua, las claves primarias están en negrita:\n[[img:OEP2017_b3_modelo.png]]\n",
    "op": {
     "a": "ALTER TABLE usuarios ADD CONSTRAINT pk_nombre PRIMARY KEY (nombre)",
     "b": "ALTER TABLE usuarios ADD CONSTRAINT u_nombre UNIQUE (nombre)",
@@ -2719,7 +2719,7 @@
    "de": null,
    "texto": "literal",
    "q": "Para crear una tabla llamada Usuario, ¿qué sentencia SQL debemos ejecutar?",
-   "ctx": null,
+   "ctx": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su\nnombre ante la Administración en un determinado trámite. El sistema contará con los siguientes módulos:\n• Un frontal web (Punto de Acceso General) que recoge todos los trámites de la Administración y donde el interesado puede\notorgar la representación.\n• Un proceso que tramita las peticiones de representación, envía notificaciones PUSH a los representantes y recaba los\nconsentimientos producidos.\n• Un módulo de gestión para el personal funcionario de atención al público.\nCuando el interesado pulse el botón Otorgar representación en un trámite, el sistema generará un enlace único con caducidad, que\nserá enviado por notificación PUSH al representante.\nEn el momento en que el representante acceda al enlace tendrá disponible la acción Obtener PIN y deberá usar la aplicación móvil\nCl@ve PIN para obtener un PIN válido.\nEl funcionario, en el módulo de gestión, podrá comparar el PIN generado para la operación con el que le ofrece el representante,\npermitiendo el trámite si estos coinciden.\nUn interesado podrá solicitar representación para tantos trámites como considere y cada trámite podrá ser solicitado por un número\ncualquiera de interesados, pero una representación solo es válida para un trámite a la vez. Asimismo, cada representante podrá obtener\npermisos en cualquier número de trámites.\n\n[[img:OEP2022_supuesto_I_p08.png]]\nDos clases, Solicitud Representación a la izquierda y Trámite a la derecha, unidas por asociación. La caja SR>T está junto al extremo Solicitud Representación. T>SR está junto a Trámite. La clase Notificación conecta por debajo con Solicitud Representación y la multiplicidad marcada en los extremos es 0..1 junto a Notificación y 1 junto a Solicitud Representación.\n",
    "op": {
     "a": "ALTER TABLE Usuario (idUsuario bigint PRIMARY KEY, nombre varchar(255));",
     "b": "INSERT TABLE Usuario (idUsuario bigint PRIMARY KEY, nombre varchar(255));",
@@ -2769,7 +2769,7 @@
    "de": null,
    "texto": "literal",
    "q": "Si fuese el motor de Base de Datos ORACLE, indique cuál de los siguientes es un lenguaje de procedimiento cuya sintaxis permite insertar sentencias SQL y se almacena compilado dentro de la base de datos:",
-   "ctx": null,
+   "ctx": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su\nnombre ante la Administración en un determinado trámite. El sistema contará con los siguientes módulos:\n• Un frontal web (Punto de Acceso General) que recoge todos los trámites de la Administración y donde el interesado puede\notorgar la representación.\n• Un proceso que tramita las peticiones de representación, envía notificaciones PUSH a los representantes y recaba los\nconsentimientos producidos.\n• Un módulo de gestión para el personal funcionario de atención al público.\nCuando el interesado pulse el botón Otorgar representación en un trámite, el sistema generará un enlace único con caducidad, que\nserá enviado por notificación PUSH al representante.\nEn el momento en que el representante acceda al enlace tendrá disponible la acción Obtener PIN y deberá usar la aplicación móvil\nCl@ve PIN para obtener un PIN válido.\nEl funcionario, en el módulo de gestión, podrá comparar el PIN generado para la operación con el que le ofrece el representante,\npermitiendo el trámite si estos coinciden.\nUn interesado podrá solicitar representación para tantos trámites como considere y cada trámite podrá ser solicitado por un número\ncualquiera de interesados, pero una representación solo es válida para un trámite a la vez. Asimismo, cada representante podrá obtener\npermisos en cualquier número de trámites.\n\n[[img:OEP2022_supuesto_I_p08.png]]\nDos clases, Solicitud Representación a la izquierda y Trámite a la derecha, unidas por asociación. La caja SR>T está junto al extremo Solicitud Representación. T>SR está junto a Trámite. La clase Notificación conecta por debajo con Solicitud Representación y la multiplicidad marcada en los extremos es 0..1 junto a Notificación y 1 junto a Solicitud Representación.\n",
    "op": {
     "a": "TRANSACT SQL",
     "b": "PL/SQL",
@@ -2969,7 +2969,7 @@
    "de": null,
    "texto": "literal",
    "q": "¿Qué sentencia habría que ejecutar si se quiere añadir un nuevo registro a la tabla “CuerpoBecado”?",
-   "ctx": null,
+   "ctx": "El organismo en el que usted presta servicios es el órgano competente para la concesión de unas becas para personas opositoras y,\npor tanto, ha surgido la necesidad de desarrollar un sistema de información que cubra todas las fases que se producen en la concesión\nde las becas.\nA continuación, se expone parte del modelo de datos del sistema, donde los atributos señalados en negrita son claves primarias y los\nseñalados en cursiva, claves foráneas:\nEl sistema, en su parte frontend, permitirá la firma y presentación de solicitudes, subsanaciones y alegaciones por parte de los\ninteresados una vez se autentiquen. También permitirá la descarga de los distintos listados que se publiquen por parte de los empleados\npúblicos del organismo que tramita estas becas.\nPor otra parte, el backend dará el servicio necesario al frontend y, además, permitirá a los empleados públicos del organismo, desde\nuna aplicación de gestión, visualizar la información y documentación de las solicitudes, subsanaciones y alegaciones presentadas, así\ncomo la publicación de los listados mencionados anteriormente.\nPara el desarrollo del frontend se utilizará un framework de desarrollo web con JavaScript, HTML5 y CSS3, mientras que el backend\npodrá desarrollarse con .NET o Java, dependiendo de la experiencia y conocimientos de los desarrolladores del organismo.\nTambién se ha decidido usar GitHub (plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de\nversiones Git) para poder compartir el trabajo entre los desarrolladores en la cual se puede almacenar, compartir y trabajar de forma\nconjunta en el código. De esta forma se permite seguir y administrar los cambios en el código a lo largo del tiempo.\nAdicionalmente, se utilizará un gestor documental para la gestión de la documentación aportada en cada uno de los trámites por los\ninteresados, así como los respectivos servicios del Catálogo de Servicios de Administración Digital que puedan reutilizarse.\n\n[[img:OEP2024_A_supuesto_I_p08.png]]\nInteresado, CuerpoBecado y Estado se relacionan individualmente con SolicitudBeca. Cada una de esas tres entidades tiene una barra de unidad y el extremo SolicitudBeca lleva un círculo y pata de cuervo. FicheroAdjunto tiene clave primaria IdFicheroAdjunto y clave externa IdSolicitudBeca. En la unión de ambas tablas hay una barra de unidad junto a SolicitudBeca y un círculo y pata de cuervo junto a FicheroAdjunto. Las claves primarias son bigint. Codigo y Denominacion de CuerpoBecado son varchar(10) y varchar(100). En el lado de SolicitudBeca constan las claves externas IdInteresado, IdCuerpoBecado e IdEstado y el entero AñoConvocatoria. DocumentoIdentidad de Interesado es varchar(9).\n",
    "op": {
     "a": "INSERT INTO CuerpoBecado (Codigo, Denominacion) VALUES ('TAI, 'Técnico Auxiliar de Informática');",
     "b": "INSERT INTO CuerpoBecado (Codigo, Denominacion) VALUES (TAI, Técnico Auxiliar de Informática);",
@@ -3019,7 +3019,7 @@
    "de": null,
    "texto": "literal",
    "q": "Se desea añadir una tabla “Subsanacion” con las columnas numéricas IdSubsanacion e IdSolicitudBeca y la columna alfanumérica de 2000 caracteres TextoFundamento. ¿Cuál de las siguientes sentencias sería la correcta?",
-   "ctx": null,
+   "ctx": "El organismo en el que usted presta servicios es el órgano competente para la concesión de unas becas para personas opositoras y,\npor tanto, ha surgido la necesidad de desarrollar un sistema de información que cubra todas las fases que se producen en la concesión\nde las becas.\nA continuación, se expone parte del modelo de datos del sistema, donde los atributos señalados en negrita son claves primarias y los\nseñalados en cursiva, claves foráneas:\nEl sistema, en su parte frontend, permitirá la firma y presentación de solicitudes, subsanaciones y alegaciones por parte de los\ninteresados una vez se autentiquen. También permitirá la descarga de los distintos listados que se publiquen por parte de los empleados\npúblicos del organismo que tramita estas becas.\nPor otra parte, el backend dará el servicio necesario al frontend y, además, permitirá a los empleados públicos del organismo, desde\nuna aplicación de gestión, visualizar la información y documentación de las solicitudes, subsanaciones y alegaciones presentadas, así\ncomo la publicación de los listados mencionados anteriormente.\nPara el desarrollo del frontend se utilizará un framework de desarrollo web con JavaScript, HTML5 y CSS3, mientras que el backend\npodrá desarrollarse con .NET o Java, dependiendo de la experiencia y conocimientos de los desarrolladores del organismo.\nTambién se ha decidido usar GitHub (plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de\nversiones Git) para poder compartir el trabajo entre los desarrolladores en la cual se puede almacenar, compartir y trabajar de forma\nconjunta en el código. De esta forma se permite seguir y administrar los cambios en el código a lo largo del tiempo.\nAdicionalmente, se utilizará un gestor documental para la gestión de la documentación aportada en cada uno de los trámites por los\ninteresados, así como los respectivos servicios del Catálogo de Servicios de Administración Digital que puedan reutilizarse.\n\n[[img:OEP2024_A_supuesto_I_p08.png]]\nInteresado, CuerpoBecado y Estado se relacionan individualmente con SolicitudBeca. Cada una de esas tres entidades tiene una barra de unidad y el extremo SolicitudBeca lleva un círculo y pata de cuervo. FicheroAdjunto tiene clave primaria IdFicheroAdjunto y clave externa IdSolicitudBeca. En la unión de ambas tablas hay una barra de unidad junto a SolicitudBeca y un círculo y pata de cuervo junto a FicheroAdjunto. Las claves primarias son bigint. Codigo y Denominacion de CuerpoBecado son varchar(10) y varchar(100). En el lado de SolicitudBeca constan las claves externas IdInteresado, IdCuerpoBecado e IdEstado y el entero AñoConvocatoria. DocumentoIdentidad de Interesado es varchar(9).\n",
    "op": {
     "a": "CREATE TABLE Subsanacion (IdSubsanacion bigint, IdSolicitudBeca bigint, TextoFundamento varchar(2000));",
     "b": "CREATE Subsanacion (IdSubsanacion bigint, IdSolicitudBeca bigint, TextoFundamento varchar(2000));",
@@ -3070,7 +3070,7 @@
    "de": null,
    "texto": "literal",
    "q": "Para resolver una incidencia, necesita saber qué ficheros adjuntos de la solicitud del interesado con DNI 00000000T para el año 2024 no son PDF. ¿Cómo los obtendría?",
-   "ctx": null,
+   "ctx": "El organismo en el que usted presta servicios es el órgano competente para la concesión de unas becas para personas opositoras y,\npor tanto, ha surgido la necesidad de desarrollar un sistema de información que cubra todas las fases que se producen en la concesión\nde las becas.\nA continuación, se expone parte del modelo de datos del sistema, donde los atributos señalados en negrita son claves primarias y los\nseñalados en cursiva, claves foráneas:\nEl sistema, en su parte frontend, permitirá la firma y presentación de solicitudes, subsanaciones y alegaciones por parte de los\ninteresados una vez se autentiquen. También permitirá la descarga de los distintos listados que se publiquen por parte de los empleados\npúblicos del organismo que tramita estas becas.\nPor otra parte, el backend dará el servicio necesario al frontend y, además, permitirá a los empleados públicos del organismo, desde\nuna aplicación de gestión, visualizar la información y documentación de las solicitudes, subsanaciones y alegaciones presentadas, así\ncomo la publicación de los listados mencionados anteriormente.\nPara el desarrollo del frontend se utilizará un framework de desarrollo web con JavaScript, HTML5 y CSS3, mientras que el backend\npodrá desarrollarse con .NET o Java, dependiendo de la experiencia y conocimientos de los desarrolladores del organismo.\nTambién se ha decidido usar GitHub (plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de\nversiones Git) para poder compartir el trabajo entre los desarrolladores en la cual se puede almacenar, compartir y trabajar de forma\nconjunta en el código. De esta forma se permite seguir y administrar los cambios en el código a lo largo del tiempo.\nAdicionalmente, se utilizará un gestor documental para la gestión de la documentación aportada en cada uno de los trámites por los\ninteresados, así como los respectivos servicios del Catálogo de Servicios de Administración Digital que puedan reutilizarse.\n\n[[img:OEP2024_A_supuesto_I_p08.png]]\nInteresado, CuerpoBecado y Estado se relacionan individualmente con SolicitudBeca. Cada una de esas tres entidades tiene una barra de unidad y el extremo SolicitudBeca lleva un círculo y pata de cuervo. FicheroAdjunto tiene clave primaria IdFicheroAdjunto y clave externa IdSolicitudBeca. En la unión de ambas tablas hay una barra de unidad junto a SolicitudBeca y un círculo y pata de cuervo junto a FicheroAdjunto. Las claves primarias son bigint. Codigo y Denominacion de CuerpoBecado son varchar(10) y varchar(100). En el lado de SolicitudBeca constan las claves externas IdInteresado, IdCuerpoBecado e IdEstado y el entero AñoConvocatoria. DocumentoIdentidad de Interesado es varchar(9).\n",
    "op": {
     "a": "SELECT * FROM FicheroAdjunto WHERE Denominacion LIKE '%.pdf' AND IdSolicitudBeca = (SELECT IdSolicitudBeca FROM SolicitudBeca WHERE AñoConvocatoria = 2024 AND IdInteresado = (SELECT IdInteresado WHERE DocumentoIdentidad = '00000000T'));",
     "b": "SELECT * FROM FicheroAdjunto WHERE Denominacion NOT LIKE '%.pdf' AND IdSolicitudBeca = (SELECT IdSolicitudBeca FROM SolicitudBeca WHERE AñoConvocatoria = 2024 AND IdInteresado = (SELECT IdInteresado FROM Interesado));",
@@ -3321,7 +3321,7 @@
    "de": null,
    "texto": "literal",
    "q": "Se desea garantizar en la base de datos que el campo DNI de la tabla ALUMNO no contenga valores duplicados, conforme al modelo de datos definido y asegurando el máximo rendimiento en consultas de búsqueda por dicho campo. ¿Cuál es la sentencia correcta en Oracle?",
-   "ctx": null,
+   "ctx": "El Ministerio de Educación, Formación Profesional y Deportes ha puesto en marcha el proyecto EDUCA-DATA 2030, cuyo objetivo es\ndiseñar, desarrollar e implantar un sistema integral para el seguimiento, análisis y toma de decisiones estratégicas sobre los diferentes\nprogramas educativos.\nEl sistema permitirá la visualización de indicadores clave de rendimiento (KPI) relativos a centros educativos, programas formativos y\nalumnado, entre otros muchos. La solución se integrará con los sistemas corporativos existentes mediante servicios REST y\nprocesamientos ETL, y almacenará la información en una base de datos Oracle Database 19c Enterprise Edition.\nEl desarrollo se realizará utilizando Java SE Development Kit (JDK) 17, Spring Boot 3.2.2, Apache Maven 3.9.6, un servidor de\naplicaciones Apache Tomcat 10.1.18 y un frontend basado en HTML5, CSS3 y JavaScript ECMAScript 2022. El control de versiones se\nrealizará con Git 2.43 y la integración continua mediante Jenkins 2.426.\nAsimismo, el sistema incorporará funcionalidades de inteligencia artificial basadas en modelos de predicción implementados con Python\n3.11 y TensorFlow 2.15 para anticipar riesgos de abandono escolar.\nAdemás, la aplicación se integrará con una aplicación desarrollada en C# 14 y .NET 10 para obtener otros indicadores relevantes para\nel sistema.\nUna propuesta de parte del modelo de datos de EDUCA-DATA 2030 es el siguiente:\nUsted forma parte del equipo técnico responsable del diseño, desarrollo, implantación y soporte de este proyecto y deberá responder a\nlas cuestiones que se le plantean a continuación.\nPara responder a estas, suponga que tiene todos los permisos necesarios en las diferentes tecnologías empleadas y que, salvo que se\nespecifique lo contrario, se utilizan las librerías nativas que ya han sido declaradas de cada lenguaje de programación utilizado.\n\n[[img:OEP2025_A_supuesto_I_p08.png]]\nCENTRO_EDUCATIVO tiene clave primaria id_centro y se relaciona con PROGRAMA_FORMATIVO por id_centro. ALUMNO tiene clave primaria id_alumno y atributos dni, fecha_nacimiento, nombre y email. MATRICULA tiene clave primaria id_matricula, claves externas id_alumno e id_programa y el atributo estado. La unión con ALUMNO lleva 1,1 junto a alumno y 1,N junto a matrícula. La unión con PROGRAMA_FORMATIVO lleva 1,1 junto a programa y 0,N junto a matrícula. INDICADOR contiene referencias a centro, programa y alumno.\n",
    "op": {
     "a": "CREATE INDEX idx_dni ON ALUMNO (dni);",
     "b": "ALTER TABLE ALUMNO ADD CONSTRAINT dni_unique UNIQUE (dni);",
@@ -3371,7 +3371,7 @@
    "de": null,
    "texto": "literal",
    "q": "El equipo técnico desea consultar en la base de datos solamente los datos de todos los alumnos que tienen matrículas asociadas. ¿Cuál de las siguientes consultas SQL en Oracle es correcta conforme al modelo de datos?",
-   "ctx": null,
+   "ctx": "El Ministerio de Educación, Formación Profesional y Deportes ha puesto en marcha el proyecto EDUCA-DATA 2030, cuyo objetivo es\ndiseñar, desarrollar e implantar un sistema integral para el seguimiento, análisis y toma de decisiones estratégicas sobre los diferentes\nprogramas educativos.\nEl sistema permitirá la visualización de indicadores clave de rendimiento (KPI) relativos a centros educativos, programas formativos y\nalumnado, entre otros muchos. La solución se integrará con los sistemas corporativos existentes mediante servicios REST y\nprocesamientos ETL, y almacenará la información en una base de datos Oracle Database 19c Enterprise Edition.\nEl desarrollo se realizará utilizando Java SE Development Kit (JDK) 17, Spring Boot 3.2.2, Apache Maven 3.9.6, un servidor de\naplicaciones Apache Tomcat 10.1.18 y un frontend basado en HTML5, CSS3 y JavaScript ECMAScript 2022. El control de versiones se\nrealizará con Git 2.43 y la integración continua mediante Jenkins 2.426.\nAsimismo, el sistema incorporará funcionalidades de inteligencia artificial basadas en modelos de predicción implementados con Python\n3.11 y TensorFlow 2.15 para anticipar riesgos de abandono escolar.\nAdemás, la aplicación se integrará con una aplicación desarrollada en C# 14 y .NET 10 para obtener otros indicadores relevantes para\nel sistema.\nUna propuesta de parte del modelo de datos de EDUCA-DATA 2030 es el siguiente:\nUsted forma parte del equipo técnico responsable del diseño, desarrollo, implantación y soporte de este proyecto y deberá responder a\nlas cuestiones que se le plantean a continuación.\nPara responder a estas, suponga que tiene todos los permisos necesarios en las diferentes tecnologías empleadas y que, salvo que se\nespecifique lo contrario, se utilizan las librerías nativas que ya han sido declaradas de cada lenguaje de programación utilizado.\n\n[[img:OEP2025_A_supuesto_I_p08.png]]\nCENTRO_EDUCATIVO tiene clave primaria id_centro y se relaciona con PROGRAMA_FORMATIVO por id_centro. ALUMNO tiene clave primaria id_alumno y atributos dni, fecha_nacimiento, nombre y email. MATRICULA tiene clave primaria id_matricula, claves externas id_alumno e id_programa y el atributo estado. La unión con ALUMNO lleva 1,1 junto a alumno y 1,N junto a matrícula. La unión con PROGRAMA_FORMATIVO lleva 1,1 junto a programa y 0,N junto a matrícula. INDICADOR contiene referencias a centro, programa y alumno.\n",
    "op": {
     "a": "SELECT * FROM ALUMNO, MATRICULA;",
     "b": "SELECT * FROM ALUMNO INNER JOIN MATRICULA ON ALUMNO.id_alumno = MATRICULA.id_alumno;",
@@ -3421,7 +3421,7 @@
    "de": null,
    "texto": "literal",
    "q": "Se quiere obtener de la base de datos el número total de matrículas por programa formativo. ¿Cuál de las siguientes consultas SQL en Oracle cumple correctamente este requisito?",
-   "ctx": null,
+   "ctx": "El Ministerio de Educación, Formación Profesional y Deportes ha puesto en marcha el proyecto EDUCA-DATA 2030, cuyo objetivo es\ndiseñar, desarrollar e implantar un sistema integral para el seguimiento, análisis y toma de decisiones estratégicas sobre los diferentes\nprogramas educativos.\nEl sistema permitirá la visualización de indicadores clave de rendimiento (KPI) relativos a centros educativos, programas formativos y\nalumnado, entre otros muchos. La solución se integrará con los sistemas corporativos existentes mediante servicios REST y\nprocesamientos ETL, y almacenará la información en una base de datos Oracle Database 19c Enterprise Edition.\nEl desarrollo se realizará utilizando Java SE Development Kit (JDK) 17, Spring Boot 3.2.2, Apache Maven 3.9.6, un servidor de\naplicaciones Apache Tomcat 10.1.18 y un frontend basado en HTML5, CSS3 y JavaScript ECMAScript 2022. El control de versiones se\nrealizará con Git 2.43 y la integración continua mediante Jenkins 2.426.\nAsimismo, el sistema incorporará funcionalidades de inteligencia artificial basadas en modelos de predicción implementados con Python\n3.11 y TensorFlow 2.15 para anticipar riesgos de abandono escolar.\nAdemás, la aplicación se integrará con una aplicación desarrollada en C# 14 y .NET 10 para obtener otros indicadores relevantes para\nel sistema.\nUna propuesta de parte del modelo de datos de EDUCA-DATA 2030 es el siguiente:\nUsted forma parte del equipo técnico responsable del diseño, desarrollo, implantación y soporte de este proyecto y deberá responder a\nlas cuestiones que se le plantean a continuación.\nPara responder a estas, suponga que tiene todos los permisos necesarios en las diferentes tecnologías empleadas y que, salvo que se\nespecifique lo contrario, se utilizan las librerías nativas que ya han sido declaradas de cada lenguaje de programación utilizado.\n\n[[img:OEP2025_A_supuesto_I_p08.png]]\nCENTRO_EDUCATIVO tiene clave primaria id_centro y se relaciona con PROGRAMA_FORMATIVO por id_centro. ALUMNO tiene clave primaria id_alumno y atributos dni, fecha_nacimiento, nombre y email. MATRICULA tiene clave primaria id_matricula, claves externas id_alumno e id_programa y el atributo estado. La unión con ALUMNO lleva 1,1 junto a alumno y 1,N junto a matrícula. La unión con PROGRAMA_FORMATIVO lleva 1,1 junto a programa y 0,N junto a matrícula. INDICADOR contiene referencias a centro, programa y alumno.\n",
    "op": {
     "a": "SELECT COUNT(*) FROM MATRICULA GROUP id_programa;",
     "b": "SELECT id_programa, COUNT(id_programa) FROM MATRICULA;",
@@ -3472,7 +3472,7 @@
    "de": null,
    "texto": "literal",
    "q": "El equipo técnico necesita crear un usuario en Oracle llamado EDUCA_USER con contraseña segura, conforme a los requisitos del sistema, para que la aplicación pueda conectarse a la base de datos. ¿Cuál es la sentencia correcta en Oracle?",
-   "ctx": null,
+   "ctx": "El Ministerio de Educación, Formación Profesional y Deportes ha puesto en marcha el proyecto EDUCA-DATA 2030, cuyo objetivo es\ndiseñar, desarrollar e implantar un sistema integral para el seguimiento, análisis y toma de decisiones estratégicas sobre los diferentes\nprogramas educativos.\nEl sistema permitirá la visualización de indicadores clave de rendimiento (KPI) relativos a centros educativos, programas formativos y\nalumnado, entre otros muchos. La solución se integrará con los sistemas corporativos existentes mediante servicios REST y\nprocesamientos ETL, y almacenará la información en una base de datos Oracle Database 19c Enterprise Edition.\nEl desarrollo se realizará utilizando Java SE Development Kit (JDK) 17, Spring Boot 3.2.2, Apache Maven 3.9.6, un servidor de\naplicaciones Apache Tomcat 10.1.18 y un frontend basado en HTML5, CSS3 y JavaScript ECMAScript 2022. El control de versiones se\nrealizará con Git 2.43 y la integración continua mediante Jenkins 2.426.\nAsimismo, el sistema incorporará funcionalidades de inteligencia artificial basadas en modelos de predicción implementados con Python\n3.11 y TensorFlow 2.15 para anticipar riesgos de abandono escolar.\nAdemás, la aplicación se integrará con una aplicación desarrollada en C# 14 y .NET 10 para obtener otros indicadores relevantes para\nel sistema.\nUna propuesta de parte del modelo de datos de EDUCA-DATA 2030 es el siguiente:\nUsted forma parte del equipo técnico responsable del diseño, desarrollo, implantación y soporte de este proyecto y deberá responder a\nlas cuestiones que se le plantean a continuación.\nPara responder a estas, suponga que tiene todos los permisos necesarios en las diferentes tecnologías empleadas y que, salvo que se\nespecifique lo contrario, se utilizan las librerías nativas que ya han sido declaradas de cada lenguaje de programación utilizado.\n\n[[img:OEP2025_A_supuesto_I_p08.png]]\nCENTRO_EDUCATIVO tiene clave primaria id_centro y se relaciona con PROGRAMA_FORMATIVO por id_centro. ALUMNO tiene clave primaria id_alumno y atributos dni, fecha_nacimiento, nombre y email. MATRICULA tiene clave primaria id_matricula, claves externas id_alumno e id_programa y el atributo estado. La unión con ALUMNO lleva 1,1 junto a alumno y 1,N junto a matrícula. La unión con PROGRAMA_FORMATIVO lleva 1,1 junto a programa y 0,N junto a matrícula. INDICADOR contiene referencias a centro, programa y alumno.\n",
    "op": {
     "a": "REGISTER USER EDUCA_USER IDENTIFIED BY password123;",
     "b": "ADD USER EDUCA_USER PASSWORD password123;",
@@ -4681,7 +4681,7 @@
     "d": "DML, DMZ y FTL."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "SQL Server tiene triggers **DML** (INSERT, UPDATE, DELETE sobre tablas o vistas), **DDL** (CREATE, ALTER, DROP... sobre la base de datos o el servidor) y de **LOGON** (al iniciar sesión). DMC, EXTENDS, DMZ y FTL no son tipos de trigger; AFTER es un momento, no un tipo.",
@@ -4732,7 +4732,7 @@
     "d": "Serializable protege contra la lectura sucia y la lectura fantasma, pero no contra la lectura no repetible."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "a) Correcta: **REPEATABLE READ** evita lecturas sucias y no repetibles, pero no fantasmas. b) READ UNCOMMITTED no protege contra nada. c) READ COMMITTED sí protege contra la lectura sucia. d) SERIALIZABLE protege contra las tres anomalías.",
@@ -4783,7 +4783,7 @@
     "d": "14"
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "`INSTR(cadena, subcadena, inicio, ocurrencia)`: busca 'or' en 'Corporate Floor' empezando en la posición 3 y devuelve la **2.ª aparición**. 'or' aparece en las posiciones 2, 5 y 14; desde la 3, la primera es la 5 y la segunda la **14** (d). 2 es la primera sin posición de inicio y 5 la primera desde 3.",
@@ -4835,7 +4835,7 @@
     "d": "Definidos por el usuario, globales, de sistema y extendidos."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Según la documentación de SQL Server, los procedimientos almacenados pueden ser **definidos por el usuario, temporales (locales # o globales ##), del sistema (sp_) y extendidos** (xp_, en desuso) (a). «Locales», «globales» y «almacenados» no son categorías de primer nivel.",
@@ -4886,7 +4886,7 @@
     "d": "CREATE VIEW ExpTramitados AS SELECT IdUsuarioTramitador, SUM(IdExpediente) FROM Expedientes GROUP BY IdUsuarioTramitador;"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Clave oficial c): agrupa por usuario y cuenta los expedientes. a) no tiene GROUP BY (error al mezclar columna y agregado). b) muestra IdExpediente sin agregar. d) **suma** identificadores en vez de contarlos. Matiz: en SQL Server una vista exige nombre para cada columna, así que c) solo funcionaría con alias (`COUNT(IdExpediente) AS Total`); la opción con alias (a) no agrupa. La c) es la más correcta.",
@@ -4937,7 +4937,7 @@
     "d": "SELECT Nombre, Apellido1, Apellido2, TOP(10) FechaCreacion FROM Usuarios ORDER BY FechaCreacion;"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Los **últimos** dados de alta son los de fecha más reciente: ordenar por FechaCreacion **DESC** y tomar `TOP(10)` (a). b) depende de una fecha fija; c) ASC daría los 10 primeros; d) TOP va justo tras SELECT, no junto a una columna.",
@@ -4988,7 +4988,7 @@
     "d": "DBCC CHECKIDENT(‘TablaPruebas’, NORESEED);"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "En SQL Server, **`DBCC CHECKIDENT('tabla')`** comprueba el valor actual de identidad y lo corrige si es necesario (b); con `RESEED, n` se fija un valor concreto. `NORESEED` (d) solo informa, sin cambiar nada. RESETIDENT no existe.",

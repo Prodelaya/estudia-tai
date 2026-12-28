@@ -2,11 +2,11 @@
  "id": "LI_2025ext",
  "anio": 2025,
  "convocatoria": "OEP 2025 · ejercicio extraordinario",
- "fuente_clave": "oficial-provisional",
+ "fuente_clave": "oficial",
  "fuente": {
-  "cuestionario": "INAP: cuestionario del ejercicio extraordinario (OEP 2025)",
-  "plantilla": "INAP: plantilla provisional del ejercicio extraordinario",
-  "version_plantilla": "provisional"
+  "cuestionario": "https://sede.inap.gob.es/sites/sede/files/public/2026-07/cuestionario_TAI-L_ext_9QVS9NM8ER_154AB89SD658.pdf",
+  "plantilla": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PlantillarespuestasDefTAI-L-EXTRAORDINARIO_1E0IFRJ3RK_154AB89SD658.pdf",
+  "version_plantilla": "definitiva"
  },
  "partes": {
   "ej1": {
@@ -1374,7 +1374,14 @@
      "tema": null,
      "obsoleta": false
     }
-   ]
+   ],
+   "criterio": {
+    "corte_directa": 24,
+    "transformacion_lineal": true,
+    "fuente": "CPS · 29/10/2026 · sistema general",
+    "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PUNTUACIONESMINIMASEJERUNICOTAIL_9YTKWZN8GR_154AB89SD658.pdf",
+    "oficial": true
+   }
   },
   "b3": {
    "titulo": "Supuesto práctico Bloque III",
@@ -1781,7 +1788,14 @@
      "tema": null,
      "obsoleta": false
     }
-   ]
+   ],
+   "criterio": {
+    "corte_directa": 9.67,
+    "transformacion_lineal": true,
+    "fuente": "CPS · 29/10/2026 · sistema general",
+    "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PUNTUACIONESMINIMASEJERUNICOTAIL_9YTKWZN8GR_154AB89SD658.pdf",
+    "oficial": true
+   }
   },
   "b4": {
    "titulo": "Supuesto práctico Bloque IV",
@@ -2188,7 +2202,14 @@
      "tema": null,
      "obsoleta": false
     }
-   ]
+   ],
+   "criterio": {
+    "corte_directa": 9.67,
+    "transformacion_lineal": true,
+    "fuente": "CPS · 29/10/2026 · sistema general",
+    "url": "https://sede.inap.gob.es/sites/sede/files/public/2026-10/PUNTUACIONESMINIMASEJERUNICOTAIL_9YTKWZN8GR_154AB89SD658.pdf",
+    "oficial": true
+   }
   }
  }
 }

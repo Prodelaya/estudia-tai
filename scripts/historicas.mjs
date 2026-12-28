@@ -6,7 +6,8 @@
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-export const RAIZ = new URL('../content/', import.meta.url).pathname;
+import { fileURLToPath } from 'node:url';
+export const RAIZ = fileURLToPath(new URL('../content/', import.meta.url));
 export const leer = f => JSON.parse(readFileSync(join(RAIZ, f), 'utf8'));
 const LETRAS = ['a', 'b', 'c', 'd'];
 

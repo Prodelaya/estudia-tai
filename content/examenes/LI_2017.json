@@ -1,7 +1,7 @@
 {
  "id": "LI_2017",
  "anio": 2017,
- "convocatoria": "OEP 2017 · dos ejercicios",
+ "convocatoria": "OEP 2017 · test oficial, supuesto resuelto por IA",
  "fuente_clave": "oficial",
  "formato": "antiguo",
  "nota_formato": "Formato antiguo: primer ejercicio de 100 preguntas (+3 de reserva) en un test único que mezcla los bloques I a IV; segundo ejercicio práctico con supuestos de los bloques III o IV a elegir (aquí el III, 30+3 preguntas). La clave del segundo ejercicio NO es oficial: la ha resuelto Claude.",
@@ -172,7 +172,7 @@
      "ok": "d",
      "anulada": false,
      "tema": 4,
-     "obsoleta": false,
+     "obsoleta": true,
      "csv": 8,
      "sim": 1.0
     },
@@ -492,7 +492,7 @@
      "ok": "d",
      "anulada": false,
      "tema": 11,
-     "obsoleta": false,
+     "obsoleta": true,
      "csv": 24,
      "sim": 1.0
     },
@@ -2584,7 +2584,7 @@
      "ok": "d",
      "anulada": false,
      "tema": 21,
-     "obsoleta": false,
+     "obsoleta": true,
      "csv": 24,
      "sim": 0.8,
      "fiab": "claude"

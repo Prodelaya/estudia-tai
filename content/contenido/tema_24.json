@@ -184,7 +184,7 @@
     "d": "Mostrar las variables de entorno de un programa."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** `pwd` (*print working directory*) muestra el **directorio de trabajo actual**. Cambiar la contraseña es `passwd` (b), las últimas líneas de un fichero se ven con `tail` (c) y las variables de entorno con `env` o `printenv` (d).",
@@ -346,7 +346,7 @@
     "d": "cat"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** `less` muestra un fichero de forma **interactiva**: permite avanzar, retroceder y buscar (`/texto`, `n`). `joe` (b) es un editor de texto, `sed` (c) es un editor de flujo no interactivo y `cat` (d) vuelca el fichero entero sin paginar.",
@@ -968,11 +968,11 @@
     "c": "mount --change /dev/sd1 /dev/sd2",
     "d": "swap -m /home /data; swap -d /dev/sd2 /dev/sd1"
    },
-   "ok": "a",
-   "clave": "oficial-provisional",
-   "anulada": false,
+   "ok": null,
+   "clave": "oficial",
+   "anulada": true,
    "obsoleta": false,
-   "explicacion": "**a)** Para cambiar qué disco va en cada punto de montaje hay que **desmontar** ambos (`umount`) y **volver a montarlos** al revés (`mount dispositivo punto`). Las opciones `--swap` y `--change` de mount no existen, y `swap` no es un comando para esto. (El texto oficial escribe las rutas pegadas, p. ej. `/dev/sd1/home`; debe leerse `/dev/sd1 /home`.) Para que el cambio sobreviva al reinicio habría que editar también /etc/fstab.",
+   "explicacion": "Anulada por la Comisión en la plantilla definitiva. Solo se conserva en el archivo.",
    "epigrafe": "2. Linux: los comandos más preguntados (a fondo)",
    "dificultad": 2
   },
@@ -996,7 +996,7 @@
     "d": "Acceso de lectura al dueño, acceso de lectura al grupo y total al resto de usuarios."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** Cada dígito octal es u, g, o y se suma r=4, w=2, x=1: **7** = rwx (total al dueño), **5** = r-x (lectura y ejecución al grupo), **4** = r-- (lectura al resto). a) intercambia propietario y grupo; c) intercambia grupo y otros; d) lee el número al revés.",
@@ -1132,7 +1132,7 @@
     "d": "chmod a+x script.sh"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** `chmod u+x` añade la ejecución **solo al propietario** (u) sin tocar lo demás: -rw-r--r-- pasa a -rwxr--r--. `chmod +x` (a) y `a+x` (d) la añaden a **todos** (u, g y o); `chmod 755` (b) fija rwxr-xr-x, cambiando también grupo y otros.",
@@ -1511,7 +1511,7 @@
     "d": "sudo -i systemctl tomcat -r"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** La unidad se llama `tomcat9.service`, así que se reinicia con `systemctl restart tomcat9` (la extensión .service es opcional). `tomcat` (b) no es el nombre de la unidad; `start -r` (c) y la sintaxis de d) no existen en systemctl.",
@@ -1539,7 +1539,7 @@
     "d": "journalctl -u nginx -n 50"
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** `journalctl -u nginx -n 50` filtra el diario por la unidad (`-u`) y muestra las **50 últimas** entradas (`-n`). `--last=50` no existe; en b) falta `-u` y `-t` filtra por identificador de syslog, no por número de líneas; c) mira /var/log/messages, que es el log general de RHEL, no el journal del servicio.",
@@ -2161,7 +2161,7 @@
     "d": "Muestra el nombre completo cualificado (FQDN) del equipo."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** `hostname -f` (*fqdn*) muestra el **nombre completo cualificado** del equipo (p. ej. web01.ministerio.es). El nombre corto se obtiene con `hostname -s` (a); las opciones b) y c) no describen nada real.",
@@ -2620,7 +2620,7 @@
     "d": ":w"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** `:q!` sale **sin guardar** descartando los cambios. `:wq` (a) guarda y sale; `:w` (d) solo guarda; `:exit` (b) en vim guarda si hay cambios y sale, como `:x`.",
@@ -3053,7 +3053,7 @@
     "d": "netsh advfirewall show currentprofile status"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** `netsh advfirewall show currentprofile` muestra la configuración y el **estado** (State ON/OFF) del perfil activo del Firewall de Windows Defender. netsh usa `show`, no `get` (a); `show profile` (c) no es un parámetro válido (los perfiles son currentprofile, domainprofile, privateprofile, publicprofile o allprofiles); en d) el parámetro sería `state`, no «status».",
@@ -3081,7 +3081,7 @@
     "d": "netsh advfirewall set currentprofile state on"
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** La sintaxis es `netsh advfirewall set currentprofile state on` (`state off` lo desactiva). En a) no existe `enable`; en b) el orden de los parámetros es incorrecto; en c) falta la palabra `state`.",
@@ -3109,7 +3109,7 @@
     "d": "appcmd new backup \"BackupManual\""
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** AppCmd usa la sintaxis `appcmd VERBO OBJETO`: `appcmd add backup \"BackupManual\"` guarda una copia de la configuración de IIS (en %windir%\\System32\\inetsrv\\backup). `create`, `new` y el orden «backup add» no son válidos.",
@@ -3137,7 +3137,7 @@
     "d": "appcmd enumerate backup"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** En AppCmd el verbo para enumerar objetos es `list`: `appcmd list backup` muestra todas las copias de la configuración de IIS. `show`, `get` y `enumerate` no son verbos de AppCmd.",
@@ -3300,7 +3300,7 @@
     "d": "Get-Service | Where-Object {$_.Status -eq \"Active\"} | Select-Object Name"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** La propiedad `Status` de los servicios vale **Running**, Stopped, Paused... Por eso `Where-Object {$_.Status -eq \"Running\"}` filtra los que están en ejecución y `Select-Object Name` se queda con el nombre. «Enabled», «Started» y «Active» no son valores de Status (habilitado es un tipo de inicio, y «active» es la terminología de systemd).",
@@ -3463,7 +3463,7 @@
     "d": "Set-ADReplication PLANI"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** Los sitios de Active Directory se gestionan con los cmdlets de replicación del módulo ActiveDirectory: `New-ADReplicationSite PLANI` crea el sitio. New-ADSite, New-ADReplication y Set-ADReplication no existen.",
@@ -3761,7 +3761,7 @@
     "d": "sealert"
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** `sealert` (paquete setroubleshoot) analiza los mensajes de denegación de SELinux del log de auditoría y explica **la causa concreta** del bloqueo y cómo solucionarlo. `getsebool` (b) solo consulta booleanos; `restorecon` (c) restaura los contextos de seguridad (sería parte de la solución, no del análisis); «semange» (a) está mal escrito (la herramienta es `semanage`, que configura políticas).",
@@ -3816,7 +3816,7 @@
     "d": "create nuevo_directorio"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** `mkdir nombre` crea un directorio en Linux (con `-p` crea también los intermedios). `md` (b) es la orden de Windows/DOS; `touch` (c) crea un **fichero** vacío; `create` (d) no existe.",
@@ -7518,7 +7518,7 @@
     "d": "rm RECIBOS PAGOS"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**B** · mv PAGOS RECIBOS\n\nmv recibe primero la ruta de origen y luego el nombre de destino. rm elimina y no renombra.",

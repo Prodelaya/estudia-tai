@@ -223,7 +223,7 @@
     "d": "El tiempo medio que tarda la aguja en situarse en la pista deseada."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Clave oficial b). La **latencia rotacional** es el tiempo que se espera, con el cabezal ya en la pista, a que el **sector deseado pase bajo él** por el giro del plato (media = medio giro). La redacción oficial («la aguja tarda en situarse en el sector») es imprecisa, porque lo que se mueve es el disco y no el cabezal, pero es la única opción que habla del sector. c) y d) describen el **tiempo de búsqueda** (mover el cabezal a la pista o cilindro); a) mezcla todo el acceso.",
@@ -274,7 +274,7 @@
     "d": "RAID 6 es una variante de RAID 5 que implementa un doble sistema de paridad distribuida, lo que le permite funcionar con un mínimo de tres discos y tolerar el fallo simultáneo de hasta un solo disco."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "La INCORRECTA es d): RAID 6 usa doble paridad distribuida, necesita un **mínimo de 4 discos** y tolera el fallo simultáneo de **dos** discos, no de uno. a) RAID 1 = espejo; b) RAID 5 = bandas con paridad; c) RAID 10 = espejos con bandas. Las tres son correctas.",
@@ -325,7 +325,7 @@
     "d": "Arquitectura de Disco Interno."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**NAS** (*Network Attached Storage*) es almacenamiento centralizado en la LAN al que acceden muchos usuarios y equipos a **nivel de fichero** (NFS, SMB/CIFS) (a). La SAN es una red dedicada a **nivel de bloque**; el DAS está conectado directamente a un servidor.",
@@ -376,7 +376,7 @@
     "d": "150 ppp para imágenes en color, y 200 ppp para imágenes en blanco y negro o escala de grises."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "La **NTI de Digitalización de Documentos** (Resolución de 19 de julio de 2011) fija como nivel mínimo de resolución **200 píxeles por pulgada**, tanto para imágenes en blanco y negro como para color o escala de grises (a). Las demás opciones bajan uno de los dos valores a 150 ppp.",
@@ -1128,7 +1128,7 @@
     "d": "QWERPY"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**QWERTZ** (b) se usa en Alemania, Austria y Suiza: intercambia Y y Z respecto a QWERTY porque la Z es mucho más frecuente en alemán. AZERTY es la francesa y belga; HCESAR es la portuguesa antigua; QWERPY no existe.",
@@ -1178,7 +1178,7 @@
     "d": "de tambor."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Los **escáneres de tambor** (d) montan el original en un cilindro giratorio y usan fotomultiplicadores (PMT). Dan la **máxima resolución óptica** y rango dinámico, por eso se usan en preimpresión, diseño gráfico y arte. Los de cama plana y de mano dan menos calidad; «de impacto» es un tipo de impresora, no de escáner.",
@@ -1228,7 +1228,7 @@
     "d": "32 Gbps"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**Thunderbolt 2** (2013) agrega los dos canales de 10 Gbit/s de Thunderbolt 1 y da **20 Gbit/s** (c). 10 Gbit/s es Thunderbolt 1; Thunderbolt 3 llegó a 40 Gbit/s. 480 Gbps no existe (480 Mbit/s es USB 2.0).",
@@ -1278,7 +1278,7 @@
     "d": "100 Mbps"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**USB 3.1 Gen 2** (hoy USB 3.2 Gen 2, «USB 10Gbps») da **10 Gbit/s** (c). 480 Mbit/s es USB 2.0; 480 Gbps no existe; 100 Mbps no corresponde a ninguna versión USB.",
@@ -1328,7 +1328,7 @@
     "d": "Todas las anteriores son correctas."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Las tres primeras son ciertas, así que la respuesta es d). Los SSD tienen más ancho de banda y menos latencia que los HDD (a), son más caros por GB (b) y se basan en memoria flash **no volátil** (c).",
