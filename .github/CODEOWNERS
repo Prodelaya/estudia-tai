@@ -1,0 +1,5 @@
+# Revisión de infraestructura y reglas de la publicación
+/.github/ @Prodelaya
+/deploy/ @Prodelaya
+/scripts/release.mjs @Prodelaya
+/scripts/comprobar-publicacion.mjs @Prodelaya

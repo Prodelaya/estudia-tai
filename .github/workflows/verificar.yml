@@ -1,7 +1,7 @@
 name: Verificar TAI
 on:
   push:
-    branches: [main, codex/tai-estudio-adaptativo]
+    branches: [main]
   pull_request:
   workflow_dispatch:
 permissions:
@@ -16,15 +16,12 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 22.24.0
           cache: npm
-      - run: npm ci
+      - run: test "$(npm --version)" = 10.9.9 && npm ci --include=dev
       - run: npm run check
       - run: npm test
       - run: npm run build
-      - name: Comparar con la portada previa de producción
-        if: github.event_name == 'pull_request' && github.repository == 'Prodelaya/estudia-tai'
-        run: node scripts/comprobar-publicacion.mjs --previo
       - name: Comprobar la aplicación compilada con Chrome y SQLite temporal
         run: |
           npm install --prefix "$RUNNER_TEMP/tai-smoke" --ignore-scripts --no-audit --no-fund playwright-core@1.57.0
@@ -34,27 +31,21 @@ jobs:
           servidor=$!
           trap 'kill "$servidor" || true' EXIT
           curl -fsS --retry 8 --retry-connrefused --retry-delay 1 http://127.0.0.1:3109/ >/dev/null
-          node "$RUNNER_TEMP/tai-smoke/navegador.mjs"
-  publicacion:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && github.repository == 'Prodelaya/estudia-tai'
-    needs: validar
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - uses: actions/checkout@v4
+          node "$RUNNER_TEMP/tai-smoke/navegador.mjs"      - name: Crear el manifiesto del candidato probado
+        run: node scripts/release.mjs crear "$GITHUB_SHA" > release.json
+      - name: Guardar el candidato de main sin activar producción
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'Prodelaya/estudia-tai'
+        uses: actions/upload-artifact@v4
         with:
-          persist-credentials: false
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-      - run: npm ci
-      - run: npm run build -w apps/web
-      - name: Verificar la versión pública tras el despliegue automático
-        run: |
-          for vuelta in $(seq 1 6); do
-            if node scripts/comprobar-publicacion.mjs; then exit 0; fi
-            sleep 12
-          done
-          echo "::error::Publicación sin confirmar. Comprueba el despliegue y el acceso al dominio."
-          exit 1
+          name: tai-${{ github.sha }}
+          if-no-files-found: error
+          retention-days: 14
+          path: |
+            release.json
+            apps/api/dist/
+            apps/web/dist/
+            content/
+            package-lock.json
+            package.json
+            apps/api/package.json
+            apps/web/package.json
