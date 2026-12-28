@@ -2,7 +2,7 @@
 
 ## Al iniciar o reanudar
 
-El estado de lectura pertenece al proyecto privado de ChatGPT. Leer allí AGENTS.md y PROGRESO.md al comenzar. Si hay una pregunta abierta, recuperar su contexto y esperar la respuesta. Si hubo una pausa, retomar el siguiente punto registrado. El registro privado más reciente prevalece sobre un guion copiado antes. Una propuesta del planificador se puede aplazar.
+El estado de lectura pertenece al proyecto privado de ChatGPT. Leer allí AGENTS.md y PROGRESO.md al comenzar. Si hay una pregunta abierta, recuperar su contexto y esperar la respuesta. Si hubo una pausa, retomar el siguiente punto registrado. Una propuesta del planificador se puede aplazar.
 
 Para estudiar como profesor basta con abrir en el repositorio la rama main y localizar el número interno en [temas.json](../content/temas.json). El identificador del BOE y el de la web son distintos. Por ejemplo, III.7 corresponde al 21.
 
@@ -15,13 +15,13 @@ Para estudiar como profesor basta con abrir en el repositorio la rama main y loc
 
 ## Al terminar
 
-Desde la ruta /tema/21/test se puede elegir un apartado o el tema entero. El botón **Preparar todas las históricas** restablece los filtros de historial y fiabilidad y conserva el apartado elegido. Incluye las revisadas. Verificar el total de la sesión antes de empezar. La parte de archivo está fuera de nota. Se puede volver a la pregunta, cambiar la elección, dejarla en blanco o señalar una duda antes de corregir. Tras la entrega se puede descargar el resumen de errores y dudas para abrirlo en el proyecto privado.
+Desde la ruta /tema/21/test se puede elegir un apartado o el tema entero. El botón **Preparar todas las históricas** restablece los filtros de historial y fiabilidad y conserva el apartado elegido. Incluye las revisadas. Verificar el total de la sesión antes de empezar. La parte de archivo está fuera de nota. Se puede volver a la pregunta, cambiar la elección, dejarla en blanco o señalar una duda antes de corregir. Tras la entrega se puede descargar el resumen de errores y dudas.
 
 Para entrenar transferencia, usar una tanda posterior de variantes, nuevas o mixtas. Reservar los controles para la medición cronometrada. El profesor debe evitar anticipar el contenido de los archivos Control_*. Las prácticas P2027_* sí pueden reutilizar material del banco.
 
-## Intercambio con la web
+## Recursos web
 
-- **Para ChatGPT** prepara un único texto para la conversación. Se puede estudiar sin abrir la web.
-- **Traer el punto de lectura** acepta una copia en Markdown. Reconoce el tema indicado en el encabezado Retomar aquí, la línea Próximo punto y tablas con ID o referencia en sus dos primeras columnas. La detección de ayuda es aproximada. El registro de voz aporta contexto y prioridad. El historial de aciertos lo actualiza la web con las respuestas de los tests.
-- El resumen de lectura y los tiempos ajustados permanecen en el almacenamiento local de ese navegador y cuenta. En un equipo compartido, retirar la referencia antes de salir. No hay acceso en segundo plano a conversaciones, biblioteca, micrófono o archivos privados.
-- Los exámenes históricos y controles guardan la sesión abierta en el navegador. Los resultados entregados quedan en la cuenta cuando la aplicación confirma el envío. El estado pendiente indica que todavía falta sincronizar.
+- El proyecto privado gestiona la continuidad de las clases. El estudiante puede decir «Continuemos estudiando» sin abrir la web, vincular cuentas ni subir archivos. No enviar el registro a la aplicación ni guardar datos personales en GitHub.
+- La portada permite localizar los temas y abrir sus lecciones, preguntas o tests. Para consultar el banco del tema 21 se usa /tema/21/preguntas. Se puede seleccionar el apartado, tipo de pregunta y buscar por texto, referencia o identificador.
+- Mostrar la solución en el banco no registra un intento. Los filtros de apartado y tipo se pueden trasladar al test. Las preguntas anuladas u obsoletas quedan fuera del banco de práctica y se conservan en el archivo del test.
+- Los exámenes históricos y los simulacros se pueden consultar por separado. Los resultados entregados quedan en la cuenta cuando la aplicación confirma el envío. El estado pendiente indica que todavía falta sincronizar la entrega.

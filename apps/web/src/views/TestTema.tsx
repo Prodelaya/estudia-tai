@@ -2,16 +2,14 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { Pregunta } from '../components/Pregunta';
 import { SesionPractica } from '../components/Sesiones';
 import { useProgreso } from '../lib/progreso';
-import { apartado, aptas, estadistica, estricta, retenida } from '../lib/estudio';
-import { desdeTema, esDeSupuesto, idProgreso } from '../lib/datos';
+import { apartado, aptas, estadistica, retenida } from '../lib/estudio';
+import { desdeTema, idProgreso } from '../lib/datos';
 import { evaluable } from '../lib/repaso';
 import { barajar } from '../lib/useCarga';
 import { nuevoId } from '../lib/cola';
 import type { ContenidoTema, Letra, PreguntaTema, PreguntaVista } from '../lib/tipos';
 
-const TIPOS = ['Todas','Históricas','Literal con plantilla definitiva cotejada','Nuevas','Variantes','Supuestos','Mixto'] as const;
-type Tipo=typeof TIPOS[number];
-const cumple=(p:PreguntaTema,t:Tipo)=>t==='Históricas'?p.tipo==='historica':t===TIPOS[2]?estricta(p):t==='Nuevas'?p.tipo==='nueva':t==='Variantes'?p.tipo==='variante':t==='Supuestos'?esDeSupuesto(p):true;
+import { cumple, TIPOS, tipoValido, type Tipo } from '../lib/filtros';
 
 type Borrador={lote:string;orden:string[];i:number;inicio:number;resp:Record<string,Letra>;conf:Record<string,Seguridad>;dudas:Record<string,boolean>};
 function recuperar(clave:string,lista:PreguntaTema[]){
@@ -38,7 +36,8 @@ export function TestTema({c}:{c:ContenidoTema}){
     for(const [id,seg] of Object.entries(t.confianza??{}))if(seg&&seg!=='Segura')dudasPrevias.add(id);
   }
   const parametros=new URLSearchParams(location.search);
-  const [tipo,setTipo]=useState<Tipo>(()=>aptas(c).some(q=>q.tipo==='historica'&&(!parametros.get('apartado')||apartado(q)===parametros.get('apartado')))?'Históricas':'Mixto');
+  const peticion=parametros.get('tipo');
+  const [tipo,setTipo]=useState<Tipo>(()=>tipoValido(peticion)?peticion:aptas(c).some(q=>q.tipo==='historica'&&(!parametros.get('apartado')||apartado(q)===parametros.get('apartado')))?'Históricas':'Mixto');
   const [ep,setEp]=useState(parametros.get('apartado')??'');
   const [estado,setEstado]=useState('Todas');
   const [n,setN]=useState(20);
@@ -138,9 +137,9 @@ function Diferido({preguntas,cerrar,inicial,clave}:{preguntas:PreguntaVista[];ce
     <div className="row">{['Todas','Errores','Blancos','Dudas'].map(k=><button key={k} className={filtro===k?'btn':'btn ghost'} onClick={()=>setFiltro(k)}>{k}</button>)}<button className="btn ghost" onClick={cerrar}>Otro test</button></div>
     <button className="btn ghost" onClick={()=>{
       const fallos=preguntas.filter(p=>resp[p.id]!==p.ok||dudosa(p));
-      const blob=new Blob(['# Sesión de refuerzo TAI · Tema '+q.tema+'\n\nRetomar en el proyecto TAI. Explica las dudas de una en una y pregunta sin adelantar soluciones. Este listado de práctica no sustituye PROGRESO.md.\n\n'+fallos.map(p=>'- '+p.id+' · '+(!resp[p.id]?'blanco':p.ok===resp[p.id]?'duda':'error')+' · '+(conf[p.id]??'sin seguridad declarada')).join('\n')],{type:'text/markdown'});
+      const blob=new Blob(['# Sesión de refuerzo TAI · Tema '+q.tema+'\n\nPreguntas para volver a practicar.\n\n'+fallos.map(p=>'- '+p.id+' · '+(!resp[p.id]?'blanco':p.ok===resp[p.id]?'duda':'error')+' · '+(conf[p.id]??'sin seguridad declarada')).join('\n')],{type:'text/markdown'});
       const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Refuerzo-TAI-'+q.tema+'.md';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
-    }}>Descargar errores y dudas para ChatGPT</button></div>
+    }}>Descargar errores y dudas</button></div>
     {preguntas.map((p,j)=>filtro==='Todas'||(filtro==='Dudas'&&dudosa(p))||(filtro==='Errores'&&resp[p.id]&&resp[p.id]!==p.ok)||(filtro==='Blancos'&&!resp[p.id])?
       <Pregunta key={p.id} q={p} corregida elegida={resp[p.id]} cabecera={'Pregunta '+(j+1)+' · '+(conf[p.id]??'')}/>:null)}
   </div>;

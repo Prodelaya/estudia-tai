@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { aptas, estadistica, leerRegistro, partesRecientes, plan, prioridad, retenida, sinLectura, type Ficha } from './estudio';
+import { aptas, estadistica, coincideTema, partesRecientes, plan, prioridad, retenida, type Ficha } from './estudio';
 import { estimar, formato, type Cohorte } from './probabilidad';
 import { evaluarConvocatoria, transformar } from './baremo';
 import type { Intento, NotaParte, PreguntaTema, ResumenPregunta } from './tipos';
@@ -21,11 +21,17 @@ describe('Evidencia de aprendizaje',()=>{
    const s=estadistica([original,{...original,origen:{...original.origen!,reserva:true}},{...original,clave:'oficial-provisional'},{...original,texto:'reformulado'},{...original,origen:{anio:2016,parte:'ej1',n:1}}],new Map());
    expect([s.reales,s.estrictas,s.reservas,s.test]).toEqual([5,3,1,1]);
  });
- it('no puntúa la voz, identifica ayuda y conserva el punto',()=>{
-   const v=leerRegistro('# Registro\n## Retomar aquí\n**Tema 21**\n**Próximo punto.** Listas\n## Sesión\n| local | real | HTML | con pista |\n| local | real | HTML | correcta |',[tema]);
-   expect(v).toMatchObject({punto:'Listas',repetir:['real'],vistos:['real']});
-   expect(estadistica([original],new Map(),v)).toMatchObject({repetidas:1,leidas:1,aciertos:0,primeros:0,seguras:0});
-   expect(()=>leerRegistro('## Retomar aquí\nTema 99',[tema])).toThrow();
+ it('encuentra el número exacto, el título y los apartados sin depender de acentos',()=>{
+   for (const q of ['21','Tema 21','T21','Web','PAGINACION']) expect(coincideTema(tema,['Paginación'],q)).toBe(true);
+   expect(coincideTema(tema,['Paginación'],'2')).toBe(false);
+ });
+ it('solo considera los intentos del banco para ajustar la prioridad',()=>{
+   const base=prioridad([tema],new Map(),[])[0];
+   expect(base.s).toMatchObject({vistas:0,fallos:0,aciertos:0,primeros:0,seguras:0});
+   const fallo:ResumenPregunta={...acierto,primera:0,ultima:0,aciertos:0,racha:0};
+   const conError=prioridad([tema],new Map([['real',fallo]]),[])[0];
+   expect(conError.s.fallos).toBe(1);
+   expect(conError.valor).toBeGreaterThan(base.valor);
  });
  it('exige días distintos con separación suficiente y caducidad',()=>{
    expect(retenida(acierto,24*hora)).toBe(true);
@@ -41,8 +47,8 @@ describe('Evidencia de aprendizaje',()=>{
    const r=prioridad([tema],new Map(),[]);
    expect(plan(r,null)[0].tiempo).toBe(60);
    expect(plan(r,9)[0].tiempo).toBe(9);
-   expect(prioridad([tema],new Map(),[],sinLectura,7,0,{'21|HTML':120})[0].valor).toBeCloseTo(r[0].valor/2);
-   expect(prioridad([tema],new Map([['real',acierto]]),[],sinLectura,7,acierto.ts)[0].valor).toBeLessThan(r[0].valor);
+   expect(prioridad([tema],new Map(),[],7,0,{'21|HTML':120})[0].valor).toBeCloseTo(r[0].valor/2);
+   expect(prioridad([tema],new Map([['real',acierto]]),[],7,acierto.ts)[0].valor).toBeLessThan(r[0].valor);
    expect(prioridad([tema],new Map(),[control])[0].valor).toBeGreaterThan(r[0].valor);
  });
 });

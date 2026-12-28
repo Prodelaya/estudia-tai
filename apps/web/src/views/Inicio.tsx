@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import { datos } from '../lib/datos';
 import { useProgreso } from '../lib/progreso';
 import { useCarga } from '../lib/useCarga';
-import { prioridad, guion, leerRegistro, sinLectura, plan, partesRecientes, type Ficha, type Propuesta, type Lectura } from '../lib/estudio';
+import { prioridad, coincideTema, plan, partesRecientes, type Ficha, type Propuesta } from '../lib/estudio';
 import { estimar, type Evidencia } from '../lib/probabilidad';
 import { almacenNavegador } from '../lib/cola';
 import type { Intento } from '../lib/tipos';
@@ -16,22 +16,64 @@ const tema=(n:number)=>'T'+String(n).padStart(2,'0');
 function recuperar<T,>(k:string,def:T):T{
   try{return JSON.parse(almacenNavegador()?.getItem(k)??'null')??def;}catch{return def;}
 }
+function CabeceraRecursos(){
+  return (
+    <div className="cabecera-recursos">
+      <div>
+        <div className="ta-etiqueta">Ingreso libre · Itinerario II + III</div>
+        <h1>Temario y tests</h1>
+        <p className="lead">Lee las lecciones, consulta preguntas explicadas o practica por tema y apartado.</p>
+      </div>
+      <div className="row">
+        <Link className="btn ghost" to="/examenes?tipo=historicos">Exámenes históricos</Link>
+        <Link className="btn" to="/examenes?tipo=simulacros">Simulacros</Link>
+      </div>
+    </div>
+  );
+}
+
+function EnlacesTema({n}:{n:number}){
+  return (
+      <div className="row enlaces-tema">
+        <Link className="btn ghost" to={'/tema/'+n}>Lección</Link>
+        <Link className="btn ghost" to={'/tema/'+n+'/preguntas'}>Preguntas</Link>
+        <Link className="btn" to={'/tema/'+n+'/test'}>Test del tema</Link>
+      </div>
+  );
+}
+
 export function Inicio(){
   const {usuario}=useProgreso();
   const [recarga,actualizar]=useState(0);
   const items=useCarga(async()=>{
     const temas=await datos.temas();
     const lista=await Promise.all(temas.map(async t=>({...t,banco:await datos.contenido(t.n)})));
-    return lista.filter((f):f is Ficha=>!!f.banco);
+    return {lista,fichas:lista.filter((f):f is Ficha=>!!f.banco)};
   },[recarga]);
-  if(!items)return <p className="note">Preparando el catálogo…</p>;
-  if(items.length!==34)return <div role="alert" className="panel stack">El catálogo está incompleto. Las recomendaciones quedan en pausa.<button className="btn" onClick={()=>actualizar(recarga+1)}>Reintentar</button></div>;
-  return <Panel key={usuario?.nombre} fichas={items} cuenta={usuario?.nombre??''}/>;
+  if(!items)return <div className="stack"><CabeceraRecursos/><p className="note">Preparando el catálogo…</p></div>;
+  if(items.fichas.length!==34||items.lista.length!==34)return (
+    <div className="stack">
+      <CabeceraRecursos/>
+      <div role="alert" className="panel stack">
+        El catálogo está incompleto. Puedes abrir los recursos disponibles mientras se recuperan las recomendaciones.
+        <div><button className="btn ghost" onClick={()=>actualizar(recarga+1)}>Reintentar</button></div>
+      </div>
+      {items.lista.map(t=><section className="panel sesion-ta ficha-tema" key={t.n}>
+        <div className="fila" style={{border:0,padding:0}}>
+          <div><span className="ta-etiqueta">{tema(t.n)} · {t.boe}</span>
+            <b><Link to={'/tema/'+t.n}>{t.titulo}</Link></b>
+            {!t.banco&&<small>Banco sin cargar. Puedes abrir la lección o reintentar la descarga.</small>}
+          </div>
+          {t.banco?<EnlacesTema n={t.n}/>:<Link className="btn ghost" to={'/tema/'+t.n}>Lección</Link>}
+        </div>
+      </section>)}
+    </div>
+  );
+  return <Panel key={usuario?.nombre} fichas={items.fichas} cuenta={usuario?.nombre??''}/>;
 }
 function Panel({fichas,cuenta}:{fichas:Ficha[];cuenta:string}){
   const {porPregunta,progreso}=useProgreso();
   const clave='tai:sesion:v1:'+cuenta;
-  const [voz,setVoz]=useState(()=>recuperar<Lectura>(clave,sinLectura));
   const [tiempos,setTiempos]=useState(()=>recuperar<Record<string,number>>(clave+':tiempos',{}));
   const [aviso,setAviso]=useState('');
   function guardar(k:string,v:unknown){
@@ -43,92 +85,70 @@ function Panel({fichas,cuenta}:{fichas:Ficha[];cuenta:string}){
   const [buscar,setBuscar]=useState('');
   const [bloque,setBloque]=useState('');
   const [ordenar,setOrdenar]=useState('prioridad');
-  const [texto,setTexto]=useState('');
-  const [copia,setCopia]=useState('');
   const [activo,setActivo]=useState('');
-  const ranking=useMemo(()=>prioridad(fichas,porPregunta,progreso.intentos,voz,cuota,Date.now(),tiempos),[fichas,porPregunta,progreso.intentos,voz,cuota,tiempos]);
+  const ranking=useMemo(()=>prioridad(fichas,porPregunta,progreso.intentos,cuota,Date.now(),tiempos),[fichas,porPregunta,progreso.intentos,cuota,tiempos]);
   const sesion=plan(ranking,min?Math.min(480,Math.max(1,Math.floor(+min))):null);
   const controles=partesRecientes(progreso.intentos);
-  async function preparar(r:Propuesta,m?:number){
-    const ids=[...r.ids].sort((a,b)=>{
-      const orden=(id:string)=>voz.repetir.includes(id)?0:porPregunta.get(id)?.ultima===0?1:!voz.vistos.includes(id)&&!porPregunta.has(id)?2:3;
-      return orden(a)-orden(b);
-    });
-    const s=guion(r.t,r.nombre,ids,m);
-    setTexto(s);setCopia('');
-    try{await navigator.clipboard.writeText(s);setCopia('Guion copiado. Pégalo en el proyecto TAI para orientar la sesión.');}
-    catch{setCopia('Selecciona el guion para copiarlo.');}
-    document.getElementById('tutor')?.scrollIntoView({block:'start'});
-  }
-  async function cargar(f:File){
-    try{
-      if(f.size>2000000)throw Error('Elige un registro de menos de 2 MB.');
-      const v=leerRegistro(await f.text(),fichas);
-      setVoz(v);guardar(clave,v);
-    }catch(e){setAviso(e instanceof Error?e.message:'No se pudo leer el archivo.');}
-  }
-  const foco=ranking.find(r=>r.t.n===voz.tema&&voz.punto.toLocaleLowerCase('es').includes(r.nombre.toLocaleLowerCase('es')));
   const grupos=fichas.map(t=>{
     const filas=ranking.filter(r=>r.t.n===t.n);
     const total=(k:'total'|'reales'|'seguras'|'estrictas')=>filas.reduce((a,r)=>a+r.s[k],0);
     return {t,filas,total,valor:filas[0]?.valor??0};
-  }).filter(({t,filas})=>(!bloque||bloque===t.bloque)&&[t.titulo,t.boe,tema(t.n),...filas.map(r=>r.nombre)].join(' ').toLowerCase().includes(buscar.trim().toLowerCase()))
+  }).filter(({t,filas})=>(!bloque||bloque===t.bloque)&&coincideTema(t,filas.map(r=>r.nombre),buscar))
     .sort((a,b)=>ordenar==='prioridad'?b.valor-a.valor:ordenar==='boe'?a.t.boe!.localeCompare(b.t.boe!,'es',{numeric:true}):a.t.n-b.t.n);
   return <div className="stack">
-    <div><div className="ta-etiqueta">Ingreso libre · Itinerario II + III</div><h1>Tu próxima sesión</h1>
-    <p className="lead">Continúa la lectura en el proyecto TAI o elige un apartado para practicar. Puedes empezar sin fijar una duración.</p></div>
-    {voz.tema>0&&<div className="panel stack"><span className="ta-etiqueta">Continuar en el proyecto TAI · {tema(voz.tema)}</span><b>{voz.punto}</b>
-      <div className="row">{foco&&<><button className="btn" onClick={()=>preparar(foco,min?Math.min(480,Math.max(1,Math.floor(+min))):undefined)}>Continuar por voz</button><Link className="btn ghost" to={url(foco)}>Test de {foco.nombre}</Link></>}
-      <Link to={'/tema/'+voz.tema}>Abrir lección</Link></div></div>}
-    <div className="panel sesion-ta">
-      <div className="panel-ta">
-        <label>Minutos disponibles hoy<input type="number" min="1" max="480" placeholder="Sin límite prefijado" value={min} onChange={e=>setMin(e.target.value)}/></label>
-        <label>Escenario del supuesto<select value={cuota} onChange={e=>setCuota(+e.target.value)}>{[3,5,7,10,12,15].map(n=><option key={n} value={n}>{n} del II y {20-n} del III</option>)}</select></label>
-      </div>
-      <span className="meta">El reparto es hipotético. El BOE fija 20 preguntas, sin cuotas por bloque.</span>
-      {sesion.map(({fila:r,tiempo},i)=><div className="fila" key={r.clave}>
-        <div><span className="orden">{i+1} · {tema(r.t.n)} · {tiempo} min {tiempo<r.minutos&&'· parcial'}</span>
-        <b>{r.nombre}</b>{r.t.titulo}<small>{r.motivo} · {r.s.reales} históricas · {r.s.seguras} retenidas de {r.s.total}</small></div>
-        <div className="row"><button className="btn ghost" onClick={()=>preparar(r,min?tiempo:undefined)}>Para ChatGPT</button><Link className="btn" to={url(r)}>Hacer test</Link></div>
-      </div>)}
-      <details><summary>Cómo se calcula la prioridad</summary>
-      <p>El índice reparte el peso estimado de cada tema entre sus apartados según preguntas ordinarias literales cotejadas cotejadas con clave definitiva desde la OEP 2022. Para incluir novedades sin historial se añaden dos observaciones por tema y parte, repartidas en proporción al número de preguntas vigentes del apartado. El desglose histórico distingue las extraordinarias. La hipótesis de reparto cambia el peso del supuesto. Los errores, los blancos y las dudas de voz elevan la prioridad. Los controles inéditos refuerzan la parte con menos margen frente a objetivos de entrenamiento de 40 y 13 netas.</p>
-      <p>Se divide por el tiempo de estudio estimado, que puedes ajustar en cada apartado. El índice sirve para ordenar. No equivale a puntos garantizados. Una pregunta se considera retenida tras dos aciertos seguidos separados por al menos 24 horas, con el último dentro de 30 días. Es una señal de memoria, no una prueba de dominio de todo el apartado.</p></details>
+    <CabeceraRecursos/>
+    <div className="atajos-practica">
+      <details>
+        <summary>Qué practicar hoy</summary>
+        <div className="sesion-ta">
+          <div className="panel-ta">
+            <label>Minutos disponibles hoy<input type="number" min="1" max="480" placeholder="Sin límite prefijado" value={min} onChange={e=>setMin(e.target.value)}/></label>
+            <label>Escenario del supuesto<select value={cuota} onChange={e=>setCuota(+e.target.value)}>{[3,5,7,10,12,15].map(n=><option key={n} value={n}>{n} del II y {20-n} del III</option>)}</select></label>
+          </div>
+          <span className="meta">El reparto es hipotético. El BOE fija 20 preguntas, sin cuotas por bloque.</span>
+          {sesion.map(({fila:r,tiempo},i)=><div className="fila" key={r.clave}>
+            <div><span className="orden">{i+1} · {tema(r.t.n)} · {tiempo} min {tiempo<r.minutos&&'· parcial'}</span>
+            <b>{r.nombre}</b>{r.t.titulo}<small>{r.motivo} · {r.s.reales} históricas · {r.s.seguras} retenidas de {r.s.total}</small></div>
+            <div className="row"><Link className="btn ghost" to={'/tema/'+r.t.n+'/preguntas?apartado='+encodeURIComponent(r.nombre)}>Ver preguntas</Link><Link className="btn" to={url(r)}>Hacer test</Link></div>
+          </div>)}
+          <details><summary>Cómo se calcula la prioridad</summary>
+          <p>El índice reparte el peso estimado de cada tema entre sus apartados según preguntas ordinarias literales cotejadas con clave definitiva desde la OEP 2022. Para incluir novedades sin historial se añaden dos observaciones por tema y parte, repartidas en proporción al número de preguntas vigentes del apartado. El desglose histórico distingue las extraordinarias. La hipótesis de reparto cambia el peso del supuesto. Los fallos y los blancos de los tests y exámenes elevan la prioridad. Los controles inéditos refuerzan la parte con menos margen frente a objetivos de entrenamiento de 40 y 13 netas.</p>
+          <p>Se divide por el tiempo de estudio estimado, que puedes ajustar en cada apartado. El índice sirve para ordenar. No equivale a puntos garantizados. Una pregunta se considera retenida tras dos aciertos seguidos separados por al menos 24 horas, con el último dentro de 30 días. Es una señal de memoria, no una prueba de dominio de todo el apartado.</p></details>
+        </div>
+      </details>
+      <details>
+        <summary>Resultados y estrategias</summary>
+        <Medicion controles={controles}/>
+      </details>
     </div>
-    <div id="tutor" className="panel stack profe-ta"><h2>Estudiar por voz con ChatGPT</h2>
-      <p className="note">En el proyecto TAI puedes decir «Continuemos estudiando». El profesor retoma el registro privado. Para elegir otro apartado usa «Para ChatGPT». La web no necesita acceso a tu micrófono.</p>
-      {texto&&<div><p role="status">{copia}</p><textarea aria-label="Guion de estudio" readOnly value={texto} onFocus={e=>e.target.select()}/></div>}
-      {voz.tema>0&&<div className="ta-clave"><b>{tema(voz.tema)} · {voz.titulo}</b><p>{voz.vistos.length} revisadas en voz · {voz.repetir.length} para comprobar sin ayuda</p>
-        <div className="row"><Link className="btn" to={'/tema/'+voz.tema+'/test'}>Test del tema</Link><button className="btn ghost" onClick={()=>{setVoz(sinLectura);guardar(clave,sinLectura)}}>Quitar referencia local</button></div></div>}
-      <details><summary>Traer el punto de lectura desde PROGRESO.md</summary><p>Opcional. Se leen el próximo punto y los identificadores de las tablas de intentos del tema activo. Las filas con señales de duda o ayuda se proponen para repetir. No se asignan aciertos ni errores. El texto completo no se guarda ni se envía al servidor. En un equipo compartido quita la referencia al acabar.</p>
-      <input type="file" accept=".md,text/markdown" aria-label="Cargar PROGRESO.md" onChange={e=>{const f=e.target.files?.[0];if(f)void cargar(f);e.target.value=''}}/></details>
-      <span role="status">{aviso}</span>
-    </div>
-    <Medicion controles={controles}/>
-    <div className="row"><h2>Temario · {grupos.length} de 34</h2></div>
     <div className="config-ta">
-      <label>Buscar<input type="search" value={buscar} onChange={e=>setBuscar(e.target.value)} placeholder="Tema o apartado"/></label>
+      <label>Buscar tema o apartado<input type="search" value={buscar} onChange={e=>setBuscar(e.target.value)} placeholder="Ej. 21, HTML o redes"/></label>
       <label>Bloque<select value={bloque} onChange={e=>setBloque(e.target.value)}><option value="">Todos</option>{['I','II','III','IV'].map(b=><option key={b}>{b}</option>)}</select></label>
       <label>Orden<select value={ordenar} onChange={e=>setOrdenar(e.target.value)}><option value="prioridad">Mejor apartado primero</option><option value="boe">Programa del BOE</option><option value="tema">Número interno</option></select></label>
     </div>
-    <p className="note">Cada fila cuenta preguntas dentro de su tema. Las referencias compartidas entre temas constituyen una sola pregunta en tu historial. Las cifras de test y supuesto por apartado excluyen reservas, ejercicios propios y claves sin confirmar.</p>
-    {grupos.map(({t,filas,total})=><section className="panel sesion-ta" key={t.n}>
+    <div className="row recuento">
+      <span className="ta-etiqueta" role="status">{grupos.length} de {fichas.length} temas</span>
+      {(buscar||bloque)&&<button className="btn ghost" onClick={()=>{setBuscar('');setBloque('');}}>Limpiar filtros</button>}
+      {aviso&&<span role="status">{aviso}</span>}
+    </div>
+    {grupos.map(({t,filas,total})=><section className="panel sesion-ta ficha-tema" key={t.n}>
       <div className="fila" style={{border:0,padding:0}}><div><span className="ta-etiqueta">{tema(t.n)} · {t.boe} {t.sintesis?'· Síntesis':''}</span>
       <b><Link to={'/tema/'+t.n}>{t.titulo}</Link></b><small>{total('reales')} históricas · {total('estrictas')} literales cotejadas con clave definitiva · {total('seguras')} de {total('total')} retenidas</small></div>
-      <Link className="btn ghost" to={'/tema/'+t.n+'/test'}>Test del tema</Link></div>
+      <EnlacesTema n={t.n}/></div>
       <details open={activo===String(t.n)} onToggle={e=>{if(e.target!==e.currentTarget)return;if(e.currentTarget.open)setActivo(String(t.n));else if(activo===String(t.n))setActivo('')}}>
-        <summary>{filas.length} apartados · {filas[0]?.nombre} primero</summary>
+        <summary>Ver apartados y tests · {filas.length}</summary>
         {filas.map(r=><div key={r.clave} className="fila">
           <div><b>{r.nombre}</b><small>Índice {decimal(r.valor)} · {r.s.test} test y {r.s.sup} supuesto III desde OEP 2022 · {r.s.reservas} reservas históricas</small>
-          <small>{r.s.reales} históricas vigentes · {r.s.leidas} vistas en voz · {r.s.aciertos}/{r.s.primeros} aciertos iniciales con letra · {r.s.fallos} fallos o blancos · {r.s.seguras} retenidas</small>
+          <small>{r.s.reales} históricas vigentes · {r.s.aciertos}/{r.s.primeros} aciertos iniciales con letra · {r.s.fallos} fallos o blancos · {r.s.seguras} retenidas</small>
           {r.s.serie.length>0&&<details><summary>Histórico por convocatoria</summary>
           {r.s.serie.map(([o,g])=><small key={o}>OEP {o} · {g.test} test · {g.supuesto} supuesto · {g.reserva} reservas · {g.otras} sin cotejo literal definitivo</small>)}
           <small>Preguntas vigentes. Las reservas se cuentan aparte, cualquiera que sea su clave.</small></details>}</div>
-          <div className="row"><label>Min <input key={r.minutos} type="number" min={5} max={1440} aria-label={'Minutos para '+r.nombre} defaultValue={r.minutos} onBlur={e=>{const v=+e.target.value;if(v>=5&&v<=1440&&Number.isInteger(v)&&r.minutos!==v){const s={...tiempos,[r.clave]:v};setTiempos(s);guardar(clave+':tiempos',s);}else e.target.value=String(r.minutos)}}/></label><button className="btn ghost" onClick={()=>preparar(r)}>Para ChatGPT</button><Link className="btn" to={url(r)}>Test</Link></div>
+          <div className="row"><label>Min <input key={r.minutos} type="number" min={5} max={1440} aria-label={'Minutos para '+r.nombre} defaultValue={r.minutos} onBlur={e=>{const v=+e.target.value;if(v>=5&&v<=1440&&Number.isInteger(v)&&r.minutos!==v){const s={...tiempos,[r.clave]:v};setTiempos(s);guardar(clave+':tiempos',s);}else e.target.value=String(r.minutos)}}/></label><Link className="btn ghost" to={'/tema/'+t.n+'/preguntas?apartado='+encodeURIComponent(r.nombre)}>Preguntas</Link><Link className="btn" to={url(r)}>Test</Link></div>
         </div>)}
       </details>
     </section>)}
     {!grupos.length&&<p>No hay resultados para esta búsqueda.</p>}
+    <p className="note">Las cifras se refieren a cada tema. Las preguntas compartidas cuentan una sola vez en el historial. Las cifras de test y supuesto por apartado excluyen reservas, ejercicios propios y claves sin confirmar.</p>
   </div>;
 }
 function Medicion({controles}:{controles:Intento[]}){

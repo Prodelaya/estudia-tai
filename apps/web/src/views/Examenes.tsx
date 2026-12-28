@@ -1,4 +1,4 @@
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { datos, nombreExamen } from '../lib/datos';
 import { fmt, valorar } from '../lib/correccion';
 import { useProgreso } from '../lib/progreso';
@@ -13,9 +13,15 @@ export const PARTES_SIMULACRO = ['ej1', 'b3', 'b23', 'b4'];
 export { nombreExamen };
 
 export function Examenes() {
+  const [params] = useSearchParams();
+  const filtro = params.get('tipo');
+  const historicos = filtro === 'historicos';
+  const simulacros = filtro === 'simulacros';
   const { progreso } = useProgreso();
   const examenes = useCarga(() => datos.examenes(), []);
   if (!examenes) return <p className="note">Cargando exámenes…</p>;
+  const lista = examenes.filter(e => historicos ? e.id.startsWith('LI_') :
+    simulacros ? /^(P2027|Control)_/.test(e.id) : true);
   return (
     <div className="stack">
       <div>
@@ -23,8 +29,13 @@ export function Examenes() {
         <p className="lead">Elige un control reservado, una práctica mixta o un examen histórico. Comprueba el formato y la procedencia de la clave antes de interpretar el resultado.</p>
         <p className="note">Desde la convocatoria de 2026 (BOE-A-2026-24839) el supuesto de desarrollo combina los bloques II y III. En los históricos puedes practicar el supuesto III y, cuando esté disponible, el IV. Las prácticas mixtas reutilizan preguntas del temario. Los controles se reservan para medir el primer intento.</p>
       </div>
+      <nav className="row" aria-label="Tipo de examen">
+        <Link className={'btn' + (historicos || simulacros ? ' ghost' : '')} aria-current={!historicos && !simulacros ? 'page' : undefined} to="/examenes">Todos</Link>
+        <Link className={'btn' + (historicos ? '' : ' ghost')} aria-current={historicos ? 'page' : undefined} to="?tipo=historicos">Históricos</Link>
+        <Link className={'btn' + (simulacros ? '' : ' ghost')} aria-current={simulacros ? 'page' : undefined} to="?tipo=simulacros">Simulacros</Link>
+      </nav>
       <div className="list">
-        {[...examenes].sort((a, b) => b.anio - a.anio || a.id.localeCompare(b.id)).map(e => {
+        {[...lista].sort((a, b) => b.anio - a.anio || a.id.localeCompare(b.id)).map(e => {
           // Los intentos en modo práctica no cuentan como simulacro. Los anteriores a separar los modos no se
           // pueden clasificar: se muestran como «intento».
           const ultimo = progreso.intentos.find(i => i.examen_id === e.id && i.modo !== 'practica');
@@ -48,7 +59,7 @@ export function Examenes() {
             </div>
           );
         })}
-        {!examenes.length && <p className="empty">Aún no hay exámenes cargados.</p>}
+        {!lista.length && <p className="empty">Aún no hay exámenes cargados.</p>}
       </div>
     </div>
   );

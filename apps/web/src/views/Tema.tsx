@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { Markdown } from '../components/Markdown';
+import { BancoTema } from './BancoTema';
 import { TestTema } from './TestTema';
 import { SesionTarjetas } from '../components/Sesiones';
 import { datos } from '../lib/datos';
@@ -10,7 +11,7 @@ import { hoy } from '../lib/srs';
 import { barajar, useCarga } from '../lib/useCarga';
 import type { ContenidoTema } from '../lib/tipos';
 
-const PESTANAS = [['leccion', 'Lección'], ['tarjetas', 'Tarjetas'], ['test', 'Test']] as const;
+const PESTANAS = [['leccion', 'Lección'], ['preguntas', 'Preguntas'], ['test', 'Test'], ['tarjetas', 'Tarjetas']] as const;
 
 const coma = (x: number) => x.toString().replace('.', ',');
 
@@ -44,6 +45,7 @@ export function TemaVista() {
         ))}
       </div>
       {pestana === 'leccion' && (leccion ? <Leccion md={leccion} /> : <p className="empty">Lección no disponible.</p>)}
+      {pestana === 'preguntas' && (contenido ? <BancoTema key={n} c={contenido} /> : <p className="empty">Banco no disponible.</p>)}
       {pestana === 'tarjetas' && (contenido?.tarjetas.length ? <Tarjetas c={contenido} /> : <p className="empty">Tarjetas en preparación.</p>)}
       {pestana === 'test' && (contenido?.preguntas.length ? <TestTema key={n + location.search} c={contenido} /> : <p className="empty">Preguntas en preparación.</p>)}
     </div>
