@@ -31,7 +31,8 @@ jobs:
           servidor=$!
           trap 'kill "$servidor" || true' EXIT
           curl -fsS --retry 8 --retry-connrefused --retry-delay 1 http://127.0.0.1:3109/ >/dev/null
-          node "$RUNNER_TEMP/tai-smoke/navegador.mjs"      - name: Crear el manifiesto del candidato probado
+          node "$RUNNER_TEMP/tai-smoke/navegador.mjs"
+      - name: Crear el manifiesto del candidato probado
         run: node scripts/release.mjs crear "$GITHUB_SHA" > release.json
       - name: Guardar el candidato de main sin activar producción
         if: github.event_name == 'push' && github.ref == 'refs/heads/main' && github.repository == 'Prodelaya/estudia-tai'
