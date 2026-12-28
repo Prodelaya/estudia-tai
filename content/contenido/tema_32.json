@@ -1,0 +1,340 @@
+{
+ "tema": 32,
+ "preguntas": [
+  {
+   "id": "t32-h-001",
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-79",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 79
+   },
+   "texto": "literal",
+   "epigrafe": "Perímetro y segmentación",
+   "q": "La configuración de Firewalls, como una de las funciones del Administrador Red, se engloba dentro de la categoría de:",
+   "op": {
+    "a": "Configuración de servicios y aplicaciones Internet.",
+    "b": "Seguridad de Red.",
+    "c": "Configuración de nodos y recursos de red.",
+    "d": "Administración de usuarios."
+   },
+   "ok": "b",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La plantilla de esta convocatoria selecciona «Seguridad de Red.». Un cortafuegos filtra tráfico con una política. Un cortafuegos con estado recuerda conexiones. Un proxy inverso recibe solicitudes en nombre de servidores. Un WAF se especializa en tráfico de aplicaciones web. Una DMZ permite separar servicios expuestos de la red interna. Colocar un servidor web en una DMZ no le da permiso general para acceder a las bases de datos."
+  },
+  {
+   "id": "t32-h-002",
+   "tipo": "historica",
+   "ref": "LI2008-ej1-I-II-16",
+   "origen": {
+    "anio": 2008,
+    "parte": "ej1",
+    "n": 16
+   },
+   "texto": "literal",
+   "epigrafe": "Perímetro y segmentación",
+   "q": "En la Ley Orgánica 15/1999 de Protección de Datos de carácter personal, señale cuál de las siguientes infracciones de la ley esta considerada como muy grave:",
+   "op": {
+    "a": "El impedimento o la obstaculización del ejercicio de los derechos de acceso y oposición y la negativa a facilitar la información que sea solicitada.",
+    "b": "Mantener los ficheros, locales, programas o equipos que contengan datos de carácter personal sin las debidas condiciones de seguridad que por vía reglamentaria se determinen.",
+    "c": "La obstrucción al ejercicio de la función inspectora.",
+    "d": "La comunicación o cesión de los datos de carácter personal, fuera de los casos en que estén permitidas."
+   },
+   "ok": "d",
+   "anulada": false,
+   "obsoleta": true,
+   "clave": "oficial",
+   "explicacion": "Solo archivo. Contrasta la norma o versión aplicable antes de trasladar la solución al programa vigente. La plantilla de esta convocatoria selecciona «La comunicación o cesión de los datos de carácter personal, fuera de los casos en que estén permitidas.». Un cortafuegos filtra tráfico con una política. Un cortafuegos con estado recuerda conexiones. Un proxy inverso recibe solicitudes en nombre de servidores. Un WAF se especializa en tráfico de aplicaciones web. Una DMZ permite separar servicios expuestos de la red interna. Colocar un servidor web en una DMZ no le da permiso general para acceder a las bases de datos."
+  },
+  {
+   "id": "t32-h-003",
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-95",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 95
+   },
+   "texto": "literal",
+   "epigrafe": "Acceso remoto y VPN",
+   "q": "Entre los riesgos de las redes inalámbricas, el \"eavesdropping\" sucede cuando un individuo no autorizado:",
+   "op": {
+    "a": "inyecta peticiones masivas de asociación a los AP (Access Point o puntos de acceso) dejándolos incapacitados para responder a las peticiones de los clientes legítimos.",
+    "b": "se coloca en medio de la comunicación inalámbrica entre emisor y receptor, suplantando a una de las partes y haciendo creer a la otra que está hablando con el comunicante legítimo.",
+    "c": "utiliza alguna herramienta (normalmente antenas de gran alcance) para capturar de forma pasiva el tráfico inalámbrico.",
+    "d": "suplanta una dirección MAC autorizada para lograr el acceso a un AP que tenga configurada una lista de direcciones MAC permitidas."
+   },
+   "ok": "c",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La plantilla de esta convocatoria selecciona «utiliza alguna herramienta (normalmente antenas de gran alcance) para capturar de forma pasiva el tráfico inalámbrico.». Una VPN puede unir dos sedes o un cliente remoto y la red corporativa. IPsec opera en la capa IP. En modo túnel encapsula el paquete IP original y añade una cabecera exterior. En transporte conserva la cabecera IP original y protege principalmente la carga. Existen además soluciones de acceso remoto basadas en TLS. El túnel completo y el dividido se distinguen por el tráfico que se encamina hacia la organización."
+  },
+  {
+   "id": "t32-h-004",
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-96",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 96
+   },
+   "texto": "literal",
+   "epigrafe": "Perímetro y segmentación",
+   "q": "En relación a MAC spoofing indique la afirmación correcta:",
+   "op": {
+    "a": "Consiste en la suplantación de una dirección MAC.",
+    "b": "Puede hacerse con el comando ipconfig de Unix.",
+    "c": "Windows no permite hacer MAC spoofing.",
+    "d": "Sólo lo permite la distribución Kali Linux."
+   },
+   "ok": "a",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La plantilla de esta convocatoria selecciona «Consiste en la suplantación de una dirección MAC.». Un cortafuegos filtra tráfico con una política. Un cortafuegos con estado recuerda conexiones. Un proxy inverso recibe solicitudes en nombre de servidores. Un WAF se especializa en tráfico de aplicaciones web. Una DMZ permite separar servicios expuestos de la red interna. Colocar un servidor web en una DMZ no le da permiso general para acceder a las bases de datos."
+  },
+  {
+   "id": "t32-h-005",
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-97",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 97
+   },
+   "texto": "literal",
+   "epigrafe": "Acceso remoto y VPN",
+   "q": "Cuál de las siguientes opciones se refiere a un método que se utiliza para redirigir el tráfico dirigido a ciertas IPs por razones de seguridad, para analizar, o detectar comportamientos anómalos y prevenir ataques de malware:",
+   "op": {
+    "a": "DNS spoofing",
+    "b": "DNS sinkholing",
+    "c": "DNS redirecting",
+    "d": "DNS poisoning"
+   },
+   "ok": "b",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La plantilla de esta convocatoria selecciona «DNS sinkholing». Una VPN puede unir dos sedes o un cliente remoto y la red corporativa. IPsec opera en la capa IP. En modo túnel encapsula el paquete IP original y añade una cabecera exterior. En transporte conserva la cabecera IP original y protege principalmente la carga. Existen además soluciones de acceso remoto basadas en TLS. El túnel completo y el dividido se distinguen por el tráfico que se encamina hacia la organización."
+  },
+  {
+   "id": "t32-h-006",
+   "tipo": "historica",
+   "ref": "LI2022-ej1-77",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 77
+   },
+   "texto": "literal",
+   "epigrafe": "Acceso remoto y VPN",
+   "q": "¿Qué es un portal cautivo?",
+   "op": {
+    "a": "Un sitio web bloqueado por un ransomware, cuyo acceso no se recupera hasta que se paga un rescate.",
+    "b": "Una página o aplicación web con acceso limitado, generalmente en fase de pruebas como paso previo a ponerse en producción.",
+    "c": "Un sitio web que no cumple los criterios del nivel AA de WCAG.",
+    "d": "Una página web que gestiona el acceso de los usuarios a una red, generalmente inalámbrica."
+   },
+   "ok": "d",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La plantilla de esta convocatoria selecciona «Una página web que gestiona el acceso de los usuarios a una red, generalmente inalámbrica.». Una VPN puede unir dos sedes o un cliente remoto y la red corporativa. IPsec opera en la capa IP. En modo túnel encapsula el paquete IP original y añade una cabecera exterior. En transporte conserva la cabecera IP original y protege principalmente la carga. Existen además soluciones de acceso remoto basadas en TLS. El túnel completo y el dividido se distinguen por el tráfico que se encamina hacia la organización."
+  },
+  {
+   "id": "t32-h-007",
+   "tipo": "historica",
+   "ref": "LI2022-ej1-78",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 78
+   },
+   "texto": "literal",
+   "epigrafe": "Acceso remoto y VPN",
+   "q": "Entre los protocolos que puede usar una VPN para proporcionar cifrado NO se encuentra:",
+   "op": {
+    "a": "PPTP/MPPE",
+    "b": "IPSec",
+    "c": "L2TP/IPSec",
+    "d": "KSEC 1.1"
+   },
+   "ok": "d",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La plantilla de esta convocatoria selecciona «KSEC 1.1». Una VPN puede unir dos sedes o un cliente remoto y la red corporativa. IPsec opera en la capa IP. En modo túnel encapsula el paquete IP original y añade una cabecera exterior. En transporte conserva la cabecera IP original y protege principalmente la carga. Existen además soluciones de acceso remoto basadas en TLS. El túnel completo y el dividido se distinguen por el tráfico que se encamina hacia la organización."
+  },
+  {
+   "id": "t32-h-008",
+   "tipo": "historica",
+   "ref": "LI2024-ej1-79",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 79
+   },
+   "texto": "literal",
+   "epigrafe": "Perímetro y segmentación",
+   "q": "La creación de un señuelo atractivo para potenciales atacantes con el objetivo de aprender sus ataques y poder prevenirlos o defenderlos en el futuro se hace mediante un:",
+   "op": {
+    "a": "IPS.",
+    "b": "SIEM.",
+    "c": "IDS.",
+    "d": "Honeypot."
+   },
+   "ok": "d",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La plantilla de esta convocatoria selecciona «Honeypot.». Un cortafuegos filtra tráfico con una política. Un cortafuegos con estado recuerda conexiones. Un proxy inverso recibe solicitudes en nombre de servidores. Un WAF se especializa en tráfico de aplicaciones web. Una DMZ permite separar servicios expuestos de la red interna. Colocar un servidor web en una DMZ no le da permiso general para acceder a las bases de datos."
+  },
+  {
+   "id": "t32-h-009",
+   "tipo": "historica",
+   "ref": "LI2024-ej1-80",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 80
+   },
+   "texto": "literal",
+   "epigrafe": "Perímetro y segmentación",
+   "q": "La herramienta del CCN que proporciona visibilidad y control sobre la red es:",
+   "op": {
+    "a": "CARMEN.",
+    "b": "EMMA.",
+    "c": "MONICA.",
+    "d": "OLVIDO."
+   },
+   "ok": "b",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La plantilla de esta convocatoria selecciona «EMMA.». Un cortafuegos filtra tráfico con una política. Un cortafuegos con estado recuerda conexiones. Un proxy inverso recibe solicitudes en nombre de servidores. Un WAF se especializa en tráfico de aplicaciones web. Una DMZ permite separar servicios expuestos de la red interna. Colocar un servidor web en una DMZ no le da permiso general para acceder a las bases de datos."
+  },
+  {
+   "id": "t32-h-010",
+   "tipo": "historica",
+   "ref": "LI2025-ej1-77",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 77
+   },
+   "texto": "literal",
+   "epigrafe": "Seguridad del puesto",
+   "q": "Dentro de las amenazas dirigidas al puesto del usuario, ¿en qué consiste la técnica de \"Pharming\" para la obtención ilícita de credenciales?",
+   "op": {
+    "a": "En la alteración del proceso de resolución de nombres (fichero hosts o caché DNS) para redirigir al usuario a una página web falsa, incluso si este escribe la dirección correcta en el navegador.",
+    "b": "En el envío masivo de correos electrónicos suplantando la identidad de una entidad financiera para que el usuario pinche en un enlace malicioso.",
+    "c": "En la instalación de un programa malicioso que registra todas las pulsaciones de teclas realizadas en un dispositivo infectado.",
+    "d": "En el uso de técnicas de ingeniería social telefónica con las que se suplanta la identidad de una empresa, organización o persona de confianza, con el fin de obtener información personal y sensible."
+   },
+   "ok": "a",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La plantilla de esta convocatoria selecciona «En la alteración del proceso de resolución de nombres (fichero hosts o caché DNS) para redirigir al usuario a una página web falsa, incluso si este escribe la dirección correcta en el navegador.». Separa parches de sistema y aplicaciones, gestión de privilegios, cifrado de dispositivo, protección del puesto y copias recuperables. Un EDR recoge telemetría y facilita detectar e investigar incidentes en equipos finales. Un antivirus y un cortafuegos local tienen cometidos complementarios."
+  },
+  {
+   "id": "t32-h-011",
+   "tipo": "historica",
+   "ref": "LI2025-ej1-78",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 78
+   },
+   "texto": "literal",
+   "epigrafe": "Perímetro y segmentación",
+   "q": "En el diseño de una arquitectura de red segura, ¿qué configuración perimetral permite aislar los servidores que ofrecen servicios al exterior, impidiendo que una intrusión en estos comprometa directamente la red interna?",
+   "op": {
+    "a": "La implementación de una red privada virtual (VPN) de acceso remoto para todos los usuarios externos.",
+    "b": "La creación de una zona desmilitarizada (DMZ) mediante el uso de cortafuegos que segmenten el tráfico.",
+    "c": "El uso de un único sistema de detección de intrusiones (IDS) configurado en modo promiscuo en el núcleo de la red.",
+    "d": "La asignación de direcciones IP públicas directamente a los terminales de los usuarios internos."
+   },
+   "ok": "b",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La plantilla de esta convocatoria selecciona «La creación de una zona desmilitarizada (DMZ) mediante el uso de cortafuegos que segmenten el tráfico.». Un cortafuegos filtra tráfico con una política. Un cortafuegos con estado recuerda conexiones. Un proxy inverso recibe solicitudes en nombre de servidores. Un WAF se especializa en tráfico de aplicaciones web. Una DMZ permite separar servicios expuestos de la red interna. Colocar un servidor web en una DMZ no le da permiso general para acceder a las bases de datos."
+  },
+  {
+   "id": "t32-n-001",
+   "tipo": "nueva",
+   "ref": null,
+   "epigrafe": "Perímetro y segmentación",
+   "q": "Se desea ubicar un servidor público en una zona separada de la red interna. ¿Qué diseño corresponde?",
+   "op": {
+    "a": "Espejo RAID",
+    "b": "Servidor NTP",
+    "c": "DMZ",
+    "d": "Reserva DHCP"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "explicacion": "La zona desmilitarizada permite aplicar reglas distintas al tráfico exterior e interior.",
+   "dificultad": 2
+  },
+  {
+   "id": "t32-n-002",
+   "tipo": "nueva",
+   "ref": null,
+   "epigrafe": "Acceso remoto y VPN",
+   "q": "Dos sucursales conectan sus redes mediante sendas pasarelas. ¿Qué modalidad describe el caso?",
+   "op": {
+    "a": "VPN de un único usuario",
+    "b": "Directorio distribuido",
+    "c": "Proxy de navegación local",
+    "d": "VPN de sitio a sitio"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "explicacion": "Los extremos son redes conectadas por sus pasarelas.",
+   "dificultad": 2
+  },
+  {
+   "id": "t32-n-003",
+   "tipo": "nueva",
+   "ref": null,
+   "epigrafe": "Seguridad del puesto",
+   "q": "¿Qué herramienta está centrada en detección y respuesta en dispositivos finales?",
+   "op": {
+    "a": "DHCP",
+    "b": "NAT",
+    "c": "EDR",
+    "d": "NFS"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "explicacion": "EDR significa Endpoint Detection and Response y trabaja sobre actividad de los equipos.",
+   "dificultad": 2
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "t32-tar-001",
+   "anverso": "Se desea ubicar un servidor público en una zona separada de la red interna. ¿Qué diseño corresponde?",
+   "reverso": "DMZ. La zona desmilitarizada permite aplicar reglas distintas al tráfico exterior e interior.",
+   "epigrafe": "Perímetro y segmentación"
+  },
+  {
+   "id": "t32-tar-002",
+   "anverso": "Dos sucursales conectan sus redes mediante sendas pasarelas. ¿Qué modalidad describe el caso?",
+   "reverso": "VPN de sitio a sitio. Los extremos son redes conectadas por sus pasarelas.",
+   "epigrafe": "Acceso remoto y VPN"
+  },
+  {
+   "id": "t32-tar-003",
+   "anverso": "¿Qué herramienta está centrada en detección y respuesta en dispositivos finales?",
+   "reverso": "EDR. EDR significa Endpoint Detection and Response y trabaja sobre actividad de los equipos.",
+   "epigrafe": "Seguridad del puesto"
+  }
+ ]
+}
