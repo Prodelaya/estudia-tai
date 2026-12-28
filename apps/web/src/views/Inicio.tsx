@@ -1,3 +1,6 @@
+import { SesionVoz } from '../components/SesionVoz';
+import { combinada, leerVoz, type EstadoVoz } from '../lib/voz';
+import { useEffect } from 'react';
 import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { datos } from '../lib/datos';
@@ -28,10 +31,12 @@ export function Inicio(){
   if(items.length!==34)return <div role="alert" className="panel stack">El catálogo está incompleto. Las recomendaciones quedan en pausa.<button className="btn" onClick={()=>actualizar(recarga+1)}>Reintentar</button></div>;
   return <Panel key={usuario?.nombre} fichas={items} cuenta={usuario?.nombre??''}/>;
 }
+const esHoy=(ms:number)=>new Date(ms).toLocaleDateString('es-ES',{timeZone:'Europe/Madrid'})===
+  new Date().toLocaleDateString('es-ES',{timeZone:'Europe/Madrid'});
 function Panel({fichas,cuenta}:{fichas:Ficha[];cuenta:string}){
   const {porPregunta,progreso}=useProgreso();
   const clave='tai:sesion:v1:'+cuenta;
-  const [voz,setVoz]=useState(()=>recuperar<Lectura>(clave,sinLectura));
+  const [local,setVoz]=useState(()=>recuperar<Lectura>(clave,sinLectura));
   const [tiempos,setTiempos]=useState(()=>recuperar<Record<string,number>>(clave+':tiempos',{}));
   const [aviso,setAviso]=useState('');
   function guardar(k:string,v:unknown){
@@ -39,6 +44,19 @@ function Panel({fichas,cuenta}:{fichas:Ficha[];cuenta:string}){
     catch{setAviso('El navegador no permite guardar. Los cambios durarán esta sesión.');}
   }
   const [min,setMin]=useState('');
+  const [remoto,sincronizar]=useState<EstadoVoz|null>(null);
+  const [sinVoz,falloVoz]=useState(false);
+  useEffect(()=>{
+    let vivo=true;
+    leerVoz().then(s=>{
+      if(!vivo)return;
+      sincronizar(s);
+      if(s.plan.actualizado_at && esHoy(s.plan.actualizado_at) && s.plan.minutos)
+        setMin(prev=>prev||String(s.plan.minutos));
+    }).catch(()=>{if(vivo)falloVoz(true);});
+    return ()=>{vivo=false;};
+  },[cuenta]);
+  const voz=useMemo(()=>combinada(local,remoto),[local,remoto]);
   const [cuota,setCuota]=useState(7);
   const [buscar,setBuscar]=useState('');
   const [bloque,setBloque]=useState('');
@@ -77,7 +95,11 @@ function Panel({fichas,cuenta}:{fichas:Ficha[];cuenta:string}){
   return <div className="stack">
     <div><div className="ta-etiqueta">Ingreso libre · Itinerario II + III</div><h1>Tu próxima sesión</h1>
     <p className="lead">Continúa la lectura en el proyecto TAI o elige un apartado para practicar. Puedes empezar sin fijar una duración.</p></div>
-    {voz.tema>0&&<div className="panel stack"><span className="ta-etiqueta">Continuar en el proyecto TAI · {tema(voz.tema)}</span><b>{voz.punto}</b>
+    {remoto&&<SesionVoz estado={remoto} cuenta={cuenta} fichas={fichas} minutos={min} actualizar={sincronizar}/>}
+    {sinVoz&&<p role="status">No se ha podido cargar el registro de voz de tu cuenta. Puedes seguir practicando.</p>}
+    {remoto?.plan.actualizado_at&&esHoy(remoto.plan.actualizado_at)&&remoto.plan.tareas.length>0&&
+      <div className="row">Plan de hoy {remoto.plan.tareas.map((a,i)=><Link key={i} to={'/tema/'+a.tema}>Tema {a.tema}{a.minutos?' · '+a.minutos+' min':''}</Link>)}</div>}
+    {voz.tema>0&&!remoto?.cursor&&<div className="panel stack"><span className="ta-etiqueta">Continuar en el proyecto TAI · {tema(voz.tema)}</span><b>{voz.punto}</b>
       <div className="row">{foco&&<><button className="btn" onClick={()=>preparar(foco,min?Math.min(480,Math.max(1,Math.floor(+min))):undefined)}>Continuar por voz</button><Link className="btn ghost" to={url(foco)}>Test de {foco.nombre}</Link></>}
       <Link to={'/tema/'+voz.tema}>Abrir lección</Link></div></div>}
     <div className="panel sesion-ta">
@@ -92,13 +114,13 @@ function Panel({fichas,cuenta}:{fichas:Ficha[];cuenta:string}){
         <div className="row"><button className="btn ghost" onClick={()=>preparar(r,min?tiempo:undefined)}>Para ChatGPT</button><Link className="btn" to={url(r)}>Hacer test</Link></div>
       </div>)}
       <details><summary>Cómo se calcula la prioridad</summary>
-      <p>El índice reparte el peso estimado de cada tema entre sus apartados según preguntas ordinarias literales cotejadas cotejadas con clave definitiva desde la OEP 2022. Para incluir novedades sin historial se añaden dos observaciones por tema y parte, repartidas en proporción al número de preguntas vigentes del apartado. El desglose histórico distingue las extraordinarias. La hipótesis de reparto cambia el peso del supuesto. Los errores, los blancos y las dudas de voz elevan la prioridad. Los controles inéditos refuerzan la parte con menos margen frente a objetivos de entrenamiento de 40 y 13 netas.</p>
+      <p>El índice reparte el peso estimado de cada tema entre sus apartados según preguntas ordinarias literales cotejadas con clave definitiva desde la OEP 2022. Para incluir novedades sin historial se añaden dos observaciones por tema y parte, repartidas en proporción al número de preguntas vigentes del apartado. El desglose histórico distingue las extraordinarias. La hipótesis de reparto cambia el peso del supuesto. Los errores, los blancos y las dudas de voz elevan la prioridad. Los controles inéditos refuerzan la parte con menos margen frente a objetivos de entrenamiento de 40 y 13 netas.</p>
       <p>Se divide por el tiempo de estudio estimado, que puedes ajustar en cada apartado. El índice sirve para ordenar. No equivale a puntos garantizados. Una pregunta se considera retenida tras dos aciertos seguidos separados por al menos 24 horas, con el último dentro de 30 días. Es una señal de memoria, no una prueba de dominio de todo el apartado.</p></details>
     </div>
     <div id="tutor" className="panel stack profe-ta"><h2>Estudiar por voz con ChatGPT</h2>
       <p className="note">En el proyecto TAI puedes decir «Continuemos estudiando». El profesor retoma el registro privado. Para elegir otro apartado usa «Para ChatGPT». La web no necesita acceso a tu micrófono.</p>
       {texto&&<div><p role="status">{copia}</p><textarea aria-label="Guion de estudio" readOnly value={texto} onFocus={e=>e.target.select()}/></div>}
-      {voz.tema>0&&<div className="ta-clave"><b>{tema(voz.tema)} · {voz.titulo}</b><p>{voz.vistos.length} revisadas en voz · {voz.repetir.length} para comprobar sin ayuda</p>
+      {voz.tema>0&&<div className="ta-clave"><b>{tema(voz.tema)} · {voz.titulo}</b><p>{local.vistos.length} revisadas en voz · {local.repetir.length} para comprobar sin ayuda</p>
         <div className="row"><Link className="btn" to={'/tema/'+voz.tema+'/test'}>Test del tema</Link><button className="btn ghost" onClick={()=>{setVoz(sinLectura);guardar(clave,sinLectura)}}>Quitar referencia local</button></div></div>}
       <details><summary>Traer el punto de lectura desde PROGRESO.md</summary><p>Opcional. Se leen el próximo punto y los identificadores de las tablas de intentos del tema activo. Las filas con señales de duda o ayuda se proponen para repetir. No se asignan aciertos ni errores. El texto completo no se guarda ni se envía al servidor. En un equipo compartido quita la referencia al acabar.</p>
       <input type="file" accept=".md,text/markdown" aria-label="Cargar PROGRESO.md" onChange={e=>{const f=e.target.files?.[0];if(f)void cargar(f);e.target.value=''}}/></details>

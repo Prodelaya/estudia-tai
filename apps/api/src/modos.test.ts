@@ -73,6 +73,7 @@ test('la migración 3 clasifica las respuestas antiguas sin perder nada', async 
   // Base en versión 2 con datos: se crea con las dos primeras migraciones y se rebaja user_version.
   const previa = abrir(ruta);
   previa.exec(`
+    DROP TABLE voz_preguntas; DROP TABLE voz_estado; DROP TABLE voz_eventos;
     DROP INDEX respuestas_cliente; ALTER TABLE respuestas DROP COLUMN cliente_id;
     ALTER TABLE respuestas DROP COLUMN primera; ALTER TABLE respuestas DROP COLUMN modo; ALTER TABLE respuestas DROP COLUMN blanco;
     DROP INDEX intentos_cliente; ALTER TABLE intentos DROP COLUMN cliente_id; ALTER TABLE intentos DROP COLUMN limite; ALTER TABLE intentos DROP COLUMN modo;
@@ -87,7 +88,7 @@ test('la migración 3 clasifica las respuestas antiguas sin perder nada', async 
   comprobacion.close();
 
   const db = abrir(ruta);
-  assert.equal(db.pragma('user_version', { simple: true }), 3);
+  assert.equal(db.pragma('user_version', { simple: true }), 4);
   assert.deepEqual(db.prepare('SELECT id, blanco, modo, primera FROM respuestas ORDER BY id').all(), [
     { id: 1, blanco: 0, modo: 'practica', primera: 1 },
     { id: 2, blanco: 0, modo: 'practica', primera: 0 },

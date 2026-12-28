@@ -1,0 +1,8 @@
+.voz-cuenta { overflow-wrap: anywhere; }
+.voz-cuenta summary { cursor:pointer; font-weight:650; }
+.voz-cuenta[open] > summary { margin-bottom:1rem; }
+.voz-cuenta fieldset { border:0; margin:0; padding:0; min-width:0; }
+.voz-cuenta :is(label, select, input, .panel-ta, .stack) { min-width:0; max-width:100%; }
+.voz-cuenta label { display:grid; gap:.35rem; }
+.voz-cuenta :is(input, select) { width:100%; padding:.6rem; font:inherit; }
+.voz-cuenta .btn { white-space:normal; }

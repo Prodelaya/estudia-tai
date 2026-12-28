@@ -1,3 +1,4 @@
+import { registrarVoz } from './voz.js';
 import identidades from './identidades.json' with { type: 'json' };
 const mapaPreguntas = JSON.stringify(identidades);
 import Fastify, { type FastifyReply, type FastifyRequest } from 'fastify';
@@ -142,6 +143,9 @@ export async function crearApp(o: Opciones) {
       return crearInvitacion(db, cuenta.id);
     });
 
+    // El piloto requiere la sesión web de la cuenta y una confirmación por escritura.
+    await registrarVoz(priv, db, o.dirContenido);
+
     // Resumen por pregunta: la última respuesta (y si fue en blanco), cuántas tuvieron letra, la racha de aciertos
     // desde el último fallo o blanco con la hora de su primer acierto (para medir retención) y el resultado de la
     // primera vez que se contestó.
@@ -275,6 +279,8 @@ export async function crearApp(o: Opciones) {
     priv.get('/api/export', async (req, rep) => {
       rep.header('content-disposition', `attachment; filename="estudia-tai-${new Date().toISOString().slice(0, 10)}.json"`);
       return {
+        voz: (db.prepare('SELECT cuerpo, revision, registrado_at, resultado FROM voz_eventos WHERE usuario_id = ? ORDER BY revision').all(req.usuario!.id) as {cuerpo:string; revision:number; registrado_at:number}[])
+          .map(({cuerpo,...recibo}) => ({...JSON.parse(cuerpo), ...recibo})),
         respuestas: db.prepare('SELECT * FROM respuestas WHERE usuario_id = ?').all(req.usuario!.id),
         srs: db.prepare('SELECT * FROM srs WHERE usuario_id = ?').all(req.usuario!.id),
         intentos: db.prepare('SELECT * FROM intentos WHERE usuario_id = ?').all(req.usuario!.id),

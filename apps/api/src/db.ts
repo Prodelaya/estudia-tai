@@ -102,6 +102,27 @@ const MIGRACIONES = [
    CREATE UNIQUE INDEX respuestas_cliente ON respuestas(usuario_id, cliente_id) WHERE cliente_id IS NOT NULL;
    ALTER TABLE intentos ADD COLUMN cliente_id TEXT;
    CREATE UNIQUE INDEX intentos_cliente ON intentos(usuario_id, cliente_id) WHERE cliente_id IS NOT NULL;`,
+  // v4. El diario oral nunca escribe en las tablas de examen.
+  `CREATE TABLE voz_eventos (
+     id INTEGER PRIMARY KEY,
+     usuario_id INTEGER NOT NULL REFERENCES usuarios(id),
+     cliente_id TEXT NOT NULL, sesion_id TEXT NOT NULL, tipo TEXT NOT NULL,
+     revision INTEGER NOT NULL, cuerpo TEXT NOT NULL, registrado_at INTEGER NOT NULL, resultado INTEGER,
+     UNIQUE(usuario_id, cliente_id), UNIQUE(usuario_id, revision)
+   );
+   CREATE UNIQUE INDEX voz_inicio ON voz_eventos(usuario_id, sesion_id) WHERE tipo = 'inicio';
+   CREATE TABLE voz_estado (
+     usuario_id INTEGER PRIMARY KEY REFERENCES usuarios(id),
+     revision INTEGER NOT NULL, datos TEXT NOT NULL
+   );
+   CREATE TABLE voz_preguntas (
+     usuario_id INTEGER NOT NULL REFERENCES usuarios(id), pregunta_id TEXT NOT NULL,
+     tema INTEGER NOT NULL, apartado TEXT NOT NULL, revision_pregunta TEXT NOT NULL,
+     autonomas INTEGER NOT NULL DEFAULT 0, aciertos INTEGER NOT NULL DEFAULT 0,
+     ayudas INTEGER NOT NULL DEFAULT 0, explicaciones INTEGER NOT NULL DEFAULT 0,
+     ultimo_fallo INTEGER, pendiente INTEGER NOT NULL, revision INTEGER NOT NULL,
+     PRIMARY KEY(usuario_id, pregunta_id)
+   );`,
 ];
 
 export type DB = Database.Database;

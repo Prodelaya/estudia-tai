@@ -70,5 +70,22 @@ try {
    if(id==='Control_1')await p.getByText('Primera medición completa.').first().waitFor();
    console.log(id+' · reanudación, envío y nota OK');
  }
+ await p.goto(base);
+ const voz=p.locator('.voz-cuenta');
+ await voz.locator('summary').click();
+ await p.getByLabel('Tema de la sesión').selectOption('21');
+ await p.getByLabel('Apartado de lectura').selectOption({label:'HTML'});
+ await p.getByLabel('Siguiente punto',{exact:true}).fill('Listas ordenadas de prueba');
+ await b('Iniciar sesión de estudio').click();
+ await voz.getByText('Guardado en tu cuenta.').waitFor();
+ await b('Guardar pausa').click();
+ await b('Reanudar sesión').waitFor();
+ await p.reload();
+ await voz.locator('summary').click();
+ await b('Reanudar sesión').waitFor();
+ assert.equal(await p.getByLabel('Siguiente punto',{exact:true}).inputValue(),'Listas ordenadas de prueba');
+ await p.setViewportSize({width:390,height:844});
+ assert(await p.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+3),'Desbordamiento en sesión oral');
+ console.log('Reanudación de voz sin duración fija OK');
  assert.deepEqual(errores,[]);
 } catch(e) {console.error(p?.url(), (await p?.locator('body').innerText())?.slice(0,800), errores);throw e;} finally {await navegador.close()}
