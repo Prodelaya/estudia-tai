@@ -104,3 +104,8 @@ Quita el servicio `web` o cambia sus puertos, y replica las tres reglas del `dep
 Las claves definitivas y provisionales, las resoluciones razonadas, las dudosas y las prácticas se muestran por separado. [Fuentes](content/fuentes.json) conserva las direcciones, huellas documentales y correspondencia por pregunta. Antes de cambiar la clave o vigencia de una pregunta hay que revisar todas las copias y su efecto sobre la práctica. La actualización de índices no valida automáticamente la veracidad jurídica del contenido.
 
 El flujo de GitHub Actions ejecuta las comprobaciones del repositorio y levanta una base de pruebas efímera para recorrer la aplicación compilada en Chrome. Para comprobar un despliegue nuevo, actualizar también el marcador tai-version de apps/web/index.html. Tras un cambio de main se comprueba la portada pública sin iniciar sesión.
+## Si el dominio muestra una compilación anterior
+
+Desde la raíz de la copia en el servidor, con Node 22, ejecuta `npm run publicacion -- --local`. La comprobación compara la referencia local de main, la compilación de la web, la portada del proceso de referencia y el dominio. No modifica el repositorio, el servicio ni SQLite. La referencia de origin/main puede ser antigua si el proceso de actualización ha dejado de obtener cambios. En Docker el puerto local de PM2 puede estar ausente.
+
+El flujo **Verificar TAI** también admite ejecución manual sobre main desde GitHub Actions. En propuestas abiertas se informa de las diferencias con la portada publicada. Tras la integración la comprobación exige que el marcador y ambos recursos de la compilación coincidan. Las pruebas autenticadas se ejecutan solamente con una base temporal.
