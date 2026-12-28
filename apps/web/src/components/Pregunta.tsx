@@ -25,9 +25,10 @@ interface Props {
   onElegir?: (l: Letra) => void;
   cabecera?: string;
   mostrarContexto?: boolean;
+  consulta?: boolean;
 }
 
-export function Pregunta({ q, elegida, corregida, onElegir, cabecera, mostrarContexto = true }: Props) {
+export function Pregunta({ q, elegida, corregida, onElegir, cabecera, mostrarContexto = true, consulta = false }: Props) {
   const [clave, tono] = CLAVE[q.clave] ?? CLAVE.claude;
   return (
     <article className="q">
@@ -62,7 +63,7 @@ export function Pregunta({ q, elegida, corregida, onElegir, cabecera, mostrarCon
       </div>
       {corregida && (
         <div className="expl">
-          {!q.ok ? <p><b>Pregunta anulada:</b> no puntúa.</p> : <p><b>Correcta: {q.ok})</b>{elegida ? (elegida === q.ok ? ' Has acertado.' : ` Marcaste ${elegida}).`) : ' La dejaste en blanco.'}</p>}
+          {!q.ok ? <p><b>Pregunta anulada:</b> no puntúa.</p> : <p><b>Correcta: {q.ok})</b>{consulta ? null : elegida ? (elegida === q.ok ? ' Has acertado.' : ` Marcaste ${elegida}).`) : ' La dejaste en blanco.'}</p>}
           {q.explicacion ? <Markdown texto={q.explicacion} /> : <p className="note">Justificación pendiente. Consulta la fuente antes de memorizar la respuesta.</p>}
           {(q.clave==='oficial'||q.clave==='oficial-provisional'||q.anulada)&&<Plantilla id={q.identidad??q.id}/>}
           <BotonDuda q={{ ...q, id: q.identidad ?? q.id }} />

@@ -1,12 +1,9 @@
-import { SesionVoz } from '../components/SesionVoz';
-import { PuntoVoz } from '../components/PuntoVoz';
-import { lecturaCuenta, leerVoz, type EstadoVoz } from '../lib/voz';
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { datos } from '../lib/datos';
 import { useProgreso } from '../lib/progreso';
 import { useCarga } from '../lib/useCarga';
-import { prioridad, plan, partesRecientes, type Ficha, type Propuesta } from '../lib/estudio';
+import { prioridad, coincideTema, plan, partesRecientes, type Ficha, type Propuesta } from '../lib/estudio';
 import { estimar, type Evidencia } from '../lib/probabilidad';
 import { almacenNavegador } from '../lib/cola';
 import type { Intento } from '../lib/tipos';
@@ -31,8 +28,6 @@ export function Inicio(){
   if(items.length!==34)return <div role="alert" className="panel stack">El catálogo está incompleto. Las recomendaciones quedan en pausa.<button className="btn" onClick={()=>actualizar(recarga+1)}>Reintentar</button></div>;
   return <Panel key={usuario?.nombre} fichas={items} cuenta={usuario?.nombre??''}/>;
 }
-const esHoy=(ms:number)=>new Date(ms).toLocaleDateString('es-ES',{timeZone:'Europe/Madrid'})===
-  new Date().toLocaleDateString('es-ES',{timeZone:'Europe/Madrid'});
 function Panel({fichas,cuenta}:{fichas:Ficha[];cuenta:string}){
   const {porPregunta,progreso}=useProgreso();
   const clave='tai:sesion:v1:'+cuenta;
@@ -43,105 +38,88 @@ function Panel({fichas,cuenta}:{fichas:Ficha[];cuenta:string}){
     catch{setAviso('El navegador no permite guardar. Los cambios durarán esta sesión.');}
   }
   const [min,setMin]=useState('');
-  const minutosPropios=useRef(false);
-  const [remoto,sincronizar]=useState<EstadoVoz|null>(null);
-  const [sinVoz,falloVoz]=useState(false);
-  const [editando,editar]=useState(false);
-  const [cambio,reiniciar]=useState(0);
-  useEffect(()=>{
-    if(editando)return;
-    let vivo=true, leyendo=false, inicial=true;
-    const refrescar=async()=>{
-      if(leyendo || (document.hidden && !inicial))return;
-      inicial=false;
-      leyendo=true;
-      try{
-        const s=await leerVoz(cuenta);
-        if(!vivo)return;
-        falloVoz(false);
-        sincronizar(prev=>prev && prev.revision>=s.revision?prev:s);
-        if(!minutosPropios.current)
-          setMin(s.plan.actualizado_at && esHoy(s.plan.actualizado_at) && s.plan.minutos?String(s.plan.minutos):'');
-      }catch{if(vivo)falloVoz(true);}
-      finally{leyendo=false;}
-    };
-    void refrescar();
-    const reloj=window.setInterval(refrescar,60000);
-    window.addEventListener('focus',refrescar);
-    document.addEventListener('visibilitychange',refrescar);
-    return ()=>{
-      vivo=false;
-      window.clearInterval(reloj);
-      window.removeEventListener('focus',refrescar);
-      document.removeEventListener('visibilitychange',refrescar);
-    };
-  },[cuenta,editando,cambio]);
-  const voz=useMemo(()=>lecturaCuenta(remoto?.preguntas??[]),[remoto]);
   const [cuota,setCuota]=useState(7);
   const [buscar,setBuscar]=useState('');
   const [bloque,setBloque]=useState('');
   const [ordenar,setOrdenar]=useState('prioridad');
   const [activo,setActivo]=useState('');
-  const ranking=useMemo(()=>prioridad(fichas,porPregunta,progreso.intentos,voz,cuota,Date.now(),tiempos),[fichas,porPregunta,progreso.intentos,voz,cuota,tiempos]);
+  const ranking=useMemo(()=>prioridad(fichas,porPregunta,progreso.intentos,cuota,Date.now(),tiempos),[fichas,porPregunta,progreso.intentos,cuota,tiempos]);
   const sesion=plan(ranking,min?Math.min(480,Math.max(1,Math.floor(+min))):null);
   const controles=partesRecientes(progreso.intentos);
   const grupos=fichas.map(t=>{
     const filas=ranking.filter(r=>r.t.n===t.n);
     const total=(k:'total'|'reales'|'seguras'|'estrictas')=>filas.reduce((a,r)=>a+r.s[k],0);
     return {t,filas,total,valor:filas[0]?.valor??0};
-  }).filter(({t,filas})=>(!bloque||bloque===t.bloque)&&[t.titulo,t.boe,tema(t.n),...filas.map(r=>r.nombre)].join(' ').toLowerCase().includes(buscar.trim().toLowerCase()))
+  }).filter(({t,filas})=>(!bloque||bloque===t.bloque)&&coincideTema(t,filas.map(r=>r.nombre),buscar))
     .sort((a,b)=>ordenar==='prioridad'?b.valor-a.valor:ordenar==='boe'?a.t.boe!.localeCompare(b.t.boe!,'es',{numeric:true}):a.t.n-b.t.n);
   return <div className="stack">
-    <div><div className="ta-etiqueta">Ingreso libre · Itinerario II + III</div><h1>Tu próxima sesión</h1>
-    <p className="lead">Continúa la lectura en el proyecto TAI o elige un apartado para practicar. Puedes empezar sin fijar una duración.</p></div>
-    {remoto&&<PuntoVoz cuenta={cuenta} estado={remoto} fichas={fichas}/>}
-    {sinVoz&&<div role="status" className="row">No se pudo actualizar el punto de lectura.
-      <button className="btn ghost" onClick={()=>reiniciar(n=>n+1)}>Reintentar</button></div>}
-    {remoto?.plan.actualizado_at&&esHoy(remoto.plan.actualizado_at)&&remoto.plan.tareas.length>0&&
-      <div className="row">Plan de hoy {remoto.plan.tareas.map((a,i)=><Link key={i} to={'/tema/'+a.tema}>Tema {a.tema} · {a.nombre??'Revisar apartado'}{a.minutos?' · '+a.minutos+' min':''}</Link>)}</div>}
-    <div className="panel sesion-ta">
-      <h2>Práctica recomendada</h2>
+    <div className="cabecera-recursos">
+      <div>
+        <div className="ta-etiqueta">Ingreso libre · Itinerario II + III</div>
+        <h1>Temario y tests</h1>
+        <p className="lead">Lee las lecciones, consulta preguntas explicadas o practica por tema y apartado.</p>
+      </div>
+      <div className="row">
+        <Link className="btn ghost" to="/examenes?tipo=historicos">Exámenes históricos</Link>
+        <Link className="btn" to="/examenes?tipo=simulacros">Simulacros</Link>
+      </div>
+    </div>
+    <div className="atajos-practica">
+      <details>
+        <summary>Qué practicar hoy</summary>
+      <div className="sesion-ta">
       <div className="panel-ta">
-        <label>Minutos disponibles hoy<input type="number" min="1" max="480" placeholder="Sin límite prefijado" value={min} onChange={e=>{minutosPropios.current=true;setMin(e.target.value);}}/></label>
+        <label>Minutos disponibles hoy<input type="number" min="1" max="480" placeholder="Sin límite prefijado" value={min} onChange={e=>setMin(e.target.value)}/></label>
         <label>Escenario del supuesto<select value={cuota} onChange={e=>setCuota(+e.target.value)}>{[3,5,7,10,12,15].map(n=><option key={n} value={n}>{n} del II y {20-n} del III</option>)}</select></label>
       </div>
       <span className="meta">El reparto es hipotético. El BOE fija 20 preguntas, sin cuotas por bloque.</span>
       {sesion.map(({fila:r,tiempo},i)=><div className="fila" key={r.clave}>
         <div><span className="orden">{i+1} · {tema(r.t.n)} · {tiempo} min {tiempo<r.minutos&&'· parcial'}</span>
         <b>{r.nombre}</b>{r.t.titulo}<small>{r.motivo} · {r.s.reales} históricas · {r.s.seguras} retenidas de {r.s.total}</small></div>
-        <div className="row"><Link className="btn ghost" to={'/tema/'+r.t.n}>Ver tema</Link><Link className="btn" to={url(r)}>Hacer test</Link></div>
+        <div className="row"><Link className="btn ghost" to={'/tema/'+r.t.n+'/preguntas?apartado='+encodeURIComponent(r.nombre)}>Ver preguntas</Link><Link className="btn" to={url(r)}>Hacer test</Link></div>
       </div>)}
       <details><summary>Cómo se calcula la prioridad</summary>
-      <p>El índice reparte el peso estimado de cada tema entre sus apartados según preguntas ordinarias literales cotejadas con clave definitiva desde la OEP 2022. Para incluir novedades sin historial se añaden dos observaciones por tema y parte, repartidas en proporción al número de preguntas vigentes del apartado. El desglose histórico distingue las extraordinarias. La hipótesis de reparto cambia el peso del supuesto. Los errores, los blancos y las dudas de voz elevan la prioridad. Los controles inéditos refuerzan la parte con menos margen frente a objetivos de entrenamiento de 40 y 13 netas.</p>
+      <p>El índice reparte el peso estimado de cada tema entre sus apartados según preguntas ordinarias literales cotejadas con clave definitiva desde la OEP 2022. Para incluir novedades sin historial se añaden dos observaciones por tema y parte, repartidas en proporción al número de preguntas vigentes del apartado. El desglose histórico distingue las extraordinarias. La hipótesis de reparto cambia el peso del supuesto. Los fallos y los blancos de los tests y exámenes elevan la prioridad. Los controles inéditos refuerzan la parte con menos margen frente a objetivos de entrenamiento de 40 y 13 netas.</p>
       <p>Se divide por el tiempo de estudio estimado, que puedes ajustar en cada apartado. El índice sirve para ordenar. No equivale a puntos garantizados. Una pregunta se considera retenida tras dos aciertos seguidos separados por al menos 24 horas, con el último dentro de 30 días. Es una señal de memoria, no una prueba de dominio de todo el apartado.</p></details>
     </div>
-    {remoto&&<SesionVoz estado={remoto} cuenta={cuenta} fichas={fichas} minutos={min} actualizar={sincronizar} editar={editar}/>}
-    <span role="status">{aviso}</span>
-    <Medicion controles={controles}/>
-    <div className="row"><h2>Temario · {grupos.length} de 34</h2></div>
+      </details>
+      <details>
+        <summary>Resultados y estrategias</summary>
+        <Medicion controles={controles}/>
+      </details>
+    </div>
     <div className="config-ta">
-      <label>Buscar<input type="search" value={buscar} onChange={e=>setBuscar(e.target.value)} placeholder="Tema o apartado"/></label>
+      <label>Buscar tema o apartado<input type="search" value={buscar} onChange={e=>setBuscar(e.target.value)} placeholder="Ej. 21, HTML o redes"/></label>
       <label>Bloque<select value={bloque} onChange={e=>setBloque(e.target.value)}><option value="">Todos</option>{['I','II','III','IV'].map(b=><option key={b}>{b}</option>)}</select></label>
       <label>Orden<select value={ordenar} onChange={e=>setOrdenar(e.target.value)}><option value="prioridad">Mejor apartado primero</option><option value="boe">Programa del BOE</option><option value="tema">Número interno</option></select></label>
     </div>
-    <p className="note">Cada fila cuenta preguntas dentro de su tema. Las referencias compartidas entre temas constituyen una sola pregunta en tu historial. Las cifras de test y supuesto por apartado excluyen reservas, ejercicios propios y claves sin confirmar.</p>
-    {grupos.map(({t,filas,total})=><section className="panel sesion-ta" key={t.n}>
+    <div className="row recuento">
+      <span className="ta-etiqueta" role="status">{grupos.length} de {fichas.length} temas</span>
+      {(buscar||bloque)&&<button className="btn ghost" onClick={()=>{setBuscar('');setBloque('');}}>Limpiar filtros</button>}
+      {aviso&&<span role="status">{aviso}</span>}
+    </div>
+    {grupos.map(({t,filas,total})=><section className="panel sesion-ta ficha-tema" key={t.n}>
       <div className="fila" style={{border:0,padding:0}}><div><span className="ta-etiqueta">{tema(t.n)} · {t.boe} {t.sintesis?'· Síntesis':''}</span>
       <b><Link to={'/tema/'+t.n}>{t.titulo}</Link></b><small>{total('reales')} históricas · {total('estrictas')} literales cotejadas con clave definitiva · {total('seguras')} de {total('total')} retenidas</small></div>
-      <Link className="btn ghost" to={'/tema/'+t.n+'/test'}>Test del tema</Link></div>
+      <div className="row enlaces-tema">
+        <Link className="btn ghost" to={'/tema/'+t.n}>Lección</Link>
+        <Link className="btn ghost" to={'/tema/'+t.n+'/preguntas'}>Preguntas</Link>
+        <Link className="btn" to={'/tema/'+t.n+'/test'}>Test del tema</Link>
+      </div></div>
       <details open={activo===String(t.n)} onToggle={e=>{if(e.target!==e.currentTarget)return;if(e.currentTarget.open)setActivo(String(t.n));else if(activo===String(t.n))setActivo('')}}>
-        <summary>{filas.length} apartados · {filas[0]?.nombre} primero</summary>
+        <summary>Ver apartados y tests · {filas.length}</summary>
         {filas.map(r=><div key={r.clave} className="fila">
           <div><b>{r.nombre}</b><small>Índice {decimal(r.valor)} · {r.s.test} test y {r.s.sup} supuesto III desde OEP 2022 · {r.s.reservas} reservas históricas</small>
-          <small>{r.s.reales} históricas vigentes · {r.s.leidas} vistas en voz · {r.s.aciertos}/{r.s.primeros} aciertos iniciales con letra · {r.s.fallos} fallos o blancos · {r.s.seguras} retenidas</small>
+          <small>{r.s.reales} históricas vigentes · {r.s.aciertos}/{r.s.primeros} aciertos iniciales con letra · {r.s.fallos} fallos o blancos · {r.s.seguras} retenidas</small>
           {r.s.serie.length>0&&<details><summary>Histórico por convocatoria</summary>
           {r.s.serie.map(([o,g])=><small key={o}>OEP {o} · {g.test} test · {g.supuesto} supuesto · {g.reserva} reservas · {g.otras} sin cotejo literal definitivo</small>)}
           <small>Preguntas vigentes. Las reservas se cuentan aparte, cualquiera que sea su clave.</small></details>}</div>
-          <div className="row"><label>Min <input key={r.minutos} type="number" min={5} max={1440} aria-label={'Minutos para '+r.nombre} defaultValue={r.minutos} onBlur={e=>{const v=+e.target.value;if(v>=5&&v<=1440&&Number.isInteger(v)&&r.minutos!==v){const s={...tiempos,[r.clave]:v};setTiempos(s);guardar(clave+':tiempos',s);}else e.target.value=String(r.minutos)}}/></label><Link className="btn ghost" to={'/tema/'+r.t.n}>Ver tema</Link><Link className="btn" to={url(r)}>Test</Link></div>
+          <div className="row"><label>Min <input key={r.minutos} type="number" min={5} max={1440} aria-label={'Minutos para '+r.nombre} defaultValue={r.minutos} onBlur={e=>{const v=+e.target.value;if(v>=5&&v<=1440&&Number.isInteger(v)&&r.minutos!==v){const s={...tiempos,[r.clave]:v};setTiempos(s);guardar(clave+':tiempos',s);}else e.target.value=String(r.minutos)}}/></label><Link className="btn ghost" to={'/tema/'+t.n+'/preguntas?apartado='+encodeURIComponent(r.nombre)}>Preguntas</Link><Link className="btn" to={url(r)}>Test</Link></div>
         </div>)}
       </details>
     </section>)}
     {!grupos.length&&<p>No hay resultados para esta búsqueda.</p>}
+    <p className="note">Las cifras se refieren a cada tema. Las preguntas compartidas cuentan una sola vez en el historial. Las cifras de test y supuesto por apartado excluyen reservas, ejercicios propios y claves sin confirmar.</p>
   </div>;
 }
 function Medicion({controles}:{controles:Intento[]}){

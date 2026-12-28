@@ -136,24 +136,22 @@ a.tema-card{text-decoration:none}
 /* Estudio adaptable y test diferido */
 .config-ta,.panel-ta{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:16px}
 .config-ta label,.panel-ta label{display:grid;gap:6px;min-width:0;font-size:14px;font-weight:600}
-.config-ta select,.panel-ta select,.panel-ta input,.profe-ta textarea{width:100%;max-width:100%;min-width:0;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px;background:var(--paper);font:inherit}
+.config-ta select,.panel-ta select,.panel-ta input,.config-ta input{width:100%;max-width:100%;min-width:0;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:10px;background:var(--paper);font:inherit}
 .mapa-ta{display:flex;flex-wrap:wrap;gap:5px}
 .mapa-ta button{border:1px solid var(--line);background:var(--paper);color:var(--ink);border-radius:7px;min-width:38px;min-height:38px;cursor:pointer}
 .mapa-ta .actual{outline:2px solid var(--accent)}
 .mapa-ta .hecha{background:var(--accent-soft)}
 .mapa-ta .duda{background:var(--warn-soft);color:var(--warn)}
-.profe-ta{border-top:4px solid var(--accent);scroll-margin-top:100px}
-.profe-ta h2,.sesion-ta h2{margin:0;letter-spacing:-.03em}
+.sesion-ta h2{margin:0;letter-spacing:-.03em}
 .sesion-ta{display:grid;gap:15px;align-content:start}
 .sesion-ta .fila{padding:14px 0;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
 .sesion-ta .fila>div:first-child{flex:1 1 270px}
 .sesion-ta .fila b{display:block;font-size:17px}
 .sesion-ta .fila small{color:var(--muted);display:block;margin-top:5px}
-.sesion-ta details,.profe-ta details{min-width:0;overflow-wrap:anywhere}
-.sesion-ta summary,.profe-ta summary{font-weight:600;color:var(--accent);cursor:pointer;padding:7px 0}
+.sesion-ta details{min-width:0;overflow-wrap:anywhere}
+.sesion-ta summary{font-weight:600;color:var(--accent);cursor:pointer;padding:7px 0}
 .sesion-ta .orden{font:600 14px var(--f-mono);color:var(--accent)}
-.sesion-ta .btn,.config-ta .btn,.profe-ta .btn{white-space:normal;text-align:center}
-.profe-ta textarea{font-size:14px;min-height:150px;resize:vertical}
+.sesion-ta .btn,.config-ta .btn{white-space:normal;text-align:center}
 .sesion-ta .row input[type=number]{max-width:100px}
 .ta-resultados{overflow-x:auto}
 .ta-resultados td,.ta-resultados th{padding:9px;text-align:left;border-bottom:1px solid var(--line)}
@@ -167,3 +165,25 @@ a.tema-card{text-decoration:none}
 .ta-fuente{overflow-wrap:anywhere}
 @media(max-width:640px){.sesion-ta .fila{gap:8px}.mapa-ta button{min-width:34px}.ta-resultados td{padding:8px 6px}.config-ta{gap:10px}.panel-ta{grid-template-columns:1fr}}
 
+/* Catálogo y consulta libre */
+.cabecera-recursos{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.cabecera-recursos>div:first-child{flex:1 1 350px}
+.cabecera-recursos h1{margin-top:5px}
+.cabecera-recursos .btn,.enlaces-tema .btn,.banco-tema .btn{white-space:normal;text-align:center}
+.atajos-practica{border-block:1px solid var(--line);display:flex;flex-wrap:wrap;column-gap:28px}
+.atajos-practica>details{min-width:0;max-width:100%}
+.atajos-practica>details[open]{flex-basis:100%;padding-bottom:16px}
+.atajos-practica>details>summary{cursor:pointer;font-size:15px;color:var(--accent);font-weight:600;padding:12px 0}
+.recuento{justify-content:space-between}
+.enlaces-tema{gap:8px}
+.ficha-tema .fila>div{min-width:0;overflow-wrap:anywhere}
+.banco-tema{min-width:0;overflow-wrap:anywhere}
+.consulta-pregunta{display:grid;grid-template-columns:minmax(0,1fr);justify-items:start;gap:8px}
+.consulta-pregunta .q{width:100%;min-width:0}
+.consulta-pregunta .opt:disabled{opacity:1}
+@media(max-width:640px){
+  .cabecera-recursos .row,.enlaces-tema{gap:6px}
+  .cabecera-recursos .btn,.enlaces-tema .btn,.tabs button{padding:9px 8px;font-size:13px}
+  .tabs{flex-wrap:wrap}
+  .consulta-pregunta .q{padding:12px}
+}

@@ -11,13 +11,13 @@ La unidad de trabajo es una sesión sin duración obligatoria. El profesor del p
 | 5 | Comprobar la estrategia | Medir cobertura en años posteriores a los usados para ordenar. Separar cobertura de nota |
 | 6 | Reservar material | Test y supuesto de control, separados del banco ordinario, sin copias literales. Registrar la exposición y distinguir repeticiones |
 | 7 | Cubrir el programa | Los 34 temas tienen lección, preguntas, apartados y ruta individual. Distinguir las síntesis de las lecciones extensas |
-| 8 | Plan flexible | Adaptar la sesión a minutos opcionales sin imponer horas semanales. Permitir continuar por el punto de lectura |
-| 9 | Conectar al profesor | Catálogo navegable desde GitHub, traspaso de sesión completo y reconocimiento local de progreso sin convertir ayudas en aciertos |
+| 8 | Plan flexible | Adaptar la sesión a minutos opcionales sin imponer horas semanales. Priorizar ejercicios según los resultados de la web |
+| 9 | Estudiar con el profesor | Lectura y continuidad en el proyecto privado. Acceso directo a lecciones, preguntas, soluciones y tests en la web sin intercambiar archivos |
 | 10 | Evaluar la incertidumbre | Mostrar datos observados por separado. Condicionar una probabilidad a validación temporal independiente con resultados reales y al formato aplicable |
 
 ## Orden de comprobación
 
-Ejecutar la validación del contenido, el control de tipos, los tests de lógica y API y la compilación. Comprobar el flujo de voz, un test diferido y un examen con reservas con datos ficticios. Antes del despliegue conservar la base existente. Una vuelta atrás revierte el código y mantiene las filas de progreso. No usar una copia antigua de la base para deshacer cambios de interfaz.
+Ejecutar la validación del contenido, el control de tipos, los tests de lógica y API y la compilación. Comprobar la consulta sin enviar intentos, el paso al test con los mismos filtros y un examen con reservas con datos ficticios. Antes del despliegue conservar la base existente. Una vuelta atrás revierte el código y mantiene las filas de progreso. No usar una copia antigua de la base para deshacer cambios de interfaz.
 
 ## Decisiones de producto
 

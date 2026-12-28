@@ -16,10 +16,16 @@ export function aptas(c:ContenidoTema){
 export const retenida = (r?: ResumenPregunta, ahora=Date.now()) =>
   !!r && r.ultima===1 && (r.racha??0)>=2 && r.ts - (r.ts_racha??r.ts)>=86400000 && ahora-r.ts<=30*86400000;
 export type Ficha = Tema & { banco: ContenidoTema };
-export type Lectura = { vistos:string[]; repetir:string[] };
-export const sinLectura:Lectura={vistos:[],repetir:[]};
+export const normalizar = (s:string) => s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').trim().toLowerCase();
 
-export function estadistica(qs:PreguntaTema[],hist:Map<string,ResumenPregunta>,voz:Lectura=sinLectura,ahora=Date.now()) {
+export function coincideTema(t:Tema,nombres:string[],busqueda:string) {
+  const texto=normalizar(busqueda);
+  const numero=/^(?:t(?:ema)?\s*)?0*(\d+)$/.exec(texto);
+  if(numero)return t.n===Number(numero[1]);
+  return !texto || normalizar([t.titulo,t.boe,'tema '+t.n,...nombres].join(' ')).includes(texto);
+}
+
+export function estadistica(qs:PreguntaTema[],hist:Map<string,ResumenPregunta>,ahora=Date.now()) {
   const reales=qs.filter(q=>q.tipo==='historica');
   const estrictas=reales.filter(estricta);
   const rec=estrictas.filter(q=>q.origen && q.origen.anio>=2022&&!q.origen.reserva);
@@ -35,7 +41,6 @@ export function estadistica(qs:PreguntaTema[],hist:Map<string,ResumenPregunta>,v
   const primeros=registro.filter(r=>r.primera===0||r.primera===1);
   const seguras=registro.filter(r=>retenida(r,ahora)).length;
   const fallos=registro.filter(r=>!r.ultima).length;
-  const repetidas=qs.filter(q=>voz.repetir.includes(idProgreso(q))&&!retenida(hist.get(idProgreso(q)),ahora)).length;
   const aciertos=primeros.filter(r=>r.primera===1).length;
   // No se asigna un acierto a una lectura, ni se usa repetir una misma pregunta como nueva muestra.
   const facilidad=(aciertos+2)/(primeros.length+4);
@@ -43,7 +48,7 @@ export function estadistica(qs:PreguntaTema[],hist:Map<string,ResumenPregunta>,v
   return {serie:[...serie].sort(([a],[b])=>b.localeCompare(a)),total:qs.length,reales:reales.length,estrictas:estrictas.length,
     test:rec.filter(q=>q.origen?.parte==='ej1').length, sup:rec.filter(q=>q.origen?.parte==='b3').length,
     reservas:reales.filter(q=>q.origen?.reserva).length, vistas:registro.length,
-    leidas:qs.filter(q=>voz.vistos.includes(idProgreso(q))).length, seguras, fallos, repetidas,
+    seguras, fallos,
     aciertos, primeros:primeros.length, necesidad};
 }
 
@@ -57,7 +62,7 @@ export function partesRecientes(intentos:Intento[]) {
       &&i.notas.ej1.n===80&&i.notas.b23.n===20&&i.notas.ej1.b<80&&i.notas.b23.b<20&&Number.isFinite(i.notas.ej1.neta)&&Number.isFinite(i.notas.b23.neta);
   }).slice(-5);
 }
-export function prioridad(fichas:Ficha[],hist:Map<string,ResumenPregunta>,intentos:Intento[],voz=sinLectura,cuotaII=7,ahora=Date.now(),tiempos:Record<string,number>={}) {
+export function prioridad(fichas:Ficha[],hist:Map<string,ResumenPregunta>,intentos:Intento[],cuotaII=7,ahora=Date.now(),tiempos:Record<string,number>={}) {
   const medidas=partesRecientes(intentos);
   const riesgo=(p:string,objetivo:number)=>medidas.length ? 1+Math.min(1,Math.max(0,1-Math.min(...medidas.map(i=>i.notas[p].neta??0))/objetivo)) : 1;
   const rt=riesgo('ej1',40),rs=riesgo('b23',13);
@@ -66,11 +71,11 @@ export function prioridad(fichas:Ficha[],hist:Map<string,ResumenPregunta>,intent
   return fichas.flatMap(t=>{
     const ps=aptas(t.banco),grupos=new Map<string,PreguntaTema[]>();
     for(const q of ps){const e=apartado(q);if(!grupos.has(e))grupos.set(e,[]);grupos.get(e)!.push(q);}
-    const total=estadistica(ps,hist,voz,ahora);
+    const total=estadistica(ps,hist,ahora);
     const cupo=t.bloque==='II'?cuotaII/ii:t.bloque==='III'?(20-cuotaII)/iii:0;
     const n=grupos.size;
     return [...grupos].map(([nombre,qs])=>{
-      const s=estadistica(qs,hist,voz,ahora);
+      const s=estadistica(qs,hist,ahora);
       // Se reparte el peso del tema con suavizado. Las reservas no cuentan como aparición ordinaria.
       // Dos observaciones de suavizado por tema. La masa previa crece con la amplitud del apartado.
       const previo=2*qs.length/ps.length;
@@ -78,11 +83,11 @@ export function prioridad(fichas:Ficha[],hist:Map<string,ResumenPregunta>,intent
       const pp=(t.sup_2027??0)*cupo*2.5*(s.sup+previo)/(total.sup+2);
       const clave=t.n+'|'+nombre;
       const minutos=Math.max(5,Math.round(tiempos[clave]??((t.horas_foco??t.horas)*60*(.5/n+.5*qs.length/ps.length))));
-      const urgencia=1+Math.min(.5,(s.fallos+s.repetidas)/(s.vistas+4));
+      const urgencia=1+Math.min(.5,s.fallos/(s.vistas+4));
       const peso=pt*rt+pp*rs;
       const valor=peso*s.necesidad*urgencia*60/minutos;
-      return {t,nombre,s,pt,pp,minutos,valor,clave,ids:[...qs].sort((a,b)=>Number(estricta(b))-Number(estricta(a))||Number(b.tipo==='historica')-Number(a.tipo==='historica')).map(idProgreso),
-        motivo:s.repetidas?'Volver a preguntar sin ayuda':s.fallos?'Corregir errores o blancos':s.primeros<3?'Medir el nivel inicial':s.seguras?'Revisar lo no retenido':'Confirmar sin mirar la solución'};
+      return {t,nombre,s,pt,pp,minutos,valor,clave,
+        motivo:s.fallos?'Corregir errores o blancos':s.primeros<3?'Medir el nivel inicial':s.seguras?'Revisar lo no retenido':'Confirmar sin mirar la solución'};
     });
   }).sort((a,b)=>b.valor-a.valor||a.t.n-b.t.n||a.nombre.localeCompare(b.nombre,'es'));
 }
