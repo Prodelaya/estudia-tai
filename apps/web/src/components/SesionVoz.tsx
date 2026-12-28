@@ -1,4 +1,5 @@
 import './SesionVoz.css';
+import { Contexto } from './Pregunta';
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api, ErrorHttp } from '../lib/api';
@@ -74,7 +75,7 @@ export function SesionVoz({estado:s,cuenta,fichas,minutos,actualizar}:Props){
   async function copiar(){
     const texto=['Continuemos en el proyecto TAI. Consulta AGENTS.md y PROGRESO.md.',
       'Mi punto guardado en la web es el tema '+tema+', '+grupo?.nombre+'. Sigue desde '+ancla+'.',
-      abierta&&actual?'Quedó abierta '+actual.pregunta_id+'. '+(actual.ctx??'')+' '+actual.q+'\n'+
+      abierta&&actual?'Quedó abierta '+actual.pregunta_id+'. '+(actual.ctx??'').replace(/\[\[img:([\w.-]+)\]\]/g,'[Consulta el diagrama en content/img/$1 antes de preguntar.]')+' '+actual.q+'\n'+
         abierta.orden.map(l=>l.toUpperCase()+') '+actual.op[l]).join('\n')+
         (abierta.ayuda?'\nYa hubo ayuda. No cuentes la respuesta como autónoma.':''):'',
       'Espera mi respuesta sin adelantar la solución. Al pausar, resume el punto exacto para que pueda confirmarlo en la web.'
@@ -113,7 +114,7 @@ export function SesionVoz({estado:s,cuenta,fichas,minutos,actualizar}:Props){
           {candidatas.map(p=><option key={p.pregunta_id} value={p.pregunta_id}>{p.local} · {p.pregunta_id} · {p.q.slice(0,68)}</option>)}
         </select></label>}
         {actual&&valida&&<div className="stack">
-          {actual.ctx&&<details><summary>Contexto del supuesto</summary><p>{actual.ctx}</p></details>}
+          {actual.ctx&&<details><summary>Contexto del supuesto</summary><Contexto texto={actual.ctx} abierto/></details>}
           <b>{actual.q}</b>
           {(abierta?.orden??['a','b','c','d']).map(l=><div key={l}>{l.toUpperCase()}) {actual.op[l]}</div>)}
           <label>Pista recibida, si la hubo<input disabled={!!abierta?.ayuda||pausa} value={ayuda} maxLength={240} onChange={e=>pista(e.target.value)}/></label>

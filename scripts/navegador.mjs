@@ -87,5 +87,23 @@ try {
  await p.setViewportSize({width:390,height:844});
  assert(await p.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+3),'Desbordamiento en sesión oral');
  console.log('Reanudación de voz sin duración fija OK');
+ await b('Reanudar sesión').click();
+ await b('Guardar punto de lectura').waitFor();
+ await p.getByLabel('Tema de la sesión').selectOption('15');
+ await p.getByLabel('Apartado de lectura').selectOption({label:'Modelo Entidad/Relación'});
+ await p.getByLabel('Pregunta que queda abierta').selectOption('LI2017-b3-b3-12');
+ await p.getByLabel('Siguiente punto',{exact:true}).fill('Modelo E/R');
+ await b('Guardar punto de lectura').click();
+ await b('Elegí A').waitFor();
+ await p.reload();
+ await voz.locator('summary').first().click();
+ await voz.getByText('Contexto del supuesto',{exact:true}).click();
+ const figuras=voz.getByAltText('Diagrama del supuesto');
+ await figuras.nth(1).waitFor();
+ assert.equal(await figuras.count(),2);
+ for(const img of await figuras.all())await img.evaluate(el=>el.decode());
+ assert(!((await voz.innerText()).includes('[[img:')));
+ assert(await p.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+3),'Desbordamiento en diagramas');
+ console.log('Diagramas de la pregunta guardada del tema 15 OK');
  assert.deepEqual(errores,[]);
 } catch(e) {console.error(p?.url(), (await p?.locator('body').innerText())?.slice(0,800), errores);throw e;} finally {await navegador.close()}
