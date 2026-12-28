@@ -2053,7 +2053,7 @@
      "ok": "a",
      "anulada": false,
      "tema": 9,
-     "obsoleta": false,
+     "obsoleta": true,
      "csv": 50,
      "sim": 1.0
     },

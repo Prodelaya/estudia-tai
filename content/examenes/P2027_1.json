@@ -1456,23 +1456,22 @@
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 76.*"
     },
     {
-     "id": "P2027_1-ej1-77",
+     "id": "P2027_1-ej1-77-v2",
      "n": 77,
      "reserva": false,
-     "q": "En la Ley Orgánica 15/1999 de Protección de Datos de carácter personal, señale cuál de las siguientes infracciones de la ley esta considerada como muy grave:",
+     "q": "En el perímetro de una sede, ¿qué solución filtra peticiones web atendiendo al contenido HTTP?",
      "op": {
-      "a": "El impedimento o la obstaculización del ejercicio de los derechos de acceso y oposición y la negativa a facilitar la información que sea solicitada.",
-      "b": "Mantener los ficheros, locales, programas o equipos que contengan datos de carácter personal sin las debidas condiciones de seguridad que por vía reglamentaria se determinen.",
-      "c": "La obstrucción al ejercicio de la función inspectora.",
-      "d": "La comunicación o cesión de los datos de carácter personal, fuera de los casos en que estén permitidas."
+      "a": "Un repetidor",
+      "b": "Un WAF",
+      "c": "Un concentrador",
+      "d": "Un servidor NTP"
      },
-     "ok": "d",
+     "ok": "b",
      "anulada": false,
      "tema": 32,
      "obsoleta": false,
-     "clave": "oficial",
-     "de": "LI2008-ej1-I-II-16",
-     "nota_clave": "*Pregunta real: OEP 2008, n.º 16.*"
+     "clave": "practica",
+     "nota_clave": "Un firewall de aplicaciones web conoce la semántica de las solicitudes HTTP."
     },
     {
      "id": "P2027_1-ej1-78",

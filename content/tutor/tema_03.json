@@ -1,0 +1,202 @@
+{
+ "tema": 3,
+ "boe": "I.3",
+ "titulo": "El Gobierno y las Cortes Generales",
+ "leccion": "content/lecciones/tema_03.md",
+ "banco": "content/contenido/tema_03.json",
+ "indice": [
+  [
+   5,
+   "Composición y funcionamiento"
+  ],
+  [
+   13,
+   "Investidura y cese"
+  ],
+  [
+   21,
+   "Control parlamentario"
+  ],
+  [
+   29,
+   "Gobierno en funciones y normas"
+  ],
+  [
+   37,
+   "Fuentes y consulta"
+  ]
+ ],
+ "apartados": [
+  {
+   "nombre": "Composición y funcionamiento",
+   "historicas": [
+    [
+     "t3-h-001",
+     5,
+     "LI2007-ej1-ej1-08",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t3-h-004",
+     77,
+     "LI2008-ej1-I-II-07",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t3-h-006",
+     125,
+     "LI2015-ej1-I-II-05",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t3-h-008",
+     173,
+     "LI2017-ej1-ej1-05",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t3-h-010",
+     221,
+     "LI2017-ej1-ej1-11",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t3-h-011",
+     245,
+     "LI2022-ej1-04",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t3-h-012",
+     269,
+     "LI2024-ej1-08",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t3-h-017",
+     390,
+     "LI2025ext-ej1-07",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t3-n-001",
+     415,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  },
+  {
+   "nombre": "Control parlamentario",
+   "historicas": [
+    [
+     "t3-h-002",
+     29,
+     "LI2007-ej1-ej1-09",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t3-h-005",
+     101,
+     "LI2015-ej1-I-II-02",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t3-h-013",
+     293,
+     "LI2024-ej1-09",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t3-n-003",
+     449,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  },
+  {
+   "nombre": "Investidura y cese",
+   "historicas": [
+    [
+     "t3-h-003",
+     53,
+     "LI2008-ej1-I-II-03",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t3-h-009",
+     197,
+     "LI2017-ej1-ej1-06",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t3-h-015",
+     341,
+     "LI2025-ej1-06",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t3-h-016",
+     365,
+     "LI2025ext-ej1-06",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t3-n-002",
+     432,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  },
+  {
+   "nombre": "Gobierno en funciones y normas",
+   "historicas": [
+    [
+     "t3-h-007",
+     149,
+     "LI2015-ej1-I-II-07",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t3-h-014",
+     317,
+     "LI2025-ej1-05",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t3-n-004",
+     466,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  }
+ ]
+}

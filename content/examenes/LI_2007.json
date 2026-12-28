@@ -1833,7 +1833,7 @@
      "ok": "c",
      "anulada": false,
      "tema": 31,
-     "obsoleta": false,
+     "obsoleta": true,
      "csv": 82,
      "sim": 0.75
     },
@@ -1933,7 +1933,7 @@
      "ok": "d",
      "anulada": false,
      "tema": 31,
-     "obsoleta": false,
+     "obsoleta": true,
      "csv": 87,
      "sim": 0.8
     },

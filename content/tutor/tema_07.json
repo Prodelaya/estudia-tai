@@ -1,0 +1,135 @@
+{
+ "tema": 7,
+ "boe": "I.7",
+ "titulo": "Protección de datos, derechos digitales y Reglamento de IA",
+ "leccion": "content/lecciones/tema_07.md",
+ "banco": "content/contenido/tema_07.json",
+ "indice": [
+  [
+   5,
+   "Principios y legitimación"
+  ],
+  [
+   13,
+   "Derechos y garantías"
+  ],
+  [
+   21,
+   "Derechos digitales"
+  ],
+  [
+   29,
+   "Reglamento europeo de IA"
+  ],
+  [
+   37,
+   "Fuentes y consulta"
+  ]
+ ],
+ "apartados": [
+  {
+   "nombre": "Derechos y garantías",
+   "historicas": [
+    [
+     "t7-h-004",
+     77,
+     "LI2022-ej1-14",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t7-n-002",
+     215,
+     "nueva"
+    ]
+   ],
+   "archivo": [
+    [
+     "t7-h-001",
+     5,
+     "obsoleta"
+    ],
+    [
+     "t7-h-002",
+     29,
+     "obsoleta"
+    ]
+   ]
+  },
+  {
+   "nombre": "Derechos digitales",
+   "historicas": [
+    [
+     "t7-h-003",
+     53,
+     "LI2022-ej1-13",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t7-h-006",
+     125,
+     "LI2025-ej1-15",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t7-h-007",
+     149,
+     "LI2025-ej1-16",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t7-h-008",
+     173,
+     "LI2025ext-ej1-14",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t7-n-003",
+     232,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  },
+  {
+   "nombre": "Principios y legitimación",
+   "historicas": [
+    [
+     "t7-h-005",
+     101,
+     "LI2024-ej1-15",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t7-n-001",
+     198,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  },
+  {
+   "nombre": "Reglamento europeo de IA",
+   "historicas": [],
+   "practica": [
+    [
+     "t7-n-004",
+     249,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  }
+ ]
+}

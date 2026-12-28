@@ -1,0 +1,187 @@
+{
+ "tema": 5,
+ "boe": "I.5",
+ "titulo": "Igualdad, violencia de género, discapacidad y dependencia",
+ "leccion": "content/lecciones/tema_05.md",
+ "banco": "content/contenido/tema_05.json",
+ "indice": [
+  [
+   5,
+   "Igualdad efectiva"
+  ],
+  [
+   13,
+   "Violencia de género"
+  ],
+  [
+   21,
+   "Igualdad de trato y personas LGTBI"
+  ],
+  [
+   29,
+   "Discapacidad y dependencia"
+  ],
+  [
+   37,
+   "Fuentes y consulta"
+  ]
+ ],
+ "apartados": [
+  {
+   "nombre": "Igualdad efectiva",
+   "historicas": [
+    [
+     "t5-h-001",
+     5,
+     "LI2007-ej1-ej1-13",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t5-h-002",
+     29,
+     "LI2007-ej1-ej1-14",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t5-h-003",
+     53,
+     "LI2007-ej1-ej1-15",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t5-h-006",
+     125,
+     "LI2016-ej1-I-II-12",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t5-h-010",
+     221,
+     "LI2022-ej1-10",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t5-h-014",
+     318,
+     "LI2025ext-ej1-10",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t5-h-015",
+     343,
+     "LI2025ext-ej1-11",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t5-n-001",
+     368,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  },
+  {
+   "nombre": "Violencia de género",
+   "historicas": [
+    [
+     "t5-h-004",
+     77,
+     "LI2008-ej1-I-II-08",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t5-h-007",
+     149,
+     "LI2016-ej1-I-II-13",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t5-h-008",
+     173,
+     "LI2017-ej1-ej1-12",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t5-h-011",
+     245,
+     "LI2025-ej1-10",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t5-n-002",
+     385,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  },
+  {
+   "nombre": "Discapacidad y dependencia",
+   "historicas": [
+    [
+     "t5-h-005",
+     101,
+     "LI2015-ej1-I-II-09",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t5-h-009",
+     197,
+     "LI2022-ej1-09",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t5-h-012",
+     269,
+     "LI2025-ej1-11",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t5-h-013",
+     293,
+     "LI2025-ej1-R03",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t5-n-004",
+     419,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  },
+  {
+   "nombre": "Igualdad de trato y personas LGTBI",
+   "historicas": [],
+   "practica": [
+    [
+     "t5-n-003",
+     402,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  }
+ ]
+}

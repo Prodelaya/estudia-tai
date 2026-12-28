@@ -1,0 +1,405 @@
+{
+ "tema": 8,
+ "boe": "I.8",
+ "titulo": "Procedimiento, ENS y ENI",
+ "leccion": "content/lecciones/tema_08.md",
+ "banco": "content/contenido/tema_08.json",
+ "indice": [
+  [
+   5,
+   "El mapa de normas"
+  ],
+  [
+   17,
+   "Personas, firma y representación"
+  ],
+  [
+   27,
+   "Registro, documento y expediente"
+  ],
+  [
+   37,
+   "Los relojes del procedimiento"
+  ],
+  [
+   53,
+   "Notificación y aviso"
+  ],
+  [
+   65,
+   "ENS, de la valoración al control"
+  ],
+  [
+   90,
+   "Guías CCN-STIC 800"
+  ],
+  [
+   104,
+   "ENI y normas técnicas"
+  ],
+  [
+   130,
+   "Caso resuelto · Dos plazos que empiezan juntos"
+  ]
+ ],
+ "apartados": [
+  {
+   "nombre": "El mapa de normas",
+   "historicas": [
+    [
+     "t8-rev-h-001",
+     30,
+     "LI2025-ej1-22",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t8-rev-n-001",
+     707,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  },
+  {
+   "nombre": "Personas, firma y representación",
+   "historicas": [
+    [
+     "t8-rev-h-003",
+     84,
+     "LI2024-ej1-10",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t8-rev-h-004",
+     111,
+     "LI2015-ej1-I-II-19",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t8-rev-h-005",
+     139,
+     "LI2025ext-ej1-18",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t8-rev-n-002",
+     730,
+     "nueva"
+    ],
+    [
+     "t8-rev-n-003",
+     753,
+     "nueva"
+    ],
+    [
+     "t8-rev-n-004",
+     776,
+     "nueva"
+    ],
+    [
+     "t8-rev-n-005",
+     799,
+     "nueva"
+    ]
+   ],
+   "archivo": [
+    [
+     "t8-rev-h-002",
+     57,
+     "obsoleta"
+    ]
+   ]
+  },
+  {
+   "nombre": "Los relojes del procedimiento",
+   "historicas": [
+    [
+     "t8-rev-h-006",
+     166,
+     null,
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t8-rev-n-008",
+     868,
+     "nueva"
+    ],
+    [
+     "t8-rev-n-009",
+     891,
+     "nueva"
+    ],
+    [
+     "t8-rev-n-010",
+     914,
+     "nueva"
+    ]
+   ],
+   "archivo": [
+    [
+     "t8-rev-h-007",
+     193,
+     "anulada"
+    ]
+   ]
+  },
+  {
+   "nombre": "Notificación y aviso",
+   "historicas": [
+    [
+     "t8-rev-h-009",
+     248,
+     "LI2016-ej1-I-II-R01",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t8-rev-h-010",
+     275,
+     "LI2024-ej1-16",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t8-rev-n-011",
+     937,
+     "nueva"
+    ],
+    [
+     "t8-rev-n-012",
+     960,
+     "nueva"
+    ],
+    [
+     "t8-rev-n-013",
+     983,
+     "nueva"
+    ]
+   ],
+   "archivo": [
+    [
+     "t8-rev-h-008",
+     220,
+     "obsoleta"
+    ]
+   ]
+  },
+  {
+   "nombre": "ENS, de la valoración al control",
+   "historicas": [
+    [
+     "t8-rev-h-012",
+     329,
+     "LI2025-ej1-18",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t8-rev-h-013",
+     356,
+     "LI2025-ej1-19",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t8-rev-h-014",
+     384,
+     "LI2025ext-ej1-16",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t8-rev-h-015",
+     411,
+     "LI2022-ej1-15",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t8-rev-h-016",
+     438,
+     null,
+     "oficial",
+     "literal"
+    ],
+    [
+     "t8-rev-h-017",
+     465,
+     "LI2017-ej1-ej1-16",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t8-rev-n-014",
+     1006,
+     "nueva"
+    ],
+    [
+     "t8-rev-n-015",
+     1029,
+     "nueva"
+    ],
+    [
+     "t8-rev-n-016",
+     1052,
+     "nueva"
+    ],
+    [
+     "t8-rev-n-017",
+     1075,
+     "nueva"
+    ],
+    [
+     "t8-rev-n-018",
+     1098,
+     "nueva"
+    ],
+    [
+     "t8-rev-n-019",
+     1121,
+     "nueva"
+    ]
+   ],
+   "archivo": [
+    [
+     "t8-rev-h-011",
+     302,
+     "obsoleta"
+    ]
+   ]
+  },
+  {
+   "nombre": "ENI y normas técnicas",
+   "historicas": [
+    [
+     "t8-rev-h-018",
+     492,
+     "LI2007-ej1-ej1-71",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t8-rev-h-019",
+     519,
+     null,
+     "oficial",
+     "literal"
+    ],
+    [
+     "t8-rev-h-020",
+     546,
+     "LI2015-ej1-I-II-18",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t8-rev-h-021",
+     573,
+     "LI2022-ej1-16",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t8-rev-h-022",
+     600,
+     "LI2025-ej1-17",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t8-rev-h-023",
+     627,
+     null,
+     "oficial",
+     "literal"
+    ],
+    [
+     "t8-rev-h-024",
+     655,
+     "LI2025ext-ej1-20",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t8-rev-h-025",
+     684,
+     "LI2025ext-ej1-R02",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t8-rev-n-022",
+     1190,
+     "nueva"
+    ],
+    [
+     "t8-rev-n-023",
+     1213,
+     "nueva"
+    ],
+    [
+     "t8-rev-n-024",
+     1236,
+     "nueva"
+    ],
+    [
+     "t8-rev-n-025",
+     1259,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  },
+  {
+   "nombre": "Registro, documento y expediente",
+   "historicas": [],
+   "practica": [
+    [
+     "t8-rev-n-006",
+     822,
+     "nueva"
+    ],
+    [
+     "t8-rev-n-007",
+     845,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  },
+  {
+   "nombre": "Guías CCN-STIC 800",
+   "historicas": [],
+   "practica": [
+    [
+     "t8-rev-n-020",
+     1144,
+     "nueva"
+    ],
+    [
+     "t8-rev-n-021",
+     1167,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  }
+ ]
+}

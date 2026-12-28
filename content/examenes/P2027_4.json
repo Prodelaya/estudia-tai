@@ -1416,23 +1416,22 @@
      "nota_clave": "*Pregunta real: OEP 2024, n.º 74.*\n\n**b)** es la INCORRECTA: con 255.255.255.192 (/26, bloques de 64) .71 cae en la subred **.64** (.64-.127) y .133 en la **.128** (.128-.191): **no** están en la misma red. Las demás son ciertas: 172.16.52.63 es clase B (a), la máscara por defecto de la A es 255.0.0.0 (c) y una clase C admite 254 hosts (d)."
     },
     {
-     "id": "P2027_4-ej1-75",
+     "id": "P2027_4-ej1-75-v2",
      "n": 75,
      "reserva": false,
-     "q": "SSL (SECURE SOCKET LAYER) es:",
+     "q": "¿Qué mecanismo permite al cliente indicar al servidor TLS el nombre de host solicitado para elegir el certificado?",
      "op": {
-      "a": "Un protocolo que ha evolucionado a partir de TLS (Transport Layer Security).",
-      "b": "Un protocolo que funciona por encima de http.",
-      "c": "Un protocolo que no garantiza canales seguros para la comunicación TCP/IP confidencial.",
-      "d": "Un protocolo que garantiza la autenticidad del contenido Web."
+      "a": "ETag",
+      "b": "DHCP",
+      "c": "SNI",
+      "d": "CORS"
      },
-     "ok": "d",
+     "ok": "c",
      "anulada": false,
      "tema": 31,
      "obsoleta": false,
-     "clave": "oficial",
-     "de": "LI2007-ej1-ej1-96",
-     "nota_clave": "*Pregunta real: OEP 2007, n.º 96.*"
+     "clave": "practica",
+     "nota_clave": "Server Name Indication permite al servidor elegir el certificado del sitio virtual solicitado."
     },
     {
      "id": "P2027_4-ej1-76",

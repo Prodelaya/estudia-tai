@@ -1,0 +1,202 @@
+{
+ "tema": 25,
+ "boe": "IV.2",
+ "titulo": "Administración de bases de datos, almacenamiento y virtualización",
+ "leccion": "content/lecciones/tema_25.md",
+ "banco": "content/contenido/tema_25.json",
+ "indice": [
+  [
+   5,
+   "Administración y almacenamiento"
+  ],
+  [
+   13,
+   "RAID y disponibilidad"
+  ],
+  [
+   21,
+   "Copias y recuperación"
+  ],
+  [
+   29,
+   "Virtualización"
+  ],
+  [
+   37,
+   "Fuentes y consulta"
+  ]
+ ],
+ "apartados": [
+  {
+   "nombre": "RAID y disponibilidad",
+   "historicas": [
+    [
+     "t25-h-001",
+     5,
+     "LI2007-ej1-ej1-34",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t25-h-003",
+     53,
+     "LI2015-ej1-I-II-28",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t25-h-004",
+     77,
+     "LI2016-ej1-I-II-32",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t25-h-005",
+     101,
+     "LI2016-ej1-I-II-33",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t25-n-002",
+     434,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  },
+  {
+   "nombre": "Administración y almacenamiento",
+   "historicas": [
+    [
+     "t25-h-002",
+     29,
+     "LI2007-ej1-ej1-78",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t25-h-006",
+     125,
+     "LI2016-ej1-I-II-44",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t25-h-010",
+     221,
+     "LI2024-ej1-61",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t25-n-001",
+     417,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  },
+  {
+   "nombre": "Virtualización",
+   "historicas": [
+    [
+     "t25-h-007",
+     149,
+     "LI2022-ej1-63",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t25-h-012",
+     269,
+     "LI2025-ej1-62",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t25-h-014",
+     317,
+     "LI2025ext-ej1-59",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t25-h-015",
+     342,
+     "LI2025ext-ej1-61",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t25-h-016",
+     367,
+     "LI2025ext-ej1-62",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t25-n-004",
+     468,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  },
+  {
+   "nombre": "Copias y recuperación",
+   "historicas": [
+    [
+     "t25-h-008",
+     173,
+     "LI2022-ej1-64",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t25-h-009",
+     197,
+     "LI2024-ej1-60",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t25-h-011",
+     245,
+     "LI2024-ej1-62",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t25-h-013",
+     293,
+     "LI2025-ej1-63",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t25-h-017",
+     392,
+     "LI2025ext-ej1-63",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t25-n-003",
+     451,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  }
+ ]
+}

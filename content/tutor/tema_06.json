@@ -1,0 +1,352 @@
+{
+ "tema": 6,
+ "boe": "I.6",
+ "titulo": "Identidad, firma y DNIe",
+ "leccion": "content/lecciones/tema_06.md",
+ "banco": "content/contenido/tema_06.json",
+ "indice": [
+  [
+   5,
+   "Servicios digitales y contratación"
+  ],
+  [
+   17,
+   "Identidad, autenticación y firma"
+  ],
+  [
+   32,
+   "eIDAS y certificados"
+  ],
+  [
+   53,
+   "DNI electrónico"
+  ],
+  [
+   74,
+   "Qué agenda nombra la pregunta"
+  ],
+  [
+   90,
+   "Caso resuelto · Firma de una solicitud"
+  ]
+ ],
+ "apartados": [
+  {
+   "nombre": "Servicios digitales y contratación",
+   "historicas": [
+    [
+     "t6-rev-h-001",
+     30,
+     "LI2015-ej1-I-II-12",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t6-rev-h-002",
+     57,
+     "LI2016-ej1-I-II-16",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t6-rev-h-004",
+     111,
+     "LI2024-ej1-14",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t6-rev-n-001",
+     650,
+     "nueva"
+    ],
+    [
+     "t6-rev-n-002",
+     673,
+     "nueva"
+    ],
+    [
+     "t6-rev-n-003",
+     696,
+     "nueva"
+    ],
+    [
+     "t6-rev-n-004",
+     719,
+     "nueva"
+    ]
+   ],
+   "archivo": [
+    [
+     "t6-rev-h-003",
+     84,
+     "obsoleta"
+    ]
+   ]
+  },
+  {
+   "nombre": "Identidad, autenticación y firma",
+   "historicas": [
+    [
+     "t6-rev-h-005",
+     139,
+     "LI2025ext-ej1-12",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t6-rev-n-005",
+     742,
+     "nueva"
+    ],
+    [
+     "t6-rev-n-006",
+     765,
+     "nueva"
+    ],
+    [
+     "t6-rev-n-007",
+     788,
+     "nueva"
+    ],
+    [
+     "t6-rev-n-008",
+     811,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  },
+  {
+   "nombre": "eIDAS y certificados",
+   "historicas": [
+    [
+     "t6-rev-h-006",
+     166,
+     "LI2017-ej1-ej1-13",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t6-rev-h-007",
+     193,
+     "LI2025-ej1-13",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t6-rev-h-008",
+     220,
+     "LI2025-ej1-14",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t6-rev-h-009",
+     247,
+     "LI2022-ej1-12",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t6-rev-h-011",
+     301,
+     "LI2022-ej1-70",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t6-rev-h-012",
+     328,
+     "LI2008-ej1-I-II-10",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t6-rev-n-009",
+     834,
+     "nueva"
+    ],
+    [
+     "t6-rev-n-010",
+     857,
+     "nueva"
+    ],
+    [
+     "t6-rev-n-011",
+     880,
+     "nueva"
+    ],
+    [
+     "t6-rev-n-012",
+     903,
+     "nueva"
+    ],
+    [
+     "t6-rev-n-013",
+     926,
+     "nueva"
+    ],
+    [
+     "t6-rev-n-014",
+     949,
+     "nueva"
+    ],
+    [
+     "t6-rev-n-015",
+     972,
+     "nueva"
+    ],
+    [
+     "t6-rev-n-016",
+     995,
+     "nueva"
+    ],
+    [
+     "t6-rev-n-017",
+     1018,
+     "nueva"
+    ]
+   ],
+   "archivo": [
+    [
+     "t6-rev-h-010",
+     274,
+     "obsoleta"
+    ],
+    [
+     "t6-rev-h-013",
+     355,
+     "obsoleta"
+    ],
+    [
+     "t6-rev-h-014",
+     382,
+     "obsoleta"
+    ]
+   ]
+  },
+  {
+   "nombre": "DNI electrónico",
+   "historicas": [
+    [
+     "t6-rev-h-016",
+     436,
+     "LI2022-ej1-11",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t6-rev-h-018",
+     490,
+     null,
+     "oficial",
+     "literal"
+    ],
+    [
+     "t6-rev-h-019",
+     517,
+     "LI2025-ej1-12",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t6-rev-h-020",
+     544,
+     null,
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t6-rev-n-018",
+     1041,
+     "nueva"
+    ],
+    [
+     "t6-rev-n-019",
+     1064,
+     "nueva"
+    ],
+    [
+     "t6-rev-n-020",
+     1087,
+     "nueva"
+    ],
+    [
+     "t6-rev-n-021",
+     1110,
+     "nueva"
+    ]
+   ],
+   "archivo": [
+    [
+     "t6-rev-h-015",
+     409,
+     "obsoleta"
+    ],
+    [
+     "t6-rev-h-017",
+     463,
+     "obsoleta"
+    ]
+   ]
+  },
+  {
+   "nombre": "Qué agenda nombra la pregunta",
+   "historicas": [
+    [
+     "t6-rev-h-021",
+     571,
+     null,
+     "oficial",
+     "literal"
+    ],
+    [
+     "t6-rev-h-022",
+     599,
+     "LI2025ext-ej1-13",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t6-rev-h-023",
+     627,
+     "LI2025-ej1-R01",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t6-rev-n-022",
+     1133,
+     "nueva"
+    ],
+    [
+     "t6-rev-n-023",
+     1156,
+     "nueva"
+    ],
+    [
+     "t6-rev-n-024",
+     1179,
+     "nueva"
+    ],
+    [
+     "t6-rev-n-025",
+     1202,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  }
+ ]
+}

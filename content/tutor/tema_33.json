@@ -1,0 +1,129 @@
+{
+ "tema": 33,
+ "boe": "IV.10",
+ "titulo": "Redes locales, transmisión, acceso e interconexión",
+ "leccion": "content/lecciones/tema_33.md",
+ "banco": "content/contenido/tema_33.json",
+ "indice": [
+  [
+   5,
+   "Topologías y transmisión"
+  ],
+  [
+   13,
+   "Ethernet y acceso al medio"
+  ],
+  [
+   21,
+   "Conmutación, VLAN y redundancia"
+  ],
+  [
+   29,
+   "Fuentes y consulta"
+  ]
+ ],
+ "apartados": [
+  {
+   "nombre": "Conmutación, VLAN y redundancia",
+   "historicas": [
+    [
+     "t33-h-001",
+     5,
+     "LI2007-ej1-ej1-92",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t33-h-007",
+     150,
+     "LI2024-ej1-R03",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t33-h-009",
+     199,
+     "LI2025-ej1-80",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t33-n-003",
+     257,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  },
+  {
+   "nombre": "Ethernet y acceso al medio",
+   "historicas": [
+    [
+     "t33-h-002",
+     29,
+     "LI2022-ej1-79",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t33-h-004",
+     78,
+     "LI2024-ej1-57",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t33-h-006",
+     126,
+     "LI2024-ej1-65",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t33-n-002",
+     240,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  },
+  {
+   "nombre": "Topologías y transmisión",
+   "historicas": [
+    [
+     "t33-h-003",
+     53,
+     "LI2022-ej1-R01",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t33-h-005",
+     102,
+     "LI2024-ej1-59",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t33-h-008",
+     175,
+     "LI2025-ej1-79",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t33-n-001",
+     223,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  }
+ ]
+}
