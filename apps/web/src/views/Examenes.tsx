@@ -6,8 +6,7 @@ import { useCarga } from '../lib/useCarga';
 
 export const NOMBRE_PARTE: Record<string, string> = { ej1: 'Test', b3: 'Supuesto III', b4: 'Supuesto IV', b23: 'Supuesto II+III', ej1_iv: 'Test bloque IV' };
 /**
- * Pablo se examina de test + supuesto de desarrollo: el del bloque III en los exámenes reales (formato hasta 2026) y
- * el de bloques II+III en las prácticas con el formato de 2026. El resto no se ofrece como simulacro.
+ * El itinerario de desarrollo usa III en históricos y II + III en las prácticas actuales.
  */
 export const PARTES_SIMULACRO = ['ej1', 'b3', 'b23', 'b4'];
 
@@ -22,7 +21,7 @@ export function Examenes() {
       <div>
         <h1>Exámenes</h1>
         <p className="lead">Elige un control reservado, una práctica mixta o un examen histórico. Comprueba el formato y la procedencia de la clave antes de interpretar el resultado.</p>
-        <p className="note">Desde la convocatoria de 2026 (BOE-A-2026-24839) el supuesto combina los bloques II y III. En los históricos puedes practicar el supuesto III y, cuando esté disponible, el IV. Las prácticas mixtas reutilizan preguntas del temario. Los controles se reservan para medir el primer intento.</p>
+        <p className="note">Desde la convocatoria de 2026 (BOE-A-2026-24839) el supuesto de desarrollo combina los bloques II y III. En los históricos puedes practicar el supuesto III y, cuando esté disponible, el IV. Las prácticas mixtas reutilizan preguntas del temario. Los controles se reservan para medir el primer intento.</p>
       </div>
       <div className="list">
         {[...examenes].sort((a, b) => b.anio - a.anio || a.id.localeCompare(b.id)).map(e => {

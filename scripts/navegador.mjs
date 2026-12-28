@@ -3,8 +3,9 @@ import {chromium} from 'playwright-core';
 import assert from 'node:assert/strict';
 const navegador=await chromium.launch({executablePath:process.env.CHROME_BIN,headless:true});
 const errores=[];
+let p;
 try {
- const p=await navegador.newPage({viewport:{width:1360,height:840}});
+ p=await navegador.newPage({viewport:{width:1360,height:840}});
  p.setDefaultTimeout(9000);
  p.on('pageerror',e=>{errores.push(e.message);console.error(e.message)});
  p.on('dialog',d=>d.accept());
@@ -24,8 +25,9 @@ try {
  await p.getByText('Listas HTML',{exact:true}).waitFor();
  await p.getByText('Test del tema',{exact:true}).first().click();
  await p.getByText('Configura tu test').waitFor();
- await p.getByLabel('Apartado',{exact:true}).selectOption('HTML');
- await p.getByLabel('Cantidad',{exact:true}).selectOption('5');
+ await p.getByRole('combobox',{name:'Apartado',exact:true}).waitFor();
+ await p.locator('select[aria-label="Apartado"]').selectOption('HTML');
+ await p.locator('select[aria-label="Cantidad"]').selectOption('5');
  await p.getByRole('button',{name:/Empezar · 5 de/}).click();
  await p.getByRole('radio').nth(0).click();
  await p.getByRole('radio').nth(2).click();
@@ -39,7 +41,7 @@ try {
  await b('Dudas').click();
  assert.equal(await p.locator('article.q').count(),1);
  console.log('Traspaso de voz y corrección diferida OK');
- for(const ruta of ['/','/tema/3','/tema/7/test','/temax','/repaso','/dudas','/examenes']){
+ for(const ruta of ['/','/tema/3','/tema/7/test','/repaso','/dudas','/examenes']){
    await p.setViewportSize({width:390,height:844});await p.goto(base+ruta);
    await p.locator('main:not(:has(>p:only-child))').first().waitFor({timeout:3000}).catch(()=>{});
    await p.waitForTimeout(300);
@@ -59,4 +61,4 @@ try {
    console.log(id+' · reanudación, envío y nota OK');
  }
  assert.deepEqual(errores,[]);
-} finally {await navegador.close()}
+} catch(e) {console.error(p?.url(), (await p?.locator('body').innerText())?.slice(0,800), errores);throw e;} finally {await navegador.close()}

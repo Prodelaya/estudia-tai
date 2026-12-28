@@ -200,7 +200,8 @@ function Hoja({ ex, expl, usuario, config, inicial }: { ex: Examen; expl: Map<st
     entregado.current = true;
     // Si se acabó el tiempo con la pestaña cerrada, la entrega cuenta en la hora de fin, no al volver.
     const hora = fin ? Math.min(Date.now(), fin) : Date.now();
-    const n = Object.fromEntries(config.partes.map(p => [p, { ...corregirParte(ex.partes[p], resp), version:'2026.12-v2', inedito:nuevoControl.current }]));
+    const medible=nuevoControl.current && config.partes.every(p=>queCuentan(ex.partes[p]).some(q=>resp[q.id]));
+    const n = Object.fromEntries(config.partes.map(p => [p, { ...corregirParte(ex.partes[p], resp), version:'2026.12-v2', inedito:medible }]));
     setNotas(n);
     marcarEntregado(usuario, ex.id, clienteId.current);
     // En simulacro se registran también los blancos de las preguntas que puntúan, para que vuelvan en el repaso.

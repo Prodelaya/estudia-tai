@@ -16,7 +16,7 @@ const cumple=(p:PreguntaTema,t:Tipo)=>t==='Históricas'?p.tipo==='historica':t==
 export function TestTema({c}:{c:ContenidoTema}){
   const {porPregunta}=useProgreso();
   const parametros=new URLSearchParams(location.search);
-  const [tipo,setTipo]=useState<Tipo>('Históricas');
+  const [tipo,setTipo]=useState<Tipo>(()=>aptas(c).some(q=>q.tipo==='historica'&&(!parametros.get('apartado')||apartado(q)===parametros.get('apartado')))?'Históricas':'Mixto');
   const [ep,setEp]=useState(parametros.get('apartado')??'');
   const [estado,setEstado]=useState('Todas');
   const [n,setN]=useState(20);
@@ -46,11 +46,11 @@ export function TestTema({c}:{c:ContenidoTema}){
   return <section className="panel stack">
     <h2>Configura tu test</h2>
     <div className="config-ta">
-      <label>Apartado<select value={ep} onChange={e=>setEp(e.target.value)}><option value="">Tema completo</option>{epigrafes.map(x=><option key={x}>{x}</option>)}</select></label>
-      <label>Preguntas<select value={tipo} onChange={e=>setTipo(e.target.value as Tipo)}>{TIPOS.map(x=><option value={x} key={x}>{x} · {base.filter(q=>cumple(q,x)).length}</option>)}</select></label>
-      <label>Historial<select value={estado} onChange={e=>setEstado(e.target.value)}>{['Todas','Sin intentar','Falladas o en blanco','Por confirmar'].map(x=><option key={x}>{x}</option>)}</select></label>
-      <label>Cantidad<select value={n} onChange={e=>setN(+e.target.value)}>{[5,10,20,40,80,0].map(x=><option key={x} value={x}>{x||'Todas'}</option>)}</select></label>
-      <label>Corrección<select value={Number(inmediata)} onChange={e=>setInmediata(e.target.value==='1')}><option value={0}>Al final</option><option value={1}>Pregunta a pregunta</option></select></label>
+      <label>Apartado<select aria-label="Apartado" value={ep} onChange={e=>setEp(e.target.value)}><option value="">Tema completo</option>{epigrafes.map(x=><option key={x}>{x}</option>)}</select></label>
+      <label>Preguntas<select aria-label="Preguntas" value={tipo} onChange={e=>setTipo(e.target.value as Tipo)}>{TIPOS.map(x=><option value={x} key={x}>{x} · {base.filter(q=>cumple(q,x)).length}</option>)}</select></label>
+      <label>Historial<select aria-label="Historial" value={estado} onChange={e=>setEstado(e.target.value)}>{['Todas','Sin intentar','Falladas o en blanco','Por confirmar'].map(x=><option key={x}>{x}</option>)}</select></label>
+      <label>Cantidad<select aria-label="Cantidad" value={n} onChange={e=>setN(+e.target.value)}>{[5,10,20,40,80,0].map(x=><option key={x} value={x}>{x||'Todas'}</option>)}</select></label>
+      <label>Corrección<select aria-label="Corrección" value={Number(inmediata)} onChange={e=>setInmediata(e.target.value==='1')}><option value={0}>Al final</option><option value={1}>Pregunta a pregunta</option></select></label>
     </div>
     <label className="chk"><input type="checkbox" checked={sinDudosas} onChange={e=>setSinDudosas(e.target.checked)}/> Excluir claves marcadas como dudosas</label>
     <p className="note">{stats.reales} históricas vigentes · {stats.estrictas} con texto literal y clave definitiva · {stats.reservas} reservas. El modo mixto alterna históricas, nuevas y variantes disponibles.</p>
@@ -106,7 +106,7 @@ function Diferido({preguntas,cerrar}:{preguntas:PreguntaVista[];cerrar:()=>void}
     <div className="row">
       <button className="btn ghost" onClick={()=>{const r={...resp};delete r[q.id];setResp(r);const s={...conf};delete s[q.id];setConf(s)}}>Dejar en blanco</button>
       <label className="chk"><input type="checkbox" checked={!!dudas[q.id]} onChange={()=>setDudas({...dudas,[q.id]:!dudas[q.id]})}/> Revisar</label>
-      <label className="chk">Seguridad<select disabled={!resp[q.id]} value={conf[q.id]??''} onChange={e=>setConf({...conf,[q.id]:e.target.value as Seguridad})}><option value="">Sin indicar</option>{['Segura','Entre dos','Descarte','Azar','Con ayuda'].map(x=><option key={x}>{x}</option>)}</select></label>
+      <label className="chk">Seguridad<select aria-label="Seguridad" disabled={!resp[q.id]} value={conf[q.id]??''} onChange={e=>setConf({...conf,[q.id]:e.target.value as Seguridad})}><option value="">Sin indicar</option>{['Segura','Entre dos','Descarte','Azar','Con ayuda'].map(x=><option key={x}>{x}</option>)}</select></label>
     </div>
     <div className="row"><button className="btn ghost" disabled={!i} onClick={()=>setI(i-1)}>Anterior</button><button className="btn" disabled={i+1===preguntas.length} onClick={()=>setI(i+1)}>Siguiente</button>
     <button className="btn ghost" onClick={()=>{if(!blancas||confirm('Quedan '+blancas+' en blanco. ¿Corregir ahora?'))corregir()}}>Corregir</button></div>
