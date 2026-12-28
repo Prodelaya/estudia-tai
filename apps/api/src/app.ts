@@ -147,9 +147,9 @@ export async function crearApp(o: Opciones) {
     // primera vez que se contestó.
     priv.get('/api/progreso', async req => ({
       preguntas: db.prepare(`
-        WITH originales AS (
-          SELECT id, COALESCE(a.value, p.pregunta_id) AS pregunta_id, tema, acierto, blanco, ts
-          FROM respuestas p LEFT JOIN json_each(?) a ON a.key = p.pregunta_id
+        WITH alias AS MATERIALIZED (SELECT key AS posicion, value AS identidad FROM json_each(?)), originales AS (
+          SELECT p.id, COALESCE(a.identidad, p.pregunta_id) AS pregunta_id, tema, acierto, blanco, ts
+          FROM respuestas p LEFT JOIN alias a ON a.posicion = p.pregunta_id
           WHERE usuario_id = ?
         ), r AS (
           SELECT pregunta_id, tema, acierto, blanco, ts,
