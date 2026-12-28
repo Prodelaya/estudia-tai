@@ -16,30 +16,8 @@ export function aptas(c:ContenidoTema){
 export const retenida = (r?: ResumenPregunta, ahora=Date.now()) =>
   !!r && r.ultima===1 && (r.racha??0)>=2 && r.ts - (r.ts_racha??r.ts)>=86400000 && ahora-r.ts<=30*86400000;
 export type Ficha = Tema & { banco: ContenidoTema };
-export type Lectura = { titulo:string; vistos:string[]; repetir:string[]; tema:number; punto:string };
-export const sinLectura:Lectura={titulo:'',vistos:[],repetir:[],tema:0,punto:''};
-
-// Solo se lee el resumen de reanudación y las filas de intentos. El inventario pendiente nunca suma.
-export function leerRegistro(md:string, fichas:Ficha[]): Lectura {
-  const cabecera=md.split(/^## (?!Retomar aquí)/im)[0];
-  const tema=Number(cabecera.match(/tema\s+(\d+)/i)?.[1]);
-  const ficha=fichas.find(t=>t.n===tema);
-  if(!ficha) throw new Error('Falta el número de tema en «Retomar aquí».');
-  const porId=new Map<string,PreguntaTema>();
-  for (const q of aptas(ficha.banco)) {porId.set(q.id,q);porId.set(idProgreso(q),q);}
-  const vistos=new Set<string>(), repetir=new Set<string>();
-  for(const l of md.split(/\r?\n/)){
-    if(!/^\s*\|/.test(l)) continue;
-    const campos=l.split('|').slice(1).map(s=>s.trim().replace(/[*`]/g,''));
-    const p=porId.get(campos[0])??porId.get(campos[1]);
-    if(!p||!campos[2]||/pendiente de responder|pregunta abierta/i.test(l))continue;
-    const id=idProgreso(p);
-    vistos.add(id);
-    if(/ayuda|pista|adelant|sin respuesta|duda|incorrect|reforzar|repetir|insisti|no consta/i.test(l)) repetir.add(id);
-  }
-  const punto=(cabecera.match(/pr[oó]ximo punto[.:*\s]+([^\n]+)/i)?.[1]??'Revisar el punto de reanudación del proyecto').slice(0,480);
-  return {tema,titulo:ficha.titulo,punto,vistos:[...vistos],repetir:[...repetir]};
-}
+export type Lectura = { vistos:string[]; repetir:string[] };
+export const sinLectura:Lectura={vistos:[],repetir:[]};
 
 export function estadistica(qs:PreguntaTema[],hist:Map<string,ResumenPregunta>,voz:Lectura=sinLectura,ahora=Date.now()) {
   const reales=qs.filter(q=>q.tipo==='historica');
@@ -118,14 +96,4 @@ export function plan(orden:Propuesta[], minutos:number|null) {
     sesion.push({fila,tiempo});quedan-=tiempo;
   }
   return sesion;
-}
-export function guion(t:Tema,nombre:string,ids:string[],minutos?:number) {
-  const n=String(t.n).padStart(2,'0');
-  return [
-    'Continuemos en el proyecto TAI. Lee AGENTS.md y PROGRESO.md privados antes de empezar. Respeta cualquier pregunta abierta y mi punto de lectura.',
-    'Objetivo de la sesión · Tema '+t.n+' ('+t.boe+'), '+t.titulo+' · '+nombre+'. '+(minutos?'Dispongo de unos '+minutos+' minutos.':'Sin duración fija.'),
-    'Consulta Prodelaya/estudia-tai en main. Usa content/tutor/tema_'+n+'.json como índice, content/lecciones/tema_'+n+'.md y content/contenido/tema_'+n+'.json como fuentes. Identificadores sugeridos, sin repetir los ya vistos salvo refuerzo: '+ids.slice(0,30).join(', ')+'.',
-    'Explica por voz paso a paso, admite interrupciones y aclara las siglas. Prioriza históricas vigentes. Conserva contexto, opciones y orden. Distingue literal, reformulación y práctica. Una pregunta cada vez. Espera mi respuesta antes de corregir. No des pistas ni reveles la solución por adelantado.',
-    'Al pausar guarda en el mismo PROGRESO.md el punto, IDs, ayuda, resultado y pendientes. No publiques registros personales en el repositorio. No uses los controles reservados.'
-  ].join('\n\n');
 }

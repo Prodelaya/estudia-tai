@@ -10,17 +10,18 @@ export type TemaVoz = {
 export type EstadoVoz = {
   fase:'sin_iniciar'|'activa'|'pausada'|'cerrada';revision:number;sesion_id:string|null;
   segundos_conocidos:number;tramos_sin_duracion:number;
+  nombre_apartado:string|null;
   cursor:(Lugar & {ancla:string;abierta:null|(Ref & {orden:string[];ayuda:string|null})})|null;
   preguntas:(Ref & {pendiente:number;tema:number;ultimo_fallo:number|null})[];siguiente:number|null;
   dudas:{duda_id:string;nota:string;tema:number;apartado:string}[];
   por_tema:{tema:number;autonomas:number;aciertos:number;ayudas:number;explicaciones:number;pendientes:number}[];
-  plan:{minutos:number|null;actualizado_at:number|null;tareas:(Lugar & {minutos:number|null})[]};
+  plan:{minutos:number|null;actualizado_at:number|null;tareas:(Lugar & {minutos:number|null;nombre:string|null})[]};
 };
 
-export async function leerVoz(){
-  const s=await api.estadoVoz();
+export async function leerVoz(cuenta:string){
+  const s=await api.estadoVoz(cuenta);
   while(s.siguiente!==null){
-    const otra=await api.estadoVoz(s.siguiente);
+    const otra=await api.estadoVoz(cuenta,s.siguiente);
     if(otra.revision!==s.revision)throw Error('Ha cambiado el historial');
     s.preguntas.push(...otra.preguntas);
     s.siguiente=otra.siguiente;
@@ -28,13 +29,8 @@ export async function leerVoz(){
   return s;
 }
 
-export function combinada(local:Lectura,servidor:EstadoVoz|null):Lectura{
-  if(!servidor?.preguntas.length)return local;
-  const vistos=new Set(local.vistos), repetir=new Set(local.repetir);
-  for(const p of servidor.preguntas){
-    vistos.add(p.pregunta_id);
-    if(p.pendiente)repetir.add(p.pregunta_id);
-    else repetir.delete(p.pregunta_id);
-  }
-  return {...local,vistos:[...vistos],repetir:[...repetir]};
+export function lecturaCuenta(preguntas:Pick<EstadoVoz['preguntas'][number],'pregunta_id'|'pendiente'>[]):Lectura {
+  return {vistos:preguntas.map(p=>p.pregunta_id),repetir:preguntas.filter(p=>p.pendiente).map(p=>p.pregunta_id)};
 }
+export type Acceso='ninguno'|'leer'|'guardar';
+export type Vinculo={disponible:false}|{disponible:true;dispositivo:string;acceso:Acceso;expira:number|null};

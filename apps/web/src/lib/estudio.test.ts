@@ -1,5 +1,6 @@
+import { lecturaCuenta } from './voz';
 import { describe, expect, it } from 'vitest';
-import { aptas, estadistica, leerRegistro, partesRecientes, plan, prioridad, retenida, sinLectura, type Ficha } from './estudio';
+import { aptas, estadistica, partesRecientes, plan, prioridad, retenida, sinLectura, type Ficha } from './estudio';
 import { estimar, formato, type Cohorte } from './probabilidad';
 import { evaluarConvocatoria, transformar } from './baremo';
 import type { Intento, NotaParte, PreguntaTema, ResumenPregunta } from './tipos';
@@ -21,11 +22,11 @@ describe('Evidencia de aprendizaje',()=>{
    const s=estadistica([original,{...original,origen:{...original.origen!,reserva:true}},{...original,clave:'oficial-provisional'},{...original,texto:'reformulado'},{...original,origen:{anio:2016,parte:'ej1',n:1}}],new Map());
    expect([s.reales,s.estrictas,s.reservas,s.test]).toEqual([5,3,1,1]);
  });
- it('no puntúa la voz, identifica ayuda y conserva el punto',()=>{
-   const v=leerRegistro('# Registro\n## Retomar aquí\n**Tema 21**\n**Próximo punto.** Listas\n## Sesión\n| local | real | HTML | con pista |\n| local | real | HTML | correcta |',[tema]);
-   expect(v).toMatchObject({punto:'Listas',repetir:['real'],vistos:['real']});
+ it('usa los refuerzos de la cuenta sin convertir la voz en nota de examen',()=>{
+   const v=lecturaCuenta([{pregunta_id:'real',pendiente:1},{pregunta_id:'otra',pendiente:0}]);
+   expect(v).toEqual({repetir:['real'],vistos:['real','otra']});
    expect(estadistica([original],new Map(),v)).toMatchObject({repetidas:1,leidas:1,aciertos:0,primeros:0,seguras:0});
-   expect(()=>leerRegistro('## Retomar aquí\nTema 99',[tema])).toThrow();
+   expect(lecturaCuenta([])).toEqual(sinLectura);
  });
  it('exige días distintos con separación suficiente y caducidad',()=>{
    expect(retenida(acierto,24*hora)).toBe(true);

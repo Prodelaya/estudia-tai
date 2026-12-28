@@ -1,3 +1,4 @@
+import { registrarVinculo, type TutorLocal } from './tutor.js';
 import { registrarVoz } from './voz.js';
 import identidades from './identidades.json' with { type: 'json' };
 const mapaPreguntas = JSON.stringify(identidades);
@@ -22,6 +23,7 @@ export interface Opciones {
   /** Si se indican, la propia API sirve la web compilada y el contenido (sin Caddy delante). */
   dirWeb?: string;
   dirContenido?: string;
+  tutor?: TutorLocal;
 }
 
 const LETRA = { type: 'string', enum: ['a', 'b', 'c', 'd'] } as const;
@@ -144,6 +146,7 @@ export async function crearApp(o: Opciones) {
     });
 
     // El piloto requiere la sesión web de la cuenta y una confirmación por escritura.
+    registrarVinculo(priv, db, o.tutor);
     await registrarVoz(priv, db, o.dirContenido);
 
     // Resumen por pregunta: la última respuesta (y si fue en blanco), cuántas tuvieron letra, la racha de aciertos

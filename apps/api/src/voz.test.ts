@@ -116,12 +116,12 @@ test('pregunta y pista sobreviven a la pausa, se separan ayuda, explicación y f
   assert.equal((await a.get()).json().por_tema[0].pendientes,1);
 });
 
-test('migración v3 a v4, reapertura y backup conservan las tablas preexistentes',async t=>{
+test('migración v3 a v5, reapertura y backup conservan las tablas preexistentes',async t=>{
   const dir=mkdtempSync(join(tmpdir(),'tai-voz-'));
   t.after(()=>rmSync(dir,{recursive:true,force:true}));
   const file=join(dir,'lab.db');
   const db=abrir(file);
-  db.exec(`DROP TABLE voz_preguntas; DROP TABLE voz_estado; DROP TABLE voz_eventos;
+  db.exec(`DROP TABLE voz_vinculos; DROP TABLE voz_preguntas; DROP TABLE voz_estado; DROP TABLE voz_eventos;
     PRAGMA user_version=3;
     INSERT INTO respuestas(pregunta_id,elegida,acierto,ts,usuario_id) VALUES('ejemplo','b',1,123,1),('ejemplo','c',0,124,2);
     INSERT INTO sesiones(token,expira,usuario_id) VALUES('sesion-ficticia',9999999999999,2);
@@ -135,7 +135,7 @@ test('migración v3 a v4, reapertura y backup conservan las tablas preexistentes
   db.close();
   const migrada=abrir(file);
   assert.deepEqual(datos(migrada),antes);
-  assert.equal(migrada.pragma('user_version',{simple:true}),4);
+  assert.equal(migrada.pragma('user_version',{simple:true}),5);
   await migrada.backup(join(dir,'copia.db'));
   migrada.close();
   copyFileSync(join(dir,'copia.db'),join(dir,'restaurada.db'));

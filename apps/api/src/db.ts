@@ -123,6 +123,14 @@ const MIGRACIONES = [
      ultimo_fallo INTEGER, pendiente INTEGER NOT NULL, revision INTEGER NOT NULL,
      PRIMARY KEY(usuario_id, pregunta_id)
    );`,
+  // v5. El permiso de un dispositivo se renueva en la web. Por defecto está inactivo.
+  `CREATE TABLE voz_vinculos (
+     usuario_id INTEGER NOT NULL REFERENCES usuarios(id),
+     dispositivo TEXT NOT NULL,
+     escritura INTEGER NOT NULL CHECK (escritura IN (0,1)),
+     expira INTEGER NOT NULL, revocado INTEGER,
+     PRIMARY KEY(usuario_id, dispositivo)
+   );`,
 ];
 
 export type DB = Database.Database;

@@ -1,12 +1,12 @@
 import { SesionVoz } from '../components/SesionVoz';
-import { combinada, leerVoz, type EstadoVoz } from '../lib/voz';
-import { useEffect } from 'react';
-import { useMemo, useState } from 'react';
+import { PuntoVoz } from '../components/PuntoVoz';
+import { lecturaCuenta, leerVoz, type EstadoVoz } from '../lib/voz';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { datos } from '../lib/datos';
 import { useProgreso } from '../lib/progreso';
 import { useCarga } from '../lib/useCarga';
-import { prioridad, guion, leerRegistro, sinLectura, plan, partesRecientes, type Ficha, type Propuesta, type Lectura } from '../lib/estudio';
+import { prioridad, plan, partesRecientes, type Ficha, type Propuesta } from '../lib/estudio';
 import { estimar, type Evidencia } from '../lib/probabilidad';
 import { almacenNavegador } from '../lib/cola';
 import type { Intento } from '../lib/tipos';
@@ -36,7 +36,6 @@ const esHoy=(ms:number)=>new Date(ms).toLocaleDateString('es-ES',{timeZone:'Euro
 function Panel({fichas,cuenta}:{fichas:Ficha[];cuenta:string}){
   const {porPregunta,progreso}=useProgreso();
   const clave='tai:sesion:v1:'+cuenta;
-  const [local,setVoz]=useState(()=>recuperar<Lectura>(clave,sinLectura));
   const [tiempos,setTiempos]=useState(()=>recuperar<Record<string,number>>(clave+':tiempos',{}));
   const [aviso,setAviso]=useState('');
   function guardar(k:string,v:unknown){
@@ -44,48 +43,48 @@ function Panel({fichas,cuenta}:{fichas:Ficha[];cuenta:string}){
     catch{setAviso('El navegador no permite guardar. Los cambios durarán esta sesión.');}
   }
   const [min,setMin]=useState('');
+  const minutosPropios=useRef(false);
   const [remoto,sincronizar]=useState<EstadoVoz|null>(null);
   const [sinVoz,falloVoz]=useState(false);
+  const [editando,editar]=useState(false);
+  const [cambio,reiniciar]=useState(0);
   useEffect(()=>{
-    let vivo=true;
-    leerVoz().then(s=>{
-      if(!vivo)return;
-      sincronizar(s);
-      if(s.plan.actualizado_at && esHoy(s.plan.actualizado_at) && s.plan.minutos)
-        setMin(prev=>prev||String(s.plan.minutos));
-    }).catch(()=>{if(vivo)falloVoz(true);});
-    return ()=>{vivo=false;};
-  },[cuenta]);
-  const voz=useMemo(()=>combinada(local,remoto),[local,remoto]);
+    if(editando)return;
+    let vivo=true, leyendo=false, inicial=true;
+    const refrescar=async()=>{
+      if(leyendo || (document.hidden && !inicial))return;
+      inicial=false;
+      leyendo=true;
+      try{
+        const s=await leerVoz(cuenta);
+        if(!vivo)return;
+        falloVoz(false);
+        sincronizar(prev=>prev && prev.revision>=s.revision?prev:s);
+        if(!minutosPropios.current)
+          setMin(s.plan.actualizado_at && esHoy(s.plan.actualizado_at) && s.plan.minutos?String(s.plan.minutos):'');
+      }catch{if(vivo)falloVoz(true);}
+      finally{leyendo=false;}
+    };
+    void refrescar();
+    const reloj=window.setInterval(refrescar,60000);
+    window.addEventListener('focus',refrescar);
+    document.addEventListener('visibilitychange',refrescar);
+    return ()=>{
+      vivo=false;
+      window.clearInterval(reloj);
+      window.removeEventListener('focus',refrescar);
+      document.removeEventListener('visibilitychange',refrescar);
+    };
+  },[cuenta,editando,cambio]);
+  const voz=useMemo(()=>lecturaCuenta(remoto?.preguntas??[]),[remoto]);
   const [cuota,setCuota]=useState(7);
   const [buscar,setBuscar]=useState('');
   const [bloque,setBloque]=useState('');
   const [ordenar,setOrdenar]=useState('prioridad');
-  const [texto,setTexto]=useState('');
-  const [copia,setCopia]=useState('');
   const [activo,setActivo]=useState('');
   const ranking=useMemo(()=>prioridad(fichas,porPregunta,progreso.intentos,voz,cuota,Date.now(),tiempos),[fichas,porPregunta,progreso.intentos,voz,cuota,tiempos]);
   const sesion=plan(ranking,min?Math.min(480,Math.max(1,Math.floor(+min))):null);
   const controles=partesRecientes(progreso.intentos);
-  async function preparar(r:Propuesta,m?:number){
-    const ids=[...r.ids].sort((a,b)=>{
-      const orden=(id:string)=>voz.repetir.includes(id)?0:porPregunta.get(id)?.ultima===0?1:!voz.vistos.includes(id)&&!porPregunta.has(id)?2:3;
-      return orden(a)-orden(b);
-    });
-    const s=guion(r.t,r.nombre,ids,m);
-    setTexto(s);setCopia('');
-    try{await navigator.clipboard.writeText(s);setCopia('Guion copiado. Pégalo en el proyecto TAI para orientar la sesión.');}
-    catch{setCopia('Selecciona el guion para copiarlo.');}
-    document.getElementById('tutor')?.scrollIntoView({block:'start'});
-  }
-  async function cargar(f:File){
-    try{
-      if(f.size>2000000)throw Error('Elige un registro de menos de 2 MB.');
-      const v=leerRegistro(await f.text(),fichas);
-      setVoz(v);guardar(clave,v);
-    }catch(e){setAviso(e instanceof Error?e.message:'No se pudo leer el archivo.');}
-  }
-  const foco=ranking.find(r=>r.t.n===voz.tema&&voz.punto.toLocaleLowerCase('es').includes(r.nombre.toLocaleLowerCase('es')));
   const grupos=fichas.map(t=>{
     const filas=ranking.filter(r=>r.t.n===t.n);
     const total=(k:'total'|'reales'|'seguras'|'estrictas')=>filas.reduce((a,r)=>a+r.s[k],0);
@@ -95,37 +94,29 @@ function Panel({fichas,cuenta}:{fichas:Ficha[];cuenta:string}){
   return <div className="stack">
     <div><div className="ta-etiqueta">Ingreso libre · Itinerario II + III</div><h1>Tu próxima sesión</h1>
     <p className="lead">Continúa la lectura en el proyecto TAI o elige un apartado para practicar. Puedes empezar sin fijar una duración.</p></div>
-    {remoto&&<SesionVoz estado={remoto} cuenta={cuenta} fichas={fichas} minutos={min} actualizar={sincronizar}/>}
-    {sinVoz&&<p role="status">No se ha podido cargar el registro de voz de tu cuenta. Puedes seguir practicando.</p>}
+    {remoto&&<PuntoVoz cuenta={cuenta} estado={remoto} fichas={fichas}/>}
+    {sinVoz&&<div role="status" className="row">No se pudo actualizar el punto de lectura.
+      <button className="btn ghost" onClick={()=>reiniciar(n=>n+1)}>Reintentar</button></div>}
     {remoto?.plan.actualizado_at&&esHoy(remoto.plan.actualizado_at)&&remoto.plan.tareas.length>0&&
-      <div className="row">Plan de hoy {remoto.plan.tareas.map((a,i)=><Link key={i} to={'/tema/'+a.tema}>Tema {a.tema}{a.minutos?' · '+a.minutos+' min':''}</Link>)}</div>}
-    {voz.tema>0&&!remoto?.cursor&&<div className="panel stack"><span className="ta-etiqueta">Continuar en el proyecto TAI · {tema(voz.tema)}</span><b>{voz.punto}</b>
-      <div className="row">{foco&&<><button className="btn" onClick={()=>preparar(foco,min?Math.min(480,Math.max(1,Math.floor(+min))):undefined)}>Continuar por voz</button><Link className="btn ghost" to={url(foco)}>Test de {foco.nombre}</Link></>}
-      <Link to={'/tema/'+voz.tema}>Abrir lección</Link></div></div>}
+      <div className="row">Plan de hoy {remoto.plan.tareas.map((a,i)=><Link key={i} to={'/tema/'+a.tema}>Tema {a.tema} · {a.nombre??'Revisar apartado'}{a.minutos?' · '+a.minutos+' min':''}</Link>)}</div>}
     <div className="panel sesion-ta">
+      <h2>Práctica recomendada</h2>
       <div className="panel-ta">
-        <label>Minutos disponibles hoy<input type="number" min="1" max="480" placeholder="Sin límite prefijado" value={min} onChange={e=>setMin(e.target.value)}/></label>
+        <label>Minutos disponibles hoy<input type="number" min="1" max="480" placeholder="Sin límite prefijado" value={min} onChange={e=>{minutosPropios.current=true;setMin(e.target.value);}}/></label>
         <label>Escenario del supuesto<select value={cuota} onChange={e=>setCuota(+e.target.value)}>{[3,5,7,10,12,15].map(n=><option key={n} value={n}>{n} del II y {20-n} del III</option>)}</select></label>
       </div>
       <span className="meta">El reparto es hipotético. El BOE fija 20 preguntas, sin cuotas por bloque.</span>
       {sesion.map(({fila:r,tiempo},i)=><div className="fila" key={r.clave}>
         <div><span className="orden">{i+1} · {tema(r.t.n)} · {tiempo} min {tiempo<r.minutos&&'· parcial'}</span>
         <b>{r.nombre}</b>{r.t.titulo}<small>{r.motivo} · {r.s.reales} históricas · {r.s.seguras} retenidas de {r.s.total}</small></div>
-        <div className="row"><button className="btn ghost" onClick={()=>preparar(r,min?tiempo:undefined)}>Para ChatGPT</button><Link className="btn" to={url(r)}>Hacer test</Link></div>
+        <div className="row"><Link className="btn ghost" to={'/tema/'+r.t.n}>Ver tema</Link><Link className="btn" to={url(r)}>Hacer test</Link></div>
       </div>)}
       <details><summary>Cómo se calcula la prioridad</summary>
       <p>El índice reparte el peso estimado de cada tema entre sus apartados según preguntas ordinarias literales cotejadas con clave definitiva desde la OEP 2022. Para incluir novedades sin historial se añaden dos observaciones por tema y parte, repartidas en proporción al número de preguntas vigentes del apartado. El desglose histórico distingue las extraordinarias. La hipótesis de reparto cambia el peso del supuesto. Los errores, los blancos y las dudas de voz elevan la prioridad. Los controles inéditos refuerzan la parte con menos margen frente a objetivos de entrenamiento de 40 y 13 netas.</p>
       <p>Se divide por el tiempo de estudio estimado, que puedes ajustar en cada apartado. El índice sirve para ordenar. No equivale a puntos garantizados. Una pregunta se considera retenida tras dos aciertos seguidos separados por al menos 24 horas, con el último dentro de 30 días. Es una señal de memoria, no una prueba de dominio de todo el apartado.</p></details>
     </div>
-    <div id="tutor" className="panel stack profe-ta"><h2>Estudiar por voz con ChatGPT</h2>
-      <p className="note">En el proyecto TAI puedes decir «Continuemos estudiando». El profesor retoma el registro privado. Para elegir otro apartado usa «Para ChatGPT». La web no necesita acceso a tu micrófono.</p>
-      {texto&&<div><p role="status">{copia}</p><textarea aria-label="Guion de estudio" readOnly value={texto} onFocus={e=>e.target.select()}/></div>}
-      {voz.tema>0&&<div className="ta-clave"><b>{tema(voz.tema)} · {voz.titulo}</b><p>{local.vistos.length} revisadas en voz · {local.repetir.length} para comprobar sin ayuda</p>
-        <div className="row"><Link className="btn" to={'/tema/'+voz.tema+'/test'}>Test del tema</Link><button className="btn ghost" onClick={()=>{setVoz(sinLectura);guardar(clave,sinLectura)}}>Quitar referencia local</button></div></div>}
-      <details><summary>Traer el punto de lectura desde PROGRESO.md</summary><p>Opcional. Se leen el próximo punto y los identificadores de las tablas de intentos del tema activo. Las filas con señales de duda o ayuda se proponen para repetir. No se asignan aciertos ni errores. El texto completo no se guarda ni se envía al servidor. En un equipo compartido quita la referencia al acabar.</p>
-      <input type="file" accept=".md,text/markdown" aria-label="Cargar PROGRESO.md" onChange={e=>{const f=e.target.files?.[0];if(f)void cargar(f);e.target.value=''}}/></details>
-      <span role="status">{aviso}</span>
-    </div>
+    {remoto&&<SesionVoz estado={remoto} cuenta={cuenta} fichas={fichas} minutos={min} actualizar={sincronizar} editar={editar}/>}
+    <span role="status">{aviso}</span>
     <Medicion controles={controles}/>
     <div className="row"><h2>Temario · {grupos.length} de 34</h2></div>
     <div className="config-ta">
@@ -146,7 +137,7 @@ function Panel({fichas,cuenta}:{fichas:Ficha[];cuenta:string}){
           {r.s.serie.length>0&&<details><summary>Histórico por convocatoria</summary>
           {r.s.serie.map(([o,g])=><small key={o}>OEP {o} · {g.test} test · {g.supuesto} supuesto · {g.reserva} reservas · {g.otras} sin cotejo literal definitivo</small>)}
           <small>Preguntas vigentes. Las reservas se cuentan aparte, cualquiera que sea su clave.</small></details>}</div>
-          <div className="row"><label>Min <input key={r.minutos} type="number" min={5} max={1440} aria-label={'Minutos para '+r.nombre} defaultValue={r.minutos} onBlur={e=>{const v=+e.target.value;if(v>=5&&v<=1440&&Number.isInteger(v)&&r.minutos!==v){const s={...tiempos,[r.clave]:v};setTiempos(s);guardar(clave+':tiempos',s);}else e.target.value=String(r.minutos)}}/></label><button className="btn ghost" onClick={()=>preparar(r)}>Para ChatGPT</button><Link className="btn" to={url(r)}>Test</Link></div>
+          <div className="row"><label>Min <input key={r.minutos} type="number" min={5} max={1440} aria-label={'Minutos para '+r.nombre} defaultValue={r.minutos} onBlur={e=>{const v=+e.target.value;if(v>=5&&v<=1440&&Number.isInteger(v)&&r.minutos!==v){const s={...tiempos,[r.clave]:v};setTiempos(s);guardar(clave+':tiempos',s);}else e.target.value=String(r.minutos)}}/></label><Link className="btn ghost" to={'/tema/'+r.t.n}>Ver tema</Link><Link className="btn" to={url(r)}>Test</Link></div>
         </div>)}
       </details>
     </section>)}

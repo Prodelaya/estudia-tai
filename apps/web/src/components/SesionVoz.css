@@ -6,3 +6,8 @@
 .voz-cuenta label { display:grid; gap:.35rem; }
 .voz-cuenta :is(input, select) { width:100%; padding:.6rem; font:inherit; }
 .voz-cuenta .btn { white-space:normal; }
+.punto-voz { overflow-wrap:anywhere; gap:.75rem; }
+.punto-voz h2 { margin:0; font-size:1.2rem; line-height:1.3; }
+.punto-voz .btn { max-width:100%; white-space:normal; text-align:center; }
+.punto-voz summary { cursor:pointer; font-weight:600; }
+.punto-voz .row { flex-wrap:wrap; }

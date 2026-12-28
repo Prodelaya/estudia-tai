@@ -1,6 +1,6 @@
 import './SesionVoz.css';
 import { Contexto } from './Pregunta';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api, ErrorHttp } from '../lib/api';
 import { useCarga } from '../lib/useCarga';
@@ -11,9 +11,10 @@ import { leerVoz } from '../lib/voz';
 type Props = {
   estado:EstadoVoz;cuenta:string;fichas:Ficha[];minutos:string;
   actualizar:(s:EstadoVoz)=>void;
+  editar:(abierto:boolean)=>void;
 };
 
-export function SesionVoz({estado:s,cuenta,fichas,minutos,actualizar}:Props){
+export function SesionVoz({estado:s,cuenta,fichas,minutos,actualizar,editar}:Props){
   const c=s.cursor, abierta=c?.abierta;
   const activa=s.fase==='activa', pausa=s.fase==='pausada';
   const [mostrar,desplegar]=useState(false);
@@ -28,6 +29,14 @@ export function SesionVoz({estado:s,cuenta,fichas,minutos,actualizar}:Props){
   const [ocupado,esperar]=useState(false);
   const [reintento,guardarReintento]=useState<null|{evento:object;plan:boolean}>(null);
   const [recarga,recargar]=useState(0);
+  useEffect(()=>{
+    if(mostrar||reintento||ocupado)return;
+    elegirTema(c?.tema??fichas[0].n);
+    elegirApartado(c?.apartado??'');
+    punto(c?.ancla??'');
+    pista(c?.abierta?.ayuda??'');
+    elegir('');nota('');duracion('');avisar('');
+  },[c,mostrar,reintento,ocupado,fichas]);
   const datos=useCarga(async()=>mostrar?api.temaVoz(tema).catch(()=>null):undefined,[mostrar,tema,recarga]);
   const t=datos?.tema===tema?datos:undefined;
   const grupo=t?.apartados.find(a=>a.id===apartado)??t?.apartados[0];
@@ -44,7 +53,7 @@ export function SesionVoz({estado:s,cuenta,fichas,minutos,actualizar}:Props){
     esperar(true);avisar('');
     try {
       const r=await api.confirmarVoz(evento,cuenta,plan);
-      const nuevo=await leerVoz();
+      const nuevo=await leerVoz(cuenta);
       actualizar(nuevo);
       if(!plan){
         elegir('');nota('');pista(nuevo.cursor?.abierta?.ayuda??'');
@@ -72,25 +81,14 @@ export function SesionVoz({estado:s,cuenta,fichas,minutos,actualizar}:Props){
     const abiertaNueva=ref&&valida?{...ref,orden:abierta?.orden??['a','b','c','d'],ayuda:ayuda.trim()||null}:null;
     confirmar(activa?'cursor_actualizado':'inicio',{...lugar,ancla:ancla.trim(),abierta:abiertaNueva});
   }
-  async function copiar(){
-    const texto=['Continuemos en el proyecto TAI. Consulta AGENTS.md y PROGRESO.md.',
-      'Mi punto guardado en la web es el tema '+tema+', '+grupo?.nombre+'. Sigue desde '+ancla+'.',
-      abierta&&actual?'Quedó abierta '+actual.pregunta_id+'. '+(actual.ctx??'').replace(/\[\[img:([\w.-]+)\]\]/g,'[Consulta el diagrama en content/img/$1 antes de preguntar.]')+' '+actual.q+'\n'+
-        abierta.orden.map(l=>l.toUpperCase()+') '+actual.op[l]).join('\n')+
-        (abierta.ayuda?'\nYa hubo ayuda. No cuentes la respuesta como autónoma.':''):'',
-      'Espera mi respuesta sin adelantar la solución. Al pausar, resume el punto exacto para que pueda confirmarlo en la web.'
-    ].filter(Boolean).join('\n\n');
-    try{await navigator.clipboard.writeText(texto);avisar('Guion copiado para el proyecto TAI.');}
-    catch{avisar('No se pudo copiar. Puedes consultar el punto guardado arriba.');}
-  }
   const tiempoValido=tiempo===''||(+tiempo>=0&&+tiempo<=1440&&Number.isInteger(+tiempo));
   const sinGuardar=activa&&(!t||ancla!==c?.ancla||tema!==c?.tema||grupo?.id!==c?.apartado||
     !!pregunta||ayuda.trim()!==(abierta?.ayuda??''));
   const tramo={segundos_efectivos:pausa||tiempo===''?null:Number(tiempo)*60};
-  return <details className="panel voz-cuenta" onToggle={e=>desplegar(e.currentTarget.open)}>
-    <summary>Mis sesiones de voz{c?' · T'+c.tema+' · '+s.fase+' · '+c.ancla:''}</summary>
+  return <details className="panel voz-cuenta" onToggle={e=>{if(e.target===e.currentTarget){desplegar(e.currentTarget.open);editar(e.currentTarget.open);}}}>
+    <summary>Registro manual y dudas</summary>
     {mostrar&&<div className="stack">
-      <p className="note">Confirma aquí lo que has estudiado en ChatGPT. No se graba audio. Las respuestas orales quedan fuera de la nota de examen.</p>
+      <p className="note">Usa este registro solo si quieres anotar una sesión a mano. Las respuestas orales se guardan aparte de las notas de examen.</p>
       {c&&<div className="ta-clave"><b>Último punto · Tema {c.tema}</b>
         <p>{c.ancla}{abierta?' · Pregunta abierta '+abierta.pregunta_id:''}</p>
         <small>{s.segundos_conocidos/60} min registrados{s.tramos_sin_duracion?' · '+s.tramos_sin_duracion+' tramos sin duración conocida':''}</small>
@@ -130,7 +128,6 @@ export function SesionVoz({estado:s,cuenta,fichas,minutos,actualizar}:Props){
         <div className="row">
           {pausa?<button className="btn" onClick={()=>confirmar('reanudar',{})}>Reanudar sesión</button>:
             <button className="btn" disabled={!ancla.trim()||!grupo} onClick={guardarCursor}>{activa?'Guardar punto de lectura':'Iniciar sesión de estudio'}</button>}
-          {c&&grupo&&c.apartado===grupo.id&&ancla===c.ancla&&!obsoleta&&<button className="btn ghost" onClick={copiar}>Copiar punto para ChatGPT</button>}
         </div>
         {activa&&<>
           <label>Nueva duda del punto guardado<input value={duda} maxLength={500} onChange={e=>nota(e.target.value)}/></label>

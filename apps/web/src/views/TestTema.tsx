@@ -138,7 +138,7 @@ function Diferido({preguntas,cerrar,inicial,clave}:{preguntas:PreguntaVista[];ce
     <div className="row">{['Todas','Errores','Blancos','Dudas'].map(k=><button key={k} className={filtro===k?'btn':'btn ghost'} onClick={()=>setFiltro(k)}>{k}</button>)}<button className="btn ghost" onClick={cerrar}>Otro test</button></div>
     <button className="btn ghost" onClick={()=>{
       const fallos=preguntas.filter(p=>resp[p.id]!==p.ok||dudosa(p));
-      const blob=new Blob(['# Sesión de refuerzo TAI · Tema '+q.tema+'\n\nRetomar en el proyecto TAI. Explica las dudas de una en una y pregunta sin adelantar soluciones. Este listado de práctica no sustituye PROGRESO.md.\n\n'+fallos.map(p=>'- '+p.id+' · '+(!resp[p.id]?'blanco':p.ok===resp[p.id]?'duda':'error')+' · '+(conf[p.id]??'sin seguridad declarada')).join('\n')],{type:'text/markdown'});
+      const blob=new Blob(['# Sesión de refuerzo TAI · Tema '+q.tema+'\n\nRetomar en el proyecto TAI. Explica las dudas de una en una y pregunta sin adelantar soluciones.\n\n'+fallos.map(p=>'- '+p.id+' · '+(!resp[p.id]?'blanco':p.ok===resp[p.id]?'duda':'error')+' · '+(conf[p.id]??'sin seguridad declarada')).join('\n')],{type:'text/markdown'});
       const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Refuerzo-TAI-'+q.tema+'.md';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
     }}>Descargar errores y dudas para ChatGPT</button></div>
     {preguntas.map((p,j)=>filtro==='Todas'||(filtro==='Dudas'&&dudosa(p))||(filtro==='Errores'&&resp[p.id]&&resp[p.id]!==p.ok)||(filtro==='Blancos'&&!resp[p.id])?

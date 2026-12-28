@@ -1,4 +1,4 @@
-import type { EstadoVoz, TemaVoz } from './voz';
+import type { EstadoVoz, TemaVoz, Vinculo, Acceso } from './voz';
 import type { EstadoSrs, Letra, Modo, NotaParte, Progreso } from './tipos';
 
 /** cliente_id hace idempotente el envío: un reintento de algo que ya llegó no se duplica. */
@@ -56,7 +56,11 @@ const json = (method: string, body: unknown, usuario?: string): RequestInit =>
   ({ method, body: JSON.stringify(body), headers: { 'x-estudia-hora': String(Date.now()), ...(usuario ? { 'x-estudia-usuario': usuario } : {}) } });
 
 export const api = {
-  estadoVoz: (desde=0) => pedir<EstadoVoz>('/api/voz/progreso?limite=100&desde='+desde),
+  estadoVoz: (cuenta:string,desde=0) => pedir<EstadoVoz>('/api/voz/progreso?limite=100&desde='+desde,
+    {headers:{'x-estudia-usuario':cuenta}}),
+  vinculoVoz: (cuenta:string) => pedir<Vinculo>('/api/voz/vinculo',{headers:{'x-estudia-usuario':cuenta}}),
+  accesoVoz: (cuenta:string,dispositivo:string,acceso:Acceso) => pedir<Vinculo>('/api/voz/vinculo',
+    {method:'POST',body:JSON.stringify({dispositivo,acceso}),headers:{'x-estudia-usuario':cuenta,'x-tai-confirmar':'vinculo'}}),
   temaVoz: (n:number) => pedir<TemaVoz>('/api/voz/temas/'+n),
   confirmarVoz: (evento:object, usuario:string, plan:boolean) => pedir<{revision:number;resultado:number|null}>(
     plan?'/api/voz/plan/eventos':'/api/voz/eventos',

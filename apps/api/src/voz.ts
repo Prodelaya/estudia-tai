@@ -28,7 +28,7 @@ function fallo(statusCode:number,message:string):never {
 const conflicto=(mensaje:string):never=>fallo(409,mensaje);
 const esPlan=(e:Evento)=>e.tipo==='plan_actualizado'||e.tipo==='pendiente_reabierto';
 
-export async function registrarVoz(app:FastifyInstance, db:DB, raiz?:string) {
+export async function registrarVoz(app:FastifyInstance, db:DB, raiz?:string, canal:'web'|'tutor'='web') {
   const temas=new Map<number,Catalogo>();
   function catalogo(n:number) {
     if (!raiz) return fallo(503,'No hay temario configurado');
@@ -156,7 +156,15 @@ export async function registrarVoz(app:FastifyInstance, db:DB, raiz?:string) {
     return {event_id:Number(r.lastInsertRowid),revision,registrado_at,resultado};
   });
 
-  // Los recursos heredan la autenticación y el aislamiento de cuenta del grupo privado.
+  // Cada instancia autentica por separado, sin confiar en una identidad enviada en el cuerpo.
+  function nombre(lugar:Lugar){
+    if (!raiz) return null;
+    try {
+      const t=catalogo(lugar.tema);
+      return t.revision_temario===lugar.revision_temario?
+        t.apartados.find(a=>a.id===lugar.apartado)?.nombre??null:null;
+    } catch { return null; }
+  }
   app.get('/api/voz/temas/:tema', async req=>{
     const n=Number((req.params as {tema:string}).tema);
     if (!Number.isInteger(n) || n<1 || n>34) return fallo(400,'Tema incorrecto');
@@ -181,18 +189,20 @@ export async function registrarVoz(app:FastifyInstance, db:DB, raiz?:string) {
       const resumen=`SELECT tema, APARTADO, COUNT(*) unicas, SUM(autonomas) autonomas, SUM(aciertos) aciertos,
         SUM(ayudas) ayudas, SUM(explicaciones) explicaciones, SUM(pendiente) pendientes
         FROM voz_preguntas WHERE usuario_id=? GROUP BY tema`;
-      return {revision,...datos,preguntas:preguntas.slice(0,limite),siguiente:preguntas.length>limite?desde+limite:null,
+      return {revision,...datos,nombre_apartado:datos.cursor?nombre(datos.cursor):null,
+        plan:{...datos.plan,tareas:datos.plan.tareas.map(t=>({...t,nombre:nombre(t)}))},
+        preguntas:preguntas.slice(0,limite),siguiente:preguntas.length>limite?desde+limite:null,
         por_tema:db.prepare(resumen.replace('APARTADO','NULL AS apartado')).all(usuario),
         por_apartado:db.prepare(resumen+',apartado').all(usuario)};
     })();
   });
   app.get('/api/voz/plan',async req=>{
     const {revision,datos}=estado(db,req.usuario!.id);
-    return {revision,...datos.plan,fuente:'sesion_web',consultado_at:Date.now()};
+    return {revision,...datos.plan,tareas:datos.plan.tareas.map(t=>({...t,nombre:nombre(t)})),fuente:'cuenta',consultado_at:Date.now()};
   });
   for (const ruta of ['/api/voz/eventos','/api/voz/plan/eventos']) {
     app.post(ruta,{bodyLimit:16384,config:{rateLimit:{max:120,timeWindow:'1 minute'}}},async (req:FastifyRequest)=>{
-      if (req.headers['x-estudia-usuario']!==req.usuario!.nombre || req.headers['x-tai-confirmar']!=='voz')
+      if (canal==='web' && (req.headers['x-estudia-usuario']!==req.usuario!.nombre || req.headers['x-tai-confirmar']!=='voz'))
         return fallo(403,'Confirma la escritura desde tu cuenta');
       const evento=req.body;
       if (!validar(req,evento) || esPlan(evento)!==ruta.includes('/plan/')) return fallo(400,'Evento inválido');

@@ -17,14 +17,11 @@ try {
  await b('Entrar').click();
  await p.getByText('Tu próxima sesión').waitFor();
  await p.getByLabel('Minutos disponibles hoy').fill('12');
- await p.getByRole('button',{name:'Para ChatGPT',exact:true}).first().click();
- await p.getByLabel('Guion de estudio').waitFor();
- assert.match(await p.getByLabel('Guion de estudio').inputValue(),/PROGRESO.md/);
- await p.getByText('Traer el punto de lectura',{exact:false}).first().click();
- await p.locator('input[type=file]').setInputFiles({name:'PROGRESO.md',mimeType:'text/markdown',buffer:Buffer.from('## Retomar aquí\nTema 21\n**Próximo punto.** Listas HTML\n| t21-h-001 | LI2025-b3-10 | HTML | con pista |')});
- await p.getByText('Listas HTML',{exact:true}).waitFor();
- await p.getByText('Test de HTML',{exact:true}).waitFor();
- await p.getByText('Test del tema',{exact:true}).first().click();
+ await p.locator('.punto-voz').getByText(/Tutor sin vincular/).waitFor();
+ assert.equal(await p.locator('input[type=file]').count(),0);
+ assert.equal(await p.getByLabel('Guion de estudio').count(),0);
+ assert(!((await p.locator('main').textContent()).includes('PROGRESO.md')));
+ await p.goto(base+'/tema/21/test');
  await p.getByText('Configura tu test').waitFor();
  await p.getByRole('combobox',{name:'Apartado',exact:true}).waitFor();
  await p.locator('select[aria-label="Apartado"]').selectOption('HTML');
@@ -45,7 +42,7 @@ try {
  await p.getByText(/Intento guardado/).first().waitFor();
  await b('Dudas').click();
  assert.equal(await p.locator('article.q').count(),1);
- console.log('Traspaso de voz y corrección diferida OK');
+ console.log('Inicio sin archivos y corrección diferida OK');
  for(const ruta of ['/','/tema/3','/tema/7/test','/repaso','/dudas','/examenes']){
    await p.setViewportSize({width:390,height:844});await p.goto(base+ruta);
    await p.locator('main:not(:has(>p:only-child))').first().waitFor({timeout:3000}).catch(()=>{});
@@ -81,6 +78,9 @@ try {
  await b('Guardar pausa').click();
  await b('Reanudar sesión').waitFor();
  await p.reload();
+ await p.locator('.punto-voz').getByText('Listas ordenadas de prueba',{exact:true}).waitFor();
+ const alTest=p.locator('.punto-voz').getByRole('link',{name:'Test de HTML',exact:true});
+ assert.equal(await alTest.getAttribute('href'),'/tema/21/test?apartado=HTML');
  await voz.locator('summary').click();
  await b('Reanudar sesión').waitFor();
  assert.equal(await p.getByLabel('Siguiente punto',{exact:true}).inputValue(),'Listas ordenadas de prueba');
@@ -105,5 +105,32 @@ try {
  assert(!((await voz.innerText()).includes('[[img:')));
  assert(await p.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+3),'Desbordamiento en diagramas');
  console.log('Diagramas de la pregunta guardada del tema 15 OK');
+ // El servidor del navegador arranca sin socket. Solo simulamos la disponibilidad
+ // aquí. La prueba de integración de la API recorre el transporte Unix real.
+ let acceso='ninguno';
+ const acciones=[];
+ await p.route('**/api/voz/vinculo',async route=>{
+   const req=route.request();
+   if(req.method()==='POST'){
+     assert.equal(req.headers()['x-tai-confirmar'],'vinculo');
+     assert(req.headers()['x-estudia-usuario']);
+     assert.equal(req.postDataJSON().dispositivo,'tutor-de-prueba');
+     acceso=req.postDataJSON().acceso;
+     acciones.push(acceso);
+   }
+   await route.fulfill({json:{disponible:true,dispositivo:'tutor-de-prueba',acceso,expira:acceso==='ninguno'?null:Date.now()+86400000}});
+ });
+ await p.reload();
+ await p.getByText('Tutor sin vincular · Gestionar acceso',{exact:true}).click();
+ assert.deepEqual(acciones,[]);
+ await b('Permitir solo lectura').click();
+ await p.getByText(/Solo lectura autorizada/).waitFor();
+ await b('Permitir leer y guardar').click();
+ await p.getByText(/Lectura y guardado autorizados/).waitFor();
+ assert(await p.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth+3),'Desbordamiento en permisos de voz');
+ await b('Desvincular').click();
+ await p.getByText('Tutor sin vincular · Gestionar acceso',{exact:true}).waitFor();
+ assert.deepEqual(acciones,['leer','guardar','ninguno']);
+ console.log('Permiso explícito de lectura, guardado y revocación en móvil OK');
  assert.deepEqual(errores,[]);
 } catch(e) {console.error(p?.url(), (await p?.locator('body').innerText())?.slice(0,800), errores);throw e;} finally {await navegador.close()}
