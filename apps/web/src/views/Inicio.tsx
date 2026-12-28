@@ -16,17 +16,60 @@ const tema=(n:number)=>'T'+String(n).padStart(2,'0');
 function recuperar<T,>(k:string,def:T):T{
   try{return JSON.parse(almacenNavegador()?.getItem(k)??'null')??def;}catch{return def;}
 }
+function CabeceraRecursos(){
+  return (
+    <div className="cabecera-recursos">
+      <div>
+        <div className="ta-etiqueta">Ingreso libre · Itinerario II + III</div>
+        <h1>Temario y tests</h1>
+        <p className="lead">Lee las lecciones, consulta preguntas explicadas o practica por tema y apartado.</p>
+      </div>
+      <div className="row">
+        <Link className="btn ghost" to="/examenes?tipo=historicos">Exámenes históricos</Link>
+        <Link className="btn" to="/examenes?tipo=simulacros">Simulacros</Link>
+      </div>
+    </div>
+  );
+}
+
+function EnlacesTema({n}:{n:number}){
+  return (
+      <div className="row enlaces-tema">
+        <Link className="btn ghost" to={'/tema/'+n}>Lección</Link>
+        <Link className="btn ghost" to={'/tema/'+n+'/preguntas'}>Preguntas</Link>
+        <Link className="btn" to={'/tema/'+n+'/test'}>Test del tema</Link>
+      </div>
+  );
+}
+
 export function Inicio(){
   const {usuario}=useProgreso();
   const [recarga,actualizar]=useState(0);
   const items=useCarga(async()=>{
     const temas=await datos.temas();
     const lista=await Promise.all(temas.map(async t=>({...t,banco:await datos.contenido(t.n)})));
-    return lista.filter((f):f is Ficha=>!!f.banco);
+    return {lista,fichas:lista.filter((f):f is Ficha=>!!f.banco)};
   },[recarga]);
-  if(!items)return <p className="note">Preparando el catálogo…</p>;
-  if(items.length!==34)return <div role="alert" className="panel stack">El catálogo está incompleto. Las recomendaciones quedan en pausa.<button className="btn" onClick={()=>actualizar(recarga+1)}>Reintentar</button></div>;
-  return <Panel key={usuario?.nombre} fichas={items} cuenta={usuario?.nombre??''}/>;
+  if(!items)return <div className="stack"><CabeceraRecursos/><p className="note">Preparando el catálogo…</p></div>;
+  if(items.fichas.length!==34||items.lista.length!==34)return (
+    <div className="stack">
+      <CabeceraRecursos/>
+      <div role="alert" className="panel stack">
+        El catálogo está incompleto. Puedes abrir los recursos disponibles mientras se recuperan las recomendaciones.
+        <div><button className="btn ghost" onClick={()=>actualizar(recarga+1)}>Reintentar</button></div>
+      </div>
+      {items.lista.map(t=><section className="panel sesion-ta ficha-tema" key={t.n}>
+        <div className="fila" style={{border:0,padding:0}}>
+          <div><span className="ta-etiqueta">{tema(t.n)} · {t.boe}</span>
+            <b><Link to={'/tema/'+t.n}>{t.titulo}</Link></b>
+            {!t.banco&&<small>Banco sin cargar. Puedes abrir la lección o reintentar la descarga.</small>}
+          </div>
+          {t.banco?<EnlacesTema n={t.n}/>:<Link className="btn ghost" to={'/tema/'+t.n}>Lección</Link>}
+        </div>
+      </section>)}
+    </div>
+  );
+  return <Panel key={usuario?.nombre} fichas={items.fichas} cuenta={usuario?.nombre??''}/>;
 }
 function Panel({fichas,cuenta}:{fichas:Ficha[];cuenta:string}){
   const {porPregunta,progreso}=useProgreso();
@@ -53,35 +96,25 @@ function Panel({fichas,cuenta}:{fichas:Ficha[];cuenta:string}){
   }).filter(({t,filas})=>(!bloque||bloque===t.bloque)&&coincideTema(t,filas.map(r=>r.nombre),buscar))
     .sort((a,b)=>ordenar==='prioridad'?b.valor-a.valor:ordenar==='boe'?a.t.boe!.localeCompare(b.t.boe!,'es',{numeric:true}):a.t.n-b.t.n);
   return <div className="stack">
-    <div className="cabecera-recursos">
-      <div>
-        <div className="ta-etiqueta">Ingreso libre · Itinerario II + III</div>
-        <h1>Temario y tests</h1>
-        <p className="lead">Lee las lecciones, consulta preguntas explicadas o practica por tema y apartado.</p>
-      </div>
-      <div className="row">
-        <Link className="btn ghost" to="/examenes?tipo=historicos">Exámenes históricos</Link>
-        <Link className="btn" to="/examenes?tipo=simulacros">Simulacros</Link>
-      </div>
-    </div>
+    <CabeceraRecursos/>
     <div className="atajos-practica">
       <details>
         <summary>Qué practicar hoy</summary>
-      <div className="sesion-ta">
-      <div className="panel-ta">
-        <label>Minutos disponibles hoy<input type="number" min="1" max="480" placeholder="Sin límite prefijado" value={min} onChange={e=>setMin(e.target.value)}/></label>
-        <label>Escenario del supuesto<select value={cuota} onChange={e=>setCuota(+e.target.value)}>{[3,5,7,10,12,15].map(n=><option key={n} value={n}>{n} del II y {20-n} del III</option>)}</select></label>
-      </div>
-      <span className="meta">El reparto es hipotético. El BOE fija 20 preguntas, sin cuotas por bloque.</span>
-      {sesion.map(({fila:r,tiempo},i)=><div className="fila" key={r.clave}>
-        <div><span className="orden">{i+1} · {tema(r.t.n)} · {tiempo} min {tiempo<r.minutos&&'· parcial'}</span>
-        <b>{r.nombre}</b>{r.t.titulo}<small>{r.motivo} · {r.s.reales} históricas · {r.s.seguras} retenidas de {r.s.total}</small></div>
-        <div className="row"><Link className="btn ghost" to={'/tema/'+r.t.n+'/preguntas?apartado='+encodeURIComponent(r.nombre)}>Ver preguntas</Link><Link className="btn" to={url(r)}>Hacer test</Link></div>
-      </div>)}
-      <details><summary>Cómo se calcula la prioridad</summary>
-      <p>El índice reparte el peso estimado de cada tema entre sus apartados según preguntas ordinarias literales cotejadas con clave definitiva desde la OEP 2022. Para incluir novedades sin historial se añaden dos observaciones por tema y parte, repartidas en proporción al número de preguntas vigentes del apartado. El desglose histórico distingue las extraordinarias. La hipótesis de reparto cambia el peso del supuesto. Los fallos y los blancos de los tests y exámenes elevan la prioridad. Los controles inéditos refuerzan la parte con menos margen frente a objetivos de entrenamiento de 40 y 13 netas.</p>
-      <p>Se divide por el tiempo de estudio estimado, que puedes ajustar en cada apartado. El índice sirve para ordenar. No equivale a puntos garantizados. Una pregunta se considera retenida tras dos aciertos seguidos separados por al menos 24 horas, con el último dentro de 30 días. Es una señal de memoria, no una prueba de dominio de todo el apartado.</p></details>
-    </div>
+        <div className="sesion-ta">
+          <div className="panel-ta">
+            <label>Minutos disponibles hoy<input type="number" min="1" max="480" placeholder="Sin límite prefijado" value={min} onChange={e=>setMin(e.target.value)}/></label>
+            <label>Escenario del supuesto<select value={cuota} onChange={e=>setCuota(+e.target.value)}>{[3,5,7,10,12,15].map(n=><option key={n} value={n}>{n} del II y {20-n} del III</option>)}</select></label>
+          </div>
+          <span className="meta">El reparto es hipotético. El BOE fija 20 preguntas, sin cuotas por bloque.</span>
+          {sesion.map(({fila:r,tiempo},i)=><div className="fila" key={r.clave}>
+            <div><span className="orden">{i+1} · {tema(r.t.n)} · {tiempo} min {tiempo<r.minutos&&'· parcial'}</span>
+            <b>{r.nombre}</b>{r.t.titulo}<small>{r.motivo} · {r.s.reales} históricas · {r.s.seguras} retenidas de {r.s.total}</small></div>
+            <div className="row"><Link className="btn ghost" to={'/tema/'+r.t.n+'/preguntas?apartado='+encodeURIComponent(r.nombre)}>Ver preguntas</Link><Link className="btn" to={url(r)}>Hacer test</Link></div>
+          </div>)}
+          <details><summary>Cómo se calcula la prioridad</summary>
+          <p>El índice reparte el peso estimado de cada tema entre sus apartados según preguntas ordinarias literales cotejadas con clave definitiva desde la OEP 2022. Para incluir novedades sin historial se añaden dos observaciones por tema y parte, repartidas en proporción al número de preguntas vigentes del apartado. El desglose histórico distingue las extraordinarias. La hipótesis de reparto cambia el peso del supuesto. Los fallos y los blancos de los tests y exámenes elevan la prioridad. Los controles inéditos refuerzan la parte con menos margen frente a objetivos de entrenamiento de 40 y 13 netas.</p>
+          <p>Se divide por el tiempo de estudio estimado, que puedes ajustar en cada apartado. El índice sirve para ordenar. No equivale a puntos garantizados. Una pregunta se considera retenida tras dos aciertos seguidos separados por al menos 24 horas, con el último dentro de 30 días. Es una señal de memoria, no una prueba de dominio de todo el apartado.</p></details>
+        </div>
       </details>
       <details>
         <summary>Resultados y estrategias</summary>
@@ -101,11 +134,7 @@ function Panel({fichas,cuenta}:{fichas:Ficha[];cuenta:string}){
     {grupos.map(({t,filas,total})=><section className="panel sesion-ta ficha-tema" key={t.n}>
       <div className="fila" style={{border:0,padding:0}}><div><span className="ta-etiqueta">{tema(t.n)} · {t.boe} {t.sintesis?'· Síntesis':''}</span>
       <b><Link to={'/tema/'+t.n}>{t.titulo}</Link></b><small>{total('reales')} históricas · {total('estrictas')} literales cotejadas con clave definitiva · {total('seguras')} de {total('total')} retenidas</small></div>
-      <div className="row enlaces-tema">
-        <Link className="btn ghost" to={'/tema/'+t.n}>Lección</Link>
-        <Link className="btn ghost" to={'/tema/'+t.n+'/preguntas'}>Preguntas</Link>
-        <Link className="btn" to={'/tema/'+t.n+'/test'}>Test del tema</Link>
-      </div></div>
+      <EnlacesTema n={t.n}/></div>
       <details open={activo===String(t.n)} onToggle={e=>{if(e.target!==e.currentTarget)return;if(e.currentTarget.open)setActivo(String(t.n));else if(activo===String(t.n))setActivo('')}}>
         <summary>Ver apartados y tests · {filas.length}</summary>
         {filas.map(r=><div key={r.clave} className="fila">

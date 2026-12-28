@@ -110,5 +110,19 @@ try {
    if(id==='Control_1')await p.getByText('Primera medición completa.').first().waitFor();
    console.log(id+' · reanudación, envío y nota OK');
  }
+ // Una respuesta ausente del catálogo no debe bloquear las lecciones disponibles.
+ const banco='**/data/contenido/tema_21.json';
+ await p.route(banco,route=>route.abort('failed'));
+ await p.goto(base);
+ await p.getByRole('alert').filter({hasText:'El catálogo está incompleto'}).waitFor();
+ const incompleta=p.locator('.ficha-tema').filter({hasText:'Banco sin cargar'});
+ assert.equal(await incompleta.getByRole('link',{name:'Lección',exact:true}).getAttribute('href'),'/tema/21');
+ assert.equal(await p.locator('.ficha-tema').count(),34);
+ assert.equal(await p.getByRole('link',{name:'Exámenes históricos',exact:true}).count(),1);
+ await p.unroute(banco);
+ await b('Reintentar').click();
+ await p.getByText('34 de 34 temas',{exact:true}).waitFor();
+ assert.equal(await p.locator('.ficha-tema').count(),34);
+ console.log('Catálogo parcial y recuperación del recurso OK');
  assert.deepEqual(errores,[]);
 } catch(e) {console.error(p?.url(), (await p?.locator('body').innerText())?.slice(0,800), errores);throw e;} finally {await navegador.close()}
