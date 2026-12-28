@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { Pregunta } from '../components/Pregunta';
 import { SesionPractica } from '../components/Sesiones';
 import { useProgreso } from '../lib/progreso';
@@ -13,8 +13,30 @@ const TIPOS = ['Todas','Históricas','Literal con plantilla definitiva cotejada'
 type Tipo=typeof TIPOS[number];
 const cumple=(p:PreguntaTema,t:Tipo)=>t==='Históricas'?p.tipo==='historica':t===TIPOS[2]?estricta(p):t==='Nuevas'?p.tipo==='nueva':t==='Variantes'?p.tipo==='variante':t==='Supuestos'?esDeSupuesto(p):true;
 
+type Borrador={lote:string;orden:string[];i:number;inicio:number;resp:Record<string,Letra>;conf:Record<string,Seguridad>;dudas:Record<string,boolean>};
+function recuperar(clave:string,lista:PreguntaTema[]){
+  try {
+    const d:Borrador=JSON.parse(sessionStorage.getItem(clave)??'null');
+    const ids=new Set(lista.map(idProgreso));
+    if(!d||!d.lote||!d.inicio||!d.resp||!d.conf||!d.dudas||!Number.isInteger(d.i)||d.i<0||!Array.isArray(d.orden)||d.i>=d.orden.length||
+      d.orden.length!==new Set(d.orden).size||d.orden.some(id=>!ids.has(id)))return null;
+    return d;
+  }catch{return null;}
+}
+function retirar(clave:string){
+  try{sessionStorage.removeItem(clave);}catch{/* Almacenamiento local desactivado. */}
+}
+
 export function TestTema({c}:{c:ContenidoTema}){
-  const {porPregunta}=useProgreso();
+  const {porPregunta,usuario,progreso}=useProgreso();
+  const clave='tai:test-final:2026.12.28:'+usuario?.nombre+':'+c.tema;
+  const ultimos=progreso.intentos.filter(r=>r.examen_id==='Tema_'+c.tema&&r.notas?.test).slice(0,5);
+  const dudasPrevias=new Set<string>();
+  for (const r of ultimos){
+    const t=r.notas.test as typeof r.notas.test & Partial<Pick<Borrador,'conf'|'dudas'>> & {confianza?:Borrador['conf']};
+    for(const [id,duda] of Object.entries(t.dudas??{}))if(duda)dudasPrevias.add(id);
+    for(const [id,seg] of Object.entries(t.confianza??{}))if(seg&&seg!=='Segura')dudasPrevias.add(id);
+  }
   const parametros=new URLSearchParams(location.search);
   const [tipo,setTipo]=useState<Tipo>(()=>aptas(c).some(q=>q.tipo==='historica'&&(!parametros.get('apartado')||apartado(q)===parametros.get('apartado')))?'Históricas':'Mixto');
   const [ep,setEp]=useState(parametros.get('apartado')??'');
@@ -24,16 +46,23 @@ export function TestTema({c}:{c:ContenidoTema}){
   const [sesion,setSesion]=useState<PreguntaVista[]|null>(null);
   const [sinDudosas,setSinDudosas]=useState(false);
   const vigentes=useMemo(()=>aptas(c),[c]);
+  const [borrador,setBorrador]=useState(()=>recuperar(clave,vigentes));
+  const [retomar,setRetomar]=useState(false);
+  function limpiar(){retirar(clave);setRetomar(false);setBorrador(null);setSesion(null);}
   const epigrafes=[...new Set(vigentes.map(apartado))];
   const base=vigentes.filter(q=>!ep||ep===apartado(q));
   const stats=estadistica(base,porPregunta);
   const candidatas=base.filter(q=>{
     const registro=porPregunta.get(idProgreso(q));
     if(!cumple(q,tipo)||(sinDudosas&&q.clave==='claude-dudosa'))return false;
-    return estado==='Todas'||(estado==='Sin intentar'&&!registro)||(estado==='Falladas o en blanco'&&registro?.ultima===0)||(estado==='Por confirmar'&&!retenida(registro));
+    return estado==='Todas'||(estado==='Dudas recientes'&&dudasPrevias.has(idProgreso(q)))||(estado==='Sin intentar'&&!registro)||(estado==='Falladas o en blanco'&&registro?.ultima===0)||(estado==='Por confirmar'&&!retenida(registro));
   });
   const anexo=c.preguntas.filter(q=>q.tipo==='historica'&&!evaluable(q)&&(!ep||ep===apartado(q)));
   function empezar(){
+    if(!inmediata&&borrador){
+      if(!confirm('¿Descartar el test sin terminar de este tema y comenzar uno nuevo?'))return;
+      limpiar();
+    }
     const lista=barajar(candidatas);
     if(tipo==='Mixto'){
       const grupos=['historica','nueva','variante'].map(t=>lista.filter(q=>q.tipo===t));
@@ -42,13 +71,22 @@ export function TestTema({c}:{c:ContenidoTema}){
     }
     setSesion(lista.slice(0,n||undefined).map(q=>desdeTema(q,c.tema)));
   }
-  if(sesion)return inmediata?<SesionPractica preguntas={sesion} onFin={()=>setSesion(null)}/>:<Diferido preguntas={sesion} cerrar={()=>setSesion(null)} />;
+  if(sesion)return inmediata?<SesionPractica preguntas={sesion} onFin={()=>setSesion(null)}/>:<Diferido preguntas={sesion} clave={clave} inicial={retomar?borrador:null} cerrar={limpiar} />;
   return <section className="panel stack">
     <h2>Configura tu test</h2>
+    {borrador&&<div className="row"><button className="btn" onClick={()=>{
+      const mapa=new Map(vigentes.map(p=>[idProgreso(p),p]));
+      setInmediata(false);setRetomar(true);setSesion(borrador.orden.map(id=>desdeTema(mapa.get(id)!,c.tema)));
+    }}>Reanudar test · {Object.keys(borrador.resp).length} de {borrador.orden.length}</button>
+    <button className="btn ghost" onClick={()=>{if(confirm('¿Borrar las respuestas pendientes de este tema?'))limpiar()}}>Descartar</button></div>}
+    {ultimos.length>0&&<details><summary>Últimos tests con corrección final · Tema {c.tema}</summary>
+      {ultimos.map(r=><p key={r.id}>{new Date(r.ts).toLocaleString('es-ES')} · {r.notas.test.a} aciertos · {r.notas.test.e} errores · {r.notas.test.b} blancos · {r.notas.test.neta} netas de {r.notas.test.n}</p>)}
+      <p className="note">«Dudas recientes» reúne las preguntas marcadas y las que contestaste con inseguridad en estos cinco últimos tests.</p>
+    </details>}
     <div className="config-ta">
       <label>Apartado<select aria-label="Apartado" value={ep} onChange={e=>setEp(e.target.value)}><option value="">Tema completo</option>{epigrafes.map(x=><option key={x}>{x}</option>)}</select></label>
       <label>Preguntas<select aria-label="Preguntas" value={tipo} onChange={e=>setTipo(e.target.value as Tipo)}>{TIPOS.map(x=><option value={x} key={x}>{x} · {base.filter(q=>cumple(q,x)).length}</option>)}</select></label>
-      <label>Historial<select aria-label="Historial" value={estado} onChange={e=>setEstado(e.target.value)}>{['Todas','Sin intentar','Falladas o en blanco','Por confirmar'].map(x=><option key={x}>{x}</option>)}</select></label>
+      <label>Historial<select aria-label="Historial" value={estado} onChange={e=>setEstado(e.target.value)}>{['Todas','Sin intentar','Falladas o en blanco','Dudas recientes','Por confirmar'].map(x=><option key={x}>{x}</option>)}</select></label>
       <label>Cantidad<select aria-label="Cantidad" value={n} onChange={e=>setN(+e.target.value)}>{[5,10,20,40,80,0].map(x=><option key={x} value={x}>{x||'Todas'}</option>)}</select></label>
       <label>Corrección<select aria-label="Corrección" value={Number(inmediata)} onChange={e=>setInmediata(e.target.value==='1')}><option value={0}>Al final</option><option value={1}>Pregunta a pregunta</option></select></label>
     </div>
@@ -62,13 +100,19 @@ export function TestTema({c}:{c:ContenidoTema}){
 }
 
 type Seguridad='Segura'|'Entre dos'|'Descarte'|'Azar'|'Con ayuda';
-function Diferido({preguntas,cerrar}:{preguntas:PreguntaVista[];cerrar:()=>void}){
+function Diferido({preguntas,cerrar,inicial,clave}:{preguntas:PreguntaVista[];cerrar:()=>void;inicial:Borrador|null;clave:string}){
   const {registrar,guardarIntento}=useProgreso();
-  const [i,setI]=useState(0),[fin,setFin]=useState(false);
-  const lote=useRef(nuevoId()),inicio=useRef(Date.now()),enviado=useRef(false);
-  const [resp,setResp]=useState<Record<string,Letra>>({});
-  const [dudas,setDudas]=useState<Record<string,boolean>>({});
-  const [conf,setConf]=useState<Record<string,Seguridad>>({});
+  const [i,setI]=useState(inicial?.i??0),[fin,setFin]=useState(false);
+  const [sinGuardado,setSinGuardado]=useState(false);
+  const lote=useRef(inicial?.lote??nuevoId()),inicio=useRef(inicial?.inicio??Date.now()),enviado=useRef(false);
+  const [resp,setResp]=useState<Record<string,Letra>>(inicial?.resp??{});
+  const [dudas,setDudas]=useState<Record<string,boolean>>(inicial?.dudas??{});
+  const [conf,setConf]=useState<Record<string,Seguridad>>(inicial?.conf??{});
+  useEffect(()=>{
+    if(fin||enviado.current)return;
+    const d:Borrador={lote:lote.current,inicio:inicio.current,i,resp,dudas,conf,orden:preguntas.map(p=>p.id)};
+    try{sessionStorage.setItem(clave,JSON.stringify(d));}catch{setSinGuardado(true);}
+  },[i,resp,dudas,conf,preguntas,clave,fin]);
   const [filtro,setFiltro]=useState('Todas');
   const [aviso,setAviso]=useState('');
   const q=preguntas[i];
@@ -79,7 +123,7 @@ function Diferido({preguntas,cerrar}:{preguntas:PreguntaVista[];cerrar:()=>void}
   const dudosa=(p:PreguntaVista)=>dudas[p.id]||!!conf[p.id]&&conf[p.id]!=='Segura';
   function corregir(){
     if(enviado.current)return;
-    enviado.current=true;setFin(true);
+    enviado.current=true;setFin(true);retirar(clave);
     const ts=Date.now();
     const items=preguntas.map(p=>({q:p,elegida:resp[p.id]??null}));
     // Los aciertos con ayuda o por azar no certifican dominio. Su letra y contexto se conservan en el intento.
@@ -102,6 +146,7 @@ function Diferido({preguntas,cerrar}:{preguntas:PreguntaVista[];cerrar:()=>void}
   </div>;
   return <div className="stack">
     <div className="row"><b>{i+1} / {preguntas.length}</b><span>{blancas} en blanco</span><button className="btn ghost" onClick={()=>{if(confirm('¿Salir sin corregir este test? Se perderán las respuestas del test en curso.'))cerrar()}}>Salir</button></div>
+    <span className="meta">{sinGuardado?'Sin autoguardado. Evita recargar la página.':'Puedes volver al test en esta misma pestaña mientras permanezca abierta.'}</span>
     <Pregunta q={q} key={q.id} elegida={resp[q.id]} corregida={false} onElegir={l=>setResp({...resp,[q.id]:l})}/>
     <div className="row">
       <button className="btn ghost" onClick={()=>{const r={...resp};delete r[q.id];setResp(r);const s={...conf};delete s[q.id];setConf(s)}}>Dejar en blanco</button>

@@ -1,16 +1,15 @@
 # Estudia TAI
 
-Web personal de repaso para la oposición TAI (Técnico Auxiliar de Informática de la AGE, acceso libre), con 25 temas. El itinerario prioriza los bloques II y III para el supuesto práctico e incluye refuerzos para el test. La planificación distingue entre primera vuelta y estudio completo.
+Preparación del Cuerpo de Técnicos Auxiliares de Informática de la AGE, ingreso libre. Los 34 temas de la [convocatoria de 2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839) están disponibles. Los temas internos 3, 5, 7, 9, 25, 27, 31, 32 y 33 son síntesis de primera vuelta. El itinerario de desarrollo cubre los bloques II y III del supuesto. La parte de test abarca el programa completo.
 
-- **Lecciones** de cada tema con índice lateral.
-- **Tests por tema**: preguntas de exámenes anteriores, variantes cuando las hay y preguntas nuevas de práctica, todas con explicación. Las anuladas y las obsoletas quedan fuera de los tests ordinarios.
-- **Tarjetas** con repetición espaciada (SM-2).
-- **Repaso diario**: tarjetas que vencen hoy y preguntas falladas o dejadas en blanco, también las de los simulacros aunque sean de temas que no estudias. Una pregunta sale del repaso cuando se acierta dos veces con al menos un día de diferencia (20 h).
-- **Simulacros** con exámenes reales de convocatorias anteriores, hoja de respuestas, temporizador, **modo oficial** y **autoguardado** en el navegador. La corrección aplica las bases (−1/3 por error, reservas que sustituyen anuladas) y da aciertos, errores, blancos y puntuación neta directa. La nota sobre 50 es **orientativa**: el 25/50 oficial depende de la puntuación directa mínima que fija la Comisión en cada convocatoria, y solo se muestra un corte o una nota transformada si el examen tiene `criterio` con fuente en su JSON.
-- **Práctica no oficial**: cuatro simulacros con test y supuesto combinado II+III, adaptados al formato de la [convocatoria de 2026](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24839). La convocatoria permite elegir entre un supuesto II+III y uno II+IV; la web entrena el itinerario II+III.
-- **Práctica frente a simulacro**: cada respuesta guarda su modo (`practica` o `simulacro`) y si era la primera vez que se veía la pregunta. Un examen hecho con la solución a la vista cuenta como práctica.
-- **Estado de guardado** en la cabecera: las escrituras se encolan, se conservan en el navegador si falla la red y se reintentan.
-- **Dudas**: lista de claves que marcas como sospechosas para revisarlas.
+## Uso
+
+- **Sesión flexible.** En la portada se puede empezar sin fijar tiempo o indicar los minutos de hoy. Ajusta la estimación de un apartado o el reparto hipotético II/III para explorar su impacto. Las recomendaciones dependen de la exposición, los errores, la retención y el riesgo en ambas partes.
+- **Profesor de voz.** El [procedimiento para el tutor](docs/tutor.md) explica cómo usar las lecciones, el índice por apartado y el banco de preguntas en el proyecto privado. El traspaso entre plataformas es voluntario.
+- **Tests por tema y apartado.** Se puede entrenar con históricas, elegir solo literales cotejadas con plantilla definitiva, practicar preguntas nuevas y variantes o mezclarlas. La corrección puede hacerse al final o pregunta a pregunta. Se distinguen dudas, blancos y ayuda. Los tests con corrección final admiten reanudación en la misma pestaña y descarga de errores. Las retiradas permanecen en el archivo.
+- **Exámenes.** Hay nueve cuestionarios de archivo, cuatro prácticas mixtas y dos controles reservados. Los controles se hacen con test y supuesto combinados, límite de 120 minutos y corrección al final. Las reservas sustituyen a las anuladas en orden cuando corresponde. El descuento habitual es un tercio por error. La interpretación histórica se adapta a la convocatoria y al cupo cuando se conocen los criterios.
+- **Seguimiento.** Repaso, tarjetas con repetición espaciada y dudas siguen disponibles. Una pregunta de examen enlazada y su copia de práctica comparten progreso. Los reintentos de envío llevan identificadores estables. El estado de la cola se muestra en la cabecera.
+- **Límites.** El [plan de mejora](docs/plan-estudio.md) y el [protocolo de medición](docs/medicion.md) explican qué se ha cotejado, qué es una hipótesis y por qué está desactivada la estimación de aprobado.
 
 ## Arquitectura
 
@@ -25,37 +24,30 @@ apps/api      Fastify 5 + better-sqlite3: cuentas personales, progreso, intentos
 apps/web      Vite + React 19 + TypeScript
 content       datos de estudio (JSON + Markdown): temas, lecciones, exámenes, contenido por tema, imágenes
 deploy        Dockerfiles y Caddyfile
-scripts       validar-contenido.mjs
+scripts       validación, sincronización, generación de índices y pruebas de navegador
 ```
 
-El contenido es estático y versionado en el repo; el único estado es tu progreso, en `/data/estudia-tai.db` dentro del volumen `api-data`.
+El contenido es estático y versionado en el repo; el progreso de las cuentas reside en `/data/estudia-tai.db` dentro del volumen `api-data`.
 
 ## Desarrollo
 
 ```bash
-npm install
+npm ci
 npm run dev            # API en :3000 y web en :5173 (contraseña de desarrollo: tai)
 npm run check          # tipos + validación del contenido
 npm test
+npm run build
 node scripts/sincronizar-historicas.mjs   # copia enunciado, opciones y clave de cada examen a sus históricas enlazadas
+npm run indices        # después de editar lecciones, preguntas o temario
 ```
 
 Cada pregunta histórica con `ref` tiene una sola fuente: la pregunta del examen. Si corriges un enunciado, una opción o una clave, hazlo en `content/examenes/*.json` y ejecuta el script de sincronización; `npm run check` falla si una copia diverge o si quedan restos del PDF (pies de página o instrucciones del cuadernillo).
 
-## Cuentas personales e invitaciones
+## Gestión de cuentas
 
-Las cuentas iniciales son `laya92`, `nosa` y `jota`; el propietario puede añadir más desde **Usuarios**. Cada una tiene su propio progreso, tarjetas, intentos, dudas y exportaciones; comparten únicamente el contenido de estudio.
+Cada persona conserva sus propios intentos, preguntas, tarjetas, dudas y exportaciones. Solo se comparte material de estudio. La cuenta administradora gestiona las altas desde Usuarios. Los datos identificativos, credenciales y enlaces privados deben mantenerse fuera del repositorio y de los registros de diagnóstico.
 
-- Al actualizar por primera vez, el progreso y las sesiones anteriores se asignan a `laya92`. Su contraseña sigue siendo la ya provisionada. El hash de `APP_PASSWORD_HASH` se importa internamente una sola vez: reiniciar o cambiar esa variable después no restablece contraseñas existentes.
-- `nosa` y `jota` no pueden entrar hasta elegir una contraseña mediante invitación. No existe registro público ni contraseña inicial compartida.
-- Entra como `laya92`, abre **Usuarios** y genera una invitación para cada persona. Copia el enlace y envíalo únicamente a su destinatario por un canal privado. No publiques enlaces en logs o incidencias.
-- Para añadir otra persona, escribe un nombre nuevo y pulsa **Crear usuario y generar invitación**. Admite 3–32 caracteres (minúsculas, números, guion o guion bajo), empezando por letra o número. Solo `laya92` puede crear cuentas; todas las nuevas son usuarios normales, sin contraseña hasta su activación. Un nombre repetido no cambia la cuenta ni su invitación.
-- Si se pierde la respuesta del alta, se actualiza la lista: si aparece la cuenta pendiente, genera una nueva invitación; si no, reintenta el alta. Si tampoco se puede cargar la lista, recarga la página antes de volver a intentarlo.
-- Cada enlace caduca en 48 horas y se consume una sola vez. Renovar una invitación invalida la anterior. No permite restablecer una cuenta ya activa.
-- El destinatario abre el enlace HTTPS y elige y confirma su contraseña (12–200 caracteres). Después entra con su nombre de usuario y esa contraseña.
-- El secreto del enlace viaja en el fragmento `#`, no en la ruta ni en la consulta HTTP; el navegador lo retira de la dirección y lo envía únicamente en el cuerpo de la activación. La base guarda solo su hash.
-
-Antes de desplegar una actualización con migración, detén el servicio y conserva una copia privada recuperable de la base SQLite y del código anterior. No copies únicamente el fichero principal de una SQLite activa con WAL. No es necesario cambiar `.env`, Node ni el túnel para activar esta funcionalidad. No ejecutes la migración sobre producción como prueba.
+La configuración inicial de la contraseña se importa una vez. Cambiar una variable de entorno y reiniciar el proceso no sustituye una contraseña ya almacenada. Antes de cualquier migración conserva una copia recuperable y coherente de SQLite, incluidos los cambios pendientes del registro WAL. Verifica la restauración en un entorno separado.
 
 ## Despliegue con PM2 y Cloudflare Tunnel (sin Docker ni puertos abiertos)
 
@@ -71,11 +63,11 @@ pm2 start deploy/ecosystem.config.cjs && pm2 save
 En el túnel, añade una regla de entrada antes de la regla final `http_status:404` de `~/.cloudflared/config.yml`:
 
 ```yaml
-  - hostname: tai.prodelaya.dev
+  - hostname: tai.example.org
     service: http://localhost:3002
 ```
 
-Después ejecuta `cloudflared tunnel route dns <tu-túnel> tai.prodelaya.dev` y reinicia el túnel.
+Después ejecuta `cloudflared tunnel route dns <tu-túnel> tai.example.org` y reinicia el túnel.
 
 Si el servidor usa systemd en vez de PM2, usa `deploy/estudia-tai.service` (instrucciones dentro del fichero) en lugar del paso de `pm2`.
 
@@ -101,7 +93,7 @@ docker run --rm -v "$PWD/apps/api:/a" -w /a node:22-slim sh -c "npm i -s tsx && 
 
 Actualizar: `git pull && docker compose up -d --build`. El contenido se monta desde `./content`, así que los cambios de contenido solo necesitan `git pull`.
 
-Copia de seguridad del progreso: botón de exportar (`/api/export`) o `docker compose cp api:/data/estudia-tai.db ./backup.db`.
+Copia de seguridad del progreso: botón de exportar (`/api/export`) o una copia coherente mediante la API de respaldo de SQLite.
 
 ### Si ya tienes otro proxy inverso (Nginx, Traefik…)
 
@@ -109,4 +101,6 @@ Quita el servicio `web` o cambia sus puertos, y replica las tres reglas del `dep
 
 ## Fiabilidad de las claves
 
-Cada pregunta indica de dónde sale su respuesta: plantilla oficial definitiva, oficial provisional o resuelta por Claude (y si es dudosa). Las discrepancias detectadas entre la plantilla oficial y lo que dice la normativa se explican en la propia pregunta.
+Las claves definitivas y provisionales, las resoluciones razonadas, las dudosas y las prácticas se muestran por separado. [Fuentes](content/fuentes.json) conserva las direcciones, huellas documentales y correspondencia por pregunta. Antes de cambiar la clave o vigencia de una pregunta hay que revisar todas las copias y su efecto sobre la práctica. La actualización de índices no valida automáticamente la veracidad jurídica del contenido.
+
+El flujo de GitHub Actions ejecuta las comprobaciones del repositorio y levanta una base de pruebas efímera para recorrer la aplicación compilada en Chrome. Para comprobar un despliegue nuevo, actualizar también el marcador tai-version de apps/web/index.html. Tras un cambio de main se comprueba la portada pública sin iniciar sesión.

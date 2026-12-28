@@ -36,6 +36,10 @@ try {
  await b('Siguiente').click();
  await p.getByRole('radio').nth(1).click();
  await p.getByLabel('Revisar',{exact:true}).check();
+ await p.reload();
+ await b('Reanudar test · 1 de 5').click();
+ assert.equal(await p.getByRole('radio').nth(1).getAttribute('aria-checked'),'true');
+ assert(await p.getByLabel('Revisar',{exact:true}).isChecked());
  await b('Corregir').click();
  await p.getByText(/4 blancos/).waitFor();
  await p.getByText(/Intento guardado/).first().waitFor();
@@ -56,9 +60,14 @@ try {
    await p.getByRole('radio').nth(0).click();
    await b('Siguiente').click();await p.reload();
    await b('Continuar').click();
+   if(id==='Control_1'){
+     await p.locator('.sheet .cells').last().locator('button').first().click();
+     await p.getByRole('radio').nth(1).click();
+   }
    await b('Entregar').last().click();
    await p.getByRole('heading',{name:'Resultado',exact:true}).waitFor();
    await p.getByText('Intento guardado',{exact:false}).first().waitFor();
+   if(id==='Control_1')await p.getByText('Primera medición completa.').first().waitFor();
    console.log(id+' · reanudación, envío y nota OK');
  }
  assert.deepEqual(errores,[]);
