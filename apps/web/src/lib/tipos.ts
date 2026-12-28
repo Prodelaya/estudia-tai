@@ -2,6 +2,7 @@ export type Letra = 'a' | 'b' | 'c' | 'd';
 export type Clave = 'oficial' | 'oficial-provisional' | 'claude' | 'claude-dudosa' | 'practica';
 
 export interface Tema {
+  sintesis?: boolean;
   n: number;
   titulo: string;
   bloque: string;

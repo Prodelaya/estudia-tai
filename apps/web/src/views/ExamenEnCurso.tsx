@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { Contexto, Pregunta } from '../components/Pregunta';
-import { corregirParte, fmt, queCuentan, resumen, valorar } from '../lib/correccion';
+import { evaluarConvocatoria } from '../lib/baremo';
+import { corregirParte, fmt, queCuentan, valorar } from '../lib/correccion';
 import { datos, desdeExamen, explicacionesPorRef } from '../lib/datos';
 import { PESTANA, borrarExamen, claveExamen, esMio, guardarExamen, leerExamen, marcarEntregado, nuevoId, restante, type ConfigExamen, type ExamenGuardado } from '../lib/examenGuardado';
 import type { Resultado as ResultadoEscritura } from '../lib/cola';
@@ -45,7 +46,9 @@ export function ExamenEnCurso() {
 
 function Preparar({ ex, usuario, onEmpezar }: { ex: Examen; usuario: string; onEmpezar: (c: ConfigExamen, inicial?: ExamenGuardado) => void }) {
   const disponibles = Object.keys(ex.partes).filter(p => PARTES_SIMULACRO.includes(p));
-  const [partes, setPartes] = useState(disponibles);
+  const [partes, setPartes] = useState(disponibles.filter(p=>p!=='b4'));
+  const control=ex.id.startsWith('Control_');
+  const {progreso}=useProgreso();
   const [modo, setModo] = useState<ConfigExamen['modo']>('examen');
   const [minutos, setMinutos] = useState(0);
   const [guardado, setGuardado] = useState(() => leerExamen(usuario, ex.id));
@@ -73,11 +76,12 @@ function Preparar({ ex, usuario, onEmpezar }: { ex: Examen; usuario: string; onE
         <h1>{nombreExamen(ex.anio, ex.id)}</h1>
         <p className="lead">{ex.convocatoria}{ex.nota_formato ? `. ${ex.nota_formato}` : ''}</p>
         {ex.fuente && (
-          <p className="meta">
+          <p className="meta ta-fuente">
             Fuente: {[ex.fuente.cuestionario, ex.fuente.plantilla && `plantilla: ${ex.fuente.plantilla}`, ex.fuente.version_plantilla && `versión ${ex.fuente.version_plantilla}`].filter(Boolean).join(' · ')}
           </p>
         )}
       </div>
+      {control&&<p className="note">{progreso.intentos.some(i=>i.examen_id===ex.id)?'Ya has realizado este control. La repetición servirá como práctica.':'Material reservado. Solo el primer intento completo sin ayuda se usa como referencia. Las soluciones son didácticas.'}</p>}
       {guardado && (
         <div className="panel stack" role="status">
           <b>{agotado ? 'Se acabó el tiempo mientras estabas fuera' : 'Tienes este examen a medias'}</b>
@@ -93,13 +97,13 @@ function Preparar({ ex, usuario, onEmpezar }: { ex: Examen; usuario: string; onE
       )}
       {!guardado && oficial && (
         <div className="panel stack">
-          <b>Modo oficial</b>
-          <p className="note" style={{ margin: 0 }}>Test y {supuesto === 'b23' ? 'supuesto de los bloques II y III' : 'supuesto del bloque III'} juntos, {MINUTOS_OFICIALES} minutos (el tiempo de la última convocatoria) y corrección al final. Es el que mide de verdad cómo llegas.</p>
+          <b>{ex.formato==='2027'?'Simulación cronometrada':'Examen cronometrado'}</b>
+          <p className="note" style={{ margin: 0 }}>Test y {supuesto === 'b23' ? 'supuesto de los bloques II y III' : 'supuesto del bloque III'} juntos, {MINUTOS_OFICIALES} minutos (el tiempo de la última convocatoria) y corrección al final.</p>
           {supuesto === 'b3' && <p className="note" style={{ margin: 0 }}>Este supuesto es solo del bloque III, el formato hasta 2026. En la convocatoria de 2026 el supuesto combina los bloques II y III, así que tómalo como práctica de la parte del bloque III.</p>}
-          <div className="row"><button className="btn" onClick={() => onEmpezar({ partes: ['ej1', supuesto!], modo: 'examen', minutos: MINUTOS_OFICIALES, oficial: true })}>Empezar en modo oficial</button></div>
+          <div className="row"><button className="btn" onClick={() => onEmpezar({ partes: ['ej1', supuesto!], modo: 'examen', minutos: MINUTOS_OFICIALES, oficial: true })}>Empezar · 120 min</button></div>
         </div>
       )}
-      {!guardado && (
+      {!guardado && !control && (
         <div className="panel stack">
           <b>{oficial ? 'O a tu manera' : 'Configuración'}</b>
           {!oficial && ex.formato === 'antiguo' && <p className="note" style={{ margin: 0 }}>Formato antiguo: su estructura y su tiempo no son los de la convocatoria actual, así que no hay modo oficial. Pon el tiempo que quieras.</p>}
@@ -107,7 +111,7 @@ function Preparar({ ex, usuario, onEmpezar }: { ex: Examen; usuario: string; onE
             const qs = ex.partes[p].preguntas;
             return (
               <label key={p} className="chk">
-                <input type="checkbox" checked={partes.includes(p)} onChange={e => setPartes(e.target.checked ? [...partes, p] : partes.filter(x => x !== p))} />
+                <input type="checkbox" checked={partes.includes(p)} onChange={e => setPartes(e.target.checked ? [...partes.filter(x=>p==='ej1'||x==='ej1'),p] : partes.filter(x => x !== p))} />
                 {ex.partes[p].titulo ?? NOMBRE_PARTE[p]} <span className="meta">({qs.filter(q => !q.reserva).length} + {qs.filter(q => q.reserva).length} reserva)</span>
               </label>
             );
@@ -131,7 +135,7 @@ function Preparar({ ex, usuario, onEmpezar }: { ex: Examen; usuario: string; onE
 }
 
 function Hoja({ ex, expl, usuario, config, inicial }: { ex: Examen; expl: Map<string, string>; usuario: string; config: ConfigExamen; inicial?: ExamenGuardado }) {
-  const { responder, registrar, guardarIntento } = useProgreso();
+  const { responder, registrar, guardarIntento, progreso, porPregunta } = useProgreso();
   const items: Item[] = useMemo(() => config.partes.flatMap(p => ex.partes[p].preguntas.map(q => ({
     ...desdeExamen(q, ex, p), parte: p, n: q.n, reserva: q.reserva,
     explicacion: [expl.get(q.id), q.nota_clave].filter(Boolean).join('\n\n') || undefined,
@@ -150,6 +154,18 @@ function Hoja({ ex, expl, usuario, config, inicial }: { ex: Examen; expl: Map<st
   const clienteId = useRef(inicial?.cliente_id ?? nuevoId());
   const modoGuardado = useRef<'nuevo' | 'tomar' | 'seguir'>(inicial ? 'tomar' : 'nuevo');
   const entregado = useRef(false);
+  const control=ex.id.startsWith('Control_');
+  const nuevoControl=useRef(control&&config.oficial===true&&config.minutos===120&&
+    !progreso.intentos.some(a=>a.examen_id===ex.id)&&!items.some(q=>porPregunta.has(q.id)));
+  useEffect(()=>{
+    if(!control)return;
+    const k='tai:control:'+usuario+':'+ex.id;
+    try{
+      const antes=localStorage.getItem(k);
+      if(antes && antes!==clienteId.current)nuevoControl.current=false;
+      if(!antes)localStorage.setItem(k,clienteId.current);
+    }catch{nuevoControl.current=false;}
+  },[usuario,ex.id,control]);
   const fin = config.minutos ? inicio.current + config.minutos * 6e4 : 0;
   const [ahora, setAhora] = useState(Date.now());
   const practica = config.modo === 'practica';
@@ -184,7 +200,7 @@ function Hoja({ ex, expl, usuario, config, inicial }: { ex: Examen; expl: Map<st
     entregado.current = true;
     // Si se acabó el tiempo con la pestaña cerrada, la entrega cuenta en la hora de fin, no al volver.
     const hora = fin ? Math.min(Date.now(), fin) : Date.now();
-    const n = Object.fromEntries(config.partes.map(p => [p, corregirParte(ex.partes[p], resp)]));
+    const n = Object.fromEntries(config.partes.map(p => [p, { ...corregirParte(ex.partes[p], resp), version:'2026.12-v2', inedito:nuevoControl.current }]));
     setNotas(n);
     marcarEntregado(usuario, ex.id, clienteId.current);
     // En simulacro se registran también los blancos de las preguntas que puntúan, para que vuelvan en el repaso.
@@ -276,18 +292,20 @@ function Resultado({ ex, items, resp, notas, practica, cuentan, guardado }: {
   ex: Examen; items: Item[]; resp: Record<string, Letra>; notas: Record<string, NotaParte>; practica: boolean; cuentan: Set<string>; guardado: ResultadoEscritura | 'guardando';
 }) {
   const [revision, setRevision] = useState<'falladas' | 'todas' | null>(null);
+  const [cupo,setCupo]=useState(false);
   const lista = items.filter(q => revision === 'todas' || (q.ok && !q.anulada && resp[q.id] !== q.ok && (resp[q.id] || cuentan.has(q.id))));
   const nombre = (p: string) => ex.partes[p].titulo ?? NOMBRE_PARTE[p] ?? p;
   const criterios = Object.fromEntries(Object.keys(notas).map(p => [p, ex.partes[p].criterio]));
-  const hayCorte = Object.values(criterios).some(c => c?.oficial);
+
   return (
     <div className="stack">
       <div>
         <span className="eyebrow">{nombreExamen(ex.anio, ex.id)}{practica ? ' · práctica' : ''}</span>
         <h1>Resultado</h1>
+        {!practica&&/^LI_(201[567]|2025)/.test(ex.id)&&<label className="chk"><input type="checkbox" checked={cupo} onChange={e=>setCupo(e.target.checked)}/> Aplicar cupo de reserva de esta convocatoria</label>}
         {practica
           ? <p className="lead">Era práctica (con la solución a la vista), así que no cuenta como simulacro. Estos números sirven para ver dónde fallas, no para estimar la nota.</p>
-          : resumen(notas, criterios, nombre, ex.formato === 'antiguo').map((l, k) => <p key={k} className={k ? 'note' : 'lead'}>{l}</p>)}
+          : evaluarConvocatoria(ex.id, notas, cupo).map((l, k) => <p key={k} className={k ? 'note' : 'lead'}>{l}</p>)}
         <p className="meta">
           {guardado === 'guardando' ? 'Guardando el intento…'
             : guardado === 'ok' ? 'Intento guardado.'
@@ -297,7 +315,7 @@ function Resultado({ ex, items, resp, notas, practica, cuentan, guardado }: {
       </div>
       <div className="panel" style={{ overflowX: 'auto' }}>
         <table className="res">
-          <thead><tr><th>Parte</th><th>Aciertos</th><th>Errores</th><th>En blanco</th><th>Neta</th>{!practica && <th>Nota orientativa /50</th>}</tr></thead>
+          <thead><tr><th>Parte</th><th>Aciertos</th><th>Errores</th><th>En blanco</th><th>Neta</th></tr></thead>
           <tbody>
             {Object.entries(notas).map(([p, n]) => {
               const v = valorar(n, criterios[p]);
@@ -305,19 +323,11 @@ function Resultado({ ex, items, resp, notas, practica, cuentan, guardado }: {
                 <tr key={p}>
                   <td>{nombre(p)}</td><td>{n.a}</td><td>{n.e}</td><td>{n.b}</td>
                   <td><b>{fmt(v.neta)}</b> <span className="meta">de {v.total}</span></td>
-                  {!practica && <td>{v.corte?.transformada !== undefined
-                    ? <><b>{fmt(v.corte.transformada)}</b> <span className="chip ok">oficial</span></>
-                    : v.corte?.oficial && v.corte.margen < 0
-                      ? <><span className="chip ko">bajo el corte</span> <span className="meta">{fmt(n.nota)} lineal</span></>
-                      : <>{fmt(n.nota)} <span className="chip">orientativa</span></>}</td>}
                 </tr>
               );
             })}
           </tbody>
         </table>
-        {!practica && !hayCorte && (
-          <p className="note">La nota oficial no sale de esta cuenta: la Comisión fija cada año una puntuación directa mínima y la transforma en 25 sobre 50. La columna orientativa solo reparte 50 puntos de forma lineal.</p>
-        )}
       </div>
       <div className="row">
         <button className="btn" onClick={() => setRevision('falladas')}>Revisar falladas y en blanco</button>
