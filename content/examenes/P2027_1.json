@@ -4,7 +4,7 @@
  "convocatoria": "Práctica con el formato de la convocatoria de 2026 · no es un examen oficial",
  "fuente_clave": "claude",
  "formato": "2027",
- "nota_formato": "Simulacro de práctica. Test: 80 + 5 preguntas reales de exámenes anteriores, repartidas según el peso estimado de cada tema con el programa de 2026 (las del tema 34, nuevo, son de Claude). Supuesto: caso nuevo escrito por Claude con preguntas de los bloques II y III; el BOE no fija el reparto entre bloques.",
+ "nota_formato": "Práctica mixta con preguntas reutilizadas y ejercicios propios. El reparto II + III es una hipótesis didáctica.",
  "partes": {
   "ej1": {
    "titulo": "Primera parte (test)",
@@ -45,7 +45,7 @@
      "anulada": false,
      "tema": 1,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-01",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 1.*\n\n**b)** La propiedad privada y la herencia están en el art. 33, en la **Sección 2.ª** del Capítulo II (arts. 30 a 38). Sindicarse (art. 28.1), la producción y creación literaria, artística, científica y técnica (art. 20.1.b) y elegir residencia (art. 19) están en la Sección 1.ª (arts. 15 a 29)."
     },
@@ -102,7 +102,7 @@
      "anulada": false,
      "tema": 3,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-I-II-07",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 7.*"
     },
@@ -178,7 +178,7 @@
      "anulada": false,
      "tema": 5,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-I-II-09",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 9.*"
     },
@@ -235,7 +235,7 @@
      "anulada": false,
      "tema": 7,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-15",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 15.*"
     },
@@ -254,7 +254,7 @@
      "anulada": false,
      "tema": 8,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-10",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 10.*"
     },
@@ -292,7 +292,7 @@
      "anulada": false,
      "tema": 8,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-16",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 16.*"
     },
@@ -311,7 +311,7 @@
      "anulada": false,
      "tema": 9,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-18",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 18.*"
     },
@@ -330,7 +330,7 @@
      "anulada": false,
      "tema": 10,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-I-II-24",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 24.*\n\nEl orden de los prefijos es kilo, mega, giga, tera, **peta, exa, zetta, yotta** (b). Cada paso multiplica por 1.000 (o por 1.024 en binario).\n\n- a) Pone yotta antes que zetta.\n- c) Pone exa antes que peta.\n- d) Coloca el petabyte, el menor, al final."
     },
@@ -368,7 +368,7 @@
      "anulada": false,
      "tema": 11,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-I-II-30",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 30.*\n\n**USB 3.1 Gen 2** (hoy USB 3.2 Gen 2, «USB 10Gbps») da **10 Gbit/s** (c). 480 Mbit/s es USB 2.0; 480 Gbps no existe; 100 Mbps no corresponde a ninguna versión USB."
     },
@@ -387,7 +387,7 @@
      "anulada": false,
      "tema": 11,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-I-II-27",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 27.*\n\nLos **escáneres de tambor** (d) montan el original en un cilindro giratorio y usan fotomultiplicadores (PMT). Dan la **máxima resolución óptica** y rango dinámico, por eso se usan en preimpresión, diseño gráfico y arte. Los de cama plana y de mano dan menos calidad; «de impacto» es un tipo de impresora, no de escáner."
     },
@@ -463,7 +463,7 @@
      "anulada": false,
      "tema": 12,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-I-II-34",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 34.*\n\n**Radix sort** (por residuos) reparte los registros en **urnas** o cubetas, una por valor de dígito (10 en base 10), y los recoge en orden en cada pasada, dígito a dígito.\n\nFusión (mergesort), burbuja y quicksort ordenan por comparaciones."
     },
@@ -482,7 +482,7 @@
      "anulada": false,
      "tema": 13,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-I-II-41",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 41.*\n\n**b)** La **paginación** produce **fragmentación interna**: las páginas son de tamaño fijo y la última página de un proceso suele quedar a medio llenar. No hay fragmentación externa porque cualquier marco libre sirve.\n\n- a) No es un efecto propio de la paginación.\n- c) La fragmentación externa es típica de la **segmentación** y de las particiones variables.\n- d) La paginación no produce las dos."
     },
@@ -558,7 +558,7 @@
      "anulada": false,
      "tema": 14,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-30",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 30.*\n\n**c)** (clave oficial provisional). **OQL** (*Object Query Language*, estándar ODMG) es un **lenguaje de consulta** declarativo con sintaxis parecida a SQL (`SELECT ... FROM ... WHERE`). La definición de esquemas corresponde a **ODL**, y las actualizaciones se hacen con métodos del lenguaje anfitrión, no con OQL."
     },
@@ -691,7 +691,7 @@
      "anulada": false,
      "tema": 16,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-III-37",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 87.*\n\n`gotoxy` (posicionar el cursor) está en **`conio.h`**, cabecera **no estándar** de los compiladores Borland para MS-DOS (junto a `getch` y `clrscr`). `stdio.h` es E/S, `stdlib.h` memoria y utilidades, `ctype.h` clasificación de caracteres."
     },
@@ -786,7 +786,7 @@
      "anulada": false,
      "tema": 17,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-37",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 37.*\n\nd) Correcta: **SELECT es DML** (si no aparece DQL). a) Falsa: es *Data Manipulation Language*. b) Crear bases de datos es DDL. c) TRUNCATE es DDL."
     },
@@ -843,7 +843,7 @@
      "anulada": false,
      "tema": 18,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-III-28",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 78.*\n\nEs falsa la que dice que **todo lenguaje OO debe** ofrecer herencia múltiple: Java y C# solo tienen herencia simple de clases.\n\nLas demás son ciertas: la subclase hereda atributos y métodos, puede añadir otros y modificar (sobrescribir) los heredados, y la herencia múltiple existe (C++, Python) aunque no todos la ofrecen."
     },
@@ -976,7 +976,7 @@
      "anulada": false,
      "tema": 21,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-49",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 49.*\n\n**b)** `onmouseover` salta cuando el puntero entra sobre el elemento. **a)** `onclick` es un clic; **c)** `onmousedown`, pulsar el botón; **d)** `onmouseout`, salir del elemento."
     },
@@ -1128,7 +1128,7 @@
      "anulada": false,
      "tema": 24,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-I-II-48",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 48.*\n\n**a)** `pwd` (*print working directory*) muestra el **directorio de trabajo actual**. Cambiar la contraseña es `passwd` (b), las últimas líneas de un fichero se ven con `tail` (c) y las variables de entorno con `env` o `printenv` (d)."
     },
@@ -1147,7 +1147,7 @@
      "anulada": false,
      "tema": 25,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-I-II-28",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 28.*"
     },
@@ -1261,7 +1261,7 @@
      "anulada": false,
      "tema": 28,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-67",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 67.*\n\n**c) LUCIA:** herramienta de *ticketing* para la **gestión de ciberincidentes** en las entidades del ámbito del ENS, que mejora la coordinación con el CCN-CERT.\n\n- a) ATENEA: plataforma de **retos** de seguridad (CTF).\n- b) MÓNICA: gestión de **eventos** e información de seguridad (SIEM).\n- d) INÉS: **informe nacional del estado de seguridad** de las entidades del ENS."
     },
@@ -1456,23 +1456,22 @@
      "nota_clave": "*Pregunta real: Mayo 2026, n.º 76.*"
     },
     {
-     "id": "P2027_1-ej1-77",
+     "id": "P2027_1-ej1-77-v2",
      "n": 77,
      "reserva": false,
-     "q": "En la Ley Orgánica 15/1999 de Protección de Datos de carácter personal, señale cuál de las siguientes infracciones de la ley esta considerada como muy grave:",
+     "q": "En el perímetro de una sede, ¿qué solución filtra peticiones web atendiendo al contenido HTTP?",
      "op": {
-      "a": "El impedimento o la obstaculización del ejercicio de los derechos de acceso y oposición y la negativa a facilitar la información que sea solicitada.",
-      "b": "Mantener los ficheros, locales, programas o equipos que contengan datos de carácter personal sin las debidas condiciones de seguridad que por vía reglamentaria se determinen.",
-      "c": "La obstrucción al ejercicio de la función inspectora.",
-      "d": "La comunicación o cesión de los datos de carácter personal, fuera de los casos en que estén permitidas."
+      "a": "Un repetidor",
+      "b": "Un WAF",
+      "c": "Un concentrador",
+      "d": "Un servidor NTP"
      },
-     "ok": "d",
+     "ok": "b",
      "anulada": false,
      "tema": 32,
      "obsoleta": false,
-     "clave": "oficial",
-     "de": "LI2008-ej1-I-II-16",
-     "nota_clave": "*Pregunta real: OEP 2008, n.º 16.*"
+     "clave": "practica",
+     "nota_clave": "Un firewall de aplicaciones web conoce la semántica de las solicitudes HTTP."
     },
     {
      "id": "P2027_1-ej1-78",
@@ -1508,7 +1507,7 @@
      "anulada": false,
      "tema": 33,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-57",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 57.*"
     },
@@ -1565,7 +1564,7 @@
      "anulada": false,
      "tema": 21,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-III-46",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 96.*\n\n**a)** `materia*` significa **cero o más**, así que un libro puede no tener materia. `titulo` (sin símbolo) es obligatorio una vez, `autor+` una o más veces y `precio?` cero o una."
     },
@@ -1608,23 +1607,22 @@
      "nota_clave": "*Pregunta real: OEP 2007, n.º 80.*\n\n**c)** **Integridad**: garantía de que la información y sus métodos de proceso son **exactos y completos** y de que no se ha modificado indebidamente.\n\n- a) Es la **confidencialidad**.\n- b) Es la **disponibilidad**.\n- d) Es la **autenticidad** (identificación inequívoca del emisor)."
     },
     {
-     "id": "P2027_1-ej1-85",
+     "id": "P2027_1-ej1-85-v2",
      "n": 5,
      "reserva": true,
-     "q": "Según la nueva especificación de la interface USB, denominada USB-PD (Power Delivery), la potencia MÁXIMA que es capaz de alcanzar es:",
+     "q": "¿Qué representa la sigla AEC en un equipo de videoconferencia?",
      "op": {
-      "a": "18W",
-      "b": "36W",
-      "c": "60W",
-      "d": "100W"
+      "a": "Cancelación de eco acústico",
+      "b": "Corrección del color",
+      "c": "Compensación de exposición",
+      "d": "Control de velocidad de red"
      },
-     "ok": "d",
+     "ok": "a",
      "anulada": false,
      "tema": 11,
      "obsoleta": false,
-     "clave": "oficial",
-     "de": "LI2017-ej1-ej1-24",
-     "nota_clave": "*Pregunta real: OEP 2017, n.º 24.*\n\nClave oficial d) **100 W** (20 V × 5 A), el máximo de USB PD 2.0/3.0 en 2017. **Desactualizada**: USB PD 3.1 (mayo de 2021) añadió el modo EPR, con hasta **48 V × 5 A = 240 W** y cable EPR. Si sale hoy sin citar versión, la respuesta es 240 W. 18, 36 y 60 W son perfiles intermedios (60 W = 20 V × 3 A, el máximo sin cable e-marker)."
+     "clave": "practica",
+     "nota_clave": "La referencia del altavoz permite reducir el eco en el micrófono."
     }
    ]
   },

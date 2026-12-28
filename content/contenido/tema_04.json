@@ -292,7 +292,7 @@
     "d": "En los Registros de Personal correspondientes."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**D** · En los Registros de Personal correspondientes.\n\nArt. 18 de la Ley 53/1984. También se registra la compatibilidad pública. Para el segundo puesto público es requisito para acreditar haberes.",
@@ -347,7 +347,7 @@
     "d": "La motivación de la solicitud."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**A** · Una dirección de contacto, preferentemente electrónica, a efectos de comunicaciones.\n\nLa solicitud va al titular del órgano o entidad que posee la información. El contacto es preferentemente electrónico. Motivar es opcional.",

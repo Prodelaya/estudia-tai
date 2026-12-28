@@ -77,7 +77,7 @@
     "d": "Round Robin."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** **Round Robin** da a cada proceso un **quantum** (rodaja de tiempo). Si no termina, vuelve al final de la cola circular. Es expropiativo y no produce inanición.\n\n- a) FCFS atiende por orden de llegada, sin quantum ni expropiación.\n- b) SJF elige el trabajo más corto.\n- c) Por prioridades elige el de mayor prioridad; puede combinarse con quantum, pero no se define por él.",
@@ -105,7 +105,7 @@
     "d": "Los ficheros binarios ejecutables esenciales del sistema."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** **/etc** guarda los ficheros de **configuración** del sistema (passwd, fstab, hosts, ssh/...).\n\n- a) y c) Los ficheros y directorios de los usuarios están en **/home**.\n- d) Los binarios esenciales están en **/bin** (y /sbin los de administración).",
@@ -133,7 +133,7 @@
     "d": "HAL de Wi-Fi."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** Según la documentación de AOSP, el framework de Wi-Fi tiene **tres HAL**: **Vendor HAL** (paquete android.hardware.wifi), **Supplicant HAL** (wpa_supplicant) y **Hostapd HAL** (punto de acceso o *hotspot*).\n\n- a) y b) \"HAL de Supervisor\" y \"HAL de Comunicación\" no existen.\n- d) \"HAL de Wi-Fi\" es ambiguo: el Vendor HAL se implementa en el paquete android.hardware.wifi y a veces se le llama así. Por eso la opción inequívoca es Hostapd.\n\nLa lección no entra en este detalle; basta saber que la **HAL** (capa de abstracción de hardware) separa el framework del hardware, y desde Android 8 (Project Treble) va aparte.",
@@ -161,7 +161,7 @@
     "d": "Bloque de control de proceso."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** El **PCB** (Process Control Block, bloque de control de proceso) guarda todo lo que el SO sabe de un proceso: PID, estado, contador de programa, registros, información de memoria, ficheros abiertos, prioridad y contabilidad.\n\n- a) La tabla de páginas traduce páginas lógicas a marcos físicos.\n- b) El vector de interrupciones apunta a las rutinas que atienden cada interrupción.\n- c) El descriptor de segmento describe un segmento de memoria (base, límite, permisos).",
@@ -190,7 +190,7 @@
     "d": ".dxk"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** Dalvik ejecuta bytecode en formato **.dex** (Dalvik Executable). Al compilar, las clases Java/Kotlin se convierten en uno o varios classes.dex que viajan dentro del APK. ART sigue usando .dex como entrada.\n\n- b) **.apk** es el paquete de la aplicación (un ZIP con los .dex, recursos y manifiesto), no el ejecutable Dalvik.\n- c) y d) .dvk y .dxk no existen.",
@@ -949,7 +949,7 @@
     "d": "Ext2"
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** **Ext2** es el sistema de ficheros clásico de **Linux** (después ext3 con journaling y ext4 con extents).\n\n- a) NTFS nació con Windows NT 3.1 (1993).\n- b) FAT16 viene de MS-DOS y se usó en Windows.\n- c) FAT32 apareció con Windows 95 OSR2.",
@@ -976,7 +976,7 @@
     "d": "prioriza el proceso más corto."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** Round Robin usa un **quantum** o *time-slice*: cada proceso ejecuta como máximo ese tiempo y vuelve al final de la cola circular.\n\n- a) Falsa: RR no provoca aplazamiento indefinido (inanición); todos tienen turno.\n- c) Priorizar el menor tiempo restante es **SRTF**.\n- d) Priorizar el proceso más corto es **SJF**.",
@@ -1003,7 +1003,7 @@
     "d": "GRUB 2 ha reemplazado a lo que se conocía hasta entonces como GRUB, pasando ésta a denominarse GRUB Legacy."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** **GRUB 2** sustituyó al GRUB original, que pasó a llamarse **GRUB Legacy**. Es el gestor de arranque estándar actual.\n\n- a) Falsa: LILO es básico, pero no es cierto que no tenga control de errores.\n- b) Falsa: **LILO es anterior** a GRUB.\n- c) Falsa: ambos pueden instalarse en el MBR.",
@@ -1030,7 +1030,7 @@
     "d": "Permisos de acceso."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** El **nombre del fichero NO está en el inodo**: está en la **entrada de directorio**, que asocia nombre y número de inodo. Por eso un fichero puede tener varios nombres (enlaces duros).\n\n- a) El propietario (UID) sí está en el inodo.\n- c) El tipo de fichero sí está.\n- d) Los permisos sí están.",
@@ -1057,7 +1057,7 @@
     "d": "AVM (Android Virtual Machine)."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** **ART** (Android Runtime), con compilación AOT, sustituyó a Dalvik. Matiz: en Android **4.4 KitKat** ART solo era **opcional** (Dalvik seguía por defecto); es el runtime por defecto desde **5.0 Lollipop**. Aun así, ART es la única respuesta defendible de la lista.\n\n- a) La JVM de escritorio no se usa en Android.\n- b) Dalvik era el runtime anterior (hasta 4.4).\n- d) \"AVM\" no existe.",
@@ -1084,7 +1084,7 @@
     "d": "Fragmentación interna y externa a la vez."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** La **paginación** produce **fragmentación interna**: las páginas son de tamaño fijo y la última página de un proceso suele quedar a medio llenar. No hay fragmentación externa porque cualquier marco libre sirve.\n\n- a) No es un efecto propio de la paginación.\n- c) La fragmentación externa es típica de la **segmentación** y de las particiones variables.\n- d) La paginación no produce las dos.",
@@ -1111,7 +1111,7 @@
     "d": "Se aumenta la longitud del quantum actual en un valor fijo T cada vez que llega un nuevo proceso."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** **Selfish Round Robin** usa **dos colas**: una de procesos nuevos y otra de aceptados. La prioridad de los nuevos crece más deprisa que la de los aceptados; cuando un nuevo la iguala, pasa a la cola RR.\n\n- b) 32 colas de prioridad (0 a 31) describe el planificador de **Windows**.\n- c) y d) Describen variantes de quantum dinámico, no SRR.",
@@ -1138,7 +1138,7 @@
     "d": "Swift"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** En 2015 el lenguaje oficial para apps nativas de Android era **Java**. Hoy Google recomienda **Kotlin** (*Kotlin first* desde 2019), aunque Java sigue soportado.\n\n- a) C++ se usa con el NDK para partes nativas, no como lenguaje principal.\n- c) Objective-C es el lenguaje histórico de iOS y macOS.\n- d) Swift es el lenguaje actual de Apple (2014).",

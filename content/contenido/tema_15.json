@@ -104,7 +104,7 @@
     "d": "Las bases de datos relacionales utilizan un método simple de clave-valor para almacenar datos."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** Es INCORRECTA: el almacenamiento **clave-valor** es propio de bases de datos NoSQL (Redis, DynamoDB), no de las relacionales, que organizan los datos en tablas (relaciones) con filas y columnas.\n\na), b) y c) son definiciones correctas de clave primaria, dominio y superclave.",
@@ -132,7 +132,7 @@
     "d": "Una asociación que se establece entre tipos de entidad."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** Un **atributo** es una propiedad o característica asociada a un conjunto de entidades (o a una relación).\n\n- a) Un objeto real o abstracto distinguible es una **entidad**.\n- b) y d) Una conexión o asociación entre entidades es una **relación** (interrelación).",
@@ -160,7 +160,7 @@
     "d": "En una asociación se relacionan dos tipos de entidades independientes que pertenecen al mismo dominio y que coyunturalmente no se asocian."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** La **agregación** construye un nuevo tipo de entidad como composición de otros y de su relación, para manejarlo en un nivel de abstracción mayor.\n\n- a) Invertida: la generalización abstrae un **supertipo** (nivel superior) a partir de varios subtipos.\n- b) Invertida: en la especialización un supertipo se descompone en subtipos, que heredan sus atributos.\n- d) La asociación relaciona entidades de dominios **independientes** que **coyunturalmente sí** se asocian.",
@@ -188,7 +188,7 @@
     "d": "Clave compuesta."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** Una **clave foránea** (ajena, externa) es la columna o grupo de columnas cuyos valores deben coincidir con la clave primaria (o una candidata) de otra tabla.\n\n\"Clave primaria externa\" y \"clave referencia\" no son términos del modelo. Una **clave compuesta** es la formada por varios atributos, sea primaria o no.",
@@ -207,7 +207,7 @@
    "de": null,
    "texto": "literal",
    "q": "¿Qué tipo de correspondencia hay entre las tablas “SolicitudBeca” y “FicheroAdjunto”?",
-   "ctx": "En el esquema de tablas del supuesto, FicheroAdjunto tiene una clave ajena que referencia a SolicitudBeca.",
+   "ctx": "El organismo en el que usted presta servicios es el órgano competente para la concesión de unas becas para personas opositoras y,\npor tanto, ha surgido la necesidad de desarrollar un sistema de información que cubra todas las fases que se producen en la concesión\nde las becas.\nA continuación, se expone parte del modelo de datos del sistema, donde los atributos señalados en negrita son claves primarias y los\nseñalados en cursiva, claves foráneas:\nEl sistema, en su parte frontend, permitirá la firma y presentación de solicitudes, subsanaciones y alegaciones por parte de los\ninteresados una vez se autentiquen. También permitirá la descarga de los distintos listados que se publiquen por parte de los empleados\npúblicos del organismo que tramita estas becas.\nPor otra parte, el backend dará el servicio necesario al frontend y, además, permitirá a los empleados públicos del organismo, desde\nuna aplicación de gestión, visualizar la información y documentación de las solicitudes, subsanaciones y alegaciones presentadas, así\ncomo la publicación de los listados mencionados anteriormente.\nPara el desarrollo del frontend se utilizará un framework de desarrollo web con JavaScript, HTML5 y CSS3, mientras que el backend\npodrá desarrollarse con .NET o Java, dependiendo de la experiencia y conocimientos de los desarrolladores del organismo.\nTambién se ha decidido usar GitHub (plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de\nversiones Git) para poder compartir el trabajo entre los desarrolladores en la cual se puede almacenar, compartir y trabajar de forma\nconjunta en el código. De esta forma se permite seguir y administrar los cambios en el código a lo largo del tiempo.\nAdicionalmente, se utilizará un gestor documental para la gestión de la documentación aportada en cada uno de los trámites por los\ninteresados, así como los respectivos servicios del Catálogo de Servicios de Administración Digital que puedan reutilizarse.\n\n[[img:OEP2024_A_supuesto_I_p08.png]]\nInteresado, CuerpoBecado y Estado se relacionan individualmente con SolicitudBeca. Cada una de esas tres entidades tiene una barra de unidad y el extremo SolicitudBeca lleva un círculo y pata de cuervo. FicheroAdjunto tiene clave primaria IdFicheroAdjunto y clave externa IdSolicitudBeca. En la unión de ambas tablas hay una barra de unidad junto a SolicitudBeca y un círculo y pata de cuervo junto a FicheroAdjunto. Las claves primarias son bigint. Codigo y Denominacion de CuerpoBecado son varchar(10) y varchar(100). En el lado de SolicitudBeca constan las claves externas IdInteresado, IdCuerpoBecado e IdEstado y el entero AñoConvocatoria. DocumentoIdentidad de Interesado es varchar(9).\n",
    "op": {
     "a": "Un registro de SolicitudBeca puede tener N registros de FicheroAdjunto.",
     "b": "Un registro de SolicitudBeca puede tener como máximo un registro de FicheroAdjunto.",
@@ -234,7 +234,7 @@
    "de": null,
    "texto": "literal",
    "q": "Según “Técnicas y Practicas” de Métrica v3, si se quisiera optimizar el modelo físico de datos para reducir o simplificar el número de accesos a la base de datos, ¿cuál de las siguientes acciones se aplicaría?",
-   "ctx": null,
+   "ctx": "El organismo en el que usted presta servicios es el órgano competente para la concesión de unas becas para personas opositoras y,\npor tanto, ha surgido la necesidad de desarrollar un sistema de información que cubra todas las fases que se producen en la concesión\nde las becas.\nA continuación, se expone parte del modelo de datos del sistema, donde los atributos señalados en negrita son claves primarias y los\nseñalados en cursiva, claves foráneas:\nEl sistema, en su parte frontend, permitirá la firma y presentación de solicitudes, subsanaciones y alegaciones por parte de los\ninteresados una vez se autentiquen. También permitirá la descarga de los distintos listados que se publiquen por parte de los empleados\npúblicos del organismo que tramita estas becas.\nPor otra parte, el backend dará el servicio necesario al frontend y, además, permitirá a los empleados públicos del organismo, desde\nuna aplicación de gestión, visualizar la información y documentación de las solicitudes, subsanaciones y alegaciones presentadas, así\ncomo la publicación de los listados mencionados anteriormente.\nPara el desarrollo del frontend se utilizará un framework de desarrollo web con JavaScript, HTML5 y CSS3, mientras que el backend\npodrá desarrollarse con .NET o Java, dependiendo de la experiencia y conocimientos de los desarrolladores del organismo.\nTambién se ha decidido usar GitHub (plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de\nversiones Git) para poder compartir el trabajo entre los desarrolladores en la cual se puede almacenar, compartir y trabajar de forma\nconjunta en el código. De esta forma se permite seguir y administrar los cambios en el código a lo largo del tiempo.\nAdicionalmente, se utilizará un gestor documental para la gestión de la documentación aportada en cada uno de los trámites por los\ninteresados, así como los respectivos servicios del Catálogo de Servicios de Administración Digital que puedan reutilizarse.\n\n[[img:OEP2024_A_supuesto_I_p08.png]]\nInteresado, CuerpoBecado y Estado se relacionan individualmente con SolicitudBeca. Cada una de esas tres entidades tiene una barra de unidad y el extremo SolicitudBeca lleva un círculo y pata de cuervo. FicheroAdjunto tiene clave primaria IdFicheroAdjunto y clave externa IdSolicitudBeca. En la unión de ambas tablas hay una barra de unidad junto a SolicitudBeca y un círculo y pata de cuervo junto a FicheroAdjunto. Las claves primarias son bigint. Codigo y Denominacion de CuerpoBecado son varchar(10) y varchar(100). En el lado de SolicitudBeca constan las claves externas IdInteresado, IdCuerpoBecado e IdEstado y el entero AñoConvocatoria. DocumentoIdentidad de Interesado es varchar(9).\n",
    "op": {
     "a": "Combinar entidades si los accesos son frecuentes en transacciones distintas.",
     "b": "Eliminar entidades.",
@@ -558,7 +558,7 @@
    "de": null,
    "texto": "literal",
    "q": "Según el modelo E/R anterior, en el nuevo sistema un Trabajador:",
-   "ctx": "Diagrama E/R del supuesto: Trabajador participa en «Relación 1» (1:N) con UbicacionCentral y en «Relación 2» (1:1) con UbicacionExterior; un arco de exclusividad une ambas relaciones en el lado de Trabajador. UbicacionCentral y UbicacionExterior son subtipos de Ubicacion (Telefono, Direccion).",
+   "ctx": "El nuevo Organismo al que pertenece, está revisando una aplicación desarrollada hace varios años para introducir nuevas funcionalidades. Como técnico de informática se le solicitará que ayude en la valoración de los esfuerzos para la inclusión de estas nuevas funcionalidades. Se mostrarán a continuación partes de esta aplicación antigua para que analice la funcionalidad de la misma.\n- El sistema antiguo usaba la versión 6 de Java, pero el nuevo sistema se desarrollará con la versión Java 8.\n- Hay partes de la aplicación desarrolladas en otros lenguajes diferentes a Java como puede ser: PHP, C++, C#, etc.\n- La aplicación antigua dispone de una parte web, el nuevo sistema dispondrá también de una aplicación para dispositivos móviles.\nSe recuperan unos diagramas de la base de datos relacional antigua, las claves primarias están en negrita:\n[[img:OEP2017_b3_modelo.png]]\nPREGUNTAS 12-12: Borrador del modelo entidad/relación extendido del nuevo sistema:\n[[img:OEP2017_b3_er.png]]",
    "op": {
     "a": "Puede tener un puesto de trabajo en una ubicación central y otro en una ubicación en el exterior.",
     "b": "Tendrá un puesto de trabajo en el exterior y al menos otro en la ubicación central.",
@@ -802,7 +802,7 @@
    "de": null,
    "texto": "literal",
    "q": "Un atributo compuesto en el modelo entidad-relación, en el modelo relacional se transforma en:",
-   "ctx": null,
+   "ctx": "Usted trabaja como analista programador en un Museo de Ciencia vinculado a un organismo público y le asignan la construcción de un sistema de información para gestionar las reservas que hacen los grupos escolares en determinadas actividades que se organizan en el Museo. La arquitectura de la aplicación será un modelo en tres capas siguiendo el patrón MVC y se utilizará la siguiente tecnología para su desarrollo:\n- Java EE 7\n- IDE NetBeans 8.1\n- Servidor GlassFish Server 4.1.\n- Motor de Base de Datos PostgreSQL 9.5\nEl modelo de datos de la aplicación se resume en:\n[[img:OEP2015_b3_modelo.png]]\nA modo de resumen:\n- Espacios: son las diferentes salas del Museo donde se organizan actividades, en una sala se pueden impartir diferentes actividades.\n- Actividades: Son las diferentes actividades que se organizan en los espacios del Museo y pueden ser reservadas por grupos escolares (clientes). La mayoría de veces son organizadas por alguna entidad externa. Una entidad externa puede estar organizando varias actividades en un determinado momento. Las actividades pueden tener una o varias sesiones sobre las que se realizan las reservas.\n- Entidades Externas: son empresas externas al Museo y se encargan de organizar actividades para los grupos escolares.\n- Clientes: representan todos los grupos escolares que hacen reservas en alguna sesión de alguna actividad.\n- Reservas: Los clientes reservan las actividades en una sesión. Nunca existe solapamiento de reservas.\n",
    "op": {
     "a": "clave compuesta en el modelo relacional.",
     "b": "una nueva relación formada con la clave primaria de la entidad y el atributo, siendo ambos clave primaria de la nueva relación",
@@ -837,7 +837,7 @@
     "d": "Cardinalidad."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** El **grado** de una relación E/R es el número de tipos de entidad que participan (unaria, binaria, ternaria...).\n\n- a) y d) Participación y cardinalidad hablan del número de ocurrencias de cada entidad.\n- c) La agregación es una abstracción que trata una relación como entidad.",
@@ -864,7 +864,7 @@
     "d": "Representan la estructura física de la información que maneja el Sistema de Información."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** Es FALSA: el modelo conceptual **no** representa la estructura física; eso es tarea del modelo físico.\n\na), b) y c) son ciertas: representa la visión estática del dominio, ayuda a recoger las necesidades del usuario y representa toda la información que tratará el sistema.",
@@ -891,7 +891,7 @@
     "d": "El número de tuplas o filas de un atributo."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** El dominio de un atributo es el **conjunto de todos los valores posibles** que puede tomar.\n\n- a) Es la cardinalidad mínima.\n- b) Una asociación entre entidades es una relación.\n- d) El número de tuplas es la cardinalidad de una tabla.",
@@ -918,7 +918,7 @@
     "d": "Unión."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** La **intersección** no es fundamental: se obtiene con la diferencia, R ∩ S = R − (R − S).\n\nProyección (a), selección (c) y unión (d) son fundamentales, junto con la diferencia, el producto cartesiano y el renombrado.",
@@ -945,7 +945,7 @@
     "d": "Una relación puede no tener clave candidata."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** Es ERRÓNEA: toda relación tiene **al menos una** clave candidata, porque no puede haber tuplas repetidas (en el peor caso, el conjunto de todos sus atributos).\n\na), b) y c) son correctas: puede haber varias candidatas, la primaria es una candidata y la candidata es mínima (si se le quita un atributo deja de serlo).",
@@ -972,7 +972,7 @@
     "d": "Adleman."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** El modelo relacional lo propuso **Edgar F. Codd** (IBM) en 1970.\n\nHamming (b) es conocido por los códigos de corrección de errores; Ritchie (c), por el lenguaje C y Unix; Adleman (d), por el algoritmo RSA.",

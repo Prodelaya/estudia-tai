@@ -151,7 +151,7 @@ Sigue un **enfoque basado en el riesgo**:
 
 | Nivel | Qué incluye | Régimen |
 |---|---|---|
-| **Inaceptable** | Puntuación social, manipulación subliminal, explotación de vulnerabilidades, reconocimiento de emociones en el trabajo y en la educación, extracción indiscriminada de imágenes faciales y, con excepciones, identificación biométrica remota en tiempo real en espacios públicos por las fuerzas de seguridad | **Prohibidos** |
+| **Inaceptable** | Puntuación ciudadana en las condiciones del art. 5.1.c, manipulación subliminal perjudicial, explotación de vulnerabilidades, reconocimiento de emociones en el trabajo y en la educación, extracción indiscriminada de imágenes faciales y, con excepciones, identificación biométrica remota en tiempo real en espacios públicos por las fuerzas de seguridad | **Prohibidos** |
 | **Alto** | Anexo III: empleo, educación, acceso a servicios públicos y prestaciones, crédito, justicia, migración, infraestructuras críticas, biometría. También los componentes de seguridad de productos regulados | Gestión de riesgos, calidad de los datos, documentación, registro de eventos, transparencia, **supervisión humana**, exactitud y ciberseguridad, marcado CE y registro en la base de datos de la UE |
 | **Limitado** (transparencia) | *Chatbots*, contenido generado o manipulado (*deepfakes*) | **Informar** de que se interactúa con una IA y etiquetar el contenido sintético |
 | **Mínimo** | Filtros de spam, videojuegos | Sin obligaciones específicas (códigos voluntarios) |
@@ -160,7 +160,7 @@ Además, los **modelos de IA de uso general** tienen obligaciones propias (docum
 
 **Sanciones**: hasta **35 millones de euros o el 7 %** del volumen de negocio mundial por las prácticas prohibidas.
 
-**En España**, la **AESIA** (Agencia Española de Supervisión de la Inteligencia Artificial, con sede en **A Coruña**, cuyo estatuto aprobó el Real Decreto 729/2023) es la autoridad de vigilancia del mercado. Hay también un *sandbox* (entorno controlado de pruebas) regulado por el Real Decreto 817/2023 y una Estrategia de Inteligencia Artificial 2024.
+**En España**, la **AESIA** (Agencia Española de Supervisión de la Inteligencia Artificial, con sede en **A Coruña**, cuyo estatuto aprobó el Real Decreto 729/2023) ejerce funciones de supervisión según su ámbito. Comprueba qué autoridad sectorial interviene en cada caso. El entorno de pruebas del [Real Decreto 817/2023](https://www.boe.es/buscar/doc.php?id=BOE-A-2023-22767) fue un piloto temporal. Su disposición final segunda fijó como máximo 36 meses desde noviembre de 2023, o hasta la aplicabilidad del reglamento europeo. En diciembre de 2026 es un antecedente histórico.
 
 ## Inteligencia de negocio
 

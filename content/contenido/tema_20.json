@@ -14,7 +14,7 @@
    "de": null,
    "texto": "literal",
    "q": "El sistema implementa un Web Service REST que permite registrar un nuevo alumno en la base de datos. Lo utiliza una aplicación administrativa que envía una solicitud al backend para crear el nuevo registro. Tras crear correctamente el recurso en la base de datos, el Web Service debe devolver el código HTTP adecuado conforme a los estándares REST. ¿Cuál es el código de estado HTTP que existe específicamente para responder a este caso?",
-   "ctx": "Supuesto 2025 (Bloque III): aplicación de gestión académica con backend que expone servicios web REST.",
+   "ctx": "El Ministerio de Educación, Formación Profesional y Deportes ha puesto en marcha el proyecto EDUCA-DATA 2030, cuyo objetivo es\ndiseñar, desarrollar e implantar un sistema integral para el seguimiento, análisis y toma de decisiones estratégicas sobre los diferentes\nprogramas educativos.\nEl sistema permitirá la visualización de indicadores clave de rendimiento (KPI) relativos a centros educativos, programas formativos y\nalumnado, entre otros muchos. La solución se integrará con los sistemas corporativos existentes mediante servicios REST y\nprocesamientos ETL, y almacenará la información en una base de datos Oracle Database 19c Enterprise Edition.\nEl desarrollo se realizará utilizando Java SE Development Kit (JDK) 17, Spring Boot 3.2.2, Apache Maven 3.9.6, un servidor de\naplicaciones Apache Tomcat 10.1.18 y un frontend basado en HTML5, CSS3 y JavaScript ECMAScript 2022. El control de versiones se\nrealizará con Git 2.43 y la integración continua mediante Jenkins 2.426.\nAsimismo, el sistema incorporará funcionalidades de inteligencia artificial basadas en modelos de predicción implementados con Python\n3.11 y TensorFlow 2.15 para anticipar riesgos de abandono escolar.\nAdemás, la aplicación se integrará con una aplicación desarrollada en C# 14 y .NET 10 para obtener otros indicadores relevantes para\nel sistema.\nUna propuesta de parte del modelo de datos de EDUCA-DATA 2030 es el siguiente:\nUsted forma parte del equipo técnico responsable del diseño, desarrollo, implantación y soporte de este proyecto y deberá responder a\nlas cuestiones que se le plantean a continuación.\nPara responder a estas, suponga que tiene todos los permisos necesarios en las diferentes tecnologías empleadas y que, salvo que se\nespecifique lo contrario, se utilizan las librerías nativas que ya han sido declaradas de cada lenguaje de programación utilizado.\n\n[[img:OEP2025_A_supuesto_I_p08.png]]\nCENTRO_EDUCATIVO tiene clave primaria id_centro y se relaciona con PROGRAMA_FORMATIVO por id_centro. ALUMNO tiene clave primaria id_alumno y atributos dni, fecha_nacimiento, nombre y email. MATRICULA tiene clave primaria id_matricula, claves externas id_alumno e id_programa y el atributo estado. La unión con ALUMNO lleva 1,1 junto a alumno y 1,N junto a matrícula. La unión con PROGRAMA_FORMATIVO lleva 1,1 junto a programa y 0,N junto a matrícula. INDICADOR contiene referencias a centro, programa y alumno.\n",
    "op": {
     "a": "200 OK",
     "b": "201 Created",
@@ -164,7 +164,7 @@
    "de": null,
    "texto": "literal",
    "q": "En caso de utilizar Java para el backend, ¿qué tecnología puede utilizar para generar un cliente de servicios web?",
-   "ctx": "Supuesto 2024 (Bloque III): desarrollo de una aplicación con backend que debe integrarse con otras aplicaciones y con GEISER.",
+   "ctx": "El organismo en el que usted presta servicios es el órgano competente para la concesión de unas becas para personas opositoras y,\npor tanto, ha surgido la necesidad de desarrollar un sistema de información que cubra todas las fases que se producen en la concesión\nde las becas.\nA continuación, se expone parte del modelo de datos del sistema, donde los atributos señalados en negrita son claves primarias y los\nseñalados en cursiva, claves foráneas:\nEl sistema, en su parte frontend, permitirá la firma y presentación de solicitudes, subsanaciones y alegaciones por parte de los\ninteresados una vez se autentiquen. También permitirá la descarga de los distintos listados que se publiquen por parte de los empleados\npúblicos del organismo que tramita estas becas.\nPor otra parte, el backend dará el servicio necesario al frontend y, además, permitirá a los empleados públicos del organismo, desde\nuna aplicación de gestión, visualizar la información y documentación de las solicitudes, subsanaciones y alegaciones presentadas, así\ncomo la publicación de los listados mencionados anteriormente.\nPara el desarrollo del frontend se utilizará un framework de desarrollo web con JavaScript, HTML5 y CSS3, mientras que el backend\npodrá desarrollarse con .NET o Java, dependiendo de la experiencia y conocimientos de los desarrolladores del organismo.\nTambién se ha decidido usar GitHub (plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de\nversiones Git) para poder compartir el trabajo entre los desarrolladores en la cual se puede almacenar, compartir y trabajar de forma\nconjunta en el código. De esta forma se permite seguir y administrar los cambios en el código a lo largo del tiempo.\nAdicionalmente, se utilizará un gestor documental para la gestión de la documentación aportada en cada uno de los trámites por los\ninteresados, así como los respectivos servicios del Catálogo de Servicios de Administración Digital que puedan reutilizarse.\n\n[[img:OEP2024_A_supuesto_I_p08.png]]\nInteresado, CuerpoBecado y Estado se relacionan individualmente con SolicitudBeca. Cada una de esas tres entidades tiene una barra de unidad y el extremo SolicitudBeca lleva un círculo y pata de cuervo. FicheroAdjunto tiene clave primaria IdFicheroAdjunto y clave externa IdSolicitudBeca. En la unión de ambas tablas hay una barra de unidad junto a SolicitudBeca y un círculo y pata de cuervo junto a FicheroAdjunto. Las claves primarias son bigint. Codigo y Denominacion de CuerpoBecado son varchar(10) y varchar(100). En el lado de SolicitudBeca constan las claves externas IdInteresado, IdCuerpoBecado e IdEstado y el entero AñoConvocatoria. DocumentoIdentidad de Interesado es varchar(9).\n",
    "op": {
     "a": "Apache Flink.",
     "b": "Apache Xalan.",
@@ -214,7 +214,7 @@
    "de": null,
    "texto": "literal",
    "q": "Para que la aplicación de gestión pueda interactuar con esta aplicación, se va a exponer una capa de servicios web. ¿Cuál de las siguientes opciones NO es válida para documentar dichos servicios?",
-   "ctx": "Supuesto 2024 (Bloque III): desarrollo de una aplicación con backend que debe integrarse con otras aplicaciones y con GEISER.",
+   "ctx": "El organismo en el que usted presta servicios es el órgano competente para la concesión de unas becas para personas opositoras y,\npor tanto, ha surgido la necesidad de desarrollar un sistema de información que cubra todas las fases que se producen en la concesión\nde las becas.\nA continuación, se expone parte del modelo de datos del sistema, donde los atributos señalados en negrita son claves primarias y los\nseñalados en cursiva, claves foráneas:\nEl sistema, en su parte frontend, permitirá la firma y presentación de solicitudes, subsanaciones y alegaciones por parte de los\ninteresados una vez se autentiquen. También permitirá la descarga de los distintos listados que se publiquen por parte de los empleados\npúblicos del organismo que tramita estas becas.\nPor otra parte, el backend dará el servicio necesario al frontend y, además, permitirá a los empleados públicos del organismo, desde\nuna aplicación de gestión, visualizar la información y documentación de las solicitudes, subsanaciones y alegaciones presentadas, así\ncomo la publicación de los listados mencionados anteriormente.\nPara el desarrollo del frontend se utilizará un framework de desarrollo web con JavaScript, HTML5 y CSS3, mientras que el backend\npodrá desarrollarse con .NET o Java, dependiendo de la experiencia y conocimientos de los desarrolladores del organismo.\nTambién se ha decidido usar GitHub (plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de\nversiones Git) para poder compartir el trabajo entre los desarrolladores en la cual se puede almacenar, compartir y trabajar de forma\nconjunta en el código. De esta forma se permite seguir y administrar los cambios en el código a lo largo del tiempo.\nAdicionalmente, se utilizará un gestor documental para la gestión de la documentación aportada en cada uno de los trámites por los\ninteresados, así como los respectivos servicios del Catálogo de Servicios de Administración Digital que puedan reutilizarse.\n\n[[img:OEP2024_A_supuesto_I_p08.png]]\nInteresado, CuerpoBecado y Estado se relacionan individualmente con SolicitudBeca. Cada una de esas tres entidades tiene una barra de unidad y el extremo SolicitudBeca lleva un círculo y pata de cuervo. FicheroAdjunto tiene clave primaria IdFicheroAdjunto y clave externa IdSolicitudBeca. En la unión de ambas tablas hay una barra de unidad junto a SolicitudBeca y un círculo y pata de cuervo junto a FicheroAdjunto. Las claves primarias son bigint. Codigo y Denominacion de CuerpoBecado son varchar(10) y varchar(100). En el lado de SolicitudBeca constan las claves externas IdInteresado, IdCuerpoBecado e IdEstado y el entero AñoConvocatoria. DocumentoIdentidad de Interesado es varchar(9).\n",
    "op": {
     "a": "RAML.",
     "b": "REST.",
@@ -264,7 +264,7 @@
    "de": null,
    "texto": "literal",
    "q": "Se ha determinado que es necesaria la integración de la aplicación con GEISER, cuyos servicios web son de naturaleza SOAP. ¿Con qué firmará las peticiones generadas por la aplicación?",
-   "ctx": "Supuesto 2024 (Bloque III): desarrollo de una aplicación con backend que debe integrarse con otras aplicaciones y con GEISER.",
+   "ctx": "El organismo en el que usted presta servicios es el órgano competente para la concesión de unas becas para personas opositoras y,\npor tanto, ha surgido la necesidad de desarrollar un sistema de información que cubra todas las fases que se producen en la concesión\nde las becas.\nA continuación, se expone parte del modelo de datos del sistema, donde los atributos señalados en negrita son claves primarias y los\nseñalados en cursiva, claves foráneas:\nEl sistema, en su parte frontend, permitirá la firma y presentación de solicitudes, subsanaciones y alegaciones por parte de los\ninteresados una vez se autentiquen. También permitirá la descarga de los distintos listados que se publiquen por parte de los empleados\npúblicos del organismo que tramita estas becas.\nPor otra parte, el backend dará el servicio necesario al frontend y, además, permitirá a los empleados públicos del organismo, desde\nuna aplicación de gestión, visualizar la información y documentación de las solicitudes, subsanaciones y alegaciones presentadas, así\ncomo la publicación de los listados mencionados anteriormente.\nPara el desarrollo del frontend se utilizará un framework de desarrollo web con JavaScript, HTML5 y CSS3, mientras que el backend\npodrá desarrollarse con .NET o Java, dependiendo de la experiencia y conocimientos de los desarrolladores del organismo.\nTambién se ha decidido usar GitHub (plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de\nversiones Git) para poder compartir el trabajo entre los desarrolladores en la cual se puede almacenar, compartir y trabajar de forma\nconjunta en el código. De esta forma se permite seguir y administrar los cambios en el código a lo largo del tiempo.\nAdicionalmente, se utilizará un gestor documental para la gestión de la documentación aportada en cada uno de los trámites por los\ninteresados, así como los respectivos servicios del Catálogo de Servicios de Administración Digital que puedan reutilizarse.\n\n[[img:OEP2024_A_supuesto_I_p08.png]]\nInteresado, CuerpoBecado y Estado se relacionan individualmente con SolicitudBeca. Cada una de esas tres entidades tiene una barra de unidad y el extremo SolicitudBeca lleva un círculo y pata de cuervo. FicheroAdjunto tiene clave primaria IdFicheroAdjunto y clave externa IdSolicitudBeca. En la unión de ambas tablas hay una barra de unidad junto a SolicitudBeca y un círculo y pata de cuervo junto a FicheroAdjunto. Las claves primarias son bigint. Codigo y Denominacion de CuerpoBecado son varchar(10) y varchar(100). En el lado de SolicitudBeca constan las claves externas IdInteresado, IdCuerpoBecado e IdEstado y el entero AñoConvocatoria. DocumentoIdentidad de Interesado es varchar(9).\n",
    "op": {
     "a": "WS-Security.",
     "b": "SAML.",
@@ -1091,7 +1091,7 @@
    "de": null,
    "texto": "literal",
    "q": "Se crea en el proyecto NetBeans un servicio web con una operación que acepte como parámetros el cif de un cliente y un mes en concreto, y devuelva las fechas en las que ha reservado ese cliente en ese mes, para crear servicios web se utiliza la API Java:",
-   "ctx": "Supuesto 2015 (Bloque III): aplicación Java desarrollada en NetBeans para gestionar reservas de clientes.",
+   "ctx": "Usted trabaja como analista programador en un Museo de Ciencia vinculado a un organismo público y le asignan la construcción de un sistema de información para gestionar las reservas que hacen los grupos escolares en determinadas actividades que se organizan en el Museo. La arquitectura de la aplicación será un modelo en tres capas siguiendo el patrón MVC y se utilizará la siguiente tecnología para su desarrollo:\n- Java EE 7\n- IDE NetBeans 8.1\n- Servidor GlassFish Server 4.1.\n- Motor de Base de Datos PostgreSQL 9.5\nEl modelo de datos de la aplicación se resume en:\n[[img:OEP2015_b3_modelo.png]]\nA modo de resumen:\n- Espacios: son las diferentes salas del Museo donde se organizan actividades, en una sala se pueden impartir diferentes actividades.\n- Actividades: Son las diferentes actividades que se organizan en los espacios del Museo y pueden ser reservadas por grupos escolares (clientes). La mayoría de veces son organizadas por alguna entidad externa. Una entidad externa puede estar organizando varias actividades en un determinado momento. Las actividades pueden tener una o varias sesiones sobre las que se realizan las reservas.\n- Entidades Externas: son empresas externas al Museo y se encargan de organizar actividades para los grupos escolares.\n- Clientes: representan todos los grupos escolares que hacen reservas en alguna sesión de alguna actividad.\n- Reservas: Los clientes reservan las actividades en una sesión. Nunca existe solapamiento de reservas.\n",
    "op": {
     "a": "JPA",
     "b": "JMS",
@@ -1141,7 +1141,7 @@
    "de": null,
    "texto": "literal",
    "q": "En la clase Java que implementa el servicio web se ha codificado el método \"convierte\" que será el que realice toda la funcionalidad del servicio, este método debe estar publicado como operación del servicio web pero con el nombre \"reservasPorCliente\", para ello hará uso de la siguiente notación JAX-WS:",
-   "ctx": "Supuesto 2015 (Bloque III): aplicación Java desarrollada en NetBeans para gestionar reservas de clientes.",
+   "ctx": "Usted trabaja como analista programador en un Museo de Ciencia vinculado a un organismo público y le asignan la construcción de un sistema de información para gestionar las reservas que hacen los grupos escolares en determinadas actividades que se organizan en el Museo. La arquitectura de la aplicación será un modelo en tres capas siguiendo el patrón MVC y se utilizará la siguiente tecnología para su desarrollo:\n- Java EE 7\n- IDE NetBeans 8.1\n- Servidor GlassFish Server 4.1.\n- Motor de Base de Datos PostgreSQL 9.5\nEl modelo de datos de la aplicación se resume en:\n[[img:OEP2015_b3_modelo.png]]\nA modo de resumen:\n- Espacios: son las diferentes salas del Museo donde se organizan actividades, en una sala se pueden impartir diferentes actividades.\n- Actividades: Son las diferentes actividades que se organizan en los espacios del Museo y pueden ser reservadas por grupos escolares (clientes). La mayoría de veces son organizadas por alguna entidad externa. Una entidad externa puede estar organizando varias actividades en un determinado momento. Las actividades pueden tener una o varias sesiones sobre las que se realizan las reservas.\n- Entidades Externas: son empresas externas al Museo y se encargan de organizar actividades para los grupos escolares.\n- Clientes: representan todos los grupos escolares que hacen reservas en alguna sesión de alguna actividad.\n- Reservas: Los clientes reservan las actividades en una sesión. Nunca existe solapamiento de reservas.\n",
    "op": {
     "a": "@WebMethod",
     "b": "@PublicMethod",
@@ -1199,7 +1199,7 @@
     "d": "UDDI"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a) SAML** (*Security Assertion Markup Language*, OASIS): formato XML para intercambiar **aserciones** de autenticación y autorización. Se usa en servicios web (como token de WS-Security) y en inicio de sesión único (SSO).\n\nLas otras no son estándares de seguridad: WSDL describe el servicio, SOAP es el protocolo de mensajería y UDDI el registro.",
@@ -1249,7 +1249,7 @@
     "d": "Si aumenta el tamaño o complejidad de una capa, no afecta a las demás."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** **No** es ventaja propia de tres capas \"reducir el tráfico de red frente a dos capas\": añadir una capa intermedia introduce más saltos y comunicaciones. La reducción de tráfico se asocia más bien a los procedimientos almacenados en dos capas.\n\nSí son ventajas: b) escalabilidad, c) facilidad para modificar o sustituir capas y d) independencia entre capas.",
@@ -1299,7 +1299,7 @@
     "d": "Una librería para la automatización de tareas de compilación y despliegue de aplicaciones."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** **Apache Axis2** es un motor (*core engine*) de servicios web SOAP y REST, sucesor de Apache Axis, con implementaciones en Java y C.\n\n- a) No es una base de datos NoSQL.\n- b) No es un motor de búsqueda (sería Lucene/Solr).\n- d) Automatizar compilación y despliegue es Ant, Maven o Gradle.",
@@ -1349,7 +1349,7 @@
     "d": "A que el procesamiento de documentos XML puede realizarse mediante un parser DOM (modelo de árbol), SAX (basado en eventos tipo push) o STAX (basado en eventos tipo pull)."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** El modelo de 3 capas separa la aplicación en **presentación**, **lógica de negocio** y **datos o persistencia**.\n\n- a) Mezcla los modificadores de acceso de la POO.\n- b) Habla de jerarquías de herencia.\n- d) Enumera analizadores XML (DOM, SAX, StAX).\n\nNinguna tiene que ver con capas de arquitectura.",
@@ -1399,7 +1399,7 @@
     "d": "Es un estándar ANSI."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** SOAP es una **recomendación del W3C** (SOAP 1.2, 2003; segunda edición 2007). No es estándar ISO, UNE ni ANSI.\n\nOtros organismos del entorno: OASIS publica WS-Security, SAML, UDDI y WS-SecureConversation; el W3C publica WSDL y WS-Addressing.",
@@ -1449,7 +1449,7 @@
     "d": "El cliente es el responsable del acceso a los datos físicos y de procesar la lógica de negocio."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c)** Cliente fino y servidor grueso puede implantarse en un **único equipo**: las capas y los roles cliente/servidor son **lógicos**, no exigen máquinas distintas.\n\n- a) y b) No hacen falta 2 o 3 equipos.\n- d) En cliente fino el cliente **solo** presenta; los datos y la lógica están en el servidor.",
@@ -2250,7 +2250,7 @@
     "d": "SOAP 2.1"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b) SOAP 1.2** (Recomendación W3C de 2003, segunda edición de 2007) es la última versión. SOAP 1.1 era una nota W3C de 2000; las versiones 2.0 y 2.1 no existen.",
@@ -2301,7 +2301,7 @@
     "d": "Es un patrón de diseño exclusivo para aplicaciones web tradicionales que prohíbe explícitamente la transferencia de datos en formatos JSON."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** REST es un **conjunto de principios arquitectónicos** (Fielding, 2000), ligero y muy usado en aplicaciones móviles y servicios web.\n\n- a) No es un protocolo estándar ni tiene relación con NTP.\n- c) No es un protocolo propietario ni del W3C.\n- d) No es exclusivo de webs tradicionales y admite JSON (de hecho es su formato más habitual).",
@@ -2352,7 +2352,7 @@
     "d": "wsimport -p notificaciones notifica.wsdl"
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** `wsimport -p notificaciones notifica.wsdl` genera las clases cliente JAX-WS a partir del WSDL en el paquete indicado con `-p`.\n\n- a) **wsgen** hace lo inverso: genera artefactos a partir de la clase del servicio, no de un WSDL.\n- b) **schemagen** genera un XSD a partir de clases Java.\n- c) **xjc** genera clases JAXB desde un XSD; con `-d` se indica el directorio de salida, no el paquete.",
@@ -2403,7 +2403,7 @@
     "d": "A través de un JWT (JSON Web Token)."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d) JWT (JSON Web Token).** El esquema `Bearer` con un valor de tres partes en Base64URL separadas por puntos (cabecera.carga.firma, y la cabecera suele empezar por `eyJ`, que es `{\"` codificado) es un **JWT** (RFC 7519).\n\n- a) La autenticación básica usa `Authorization: Basic` con usuario:contraseña en Base64.\n- b) Una API Key suele ir en una cabecera propia (por ejemplo `X-API-Key`) o en la query.\n- c) Una cookie va en la cabecera `Cookie`.",
@@ -2454,7 +2454,7 @@
     "d": "x-www-form-urlencoded"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c) raw**, seleccionando el tipo **JSON** (Postman añade `Content-Type: application/json`).\n\n- a) none envía la petición sin cuerpo.\n- b) GraphQL es para consultas GraphQL.\n- d) x-www-form-urlencoded envía pares clave=valor de formulario, no un documento JSON.",
@@ -2505,7 +2505,7 @@
     "d": "HTML y XML."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**c) YAML y JSON.** Un documento OpenAPI/Swagger puede escribirse en cualquiera de los dos formatos, que son equivalentes.\n\nHTML es la vista que generan herramientas como Swagger UI o Redoc, no un formato de la especificación; XML no se admite.",
@@ -2556,7 +2556,7 @@
     "d": "503"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b) 429 Too Many Requests** (RFC 6585): el cliente ha superado el límite de peticiones. Suele acompañarse de la cabecera `Retry-After`.\n\n- a) 425 Too Early: riesgo de repetición con TLS 1.3 0-RTT.\n- c) 502 Bad Gateway: error del servidor intermedio.\n- d) 503 Service Unavailable: el servidor no está disponible (sobrecarga o mantenimiento); no es específico del límite por cliente.",
@@ -3196,7 +3196,7 @@
    "de": null,
    "texto": "literal",
    "q": "También el sistema se integrará con la PID (Plataforma de Intermediación de Datos), cuya plataforma actual se define como una arquitectura orientada a servicios (SOA). ¿Cuáles son los componentes principales de esta arquitectura?",
-   "ctx": "El organismo en el que usted presta servicios es el órgano competente para la concesión de unas becas para personas opositoras y,\npor tanto, ha surgido la necesidad de desarrollar un sistema de información que cubra todas las fases que se producen en la concesión\nde las becas.\nA continuación, se expone parte del modelo de datos del sistema, donde los atributos señalados en negrita son claves primarias y los\nseñalados en cursiva, claves foráneas:\nEl sistema, en su parte frontend, permitirá la firma y presentación de solicitudes, subsanaciones y alegaciones por parte de los\ninteresados una vez se autentiquen. También permitirá la descarga de los distintos listados que se publiquen por parte de los empleados\npúblicos del organismo que tramita estas becas.\nPor otra parte, el backend dará el servicio necesario al frontend y, además, permitirá a los empleados públicos del organismo, desde\nuna aplicación de gestión, visualizar la información y documentación de las solicitudes, subsanaciones y alegaciones presentadas, así\ncomo la publicación de los listados mencionados anteriormente.\nPara el desarrollo del frontend se utilizará un framework de desarrollo web con JavaScript, HTML5 y CSS3, mientras que el backend\npodrá desarrollarse con .NET o Java, dependiendo de la experiencia y conocimientos de los desarrolladores del organismo.\nTambién se ha decidido usar GitHub (plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de\nversiones Git) para poder compartir el trabajo entre los desarrolladores en la cual se puede almacenar, compartir y trabajar de forma\nconjunta en el código. De esta forma se permite seguir y administrar los cambios en el código a lo largo del tiempo.\nAdicionalmente, se utilizará un gestor documental para la gestión de la documentación aportada en cada uno de los trámites por los\ninteresados, así como los respectivos servicios del Catálogo de Servicios de Administración Digital que puedan reutilizarse.",
+   "ctx": "El organismo en el que usted presta servicios es el órgano competente para la concesión de unas becas para personas opositoras y,\npor tanto, ha surgido la necesidad de desarrollar un sistema de información que cubra todas las fases que se producen en la concesión\nde las becas.\nA continuación, se expone parte del modelo de datos del sistema, donde los atributos señalados en negrita son claves primarias y los\nseñalados en cursiva, claves foráneas:\nEl sistema, en su parte frontend, permitirá la firma y presentación de solicitudes, subsanaciones y alegaciones por parte de los\ninteresados una vez se autentiquen. También permitirá la descarga de los distintos listados que se publiquen por parte de los empleados\npúblicos del organismo que tramita estas becas.\nPor otra parte, el backend dará el servicio necesario al frontend y, además, permitirá a los empleados públicos del organismo, desde\nuna aplicación de gestión, visualizar la información y documentación de las solicitudes, subsanaciones y alegaciones presentadas, así\ncomo la publicación de los listados mencionados anteriormente.\nPara el desarrollo del frontend se utilizará un framework de desarrollo web con JavaScript, HTML5 y CSS3, mientras que el backend\npodrá desarrollarse con .NET o Java, dependiendo de la experiencia y conocimientos de los desarrolladores del organismo.\nTambién se ha decidido usar GitHub (plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de\nversiones Git) para poder compartir el trabajo entre los desarrolladores en la cual se puede almacenar, compartir y trabajar de forma\nconjunta en el código. De esta forma se permite seguir y administrar los cambios en el código a lo largo del tiempo.\nAdicionalmente, se utilizará un gestor documental para la gestión de la documentación aportada en cada uno de los trámites por los\ninteresados, así como los respectivos servicios del Catálogo de Servicios de Administración Digital que puedan reutilizarse.\n\n[[img:OEP2024_A_supuesto_I_p08.png]]\nInteresado, CuerpoBecado y Estado se relacionan individualmente con SolicitudBeca. Cada una de esas tres entidades tiene una barra de unidad y el extremo SolicitudBeca lleva un círculo y pata de cuervo. FicheroAdjunto tiene clave primaria IdFicheroAdjunto y clave externa IdSolicitudBeca. En la unión de ambas tablas hay una barra de unidad junto a SolicitudBeca y un círculo y pata de cuervo junto a FicheroAdjunto. Las claves primarias son bigint. Codigo y Denominacion de CuerpoBecado son varchar(10) y varchar(100). En el lado de SolicitudBeca constan las claves externas IdInteresado, IdCuerpoBecado e IdEstado y el entero AñoConvocatoria. DocumentoIdentidad de Interesado es varchar(9).\n",
    "op": {
     "a": "Servicio, Proveedor de servicios, Consumidor de servicios y Orquestador de servicios.",
     "b": "Servicio, Proveedor de servicios, Consumidor de servicios y Depurador de servicios.",

@@ -1,0 +1,364 @@
+{
+ "tema": 31,
+ "preguntas": [
+  {
+   "id": "t31-h-001",
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-64",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 64
+   },
+   "texto": "literal",
+   "epigrafe": "Arquitectura de Internet",
+   "q": "En el contexto informático, se define “proxy” como:",
+   "op": {
+    "a": "Un nodo en una red informática que sirve de punto de acceso a otra red.",
+    "b": "Un programa o dispositivo que realiza una acción en representación de otro.",
+    "c": "Programa intermedio que actúa como un repetidor ciego entre dos conexiones.",
+    "d": "Dispositivo de hardware para interconexión de redes de las computadoras que opera en la capa tres (nivel de red) del modelo OSI."
+   },
+   "ok": "b",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "Un proxy actúa como intermediario. Recibe una petición y realiza otra en representación del cliente o de un sistema al que da servicio."
+  },
+  {
+   "id": "t31-h-002",
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-91",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 91
+   },
+   "texto": "literal",
+   "epigrafe": "HTTPS y evolución",
+   "q": "Sobre el protocolo de seguridad SSL se puede afirmar que:",
+   "op": {
+    "a": "Fue inicialmente creado por Sun.",
+    "b": "Está diseñado de forma que utiliza el protocolo IP para proporcionar un servicios fiable y seguro de extremo a extremo.",
+    "c": "SSL versión 3 es compatible con el estandar desarrollado por IETF conocido como TLS (Transport Layer Security).",
+    "d": "SSL no es un protocolo simple, sino que tiene tres niveles de protocolo."
+   },
+   "ok": "c",
+   "anulada": false,
+   "obsoleta": true,
+   "clave": "oficial",
+   "explicacion": "Solo archivo. La pregunta se refiere a versiones históricas de SSL. Para despliegues actuales debe consultarse la normativa vigente sobre TLS. SSLv3 está retirado."
+  },
+  {
+   "id": "t31-h-003",
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-96",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 96
+   },
+   "texto": "literal",
+   "epigrafe": "HTTPS y evolución",
+   "q": "SSL (SECURE SOCKET LAYER) es:",
+   "op": {
+    "a": "Un protocolo que ha evolucionado a partir de TLS (Transport Layer Security).",
+    "b": "Un protocolo que funciona por encima de http.",
+    "c": "Un protocolo que no garantiza canales seguros para la comunicación TCP/IP confidencial.",
+    "d": "Un protocolo que garantiza la autenticidad del contenido Web."
+   },
+   "ok": "d",
+   "anulada": false,
+   "obsoleta": true,
+   "clave": "oficial",
+   "explicacion": "Solo archivo. La plantilla refleja la terminología histórica de SSL. Para proteger comunicaciones actuales se emplea TLS con validación adecuada del certificado."
+  },
+  {
+   "id": "t31-h-004",
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-59",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 59
+   },
+   "texto": "literal",
+   "epigrafe": "Semántica HTTP",
+   "q": "De las siguientes opciones, representa un método válido dentro del protocolo HTTP:",
+   "op": {
+    "a": "OPTIONS",
+    "b": "UPDATE",
+    "c": "RETRIEVE",
+    "d": "TRACK"
+   },
+   "ok": "a",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "OPTIONS consulta las opciones de comunicación disponibles. También lo utiliza el navegador en determinadas verificaciones previas de CORS."
+  },
+  {
+   "id": "t31-h-005",
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-92",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 92
+   },
+   "texto": "literal",
+   "epigrafe": "Arquitectura de Internet",
+   "q": "La política o mecanismo de seguridad estandarizado que sirve para indicar a los navegadores que una web (y todos sus enlaces) deben ser accedidos exclusivamente utilizando HTTPS se llama:",
+   "op": {
+    "a": "SHTS",
+    "b": "AHTS",
+    "c": "HSTS",
+    "d": "SHTP"
+   },
+   "ok": "c",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "Strict-Transport-Security permite que un navegador recuerde la política de uso de HTTPS para el host durante el periodo indicado."
+  },
+  {
+   "id": "t31-h-006",
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-94",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 94
+   },
+   "texto": "literal",
+   "epigrafe": "Semántica HTTP",
+   "q": "De los siguientes códigos de respuesta de HTTP, identifique el correcto:",
+   "op": {
+    "a": "401 Forbidden.",
+    "b": "403 Unathorized.",
+    "c": "408 Request Timeout.",
+    "d": "500 Bad Gateway."
+   },
+   "ok": "c",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "408 se refiere a la espera del servidor para recibir la solicitud. El 504 describe el tiempo de espera agotado por una pasarela ante otro servidor."
+  },
+  {
+   "id": "t31-h-007",
+   "tipo": "historica",
+   "ref": "LI2022-ej1-76",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 76
+   },
+   "texto": "literal",
+   "epigrafe": "HTTPS y evolución",
+   "q": "¿Qué parte de un certificado de sitio web necesita un navegador para establecer una conexión segura HTTPS?",
+   "op": {
+    "a": "La clave pública del certificado del sitio web, para que el navegador descifre los mensajes enviados por ese sitio web.",
+    "b": "La clave privada del certificado del sitio web, para que el navegador cifre los mensajes que envía al sitio web.",
+    "c": "Las claves pública y privada del certificado del sitio web, para poder cifrar y descifrar los mensajes que se intercambia con el sitio web.",
+    "d": "Ninguna. Es el sitio web el que debe recibir las claves pública y privada del certificado de la persona que navega."
+   },
+   "ok": "a",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El navegador valida la identidad del servidor y la confianza en el certificado. La clave privada del servidor permanece custodiada por su titular."
+  },
+  {
+   "id": "t31-h-008",
+   "tipo": "historica",
+   "ref": "LI2024-ej1-75",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 75
+   },
+   "texto": "literal",
+   "epigrafe": "Semántica HTTP",
+   "q": "¿Qué código de respuesta HTTP se devuelve si el usuario que hace la petición NO tiene autorización para obtener la información?",
+   "op": {
+    "a": "401",
+    "b": "403",
+    "c": "405",
+    "d": "407"
+   },
+   "ok": "b",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "403 expresa rechazo del servidor a atender una solicitud entendida. El 401 indica que faltan credenciales de autenticación válidas."
+  },
+  {
+   "id": "t31-h-009",
+   "tipo": "historica",
+   "ref": "LI2024-ej1-76",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 76
+   },
+   "texto": "literal",
+   "epigrafe": "Arquitectura de Internet",
+   "q": "Indique la respuesta correcta sobre el IETF (Internet Engineering Task Force):",
+   "op": {
+    "a": "Es un organismo creador de estándares en Internet.",
+    "b": "Es responsable de las funciones administrativas relacionadas con la raíz del sistema de nombres de dominio (DNS), el direccionamiento del protocolo de Internet y otros recursos del protocolo de Internet.",
+    "c": "Es responsable de administrar y supervisar la coordinación del sistema de nombres de dominio (DNS) de Internet y sus identificadores únicos, como las direcciones de protocolo de Internet (IP).",
+    "d": "Es el Foro de Gobernanza de Internet."
+   },
+   "ok": "a",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El IETF desarrolla especificaciones de Internet mediante grupos de trabajo. Muchos estándares se publican como RFC, aunque también existen RFC informativos."
+  },
+  {
+   "id": "t31-h-010",
+   "tipo": "historica",
+   "ref": "LI2024-ej1-77",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 77
+   },
+   "texto": "literal",
+   "epigrafe": "Arquitectura de Internet",
+   "q": "Sobre tipos de transferencia de archivos en el servicio FTP (File Transfer Protocol), es CORRECTO decir que:",
+   "op": {
+    "a": "El tipo ASCII es adecuado para transferir archivos de texto plano.",
+    "b": "El tipo Multimedia es adecuado para transferir imágenes y archivos de audio.",
+    "c": "El tipo Binario solo es adecuado para transferir ficheros ejecutables para PC.",
+    "d": "El tipo ASCII es adecuado para transferir páginas HTML y las imágenes que puedan contener."
+   },
+   "ok": "a",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "En FTP el modo ASCII permite adaptar representaciones de texto entre sistemas. Para preservar exactamente los bytes de una imagen o ejecutable se usa transferencia binaria."
+  },
+  {
+   "id": "t31-h-011",
+   "tipo": "historica",
+   "ref": "LI2025-ej1-75",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 75
+   },
+   "texto": "literal",
+   "epigrafe": "HTTPS y evolución",
+   "q": "¿Cuál es una de las principales ventajas técnicas de TLS 1.3 respecto a TLS 1.2?",
+   "op": {
+    "a": "Aumenta el número de pasos de verificación en el handshake para asegurar que la clave sea más larga.",
+    "b": "Elimina el uso de certificados digitales, basándose únicamente en contraseñas de un solo uso (OTP).",
+    "c": "Obliga a que el cliente y el servidor se encuentren en la misma subred física.",
+    "d": "Permite completar el handshake en un solo viaje de ida y vuelta (1-RTT), reduciendo la latencia."
+   },
+   "ok": "d",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La negociación completa habitual de TLS 1.3 requiere un viaje de ida y vuelta antes de que el cliente pueda enviar datos de aplicación. Distingue la negociación de TLS del establecimiento previo de TCP."
+  },
+  {
+   "id": "t31-h-012",
+   "tipo": "historica",
+   "ref": "LI2025-ej1-76",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 76
+   },
+   "texto": "literal",
+   "epigrafe": "Semántica HTTP",
+   "q": "En una interacción cliente-servidor mediante HTTP, ¿qué clase de códigos de estado indican que se ha producido un error por parte del cliente?",
+   "op": {
+    "a": "Códigos 2xx",
+    "b": "Códigos 3xx",
+    "c": "Códigos 4xx",
+    "d": "Códigos 5xx"
+   },
+   "ok": "c",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La familia 4xx indica problemas atribuibles a la solicitud del cliente. La familia 5xx corresponde a errores del servidor."
+  },
+  {
+   "id": "t31-n-001",
+   "tipo": "nueva",
+   "ref": null,
+   "epigrafe": "Arquitectura de Internet",
+   "q": "¿Qué parte de https://ejemplo.es/guias?q=1#redes queda fuera de la petición HTTP normal?",
+   "op": {
+    "a": "El nombre de host",
+    "b": "La consulta q=1",
+    "c": "La ruta /guias",
+    "d": "El fragmento #redes"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "explicacion": "El navegador interpreta el fragmento localmente.",
+   "dificultad": 2
+  },
+  {
+   "id": "t31-n-002",
+   "tipo": "nueva",
+   "ref": null,
+   "epigrafe": "Semántica HTTP",
+   "q": "Una petición GET condicional comprueba que la representación almacenada sigue vigente. ¿Qué código permite reutilizarla sin reenviar el cuerpo?",
+   "op": {
+    "a": "502",
+    "b": "201",
+    "c": "401",
+    "d": "304"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "explicacion": "304 Not Modified indica que el cliente puede usar la representación guardada.",
+   "dificultad": 2
+  },
+  {
+   "id": "t31-n-003",
+   "tipo": "nueva",
+   "ref": null,
+   "epigrafe": "HTTPS y evolución",
+   "q": "¿Qué transporte emplea HTTP/3 para sus flujos?",
+   "op": {
+    "a": "QUIC",
+    "b": "SMTP",
+    "c": "TCP sin extensiones",
+    "d": "ICMP"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "explicacion": "QUIC usa UDP y ofrece al nivel superior flujos fiables e independientes.",
+   "dificultad": 2
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "t31-tar-001",
+   "anverso": "¿Qué parte de https://ejemplo.es/guias?q=1#redes queda fuera de la petición HTTP normal?",
+   "reverso": "El fragmento #redes. El navegador interpreta el fragmento localmente.",
+   "epigrafe": "Arquitectura de Internet"
+  },
+  {
+   "id": "t31-tar-002",
+   "anverso": "Una petición GET condicional comprueba que la representación almacenada sigue vigente. ¿Qué código permite reutilizarla sin reenviar el cuerpo?",
+   "reverso": "304. 304 Not Modified indica que el cliente puede usar la representación guardada.",
+   "epigrafe": "Semántica HTTP"
+  },
+  {
+   "id": "t31-tar-003",
+   "anverso": "¿Qué transporte emplea HTTP/3 para sus flujos?",
+   "reverso": "QUIC. QUIC usa UDP y ofrece al nivel superior flujos fiables e independientes.",
+   "epigrafe": "HTTPS y evolución"
+  }
+ ]
+}

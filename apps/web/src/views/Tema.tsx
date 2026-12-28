@@ -1,13 +1,14 @@
 import { useMemo, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { Markdown } from '../components/Markdown';
-import { SesionPractica, SesionTarjetas } from '../components/Sesiones';
-import { datos, desdeTema, esDeSupuesto, idProgreso } from '../lib/datos';
+import { TestTema } from './TestTema';
+import { SesionTarjetas } from '../components/Sesiones';
+import { datos } from '../lib/datos';
 import { useProgreso } from '../lib/progreso';
-import { contestada, evaluable } from '../lib/repaso';
+
 import { hoy } from '../lib/srs';
 import { barajar, useCarga } from '../lib/useCarga';
-import type { ContenidoTema, PreguntaTema } from '../lib/tipos';
+import type { ContenidoTema } from '../lib/tipos';
 
 const PESTANAS = [['leccion', 'Lección'], ['tarjetas', 'Tarjetas'], ['test', 'Test']] as const;
 
@@ -31,7 +32,7 @@ export function TemaVista() {
         <Link to="/" className="eyebrow">← Temas</Link>
         <h1>Tema {tema.n}. {tema.titulo}</h1>
         {tema.pts_2027 !== undefined ? (
-          <p className="lead">{tema.boe && `Tema ${tema.boe} del BOE de 2026 · `}≈{coma(tema.test_2027 ?? tema.preg_test)} preguntas de test{tema.sup_2027 ? ` y ${coma(tema.sup_2027)} del supuesto II+III` : ''} por examen · {tema.horas_foco != null && `${tema.horas_foco} h de primera vuelta · `}{tema.horas} h de estudio completo</p>
+          <p className="lead">{tema.boe && `Tema ${tema.boe} del BOE de 2026 · `}Escenario orientativo · ≈{coma(tema.test_2027 ?? tema.preg_test)} preguntas de test{tema.sup_2027 ? ` y ${coma(tema.sup_2027)} del supuesto II+III` : ''} por examen · {tema.horas_foco != null && `${tema.horas_foco} h de primera vuelta · `}{tema.horas} h previstas con refuerzo</p>
         ) : (
           <p className="lead">≈{coma(tema.preg_test)} preguntas de test por examen{tema.preg_sup3 ? ` y ${coma(tema.preg_sup3)} del supuesto III` : ''} · {tema.horas_foco != null && `${tema.horas_foco} h de primera vuelta · `}{tema.horas} h de estudio completo</p>
         )}
@@ -44,7 +45,7 @@ export function TemaVista() {
       </div>
       {pestana === 'leccion' && (leccion ? <Leccion md={leccion} /> : <p className="empty">Lección no disponible.</p>)}
       {pestana === 'tarjetas' && (contenido?.tarjetas.length ? <Tarjetas c={contenido} /> : <p className="empty">Tarjetas en preparación.</p>)}
-      {pestana === 'test' && (contenido?.preguntas.length ? <TestTema c={contenido} /> : <p className="empty">Preguntas en preparación.</p>)}
+      {pestana === 'test' && (contenido?.preguntas.length ? <TestTema key={n + location.search} c={contenido} /> : <p className="empty">Preguntas en preparación.</p>)}
     </div>
   );
 }
@@ -89,66 +90,4 @@ function Tarjetas({ c }: { c: ContenidoTema }) {
   );
 }
 
-type Filtro = 'todas' | 'historica' | 'variante' | 'nueva' | 'supuesto';
-const pasaFiltro = (p: PreguntaTema, f: Filtro) => f === 'todas' || (f === 'supuesto' ? esDeSupuesto(p) : p.tipo === f);
-type Seleccion = 'todas' | 'sin-ver' | 'falladas';
 
-function TestTema({ c }: { c: ContenidoTema }) {
-  const { porPregunta } = useProgreso();
-  const [filtro, setFiltro] = useState<Filtro>('todas');
-  const [seleccion, setSeleccion] = useState<Seleccion>('todas');
-  const [epigrafe, setEpigrafe] = useState('');
-  const [cuantas, setCuantas] = useState(20);
-  const [sesion, setSesion] = useState<PreguntaTema[] | null>(null);
-
-  const vigentes = useMemo(() => c.preguntas.filter(evaluable), [c]);
-  const epigrafes = useMemo(() => [...new Set(vigentes.map(p => p.epigrafe).filter(Boolean) as string[])], [vigentes]);
-  const cuenta = (t: Filtro) => vigentes.filter(p => pasaFiltro(p, t)).length;
-  const candidatas = vigentes.filter(p =>
-    pasaFiltro(p, filtro)
-    && (!epigrafe || p.epigrafe === epigrafe)
-    && (seleccion === 'todas' || (seleccion === 'sin-ver' ? !contestada(porPregunta.get(idProgreso(p))) : porPregunta.get(idProgreso(p))?.ultima === 0)));
-
-  if (sesion) return <SesionPractica preguntas={sesion.map(p => desdeTema(p, c.tema))} onFin={() => setSesion(null)} />;
-  return (
-    <div className="panel stack">
-      <div className="row">
-        <label className="chk">Tipo
-          <select value={filtro} onChange={e => setFiltro(e.target.value as Filtro)}>
-            <option value="todas">Todas ({cuenta('todas')})</option>
-            <option value="historica">Salieron en examen ({cuenta('historica')})</option>
-            <option value="variante">Variantes ({cuenta('variante')})</option>
-            <option value="nueva">Posibles nuevas ({cuenta('nueva')})</option>
-            {cuenta('supuesto') > 0 && <option value="supuesto">De supuesto ({cuenta('supuesto')})</option>}
-          </select>
-        </label>
-        <label className="chk">Cuáles
-          <select value={seleccion} onChange={e => setSeleccion(e.target.value as Seleccion)}>
-            <option value="todas">Todas</option>
-            <option value="sin-ver">Sin ver</option>
-            <option value="falladas">Falladas la última vez</option>
-          </select>
-        </label>
-        {epigrafes.length > 1 && (
-          <label className="chk">Apartado
-            <select value={epigrafe} onChange={e => setEpigrafe(e.target.value)}>
-              <option value="">Todos</option>
-              {epigrafes.map(e => <option key={e} value={e}>{e}</option>)}
-            </select>
-          </label>
-        )}
-        <label className="chk">Número
-          <select value={cuantas} onChange={e => setCuantas(Number(e.target.value))}>
-            {[10, 20, 40, 80].map(k => <option key={k} value={k}>{k}</option>)}
-            <option value={9999}>Todas</option>
-          </select>
-        </label>
-      </div>
-      <div className="row">
-        <button className="btn" disabled={!candidatas.length} onClick={() => setSesion(barajar(candidatas).slice(0, cuantas))}>
-          Empezar ({Math.min(cuantas, candidatas.length)} de {candidatas.length})
-        </button>
-      </div>
-    </div>
-  );
-}

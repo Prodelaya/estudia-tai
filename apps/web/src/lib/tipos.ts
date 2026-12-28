@@ -2,6 +2,7 @@ export type Letra = 'a' | 'b' | 'c' | 'd';
 export type Clave = 'oficial' | 'oficial-provisional' | 'claude' | 'claude-dudosa' | 'practica';
 
 export interface Tema {
+  sintesis?: boolean;
   n: number;
   titulo: string;
   bloque: string;
@@ -62,6 +63,7 @@ export interface CriterioParte {
 }
 
 export interface ParteExamen {
+  limite_reservas?: number;
   titulo?: string;
   valor?: number;
   fuente_clave?: Clave;
@@ -100,6 +102,7 @@ export interface ExamenIndice {
 
 /** Pregunta de práctica por tema (data/contenido/tema_XX.json). */
 export interface PreguntaTema {
+  fuente?: string;
   id: string;
   tipo: 'historica' | 'variante' | 'nueva';
   ref: string | null;
@@ -135,6 +138,7 @@ export interface ContenidoTema {
 
 /** Pregunta tal como se pinta: une los dos orígenes. */
 export interface PreguntaVista {
+  identidad?: string;
   id: string;
   tema: number | null;
   q: string;
@@ -194,6 +198,8 @@ export interface Marca {
 export type Modo = 'practica' | 'simulacro';
 
 export interface NotaParte {
+  version?: string;
+  inedito?: boolean;
   a: number;
   e: number;
   b: number;

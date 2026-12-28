@@ -1400,7 +1400,7 @@
     "d": "switch."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "`do ... while` evalúa la condición **al final**, así que el cuerpo se ejecuta **al menos una vez**. `while` y `for` comprueban al principio; `switch` no es un bucle.",
@@ -1450,7 +1450,7 @@
     "d": "<?php $i = 1;if ($i < 0) { echo $i;} ?>"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "a) Con `do-while` el `echo $i` se ejecuta una vez (imprime 0) antes de comprobar `$i > 0`. b) y c) evalúan `1 < 0` al principio: falso, no imprimen. d) es un `if` con condición falsa: tampoco imprime.",
@@ -1500,7 +1500,7 @@
     "d": "Da un error en ejecución."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "`272.895 - 0.9 = 271.995` y el *cast* `(int)` **trunca** la parte decimal (no redondea): **271**. Por eso no es 272. No hay error: convertir `double` a `int` con *cast* explícito es legal.",
@@ -1550,7 +1550,7 @@
     "d": "El número de orden de la iteración."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Cada llamada recursiva crea en la pila un **registro de activación** con los **argumentos**, las **variables locales** y la **dirección de retorno**. El «número de orden de la iteración» no se guarda: la recursión no lleva un contador de vueltas.",
@@ -1600,7 +1600,7 @@
     "d": "c=8"
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Con a=4 y b=6: `!(4==6)` es **true** y `a>b` (4>6) es **false**. La expresión queda `true && (6 < c || false)`, es decir, **c > 6**. Solo cumple **c = 8**.",
@@ -1650,7 +1650,7 @@
     "d": "!"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Las directivas del **preprocesador** de C empiezan por **`#`**: `#include`, `#define`, `#ifdef`, `#pragma`... El preprocesador las procesa antes de compilar.",
@@ -1700,7 +1700,7 @@
     "d": "ctype.h"
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "`gotoxy` (posicionar el cursor) está en **`conio.h`**, cabecera **no estándar** de los compiladores Borland para MS-DOS (junto a `getch` y `clrscr`). `stdio.h` es E/S, `stdlib.h` memoria y utilidades, `ctype.h` clasificación de caracteres.",
@@ -1742,7 +1742,7 @@
    "de": null,
    "texto": "literal",
    "q": "En una de las clases controlador del proyecto se necesita implementar un vector de elementos y se decide utilizar la clase ArrayList de Java, para ello se construye el objeto 'mivector' de tipo ArrayList de objetos 'Reservas'. Teniendo en cuenta que 'r1' y 'r2' son objetos 'Reservas' señale cual de las siguientes opciones de manipulación del vector compilaría sin errores:",
-   "ctx": "Supuesto 2015: sistema Java EE 7 de reservas de un museo (NetBeans, GlassFish, PostgreSQL). `mivector` es un ArrayList de objetos `Reservas`; `r1` y `r2` son objetos `Reservas`.",
+   "ctx": "Usted trabaja como analista programador en un Museo de Ciencia vinculado a un organismo público y le asignan la construcción de un sistema de información para gestionar las reservas que hacen los grupos escolares en determinadas actividades que se organizan en el Museo. La arquitectura de la aplicación será un modelo en tres capas siguiendo el patrón MVC y se utilizará la siguiente tecnología para su desarrollo:\n- Java EE 7\n- IDE NetBeans 8.1\n- Servidor GlassFish Server 4.1.\n- Motor de Base de Datos PostgreSQL 9.5\nEl modelo de datos de la aplicación se resume en:\n[[img:OEP2015_b3_modelo.png]]\nA modo de resumen:\n- Espacios: son las diferentes salas del Museo donde se organizan actividades, en una sala se pueden impartir diferentes actividades.\n- Actividades: Son las diferentes actividades que se organizan en los espacios del Museo y pueden ser reservadas por grupos escolares (clientes). La mayoría de veces son organizadas por alguna entidad externa. Una entidad externa puede estar organizando varias actividades en un determinado momento. Las actividades pueden tener una o varias sesiones sobre las que se realizan las reservas.\n- Entidades Externas: son empresas externas al Museo y se encargan de organizar actividades para los grupos escolares.\n- Clientes: representan todos los grupos escolares que hacen reservas en alguna sesión de alguna actividad.\n- Reservas: Los clientes reservan las actividades en una sesión. Nunca existe solapamiento de reservas.\n",
    "op": {
     "a": "mivector.add(r1);\nmivector.contains(r1);\nmivector.indexOf(r1);\nmivector.length();",
     "b": "mivector.add(r1);\nmivector.add(r2);\nmivector.setElement(0,r2);",
@@ -1792,7 +1792,7 @@
    "de": null,
    "texto": "literal",
    "q": "Para utilizar la clase ArrayList en una de las clases del proyecto se tiene que importar el paquete Java:",
-   "ctx": null,
+   "ctx": "Usted trabaja como analista programador en un Museo de Ciencia vinculado a un organismo público y le asignan la construcción de un sistema de información para gestionar las reservas que hacen los grupos escolares en determinadas actividades que se organizan en el Museo. La arquitectura de la aplicación será un modelo en tres capas siguiendo el patrón MVC y se utilizará la siguiente tecnología para su desarrollo:\n- Java EE 7\n- IDE NetBeans 8.1\n- Servidor GlassFish Server 4.1.\n- Motor de Base de Datos PostgreSQL 9.5\nEl modelo de datos de la aplicación se resume en:\n[[img:OEP2015_b3_modelo.png]]\nA modo de resumen:\n- Espacios: son las diferentes salas del Museo donde se organizan actividades, en una sala se pueden impartir diferentes actividades.\n- Actividades: Son las diferentes actividades que se organizan en los espacios del Museo y pueden ser reservadas por grupos escolares (clientes). La mayoría de veces son organizadas por alguna entidad externa. Una entidad externa puede estar organizando varias actividades en un determinado momento. Las actividades pueden tener una o varias sesiones sobre las que se realizan las reservas.\n- Entidades Externas: son empresas externas al Museo y se encargan de organizar actividades para los grupos escolares.\n- Clientes: representan todos los grupos escolares que hacen reservas en alguna sesión de alguna actividad.\n- Reservas: Los clientes reservan las actividades en una sesión. Nunca existe solapamiento de reservas.\n",
    "op": {
     "a": "java.List.*;",
     "b": "javax.utilities.*;",
@@ -1842,7 +1842,7 @@
    "de": null,
    "texto": "literal",
    "q": "Se necesita utilizar un iterador para recorrer el ArrayList de objetos Reservas, se declara de la siguiente forma:\nArrayList<Reservas> museo = new ArrayList<Reservas>();\nIterator<Reservas> it_museo=museo.iterator();\nEl método para preguntar al iterador si todavía tiene elementos por recorrer y que devuelve un booleano es:",
-   "ctx": null,
+   "ctx": "Usted trabaja como analista programador en un Museo de Ciencia vinculado a un organismo público y le asignan la construcción de un sistema de información para gestionar las reservas que hacen los grupos escolares en determinadas actividades que se organizan en el Museo. La arquitectura de la aplicación será un modelo en tres capas siguiendo el patrón MVC y se utilizará la siguiente tecnología para su desarrollo:\n- Java EE 7\n- IDE NetBeans 8.1\n- Servidor GlassFish Server 4.1.\n- Motor de Base de Datos PostgreSQL 9.5\nEl modelo de datos de la aplicación se resume en:\n[[img:OEP2015_b3_modelo.png]]\nA modo de resumen:\n- Espacios: son las diferentes salas del Museo donde se organizan actividades, en una sala se pueden impartir diferentes actividades.\n- Actividades: Son las diferentes actividades que se organizan en los espacios del Museo y pueden ser reservadas por grupos escolares (clientes). La mayoría de veces son organizadas por alguna entidad externa. Una entidad externa puede estar organizando varias actividades en un determinado momento. Las actividades pueden tener una o varias sesiones sobre las que se realizan las reservas.\n- Entidades Externas: son empresas externas al Museo y se encargan de organizar actividades para los grupos escolares.\n- Clientes: representan todos los grupos escolares que hacen reservas en alguna sesión de alguna actividad.\n- Reservas: Los clientes reservan las actividades en una sesión. Nunca existe solapamiento de reservas.\n",
    "op": {
     "a": "it_museo.haveNext();",
     "b": "it_museo.hasNext();",
@@ -1892,7 +1892,7 @@
    "de": null,
    "texto": "literal",
    "q": "En Java, el método de la interfaz Iterator encargado de eliminar el último elemento devuelto por la iteración es:",
-   "ctx": null,
+   "ctx": "Usted trabaja como analista programador en un Museo de Ciencia vinculado a un organismo público y le asignan la construcción de un sistema de información para gestionar las reservas que hacen los grupos escolares en determinadas actividades que se organizan en el Museo. La arquitectura de la aplicación será un modelo en tres capas siguiendo el patrón MVC y se utilizará la siguiente tecnología para su desarrollo:\n- Java EE 7\n- IDE NetBeans 8.1\n- Servidor GlassFish Server 4.1.\n- Motor de Base de Datos PostgreSQL 9.5\nEl modelo de datos de la aplicación se resume en:\n[[img:OEP2015_b3_modelo.png]]\nA modo de resumen:\n- Espacios: son las diferentes salas del Museo donde se organizan actividades, en una sala se pueden impartir diferentes actividades.\n- Actividades: Son las diferentes actividades que se organizan en los espacios del Museo y pueden ser reservadas por grupos escolares (clientes). La mayoría de veces son organizadas por alguna entidad externa. Una entidad externa puede estar organizando varias actividades en un determinado momento. Las actividades pueden tener una o varias sesiones sobre las que se realizan las reservas.\n- Entidades Externas: son empresas externas al Museo y se encargan de organizar actividades para los grupos escolares.\n- Clientes: representan todos los grupos escolares que hacen reservas en alguna sesión de alguna actividad.\n- Reservas: Los clientes reservan las actividades en una sesión. Nunca existe solapamiento de reservas.\n",
    "op": {
     "a": "void remove()",
     "b": "boolean delete()",
@@ -2092,7 +2092,7 @@
    "de": null,
    "texto": "literal",
    "q": "En Java SE 17, ¿cuál de los siguientes tipos de colección no admite duplicados?",
-   "ctx": null,
+   "ctx": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su\nnombre ante la Administración en un determinado trámite. El sistema contará con los siguientes módulos:\n• Un frontal web (Punto de Acceso General) que recoge todos los trámites de la Administración y donde el interesado puede\notorgar la representación.\n• Un proceso que tramita las peticiones de representación, envía notificaciones PUSH a los representantes y recaba los\nconsentimientos producidos.\n• Un módulo de gestión para el personal funcionario de atención al público.\nCuando el interesado pulse el botón Otorgar representación en un trámite, el sistema generará un enlace único con caducidad, que\nserá enviado por notificación PUSH al representante.\nEn el momento en que el representante acceda al enlace tendrá disponible la acción Obtener PIN y deberá usar la aplicación móvil\nCl@ve PIN para obtener un PIN válido.\nEl funcionario, en el módulo de gestión, podrá comparar el PIN generado para la operación con el que le ofrece el representante,\npermitiendo el trámite si estos coinciden.\nUn interesado podrá solicitar representación para tantos trámites como considere y cada trámite podrá ser solicitado por un número\ncualquiera de interesados, pero una representación solo es válida para un trámite a la vez. Asimismo, cada representante podrá obtener\npermisos en cualquier número de trámites.\n\n[[img:OEP2022_supuesto_I_p08.png]]\nDos clases, Solicitud Representación a la izquierda y Trámite a la derecha, unidas por asociación. La caja SR>T está junto al extremo Solicitud Representación. T>SR está junto a Trámite. La clase Notificación conecta por debajo con Solicitud Representación y la multiplicidad marcada en los extremos es 0..1 junto a Notificación y 1 junto a Solicitud Representación.\n",
    "op": {
     "a": "List",
     "b": "Stack",
@@ -2292,7 +2292,7 @@
    "de": null,
    "texto": "literal",
    "q": "Necesita controlar el plazo de presentación de solicitudes. Suponiendo que utiliza Java en el backend, ¿qué clase nativa de Java puede utilizar para trabajar con una fecha y hora simultáneamente?",
-   "ctx": null,
+   "ctx": "El organismo en el que usted presta servicios es el órgano competente para la concesión de unas becas para personas opositoras y,\npor tanto, ha surgido la necesidad de desarrollar un sistema de información que cubra todas las fases que se producen en la concesión\nde las becas.\nA continuación, se expone parte del modelo de datos del sistema, donde los atributos señalados en negrita son claves primarias y los\nseñalados en cursiva, claves foráneas:\nEl sistema, en su parte frontend, permitirá la firma y presentación de solicitudes, subsanaciones y alegaciones por parte de los\ninteresados una vez se autentiquen. También permitirá la descarga de los distintos listados que se publiquen por parte de los empleados\npúblicos del organismo que tramita estas becas.\nPor otra parte, el backend dará el servicio necesario al frontend y, además, permitirá a los empleados públicos del organismo, desde\nuna aplicación de gestión, visualizar la información y documentación de las solicitudes, subsanaciones y alegaciones presentadas, así\ncomo la publicación de los listados mencionados anteriormente.\nPara el desarrollo del frontend se utilizará un framework de desarrollo web con JavaScript, HTML5 y CSS3, mientras que el backend\npodrá desarrollarse con .NET o Java, dependiendo de la experiencia y conocimientos de los desarrolladores del organismo.\nTambién se ha decidido usar GitHub (plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de\nversiones Git) para poder compartir el trabajo entre los desarrolladores en la cual se puede almacenar, compartir y trabajar de forma\nconjunta en el código. De esta forma se permite seguir y administrar los cambios en el código a lo largo del tiempo.\nAdicionalmente, se utilizará un gestor documental para la gestión de la documentación aportada en cada uno de los trámites por los\ninteresados, así como los respectivos servicios del Catálogo de Servicios de Administración Digital que puedan reutilizarse.\n\n[[img:OEP2024_A_supuesto_I_p08.png]]\nInteresado, CuerpoBecado y Estado se relacionan individualmente con SolicitudBeca. Cada una de esas tres entidades tiene una barra de unidad y el extremo SolicitudBeca lleva un círculo y pata de cuervo. FicheroAdjunto tiene clave primaria IdFicheroAdjunto y clave externa IdSolicitudBeca. En la unión de ambas tablas hay una barra de unidad junto a SolicitudBeca y un círculo y pata de cuervo junto a FicheroAdjunto. Las claves primarias son bigint. Codigo y Denominacion de CuerpoBecado son varchar(10) y varchar(100). En el lado de SolicitudBeca constan las claves externas IdInteresado, IdCuerpoBecado e IdEstado y el entero AñoConvocatoria. DocumentoIdentidad de Interesado es varchar(9).\n",
    "op": {
     "a": "LocalDateTime.",
     "b": "LocalDate.",
@@ -2342,7 +2342,7 @@
    "de": null,
    "texto": "literal",
    "q": "Tras estudiar varias opciones se ha decidido utilizar .NET con C# para desarrollar el backend, ¿cómo puede indicar la opcionalidad de un tipo de dato?",
-   "ctx": null,
+   "ctx": "El organismo en el que usted presta servicios es el órgano competente para la concesión de unas becas para personas opositoras y,\npor tanto, ha surgido la necesidad de desarrollar un sistema de información que cubra todas las fases que se producen en la concesión\nde las becas.\nA continuación, se expone parte del modelo de datos del sistema, donde los atributos señalados en negrita son claves primarias y los\nseñalados en cursiva, claves foráneas:\nEl sistema, en su parte frontend, permitirá la firma y presentación de solicitudes, subsanaciones y alegaciones por parte de los\ninteresados una vez se autentiquen. También permitirá la descarga de los distintos listados que se publiquen por parte de los empleados\npúblicos del organismo que tramita estas becas.\nPor otra parte, el backend dará el servicio necesario al frontend y, además, permitirá a los empleados públicos del organismo, desde\nuna aplicación de gestión, visualizar la información y documentación de las solicitudes, subsanaciones y alegaciones presentadas, así\ncomo la publicación de los listados mencionados anteriormente.\nPara el desarrollo del frontend se utilizará un framework de desarrollo web con JavaScript, HTML5 y CSS3, mientras que el backend\npodrá desarrollarse con .NET o Java, dependiendo de la experiencia y conocimientos de los desarrolladores del organismo.\nTambién se ha decidido usar GitHub (plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de\nversiones Git) para poder compartir el trabajo entre los desarrolladores en la cual se puede almacenar, compartir y trabajar de forma\nconjunta en el código. De esta forma se permite seguir y administrar los cambios en el código a lo largo del tiempo.\nAdicionalmente, se utilizará un gestor documental para la gestión de la documentación aportada en cada uno de los trámites por los\ninteresados, así como los respectivos servicios del Catálogo de Servicios de Administración Digital que puedan reutilizarse.\n\n[[img:OEP2024_A_supuesto_I_p08.png]]\nInteresado, CuerpoBecado y Estado se relacionan individualmente con SolicitudBeca. Cada una de esas tres entidades tiene una barra de unidad y el extremo SolicitudBeca lleva un círculo y pata de cuervo. FicheroAdjunto tiene clave primaria IdFicheroAdjunto y clave externa IdSolicitudBeca. En la unión de ambas tablas hay una barra de unidad junto a SolicitudBeca y un círculo y pata de cuervo junto a FicheroAdjunto. Las claves primarias son bigint. Codigo y Denominacion de CuerpoBecado son varchar(10) y varchar(100). En el lado de SolicitudBeca constan las claves externas IdInteresado, IdCuerpoBecado e IdEstado y el entero AñoConvocatoria. DocumentoIdentidad de Interesado es varchar(9).\n",
    "op": {
     "a": "int? Telefono",
     "b": "int|null Telefono",
@@ -2442,7 +2442,7 @@
    "de": null,
    "texto": "literal",
    "q": "El equipo técnico implementa la siguiente clase Java para comparar el identificador de un alumno con un valor específico recibido desde un servicio REST:\npublic class Alumno {\nprivate int idAlumno;\npublic boolean esAlumno(int id) {\nif (idAlumno.equals(id)) {\nreturn true;\n}\nreturn false;\n}\n}\n¿Qué ocurrirá al ejecutar el comando javac Alumno.java ?",
-   "ctx": null,
+   "ctx": "El Ministerio de Educación, Formación Profesional y Deportes ha puesto en marcha el proyecto EDUCA-DATA 2030, cuyo objetivo es\ndiseñar, desarrollar e implantar un sistema integral para el seguimiento, análisis y toma de decisiones estratégicas sobre los diferentes\nprogramas educativos.\nEl sistema permitirá la visualización de indicadores clave de rendimiento (KPI) relativos a centros educativos, programas formativos y\nalumnado, entre otros muchos. La solución se integrará con los sistemas corporativos existentes mediante servicios REST y\nprocesamientos ETL, y almacenará la información en una base de datos Oracle Database 19c Enterprise Edition.\nEl desarrollo se realizará utilizando Java SE Development Kit (JDK) 17, Spring Boot 3.2.2, Apache Maven 3.9.6, un servidor de\naplicaciones Apache Tomcat 10.1.18 y un frontend basado en HTML5, CSS3 y JavaScript ECMAScript 2022. El control de versiones se\nrealizará con Git 2.43 y la integración continua mediante Jenkins 2.426.\nAsimismo, el sistema incorporará funcionalidades de inteligencia artificial basadas en modelos de predicción implementados con Python\n3.11 y TensorFlow 2.15 para anticipar riesgos de abandono escolar.\nAdemás, la aplicación se integrará con una aplicación desarrollada en C# 14 y .NET 10 para obtener otros indicadores relevantes para\nel sistema.\nUna propuesta de parte del modelo de datos de EDUCA-DATA 2030 es el siguiente:\nUsted forma parte del equipo técnico responsable del diseño, desarrollo, implantación y soporte de este proyecto y deberá responder a\nlas cuestiones que se le plantean a continuación.\nPara responder a estas, suponga que tiene todos los permisos necesarios en las diferentes tecnologías empleadas y que, salvo que se\nespecifique lo contrario, se utilizan las librerías nativas que ya han sido declaradas de cada lenguaje de programación utilizado.\n\n[[img:OEP2025_A_supuesto_I_p08.png]]\nCENTRO_EDUCATIVO tiene clave primaria id_centro y se relaciona con PROGRAMA_FORMATIVO por id_centro. ALUMNO tiene clave primaria id_alumno y atributos dni, fecha_nacimiento, nombre y email. MATRICULA tiene clave primaria id_matricula, claves externas id_alumno e id_programa y el atributo estado. La unión con ALUMNO lleva 1,1 junto a alumno y 1,N junto a matrícula. La unión con PROGRAMA_FORMATIVO lleva 1,1 junto a programa y 0,N junto a matrícula. INDICADOR contiene referencias a centro, programa y alumno.\n",
    "op": {
     "a": "Se producirá error de compilación porque el tipo int no tiene método equals().",
     "b": "El código compilará correctamente y funcionará correctamente.",
@@ -2492,7 +2492,7 @@
    "de": null,
    "texto": "literal",
    "q": "Se necesita cargar la librería TensorFlow en Python para poder definir un modelo de red neuronal conforme al diseño del sistema. ¿Cuál es la instrucción correcta?",
-   "ctx": null,
+   "ctx": "El Ministerio de Educación, Formación Profesional y Deportes ha puesto en marcha el proyecto EDUCA-DATA 2030, cuyo objetivo es\ndiseñar, desarrollar e implantar un sistema integral para el seguimiento, análisis y toma de decisiones estratégicas sobre los diferentes\nprogramas educativos.\nEl sistema permitirá la visualización de indicadores clave de rendimiento (KPI) relativos a centros educativos, programas formativos y\nalumnado, entre otros muchos. La solución se integrará con los sistemas corporativos existentes mediante servicios REST y\nprocesamientos ETL, y almacenará la información en una base de datos Oracle Database 19c Enterprise Edition.\nEl desarrollo se realizará utilizando Java SE Development Kit (JDK) 17, Spring Boot 3.2.2, Apache Maven 3.9.6, un servidor de\naplicaciones Apache Tomcat 10.1.18 y un frontend basado en HTML5, CSS3 y JavaScript ECMAScript 2022. El control de versiones se\nrealizará con Git 2.43 y la integración continua mediante Jenkins 2.426.\nAsimismo, el sistema incorporará funcionalidades de inteligencia artificial basadas en modelos de predicción implementados con Python\n3.11 y TensorFlow 2.15 para anticipar riesgos de abandono escolar.\nAdemás, la aplicación se integrará con una aplicación desarrollada en C# 14 y .NET 10 para obtener otros indicadores relevantes para\nel sistema.\nUna propuesta de parte del modelo de datos de EDUCA-DATA 2030 es el siguiente:\nUsted forma parte del equipo técnico responsable del diseño, desarrollo, implantación y soporte de este proyecto y deberá responder a\nlas cuestiones que se le plantean a continuación.\nPara responder a estas, suponga que tiene todos los permisos necesarios en las diferentes tecnologías empleadas y que, salvo que se\nespecifique lo contrario, se utilizan las librerías nativas que ya han sido declaradas de cada lenguaje de programación utilizado.\n\n[[img:OEP2025_A_supuesto_I_p08.png]]\nCENTRO_EDUCATIVO tiene clave primaria id_centro y se relaciona con PROGRAMA_FORMATIVO por id_centro. ALUMNO tiene clave primaria id_alumno y atributos dni, fecha_nacimiento, nombre y email. MATRICULA tiene clave primaria id_matricula, claves externas id_alumno e id_programa y el atributo estado. La unión con ALUMNO lleva 1,1 junto a alumno y 1,N junto a matrícula. La unión con PROGRAMA_FORMATIVO lleva 1,1 junto a programa y 0,N junto a matrícula. INDICADOR contiene referencias a centro, programa y alumno.\n",
    "op": {
     "a": "import tensorflow as tf",
     "b": "include tensorflow",
@@ -2551,7 +2551,7 @@
     "d": "asientos.set().filter(n -> n.getAñoPresentacion() == 2026).count();"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "b) Correcta: `stream()` crea un flujo a partir de la colección, `filter` deja los del año 2026 y **`count()`** devuelve cuántos hay (un `long`). a), c) y d) usan métodos inexistentes en las colecciones (`collection()`, `list()`, `set()`), y además `sum()` solo existe en *streams* numéricos (`IntStream`).",
@@ -2602,7 +2602,7 @@
     "d": "Acoplamiento de contenido."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Compartir una **estructura global** de datos es el **acoplamiento común**, uno de los peores. De datos = se pasan parámetros simples (el mejor); de control = se pasa un indicador que decide la lógica del otro; de contenido = un módulo accede al interior de otro (el peor).",
@@ -2651,11 +2651,11 @@
     "c": "Java - Imperativo.",
     "d": "JavaScript - Prototipado."
    },
-   "ok": "d",
-   "clave": "oficial-provisional",
-   "anulada": false,
+   "ok": null,
+   "clave": "oficial",
+   "anulada": true,
    "obsoleta": false,
-   "explicacion": "Clave oficial d): JavaScript es un lenguaje orientado a objetos **basado en prototipos** (los objetos heredan de otros objetos, no de clases; `class` es azúcar desde ES2015). a) Falsa: Haskell es **funcional**. b) Falsa: Prolog es **lógico**. c) Es discutible: Java es imperativo además de orientado a objetos, pero el tribunal la dio por incorrecta porque su paradigma de referencia es la **orientación a objetos**.",
+   "explicacion": "Anulada por la Comisión en la plantilla definitiva. Solo se conserva en el archivo.",
    "epigrafe": "Lenguajes de programación: concepto y clasificación",
    "dificultad": 2
   },
@@ -3545,7 +3545,7 @@
    "de": null,
    "texto": "literal",
    "q": "En el diseño del antiguo sistema se ha encontrado pseudocódigo con la siguiente expresión:\n(NOT (c>d) and (a<c)) and NOT ((a>b) and (a<b))\n¿Qué valor debería tomar c, siendo a=4, b=5 y d=5 para que el valor de la expresión fuera VERDADERO?",
-   "ctx": null,
+   "ctx": "El nuevo Organismo al que pertenece, está revisando una aplicación desarrollada hace varios años para introducir nuevas funcionalidades. Como técnico de informática se le solicitará que ayude en la valoración de los esfuerzos para la inclusión de estas nuevas funcionalidades. Se mostrarán a continuación partes de esta aplicación antigua para que analice la funcionalidad de la misma.\n- El sistema antiguo usaba la versión 6 de Java, pero el nuevo sistema se desarrollará con la versión Java 8.\n- Hay partes de la aplicación desarrolladas en otros lenguajes diferentes a Java como puede ser: PHP, C++, C#, etc.\n- La aplicación antigua dispone de una parte web, el nuevo sistema dispondrá también de una aplicación para dispositivos móviles.\nSe recuperan unos diagramas de la base de datos relacional antigua, las claves primarias están en negrita:\n[[img:OEP2017_b3_modelo.png]]\nPREGUNTAS 10-11: En relación a los algoritmos y código del antiguo sistema, se proponen las siguientes preguntas para poder analizar en mayor profundidad el mismo y facilitar su conocimiento para favorecer el desarrollo del nuevo sistema:",
    "op": {
     "a": "c=3",
     "b": "c=4",
@@ -3595,7 +3595,7 @@
    "de": null,
    "texto": "literal",
    "q": "Se tiene parte de la antigua aplicación en código C++, revisándolo ha observado que con la palabra reservada \"template\" se designa a una clase:",
-   "ctx": null,
+   "ctx": "El nuevo Organismo al que pertenece, está revisando una aplicación desarrollada hace varios años para introducir nuevas funcionalidades. Como técnico de informática se le solicitará que ayude en la valoración de los esfuerzos para la inclusión de estas nuevas funcionalidades. Se mostrarán a continuación partes de esta aplicación antigua para que analice la funcionalidad de la misma.\n- El sistema antiguo usaba la versión 6 de Java, pero el nuevo sistema se desarrollará con la versión Java 8.\n- Hay partes de la aplicación desarrolladas en otros lenguajes diferentes a Java como puede ser: PHP, C++, C#, etc.\n- La aplicación antigua dispone de una parte web, el nuevo sistema dispondrá también de una aplicación para dispositivos móviles.\nSe recuperan unos diagramas de la base de datos relacional antigua, las claves primarias están en negrita:\n[[img:OEP2017_b3_modelo.png]]\n",
    "op": {
     "a": "Abstracta",
     "b": "Virtual",
@@ -3645,7 +3645,7 @@
    "de": null,
    "texto": "literal",
    "q": "Respecto al siguiente código Java, ¿cuál es sería la afirmación correcta?\nPublic class Peticion {\n    public static void main(String[] args) {\n        String opcion=\"anulada\";\n        switch(opcion){\n                case \"anulada\":\n                        System.out.println(\"opción anulada\");\n                        break;\n                case \"cursada\":\n                        System.out.println(\"opción cursada\");\n                        break;\n        }\n}}",
-   "ctx": "Supuesto 2017: el sistema antiguo usaba Java 6 y el nuevo se desarrolla con Java 8.",
+   "ctx": "El nuevo Organismo al que pertenece, está revisando una aplicación desarrollada hace varios años para introducir nuevas funcionalidades. Como técnico de informática se le solicitará que ayude en la valoración de los esfuerzos para la inclusión de estas nuevas funcionalidades. Se mostrarán a continuación partes de esta aplicación antigua para que analice la funcionalidad de la misma.\n- El sistema antiguo usaba la versión 6 de Java, pero el nuevo sistema se desarrollará con la versión Java 8.\n- Hay partes de la aplicación desarrolladas en otros lenguajes diferentes a Java como puede ser: PHP, C++, C#, etc.\n- La aplicación antigua dispone de una parte web, el nuevo sistema dispondrá también de una aplicación para dispositivos móviles.\nSe recuperan unos diagramas de la base de datos relacional antigua, las claves primarias están en negrita:\n[[img:OEP2017_b3_modelo.png]]\n",
    "op": {
     "a": "Este código funcionaría en el nuevo sistema y en el antiguo.",
     "b": "Se produciría un error de compilación si tratáramos de ejecutar en el antiguo sistema.",
@@ -3695,7 +3695,7 @@
    "de": null,
    "texto": "literal",
    "q": "El código Java anterior, con el título de \"Funcionalidad 1\", pertenece al sistema antiguo, en el nuevo sistema podría sustituir las líneas 5, 6 y 7 por el siguiente código con la misma funcionalidad:",
-   "ctx": "PREGUNTAS 29-30: Código JAVA:\nFuncionalidad 1:\n1 import java.util.Arrays;\n2\n3 public class QuickSort {\n4     public static void main (String[] args){\n5             for (Integer numero : Arrays.asList(3,0,1,8,7,2,5,4,9,6)){\n6                     System.out.print(numero + \" \");\n7              }\n8             }\n9 }\nFuncionalidad 2:\n10 public static void main(String[] args) {\n11     for (int indice=0,selector=1,eleccion=2;indice<20;indice=(indice+selector)*eleccion){\n12                     System.out.println(indice);\n13                     selector++;\n14     }\n15 }",
+   "ctx": "El nuevo Organismo al que pertenece, está revisando una aplicación desarrollada hace varios años para introducir nuevas funcionalidades. Como técnico de informática se le solicitará que ayude en la valoración de los esfuerzos para la inclusión de estas nuevas funcionalidades. Se mostrarán a continuación partes de esta aplicación antigua para que analice la funcionalidad de la misma.\n- El sistema antiguo usaba la versión 6 de Java, pero el nuevo sistema se desarrollará con la versión Java 8.\n- Hay partes de la aplicación desarrolladas en otros lenguajes diferentes a Java como puede ser: PHP, C++, C#, etc.\n- La aplicación antigua dispone de una parte web, el nuevo sistema dispondrá también de una aplicación para dispositivos móviles.\nSe recuperan unos diagramas de la base de datos relacional antigua, las claves primarias están en negrita:\n[[img:OEP2017_b3_modelo.png]]\nPREGUNTAS 29-30: Código JAVA:\nFuncionalidad 1:\n1 import java.util.Arrays;\n2\n3 public class QuickSort {\n4     public static void main (String[] args){\n5             for (Integer numero : Arrays.asList(3,0,1,8,7,2,5,4,9,6)){\n6                     System.out.print(numero + \" \");\n7              }\n8             }\n9 }\nFuncionalidad 2:\n10 public static void main(String[] args) {\n11     for (int indice=0,selector=1,eleccion=2;indice<20;indice=(indice+selector)*eleccion){\n12                     System.out.println(indice);\n13                     selector++;\n14     }\n15 }",
    "op": {
     "a": "Arrays.asList(3,0,1,8,7,2,5,4,9,6).forEach(numero-> System.out.print (numero + \" \"));",
     "b": "Arrays.asList(3,0,1,8,7,2,5,4,9,6).forEach(System.out.print (numero + \" \"));",
@@ -3745,7 +3745,7 @@
    "de": null,
    "texto": "literal",
    "q": "De acuerdo al código Java mostrado anteriormente con el título \"Funcionalidad 2\", la ejecución del main de las líneas 10 a la 15, dará como resultado:",
-   "ctx": "PREGUNTAS 29-30: Código JAVA:\nFuncionalidad 1:\n1 import java.util.Arrays;\n2\n3 public class QuickSort {\n4     public static void main (String[] args){\n5             for (Integer numero : Arrays.asList(3,0,1,8,7,2,5,4,9,6)){\n6                     System.out.print(numero + \" \");\n7              }\n8             }\n9 }\nFuncionalidad 2:\n10 public static void main(String[] args) {\n11     for (int indice=0,selector=1,eleccion=2;indice<20;indice=(indice+selector)*eleccion){\n12                     System.out.println(indice);\n13                     selector++;\n14     }\n15 }",
+   "ctx": "El nuevo Organismo al que pertenece, está revisando una aplicación desarrollada hace varios años para introducir nuevas funcionalidades. Como técnico de informática se le solicitará que ayude en la valoración de los esfuerzos para la inclusión de estas nuevas funcionalidades. Se mostrarán a continuación partes de esta aplicación antigua para que analice la funcionalidad de la misma.\n- El sistema antiguo usaba la versión 6 de Java, pero el nuevo sistema se desarrollará con la versión Java 8.\n- Hay partes de la aplicación desarrolladas en otros lenguajes diferentes a Java como puede ser: PHP, C++, C#, etc.\n- La aplicación antigua dispone de una parte web, el nuevo sistema dispondrá también de una aplicación para dispositivos móviles.\nSe recuperan unos diagramas de la base de datos relacional antigua, las claves primarias están en negrita:\n[[img:OEP2017_b3_modelo.png]]\nPREGUNTAS 29-30: Código JAVA:\nFuncionalidad 1:\n1 import java.util.Arrays;\n2\n3 public class QuickSort {\n4     public static void main (String[] args){\n5             for (Integer numero : Arrays.asList(3,0,1,8,7,2,5,4,9,6)){\n6                     System.out.print(numero + \" \");\n7              }\n8             }\n9 }\nFuncionalidad 2:\n10 public static void main(String[] args) {\n11     for (int indice=0,selector=1,eleccion=2;indice<20;indice=(indice+selector)*eleccion){\n12                     System.out.println(indice);\n13                     selector++;\n14     }\n15 }",
    "op": {
     "a": "2 8 22 52",
     "b": "0 4 14 32",

@@ -1,0 +1,509 @@
+{
+ "tema": 3,
+ "preguntas": [
+  {
+   "id": "t3-h-001",
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-08",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 8
+   },
+   "texto": "literal",
+   "epigrafe": "Composición y funcionamiento",
+   "q": "Indique cuál de las siguientes funciones no corresponde al Presidente del Gobierno, de conformidad con lo dispuesto en el artículo 2 de la Ley 50/1997, del Gobierno:",
+   "op": {
+    "a": "Proponer al Rey la disolución del Congreso, del Senado o de las Cortes Generales.",
+    "b": "Plantear ante el Congreso de los Diputados, previa deliberación del Consejo de Ministros, la cuestión de confianza.",
+    "c": "Dirigir la política de defensa y ejercer respecto de las Fuerzas Armadas las funciones previstas en la legislación reguladora de la defensa nacional y de la organización militar.",
+    "d": "Expedir los decretos acordados en el Consejo de Ministros."
+   },
+   "ok": "d",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El artículo 62.f CE reserva la expedición al Rey. El acuerdo lo adopta el Consejo de Ministros. El presidente propone, dirige y coordina en los términos del art. 2 de la Ley del Gobierno."
+  },
+  {
+   "id": "t3-h-002",
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-09",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 9
+   },
+   "texto": "literal",
+   "epigrafe": "Control parlamentario",
+   "q": "La responsabilidad criminal del Presidente y los demás miembros del Gobierno será exigible:",
+   "op": {
+    "a": "Ante la Sala de lo Penal de la Audiencia Nacional.",
+    "b": "Ante el Tribunal Constitucional.",
+    "c": "Ante la Sala de lo Penal del Tribunal Supremo.",
+    "d": "Ante la sala especial de la Audiencia Nacional que a estos efectos prevé la Ley Orgánica del Poder Judicial."
+   },
+   "ok": "c",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El art. 102 CE atribuye la responsabilidad penal de los miembros del Gobierno a la Sala de lo Penal del Tribunal Supremo. Distingue la exigencia de responsabilidad política por el Congreso."
+  },
+  {
+   "id": "t3-h-003",
+   "tipo": "historica",
+   "ref": "LI2008-ej1-I-II-03",
+   "origen": {
+    "anio": 2008,
+    "parte": "ej1",
+    "n": 3
+   },
+   "texto": "literal",
+   "epigrafe": "Investidura y cese",
+   "q": "Señale hasta cuándo continuará en sus funciones el Gobierno cesante:",
+   "op": {
+    "a": "La toma de posesión del nuevo Gobierno.",
+    "b": "Que lo determine la ley.",
+    "c": "Que se constituyan las nuevas Cámaras.",
+    "d": "Que transcurran 30 días, una vez celebradas las elecciones generales."
+   },
+   "ok": "a",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El cese y el final de las funciones son momentos distintos. El art. 101.2 CE garantiza continuidad hasta que tome posesión el relevo."
+  },
+  {
+   "id": "t3-h-004",
+   "tipo": "historica",
+   "ref": "LI2008-ej1-I-II-07",
+   "origen": {
+    "anio": 2008,
+    "parte": "ej1",
+    "n": 7
+   },
+   "texto": "literal",
+   "epigrafe": "Composición y funcionamiento",
+   "q": "El ejercicio de la potestad reglamentaria corresponde:",
+   "op": {
+    "a": "Al Rey.",
+    "b": "Al Gobierno.",
+    "c": "A las Cortes Generales.",
+    "d": "A los Tribunales de Justicia."
+   },
+   "ok": "b",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El art. 97 CE incluye la función ejecutiva y la potestad reglamentaria. La potestad legislativa del Estado se atribuye a las Cortes."
+  },
+  {
+   "id": "t3-h-005",
+   "tipo": "historica",
+   "ref": "LI2015-ej1-I-II-02",
+   "origen": {
+    "anio": 2015,
+    "parte": "ej1",
+    "n": 2
+   },
+   "texto": "literal",
+   "epigrafe": "Control parlamentario",
+   "q": "Según la Constitución Española, la cuestión de confianza planteada por el Presidente del Gobierno, se entenderá otorgada cuando vote a su favor la mayoría:",
+   "op": {
+    "a": "absoluta de las Cortes Generales.",
+    "b": "absoluta del Congreso de los Diputados.",
+    "c": "simple de las Cortes Generales.",
+    "d": "simple del Congreso de los Diputados."
+   },
+   "ok": "d",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El art. 112 CE exige más votos a favor que en contra en el Congreso. La mayoría absoluta se exige en la moción de censura."
+  },
+  {
+   "id": "t3-h-006",
+   "tipo": "historica",
+   "ref": "LI2015-ej1-I-II-05",
+   "origen": {
+    "anio": 2015,
+    "parte": "ej1",
+    "n": 5
+   },
+   "texto": "literal",
+   "epigrafe": "Composición y funcionamiento",
+   "q": "Según el artículo 115 de la Constitución Española, el Presidente del Gobierno, previa deliberación del Consejo de Ministros, y bajo su responsabilidad, podrá proponer la disolución de:",
+   "op": {
+    "a": "El Congreso, del Senado o las Cortes Generales.",
+    "b": "Solamente el Congreso.",
+    "c": "El Congreso, pero sólo mediante la tramitación de una moción de censura.",
+    "d": "El Congreso y el Senado mediante Referéndum."
+   },
+   "ok": "a",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El art. 115 permite proponer la disolución de una cámara o de las dos, previa deliberación del Consejo. No procede mientras se tramite una moción de censura."
+  },
+  {
+   "id": "t3-h-007",
+   "tipo": "historica",
+   "ref": "LI2015-ej1-I-II-07",
+   "origen": {
+    "anio": 2015,
+    "parte": "ej1",
+    "n": 7
+   },
+   "texto": "literal",
+   "epigrafe": "Gobierno en funciones y normas",
+   "q": "¿Qué es lo que caracteriza a un decreto-ley?",
+   "op": {
+    "a": "No puede afectar al ordenamiento de las instituciones básicas del Estado.",
+    "b": "Es dictado por las Cortes Generales en casos de urgente necesidad.",
+    "c": "Es dictado por el Presidente del Gobierno en casos de extraordinaria y urgente necesidad.",
+    "d": "Es dictado por el Gobierno por encargo de las Cortes Generales."
+   },
+   "ok": "a",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El art. 86 CE permite esta norma provisional ante necesidad extraordinaria y urgente, con materias vedadas y control del Congreso en los treinta días siguientes."
+  },
+  {
+   "id": "t3-h-008",
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-05",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 5
+   },
+   "texto": "literal",
+   "epigrafe": "Composición y funcionamiento",
+   "q": "Según la Constitución Española, el Gobierno responde solidariamente en su gestión política ante:",
+   "op": {
+    "a": "el Congreso de los Diputados.",
+    "b": "el Rey.",
+    "c": "el Senado.",
+    "d": "las Cámaras y sus Comisiones."
+   },
+   "ok": "a",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La responsabilidad política es solidaria ante el Congreso (art. 108 CE), aunque ambas cámaras ejerzan funciones de control parlamentario."
+  },
+  {
+   "id": "t3-h-009",
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-06",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 6
+   },
+   "texto": "literal",
+   "epigrafe": "Investidura y cese",
+   "q": "El candidato a la Presidencia del Gobierno es:",
+   "op": {
+    "a": "Elegido por los ciudadanos.",
+    "b": "Propuesto por el Congreso de los Diputados.",
+    "c": "Propuesto por el Rey.",
+    "d": "Elegido por el Presidente del Congreso."
+   },
+   "ok": "c",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "Tras las consultas, el Rey propone candidato a través de la Presidencia del Congreso. Después se celebra la votación de investidura."
+  },
+  {
+   "id": "t3-h-010",
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-11",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 11
+   },
+   "texto": "literal",
+   "epigrafe": "Composición y funcionamiento",
+   "q": "Según se establece por la Constitución Española de 1978, en caso de extraordinaria y urgente necesidad, el Gobierno podrá dictar disposiciones legislativas provisionales que tomarán la forma de:",
+   "op": {
+    "a": "Proyecto de ley.",
+    "b": "Proposición de ley.",
+    "c": "Decreto-ley.",
+    "d": "Decreto legislativo."
+   },
+   "ok": "c",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La urgencia extraordinaria del art. 86 CE caracteriza al decreto-ley. El decreto legislativo requiere delegación de las Cortes."
+  },
+  {
+   "id": "t3-h-011",
+   "tipo": "historica",
+   "ref": "LI2022-ej1-04",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 4
+   },
+   "texto": "literal",
+   "epigrafe": "Composición y funcionamiento",
+   "q": "Según el artículo 18 de la ley 50/1997, de 27 de noviembre, del Gobierno que regula el funcionamiento del Consejo de Ministros, ¿quién actúa como Secretario de este órgano colegiado?",
+   "op": {
+    "a": "El Vicepresidente Primero.",
+    "b": "El Ministro portavoz del Gobierno.",
+    "c": "El Ministro de la Presidencia.",
+    "d": "El Ministro de Justicia."
+   },
+   "ok": "c",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "Distingue quién preside la reunión y quién actúa como secretario. El artículo 18 de la Ley 50/1997 atribuye la secretaría al ministro de la Presidencia."
+  },
+  {
+   "id": "t3-h-012",
+   "tipo": "historica",
+   "ref": "LI2024-ej1-08",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 8
+   },
+   "texto": "literal",
+   "epigrafe": "Composición y funcionamiento",
+   "q": "El Gobierno se rige, en su organización y funcionamiento, entre otras, por la Ley:",
+   "op": {
+    "a": "Ley 50/1997, de 27 de noviembre.",
+    "b": "Ley 50/1999, de 26 de noviembre.",
+    "c": "Ley 50/1996, de 28 de noviembre.",
+    "d": "Ley 50/1998, de 29 de noviembre."
+   },
+   "ok": "a",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El preámbulo y el artículo 1 de la Ley del Gobierno permiten distinguir la organización del Gobierno del régimen de las administraciones y del procedimiento administrativo común."
+  },
+  {
+   "id": "t3-h-013",
+   "tipo": "historica",
+   "ref": "LI2024-ej1-09",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 9
+   },
+   "texto": "literal",
+   "epigrafe": "Control parlamentario",
+   "q": "La Constitución Española de 1978 en su artículo 113 establece que:",
+   "op": {
+    "a": "El Congreso de los Diputados puede exigir la responsabilidad jurídica del Gobierno mediante la adopción por mayoría absoluta de la moción de censura.",
+    "b": "El Congreso de los Diputados puede exigir la responsabilidad política del Gobierno mediante la adopción por mayoría simple de la moción de censura.",
+    "c": "El Congreso de los Diputados puede exigir la responsabilidad civil del Gobierno mediante la adopción por mayoría absoluta de la moción de censura.",
+    "d": "El Congreso de los Diputados puede exigir la responsabilidad política del Gobierno mediante la adopción por mayoría absoluta de la moción de censura."
+   },
+   "ok": "d",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La censura del art. 113 CE es constructiva. Un mínimo de una décima parte de los diputados propone un candidato y la aprobación exige mayoría absoluta del Congreso."
+  },
+  {
+   "id": "t3-h-014",
+   "tipo": "historica",
+   "ref": "LI2025-ej1-05",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 5
+   },
+   "texto": "literal",
+   "epigrafe": "Gobierno en funciones y normas",
+   "q": "Conforme al artículo 21 de la Ley 50/1997, de 27 de noviembre, del Gobierno, ¿cuál de las siguientes opciones es una función del Gobierno en funciones?",
+   "op": {
+    "a": "Aprobar el Proyecto de Ley de Presupuestos Generales del Estado.",
+    "b": "Presentar Proyectos de Ley al Congreso de los Diputados.",
+    "c": "Proponer al Rey la disolución del Congreso de los Diputados.",
+    "d": "Limitar su gestión al despacho ordinario de los asuntos públicos."
+   },
+   "ok": "d",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El artículo 21 de la Ley del Gobierno limita las actuaciones salvo urgencia acreditada o razones de interés general expresamente justificadas. También se facilita el traspaso de poderes."
+  },
+  {
+   "id": "t3-h-015",
+   "tipo": "historica",
+   "ref": "LI2025-ej1-06",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 6
+   },
+   "texto": "literal",
+   "epigrafe": "Investidura y cese",
+   "q": "Según establece el artículo 99 de la Constitución Española de 1978 que regula el proceso de investidura del Presidente del Gobierno, ¿qué mayoría se exige en la primera votación?",
+   "op": {
+    "a": "Mayoría simple del Congreso de los Diputados.",
+    "b": "Mayoría absoluta del Congreso de los Diputados.",
+    "c": "Mayoría absoluta del Senado.",
+    "d": "Mayoría de dos tercios del Congreso de los Diputados."
+   },
+   "ok": "b",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La primera votación exige mayoría absoluta. Si falla, la segunda se celebra 48 horas después y basta mayoría simple (art. 99 CE)."
+  },
+  {
+   "id": "t3-h-016",
+   "tipo": "historica",
+   "ref": "LI2025ext-ej1-06",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 6,
+    "conv": "extraordinaria"
+   },
+   "texto": "literal",
+   "epigrafe": "Investidura y cese",
+   "q": "Según el artículo 101 de la Constitución Española de 1978, ¿cuál es causa de cese del Gobierno?",
+   "op": {
+    "a": "Por dimisión de cualquier Ministro.",
+    "b": "Por dimisión de su Presidente.",
+    "c": "Por dimisión de un Vicepresidente.",
+    "d": "Por dimisión de un tercio de sus miembros."
+   },
+   "ok": "b",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El presidente vincula la suerte del Gobierno a su cargo. El art. 101 CE incluye dimisión, fallecimiento, elecciones generales y pérdida de la confianza parlamentaria."
+  },
+  {
+   "id": "t3-h-017",
+   "tipo": "historica",
+   "ref": "LI2025ext-ej1-07",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 7,
+    "conv": "extraordinaria"
+   },
+   "texto": "literal",
+   "epigrafe": "Composición y funcionamiento",
+   "q": "Según establece el artículo 18 de la ley 50/1997, de 27 de noviembre, del Gobierno, que regula el funcionamiento del Consejo de Ministros, ¿quién actúa como Secretario de este órgano colegiado?",
+   "op": {
+    "a": "El Vicepresidente Primero.",
+    "b": "El Ministro portavoz del Gobierno.",
+    "c": "El Ministro de la Presidencia.",
+    "d": "El Ministro de Justicia."
+   },
+   "ok": "c",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "En el art. 18 de la Ley 50/1997, convocar y presidir corresponden al presidente. El ministro de la Presidencia desempeña la secretaría."
+  },
+  {
+   "id": "t3-n-001",
+   "tipo": "nueva",
+   "ref": null,
+   "epigrafe": "Composición y funcionamiento",
+   "q": "En el Consejo de Ministros, ¿qué tiene carácter secreto?",
+   "op": {
+    "a": "Las deliberaciones",
+    "b": "La fecha de nombramiento",
+    "c": "Todo real decreto aprobado",
+    "d": "El nombre de los ministros"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "explicacion": "El artículo 5.3 de la Ley del Gobierno protege las deliberaciones. El acuerdo puede publicarse.",
+   "dificultad": 2
+  },
+  {
+   "id": "t3-n-002",
+   "tipo": "nueva",
+   "ref": null,
+   "epigrafe": "Investidura y cese",
+   "q": "¿Desde qué acto se computan los dos meses del artículo 99.5 CE?",
+   "op": {
+    "a": "Constitución del Senado",
+    "b": "Segunda votación",
+    "c": "Elecciones generales",
+    "d": "Primera votación de investidura"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "explicacion": "El reloj arranca en la primera votación aunque fracase y haya candidatos posteriores.",
+   "dificultad": 2
+  },
+  {
+   "id": "t3-n-003",
+   "tipo": "nueva",
+   "ref": null,
+   "epigrafe": "Control parlamentario",
+   "q": "Con 350 diputados, ¿cuántas firmas hacen falta para presentar una moción de censura?",
+   "op": {
+    "a": "176",
+    "b": "35",
+    "c": "175",
+    "d": "70"
+   },
+   "ok": "b",
+   "clave": "practica",
+   "explicacion": "La décima parte permite presentarla. Para aprobarla se necesitan 176 votos afirmativos.",
+   "dificultad": 2
+  },
+  {
+   "id": "t3-n-004",
+   "tipo": "nueva",
+   "ref": null,
+   "epigrafe": "Gobierno en funciones y normas",
+   "q": "¿Qué puede hacer con carácter ordinario el Gobierno en funciones?",
+   "op": {
+    "a": "Facilitar el traspaso de poderes",
+    "b": "Plantear una cuestión de confianza",
+    "c": "Presentar un proyecto de ley",
+    "d": "Aprobar el proyecto de presupuestos"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "explicacion": "El artículo 21 de la Ley 50/1997 obliga a facilitar la formación y el traspaso al nuevo Gobierno.",
+   "dificultad": 2
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "t3-tar-001",
+   "anverso": "En el Consejo de Ministros, ¿qué tiene carácter secreto?",
+   "reverso": "Las deliberaciones. El artículo 5.3 de la Ley del Gobierno protege las deliberaciones. El acuerdo puede publicarse.",
+   "epigrafe": "Composición y funcionamiento"
+  },
+  {
+   "id": "t3-tar-002",
+   "anverso": "¿Desde qué acto se computan los dos meses del artículo 99.5 CE?",
+   "reverso": "Primera votación de investidura. El reloj arranca en la primera votación aunque fracase y haya candidatos posteriores.",
+   "epigrafe": "Investidura y cese"
+  },
+  {
+   "id": "t3-tar-003",
+   "anverso": "Con 350 diputados, ¿cuántas firmas hacen falta para presentar una moción de censura?",
+   "reverso": "35. La décima parte permite presentarla. Para aprobarla se necesitan 176 votos afirmativos.",
+   "epigrafe": "Control parlamentario"
+  },
+  {
+   "id": "t3-tar-004",
+   "anverso": "¿Qué puede hacer con carácter ordinario el Gobierno en funciones?",
+   "reverso": "Facilitar el traspaso de poderes. El artículo 21 de la Ley 50/1997 obliga a facilitar la formación y el traspaso al nuevo Gobierno.",
+   "epigrafe": "Gobierno en funciones y normas"
+  }
+ ]
+}

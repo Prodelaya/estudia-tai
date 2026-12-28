@@ -1591,7 +1591,7 @@
    "de": null,
    "texto": "literal",
    "q": "El nuevo sistema contará con una funcionalidad que accede a información sensible por lo que se desea utilizar un doble factor de autenticación (2FA) para el acceso, se considera usar \"algo que el usuario sabe\" más \"algo que el usuario tiene\". ¿Cuál de estas opciones NO se corresponde con la política establecida?",
-   "ctx": "Supuesto 2017 (Bloque III): modernización de una aplicación Java que maneja información sensible.",
+   "ctx": "El nuevo Organismo al que pertenece, está revisando una aplicación desarrollada hace varios años para introducir nuevas funcionalidades. Como técnico de informática se le solicitará que ayude en la valoración de los esfuerzos para la inclusión de estas nuevas funcionalidades. Se mostrarán a continuación partes de esta aplicación antigua para que analice la funcionalidad de la misma.\n- El sistema antiguo usaba la versión 6 de Java, pero el nuevo sistema se desarrollará con la versión Java 8.\n- Hay partes de la aplicación desarrolladas en otros lenguajes diferentes a Java como puede ser: PHP, C++, C#, etc.\n- La aplicación antigua dispone de una parte web, el nuevo sistema dispondrá también de una aplicación para dispositivos móviles.\nSe recuperan unos diagramas de la base de datos relacional antigua, las claves primarias están en negrita:\n[[img:OEP2017_b3_modelo.png]]\n",
    "op": {
     "a": "Password + USB",
     "b": "Pin + generador de claves",
@@ -2901,7 +2901,7 @@
     "d": "Un criptosistema elipsoidal."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b) Un criptosistema de clave pública** (asimétrico), basado en la factorización de enteros grandes; sirve para cifrar y firmar.\n\n- a) \"Clave privada\" en este sentido equivale a simétrico (AES, DES).\n- c) y d) \"Lineal\" o \"elipsoidal\" no son categorías: lo de curvas es **elíptico** (ECC), no elipsoidal.",
@@ -3520,7 +3520,7 @@
    "de": null,
    "texto": "literal",
    "q": "¿Cuál de los siguientes es un protocolo de seguridad usado en las comunicaciones HTTP?",
-   "ctx": "Supuesto 2022 (Bloque III): sistema web de apoderamiento (representación) ante la Administración.",
+   "ctx": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su\nnombre ante la Administración en un determinado trámite. El sistema contará con los siguientes módulos:\n• Un frontal web (Punto de Acceso General) que recoge todos los trámites de la Administración y donde el interesado puede\notorgar la representación.\n• Un proceso que tramita las peticiones de representación, envía notificaciones PUSH a los representantes y recaba los\nconsentimientos producidos.\n• Un módulo de gestión para el personal funcionario de atención al público.\nCuando el interesado pulse el botón Otorgar representación en un trámite, el sistema generará un enlace único con caducidad, que\nserá enviado por notificación PUSH al representante.\nEn el momento en que el representante acceda al enlace tendrá disponible la acción Obtener PIN y deberá usar la aplicación móvil\nCl@ve PIN para obtener un PIN válido.\nEl funcionario, en el módulo de gestión, podrá comparar el PIN generado para la operación con el que le ofrece el representante,\npermitiendo el trámite si estos coinciden.\nUn interesado podrá solicitar representación para tantos trámites como considere y cada trámite podrá ser solicitado por un número\ncualquiera de interesados, pero una representación solo es válida para un trámite a la vez. Asimismo, cada representante podrá obtener\npermisos en cualquier número de trámites.\n\n[[img:OEP2022_supuesto_I_p08.png]]\nDos clases, Solicitud Representación a la izquierda y Trámite a la derecha, unidas por asociación. La caja SR>T está junto al extremo Solicitud Representación. T>SR está junto a Trámite. La clase Notificación conecta por debajo con Solicitud Representación y la multiplicidad marcada en los extremos es 0..1 junto a Notificación y 1 junto a Solicitud Representación.\n",
    "op": {
     "a": "TLS",
     "b": "SSL",
@@ -3556,7 +3556,7 @@
     "d": "Se continúa la comunicación con un mensaje \"ack\"."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** En un flujo válido de **TLS 1.3**, tras recibir el *ClientHello* y aceptar sus parámetros, el servidor responde con **ServerHello** (y a continuación EncryptedExtensions, Certificate, CertificateVerify y Finished), todo en **1 RTT**.\n\n- a) y c) Cerrar la conexión con una alerta ocurre si hay error, no en un flujo válido; además \"reset\" y \"end\" no son alertas TLS.\n- d) TLS no usa un mensaje \"ack\" en el saludo.",
@@ -3608,7 +3608,7 @@
     "d": "IEEE 802.1AZ"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a) IEEE 802.1AE** = **MACsec** (*MAC Security*): cifrado e integridad en la **capa de enlace** de Ethernet, salto a salto.\n\n- b) 802.1AP, c) 802.1AF y d) 802.1AZ son otras normas de la familia 802.1 (802.1AF trató la distribución de claves que acabó en 802.1X-2010; 802.1AZ es *Enhanced Transmission Selection* de los centros de datos), no MACsec.",
@@ -3659,7 +3659,7 @@
     "d": "WireGuard."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d) WireGuard:** VPN moderna de **capa de red** (capa 3) que se implementa como una **interfaz de red virtual del kernel de Linux**, con criptografía actual (Curve25519, ChaCha20-Poly1305). El CCN-CERT la recoge en sus recomendaciones sobre VPN.\n\n- a) MACsec cifra en capa de **enlace** (802.1AE).\n- b) IKEv2 es el protocolo de **intercambio de claves** de IPsec, no el túnel.\n- c) EAPoL es EAP sobre LAN (autenticación 802.1X).",
@@ -3760,7 +3760,7 @@
     "d": "Un cable utilizado para establecer conexiones en un panel de conexión."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** En TIA-942-B, el **plenum** es un **compartimento** al que se conectan uno o más conductos de aire y que forma parte del **sistema de distribución del aire** (por ejemplo, el espacio bajo el suelo técnico o sobre el falso techo por el que circula el aire de climatización). Por eso los cables que discurren por él deben ser de tipo *plenum* (baja emisión de humos).\n\n- b) Es la definición de un **conductor** aislado.\n- c) Es la definición de un **empalme** (*splice*).\n- d) Es la definición de un **latiguillo** (*patch cord*).",
@@ -4261,7 +4261,7 @@
     "d": "CDI"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a) VTL (Virtual Tape Library):** biblioteca de cintas **virtual** que emula cintas sobre discos; el software de copias sigue \"viendo\" cintas, pero se eliminan los soportes físicos.\n\n- c) VDI es infraestructura de escritorios virtuales.\n- b) \"VDL\" y d) \"CDI\" no son sistemas de copia.",
@@ -4462,7 +4462,7 @@
     "d": "Snort."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b) Remedy/Helix** (de BMC) es una plataforma **ITSM** de gestión de servicios TI (incidencias, problemas, cambios, CMDB).\n\n- a) RabbitMQ es un **intermediario de mensajes** (AMQP).\n- c) Hibernate es un **ORM** de Java.\n- d) Snort es un **IDS/IPS** de red.",
@@ -5063,7 +5063,7 @@
     "d": "Por medio de un túnel cifrado que discurre siempre a través del AC del organismo."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** En la arquitectura del **SAT INET** (Sistema de Alerta Temprana de Internet del CCN-CERT), la **sonda** instalada en el organismo analiza el tráfico y **es ella la que inicia un túnel cifrado hacia el sistema central** del CCN-CERT. Así no hace falta abrir puertos de entrada en el organismo.\n\n- b) Al revés: el sistema central no inicia la conexión.\n- c) El túnel cifrado no depende de que la comunicación vaya por Internet.\n- d) No tiene que pasar por ninguna autoridad de certificación del organismo.",
@@ -5114,7 +5114,7 @@
     "d": "PRICE3."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d) PRICE3** no es una metodología de análisis de riesgos (parece un juego con PRINCE2, metodología de **gestión de proyectos**).\n\nSí lo son: a) **OCTAVE** (Carnegie Mellon); b) **MAGERIT** (metodología española, herramienta PILAR); c) **NIST SP 800-30** (guía de evaluación de riesgos del NIST). Otras: ISO/IEC 27005, CRAMM, EBIOS.",
@@ -5165,7 +5165,7 @@
     "d": "Minimizar el número de ventanas abiertas durante el desarrollo."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b) Validar y sanear las entradas** del usuario (junto con consultas parametrizadas y codificación de la salida) es lo que previene directamente la **inyección SQL** y el **XSS**.\n\n- a) Las contraseñas complejas protegen las cuentas, no frente a inyección.\n- c) Un antivirus no detecta peticiones maliciosas a la aplicación.\n- d) No tiene relación.",

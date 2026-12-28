@@ -15,7 +15,7 @@
    "de": null,
    "texto": "literal",
    "q": "Tras un debate sobre cómo resolver un problema en la aplicación, se ha optado por utilizar un algoritmo greedy (voraz). Este algoritmo:",
-   "ctx": null,
+   "ctx": "El Ministerio de Educación, Formación Profesional y Deportes ha puesto en marcha el proyecto EDUCA-DATA 2030, cuyo objetivo es\ndiseñar, desarrollar e implantar un sistema integral para el seguimiento, análisis y toma de decisiones estratégicas sobre los diferentes\nprogramas educativos.\nEl sistema permitirá la visualización de indicadores clave de rendimiento (KPI) relativos a centros educativos, programas formativos y\nalumnado, entre otros muchos. La solución se integrará con los sistemas corporativos existentes mediante servicios REST y\nprocesamientos ETL, y almacenará la información en una base de datos Oracle Database 19c Enterprise Edition.\nEl desarrollo se realizará utilizando Java SE Development Kit (JDK) 17, Spring Boot 3.2.2, Apache Maven 3.9.6, un servidor de\naplicaciones Apache Tomcat 10.1.18 y un frontend basado en HTML5, CSS3 y JavaScript ECMAScript 2022. El control de versiones se\nrealizará con Git 2.43 y la integración continua mediante Jenkins 2.426.\nAsimismo, el sistema incorporará funcionalidades de inteligencia artificial basadas en modelos de predicción implementados con Python\n3.11 y TensorFlow 2.15 para anticipar riesgos de abandono escolar.\nAdemás, la aplicación se integrará con una aplicación desarrollada en C# 14 y .NET 10 para obtener otros indicadores relevantes para\nel sistema.\nUna propuesta de parte del modelo de datos de EDUCA-DATA 2030 es el siguiente:\nUsted forma parte del equipo técnico responsable del diseño, desarrollo, implantación y soporte de este proyecto y deberá responder a\nlas cuestiones que se le plantean a continuación.\nPara responder a estas, suponga que tiene todos los permisos necesarios en las diferentes tecnologías empleadas y que, salvo que se\nespecifique lo contrario, se utilizan las librerías nativas que ya han sido declaradas de cada lenguaje de programación utilizado.\n\n[[img:OEP2025_A_supuesto_I_p08.png]]\nCENTRO_EDUCATIVO tiene clave primaria id_centro y se relaciona con PROGRAMA_FORMATIVO por id_centro. ALUMNO tiene clave primaria id_alumno y atributos dni, fecha_nacimiento, nombre y email. MATRICULA tiene clave primaria id_matricula, claves externas id_alumno e id_programa y el atributo estado. La unión con ALUMNO lleva 1,1 junto a alumno y 1,N junto a matrícula. La unión con PROGRAMA_FORMATIVO lleva 1,1 junto a programa y 0,N junto a matrícula. INDICADOR contiene referencias a centro, programa y alumno.\n",
    "op": {
     "a": "Siempre alcanza la solución más óptima.",
     "b": "Siempre toma la decisión que parece más buena en el momento.",
@@ -160,7 +160,7 @@
     "d": "Visitar el nodo raíz, recorrer el subárbol izquierdo y recorrer el subárbol derecho."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**Preorden**: raíz, subárbol izquierdo, subárbol derecho (la raíz va *pre*, delante).\n\n- b) es **inorden** (izquierdo, raíz, derecho).\n- c) es **postorden** (izquierdo, derecho, raíz).\n- a) visita el derecho antes que el izquierdo: no es ninguno de los recorridos estándar.",
@@ -188,7 +188,7 @@
     "d": "10"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Un árbol binario con **h niveles** (raíz en el nivel 1) tiene como máximo **2^h − 1** nodos. Con 4 niveles: 2⁴ − 1 = **15** (1 + 2 + 4 + 8).\n\nEl nivel i tiene como máximo 2^(i−1) nodos: el nivel 4 tiene 8, y 16 sería el total de un árbol de 5 niveles menos 15.",
@@ -216,7 +216,7 @@
     "d": "JSON admite comentarios dentro de su sintaxis estándar."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "RFC 8259 define el objeto JSON como una **colección no ordenada** de pares nombre/valor. El array, en cambio, es una secuencia ordenada.\n\n- a) Falsa: muchas librerías conservan el orden de inserción, pero el estándar no lo garantiza.\n- b) Falsa: JSON solo tiene objeto, array, número, cadena, true, false y null.\n- d) Falsa: JSON estándar **no admite comentarios** (JSON5 o JSONC sí).",
@@ -559,7 +559,7 @@
    "de": null,
    "texto": "literal",
    "q": "Se ha obtenido la complejidad de unos algoritmos de ordenación utilizados en el antiguo sistema, el único factor del que dependen es del tamaño de la muestra de entrada, ordenar las complejidades de mayor a menor eficiencia:",
-   "ctx": "Supuesto 2017: se analizan los algoritmos y el código del antiguo sistema para facilitar el desarrollo del nuevo.",
+   "ctx": "El nuevo Organismo al que pertenece, está revisando una aplicación desarrollada hace varios años para introducir nuevas funcionalidades. Como técnico de informática se le solicitará que ayude en la valoración de los esfuerzos para la inclusión de estas nuevas funcionalidades. Se mostrarán a continuación partes de esta aplicación antigua para que analice la funcionalidad de la misma.\n- El sistema antiguo usaba la versión 6 de Java, pero el nuevo sistema se desarrollará con la versión Java 8.\n- Hay partes de la aplicación desarrolladas en otros lenguajes diferentes a Java como puede ser: PHP, C++, C#, etc.\n- La aplicación antigua dispone de una parte web, el nuevo sistema dispondrá también de una aplicación para dispositivos móviles.\nSe recuperan unos diagramas de la base de datos relacional antigua, las claves primarias están en negrita:\n[[img:OEP2017_b3_modelo.png]]\nPREGUNTAS 10-11: En relación a los algoritmos y código del antiguo sistema, se proponen las siguientes preguntas para poder analizar en mayor profundidad el mismo y facilitar su conocimiento para favorecer el desarrollo del nuevo sistema:",
    "op": {
     "a": "Orden exponencial, lineal, cuadrático, logarítmico y factorial.",
     "b": "Orden logarítmico, cuadrático, lineal, exponencial y constante.",
@@ -587,7 +587,7 @@
    "de": null,
    "texto": "literal",
    "q": "Una de las funcionalidades del antiguo sistema utiliza el algoritmo Quicksort para organizar un array de elementos, el orden de complejidad dicho algoritmo es:",
-   "ctx": "Supuesto 2017: se analizan los algoritmos y el código del antiguo sistema para facilitar el desarrollo del nuevo.",
+   "ctx": "El nuevo Organismo al que pertenece, está revisando una aplicación desarrollada hace varios años para introducir nuevas funcionalidades. Como técnico de informática se le solicitará que ayude en la valoración de los esfuerzos para la inclusión de estas nuevas funcionalidades. Se mostrarán a continuación partes de esta aplicación antigua para que analice la funcionalidad de la misma.\n- El sistema antiguo usaba la versión 6 de Java, pero el nuevo sistema se desarrollará con la versión Java 8.\n- Hay partes de la aplicación desarrolladas en otros lenguajes diferentes a Java como puede ser: PHP, C++, C#, etc.\n- La aplicación antigua dispone de una parte web, el nuevo sistema dispondrá también de una aplicación para dispositivos móviles.\nSe recuperan unos diagramas de la base de datos relacional antigua, las claves primarias están en negrita:\n[[img:OEP2017_b3_modelo.png]]\n",
    "op": {
     "a": "O(n * log n) en el caso promedio.",
     "b": "O(n²) en el mejor caso.",
@@ -946,7 +946,7 @@
     "d": "Mapa."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Pila y lista son TAD **lineales con orden** (posición o llegada). El **mapa** guarda pares clave-valor y se accede por clave, sin orden definido entre elementos: es la clave oficial.\n\nOjo: **diccionario y mapa son prácticamente sinónimos** (Java `Map`, Python `dict`), así que la c) también podría defenderse. La pregunta es ambigua; en el examen marca la oficial (d). Ver discrepancias.",
@@ -973,7 +973,7 @@
     "d": ".xml"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**.swf** era el formato de animaciones de **Adobe Flash** (sin soporte desde diciembre de 2020): no sirve para exportar ni importar datos.\n\nCSV y XML son formatos de intercambio de datos. **.pfx** (PKCS#12) es un almacén de certificado con clave privada que también se exporta e importa, por eso el tribunal no lo eligió.",
@@ -1000,7 +1000,7 @@
     "d": "Quicksort"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**Radix sort** (por residuos) reparte los registros en **urnas** o cubetas, una por valor de dígito (10 en base 10), y los recoge en orden en cada pasada, dígito a dígito.\n\nFusión (mergesort), burbuja y quicksort ordenan por comparaciones.",
@@ -1027,7 +1027,7 @@
     "d": "Máximo grado de los nodos del árbol."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "El **grado de un nodo** es su número de hijos; el **grado de un árbol** es el **máximo** grado de sus nodos.\n\n- a) es el tamaño del árbol.\n- b) es el grado de **un nodo**, no del árbol.\n- c) no es una definición real.",

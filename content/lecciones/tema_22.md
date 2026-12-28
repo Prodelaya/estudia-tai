@@ -660,7 +660,7 @@ Access-Control-Allow-Credentials: true
 Para métodos o cabeceras no simples, el navegador envía antes una petición de verificación previa (*preflight*) con OPTIONS. No combines `Access-Control-Allow-Origin: *` con credenciales.
 
 ```java
-// Spring Boot: solo el frontend puede llamar a la API
+// El navegador puede exponer la respuesta a este origen. La API comprueba los permisos por separado.
 @CrossOrigin(origins = "https://app.ejemplo.gob.es")
 @RestController
 public class ApiController { ... }
@@ -701,7 +701,7 @@ El **Reglamento (UE) 2024/2847 de Ciberresiliencia** exige seguridad desde el di
 - **S-SDLC**: no es un análisis y su expansión real es *Secure Software Development Life Cycle*.
 - **OWASP Top 10**: las listas de 2013 y 2017 tenían XSS y CSRF como categorías; en 2021 XSS entra en Injection. La edición vigente es la de 2025.
 - **CSRF y Referer**: comprobar el Referer no es la defensa principal; lo es el token.
-- **HSTS, CSP, TLS y CORS (2024)**: solo CORS restringe qué orígenes pueden llamar a la API.
+- **HSTS, CSP, TLS y CORS (2024)**: [CORS](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS) indica al navegador qué orígenes pueden leer una respuesta. Algunas solicitudes se envían incluso si el navegador después impide leer el resultado. Un cliente ajeno al navegador requiere también controles de autenticación y autorización.
 - **X-XSS-Protection**: cabecera obsoleta; los navegadores modernos la ignoran. Usa CSP.
 - **SameSite por defecto**: desde 2020 Chrome trata las cookies sin SameSite como Lax.
 - **ISO 25010**: en la versión 2023 la "usabilidad" pasa a llamarse "capacidad de interacción".

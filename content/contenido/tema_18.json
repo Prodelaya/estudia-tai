@@ -77,7 +77,7 @@
     "d": "Indica que el elemento almacena únicamente valores numéricos negativos."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "En UML la visibilidad se marca con un símbolo: `+` pública, `-` **privada**, `#` protegida y `~` de paquete.\n\nEl `-` nunca indica pública (es `+`), ni «pendiente de revisar», ni valores negativos: es solo notación de visibilidad.",
@@ -105,7 +105,7 @@
     "d": "Interface Segregation Principle (ISP)."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Es la **D de SOLID: Dependency Inversion Principle**. Los módulos de alto nivel y los de bajo nivel dependen de abstracciones (interfaces), no unos de otros.\n\n- *SRP*: una clase, una sola razón para cambiar.\n- *LSP*: un subtipo debe poder sustituir a su tipo base.\n- *ISP*: interfaces pequeñas y específicas mejor que una general.",
@@ -133,7 +133,7 @@
     "d": "Factory Method sirve para crear objetos de un mismo tipo, mientras que Abstract Factory permite crear objetos de una misma familia."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Ambos son **creacionales**. **Factory Method** delega en subclases la creación de **un producto** (un tipo). **Abstract Factory** ofrece una interfaz para crear **familias de productos relacionados**.\n\n- Factory Method no es de comportamiento.\n- Es al revés: Abstract Factory es la que crea varios tipos (la familia).\n- Ninguno exige interfaces o clases abstractas en exclusiva: ambos admiten las dos cosas.",
@@ -162,7 +162,7 @@
     "d": "Diagrama de componentes."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "El **diagrama de secuencia** (de interacción) muestra los participantes con sus líneas de vida y los **mensajes que se intercambian**, ordenados en el tiempo.\n\nClases, despliegue y componentes son diagramas de **estructura**: no muestran mensajes.",
@@ -190,7 +190,7 @@
     "d": "Builder."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "El método construye un objeto complejo (el expediente) **paso a paso** (carpetas, documentos, índice). Es la idea de **Builder**: separar la construcción de un objeto complejo de su representación, con un proceso por pasos.\n\n- *Abstract Factory*: crea familias de objetos relacionados, no un objeto por pasos.\n- *Composite*: estructura en árbol parte-todo con interfaz común.\n- *Factory Method*: un método que las subclases sobrescriben para decidir qué clase instanciar.\n\nClave provisional discutible: el fragmento también recuerda a un *director* que invoca pasos, pero de las cuatro opciones Builder es la mejor.",
@@ -290,7 +290,7 @@
    "de": null,
    "texto": "literal",
    "q": "El proceso de presentación de solicitud implica la autenticación del usuario, la firma de la solicitud, el guardado en base de datos, la generación de un asiento registral y la generación de un justificante de presentación. ¿Qué diagrama UML utilizaría para representar las acciones implicadas en este flujo?",
-   "ctx": "Supuesto 2024: sistema de concesión de becas; la presentación de la solicitud implica autenticación, firma, guardado en BD, asiento registral y justificante.",
+   "ctx": "El organismo en el que usted presta servicios es el órgano competente para la concesión de unas becas para personas opositoras y,\npor tanto, ha surgido la necesidad de desarrollar un sistema de información que cubra todas las fases que se producen en la concesión\nde las becas.\nA continuación, se expone parte del modelo de datos del sistema, donde los atributos señalados en negrita son claves primarias y los\nseñalados en cursiva, claves foráneas:\nEl sistema, en su parte frontend, permitirá la firma y presentación de solicitudes, subsanaciones y alegaciones por parte de los\ninteresados una vez se autentiquen. También permitirá la descarga de los distintos listados que se publiquen por parte de los empleados\npúblicos del organismo que tramita estas becas.\nPor otra parte, el backend dará el servicio necesario al frontend y, además, permitirá a los empleados públicos del organismo, desde\nuna aplicación de gestión, visualizar la información y documentación de las solicitudes, subsanaciones y alegaciones presentadas, así\ncomo la publicación de los listados mencionados anteriormente.\nPara el desarrollo del frontend se utilizará un framework de desarrollo web con JavaScript, HTML5 y CSS3, mientras que el backend\npodrá desarrollarse con .NET o Java, dependiendo de la experiencia y conocimientos de los desarrolladores del organismo.\nTambién se ha decidido usar GitHub (plataforma de desarrollo colaborativo para alojar proyectos utilizando el sistema de control de\nversiones Git) para poder compartir el trabajo entre los desarrolladores en la cual se puede almacenar, compartir y trabajar de forma\nconjunta en el código. De esta forma se permite seguir y administrar los cambios en el código a lo largo del tiempo.\nAdicionalmente, se utilizará un gestor documental para la gestión de la documentación aportada en cada uno de los trámites por los\ninteresados, así como los respectivos servicios del Catálogo de Servicios de Administración Digital que puedan reutilizarse.\n\n[[img:OEP2024_A_supuesto_I_p08.png]]\nInteresado, CuerpoBecado y Estado se relacionan individualmente con SolicitudBeca. Cada una de esas tres entidades tiene una barra de unidad y el extremo SolicitudBeca lleva un círculo y pata de cuervo. FicheroAdjunto tiene clave primaria IdFicheroAdjunto y clave externa IdSolicitudBeca. En la unión de ambas tablas hay una barra de unidad junto a SolicitudBeca y un círculo y pata de cuervo junto a FicheroAdjunto. Las claves primarias son bigint. Codigo y Denominacion de CuerpoBecado son varchar(10) y varchar(100). En el lado de SolicitudBeca constan las claves externas IdInteresado, IdCuerpoBecado e IdEstado y el entero AñoConvocatoria. DocumentoIdentidad de Interesado es varchar(9).\n",
    "op": {
     "a": "Diagrama de paquetes.",
     "b": "Diagrama de objetos.",
@@ -398,7 +398,7 @@
    "de": null,
    "texto": "literal",
    "q": "En el diagrama de clases la relación existente entre “Solicitud Representación” y “Trámite”, ¿qué multiplicidades serían compatibles con los requisitos planteados en el enunciado?",
-   "ctx": "Supuesto 2022 (representación ante la Administración). Requisito: «cada trámite podrá ser solicitado por un número cualquiera de interesados, pero una representación solo es válida para un trámite a la vez». En el diagrama hay un recuadro «SR>T» y otro «T>SR» en la asociación SolicitudRepresentación–Trámite.",
+   "ctx": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su\nnombre ante la Administración en un determinado trámite. El sistema contará con los siguientes módulos:\n• Un frontal web (Punto de Acceso General) que recoge todos los trámites de la Administración y donde el interesado puede\notorgar la representación.\n• Un proceso que tramita las peticiones de representación, envía notificaciones PUSH a los representantes y recaba los\nconsentimientos producidos.\n• Un módulo de gestión para el personal funcionario de atención al público.\nCuando el interesado pulse el botón Otorgar representación en un trámite, el sistema generará un enlace único con caducidad, que\nserá enviado por notificación PUSH al representante.\nEn el momento en que el representante acceda al enlace tendrá disponible la acción Obtener PIN y deberá usar la aplicación móvil\nCl@ve PIN para obtener un PIN válido.\nEl funcionario, en el módulo de gestión, podrá comparar el PIN generado para la operación con el que le ofrece el representante,\npermitiendo el trámite si estos coinciden.\nUn interesado podrá solicitar representación para tantos trámites como considere y cada trámite podrá ser solicitado por un número\ncualquiera de interesados, pero una representación solo es válida para un trámite a la vez. Asimismo, cada representante podrá obtener\npermisos en cualquier número de trámites.\n\n[[img:OEP2022_supuesto_I_p08.png]]\nDos clases, Solicitud Representación a la izquierda y Trámite a la derecha, unidas por asociación. La caja SR>T está junto al extremo Solicitud Representación. T>SR está junto a Trámite. La clase Notificación conecta por debajo con Solicitud Representación y la multiplicidad marcada en los extremos es 0..1 junto a Notificación y 1 junto a Solicitud Representación.\n",
    "op": {
     "a": "‘1’ en el recuadro “SR>T” y ‘1’ en el recuadro “T>SR”.",
     "b": "‘1’ en el recuadro “SR>T” y ‘0..N’ en el recuadro “T>SR”.",
@@ -425,7 +425,7 @@
    "de": null,
    "texto": "literal",
    "q": "En Java SE 17, ¿con qué visibilidad se deben generar los atributos de la clase Data Access Object Solicitudes si se quiere tener acceso directamente desde cualquier otro objeto, sin mediación de métodos?",
-   "ctx": null,
+   "ctx": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su\nnombre ante la Administración en un determinado trámite. El sistema contará con los siguientes módulos:\n• Un frontal web (Punto de Acceso General) que recoge todos los trámites de la Administración y donde el interesado puede\notorgar la representación.\n• Un proceso que tramita las peticiones de representación, envía notificaciones PUSH a los representantes y recaba los\nconsentimientos producidos.\n• Un módulo de gestión para el personal funcionario de atención al público.\nCuando el interesado pulse el botón Otorgar representación en un trámite, el sistema generará un enlace único con caducidad, que\nserá enviado por notificación PUSH al representante.\nEn el momento en que el representante acceda al enlace tendrá disponible la acción Obtener PIN y deberá usar la aplicación móvil\nCl@ve PIN para obtener un PIN válido.\nEl funcionario, en el módulo de gestión, podrá comparar el PIN generado para la operación con el que le ofrece el representante,\npermitiendo el trámite si estos coinciden.\nUn interesado podrá solicitar representación para tantos trámites como considere y cada trámite podrá ser solicitado por un número\ncualquiera de interesados, pero una representación solo es válida para un trámite a la vez. Asimismo, cada representante podrá obtener\npermisos en cualquier número de trámites.\n\n[[img:OEP2022_supuesto_I_p08.png]]\nDos clases, Solicitud Representación a la izquierda y Trámite a la derecha, unidas por asociación. La caja SR>T está junto al extremo Solicitud Representación. T>SR está junto a Trámite. La clase Notificación conecta por debajo con Solicitud Representación y la multiplicidad marcada en los extremos es 0..1 junto a Notificación y 1 junto a Solicitud Representación.\n",
    "op": {
     "a": "Se usará el modificador \"public\".",
     "b": "Se usará el modificador \"protected\".",
@@ -452,7 +452,7 @@
    "de": null,
    "texto": "literal",
    "q": "Se ha heredado una librería compilada que realiza la conexión a un importante servicio de comprobación de Cl@ve PIN, ¿qué patrón de diseño permite reutilizar este objeto?",
-   "ctx": null,
+   "ctx": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su\nnombre ante la Administración en un determinado trámite. El sistema contará con los siguientes módulos:\n• Un frontal web (Punto de Acceso General) que recoge todos los trámites de la Administración y donde el interesado puede\notorgar la representación.\n• Un proceso que tramita las peticiones de representación, envía notificaciones PUSH a los representantes y recaba los\nconsentimientos producidos.\n• Un módulo de gestión para el personal funcionario de atención al público.\nCuando el interesado pulse el botón Otorgar representación en un trámite, el sistema generará un enlace único con caducidad, que\nserá enviado por notificación PUSH al representante.\nEn el momento en que el representante acceda al enlace tendrá disponible la acción Obtener PIN y deberá usar la aplicación móvil\nCl@ve PIN para obtener un PIN válido.\nEl funcionario, en el módulo de gestión, podrá comparar el PIN generado para la operación con el que le ofrece el representante,\npermitiendo el trámite si estos coinciden.\nUn interesado podrá solicitar representación para tantos trámites como considere y cada trámite podrá ser solicitado por un número\ncualquiera de interesados, pero una representación solo es válida para un trámite a la vez. Asimismo, cada representante podrá obtener\npermisos en cualquier número de trámites.\n\n[[img:OEP2022_supuesto_I_p08.png]]\nDos clases, Solicitud Representación a la izquierda y Trámite a la derecha, unidas por asociación. La caja SR>T está junto al extremo Solicitud Representación. T>SR está junto a Trámite. La clase Notificación conecta por debajo con Solicitud Representación y la multiplicidad marcada en los extremos es 0..1 junto a Notificación y 1 junto a Solicitud Representación.\n",
    "op": {
     "a": "Adaptador (Adapter)",
     "b": "Singleton",
@@ -479,7 +479,7 @@
    "de": null,
    "texto": "literal",
    "q": "La última versión del estándar de UML es:",
-   "ctx": null,
+   "ctx": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su\nnombre ante la Administración en un determinado trámite. El sistema contará con los siguientes módulos:\n• Un frontal web (Punto de Acceso General) que recoge todos los trámites de la Administración y donde el interesado puede\notorgar la representación.\n• Un proceso que tramita las peticiones de representación, envía notificaciones PUSH a los representantes y recaba los\nconsentimientos producidos.\n• Un módulo de gestión para el personal funcionario de atención al público.\nCuando el interesado pulse el botón Otorgar representación en un trámite, el sistema generará un enlace único con caducidad, que\nserá enviado por notificación PUSH al representante.\nEn el momento en que el representante acceda al enlace tendrá disponible la acción Obtener PIN y deberá usar la aplicación móvil\nCl@ve PIN para obtener un PIN válido.\nEl funcionario, en el módulo de gestión, podrá comparar el PIN generado para la operación con el que le ofrece el representante,\npermitiendo el trámite si estos coinciden.\nUn interesado podrá solicitar representación para tantos trámites como considere y cada trámite podrá ser solicitado por un número\ncualquiera de interesados, pero una representación solo es válida para un trámite a la vez. Asimismo, cada representante podrá obtener\npermisos en cualquier número de trámites.\n\n[[img:OEP2022_supuesto_I_p08.png]]\nDos clases, Solicitud Representación a la izquierda y Trámite a la derecha, unidas por asociación. La caja SR>T está junto al extremo Solicitud Representación. T>SR está junto a Trámite. La clase Notificación conecta por debajo con Solicitud Representación y la multiplicidad marcada en los extremos es 0..1 junto a Notificación y 1 junto a Solicitud Representación.\n",
    "op": {
     "a": "2.5",
     "b": "2.4.1",
@@ -506,7 +506,7 @@
    "de": null,
    "texto": "literal",
    "q": "En UML un diagrama de componentes:",
-   "ctx": null,
+   "ctx": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su\nnombre ante la Administración en un determinado trámite. El sistema contará con los siguientes módulos:\n• Un frontal web (Punto de Acceso General) que recoge todos los trámites de la Administración y donde el interesado puede\notorgar la representación.\n• Un proceso que tramita las peticiones de representación, envía notificaciones PUSH a los representantes y recaba los\nconsentimientos producidos.\n• Un módulo de gestión para el personal funcionario de atención al público.\nCuando el interesado pulse el botón Otorgar representación en un trámite, el sistema generará un enlace único con caducidad, que\nserá enviado por notificación PUSH al representante.\nEn el momento en que el representante acceda al enlace tendrá disponible la acción Obtener PIN y deberá usar la aplicación móvil\nCl@ve PIN para obtener un PIN válido.\nEl funcionario, en el módulo de gestión, podrá comparar el PIN generado para la operación con el que le ofrece el representante,\npermitiendo el trámite si estos coinciden.\nUn interesado podrá solicitar representación para tantos trámites como considere y cada trámite podrá ser solicitado por un número\ncualquiera de interesados, pero una representación solo es válida para un trámite a la vez. Asimismo, cada representante podrá obtener\npermisos en cualquier número de trámites.\n\n[[img:OEP2022_supuesto_I_p08.png]]\nDos clases, Solicitud Representación a la izquierda y Trámite a la derecha, unidas por asociación. La caja SR>T está junto al extremo Solicitud Representación. T>SR está junto a Trámite. La clase Notificación conecta por debajo con Solicitud Representación y la multiplicidad marcada en los extremos es 0..1 junto a Notificación y 1 junto a Solicitud Representación.\n",
    "op": {
     "a": "Describe la estructura del sistema mostrando las clases del sistema, sus atributos y relaciones entre ellas.",
     "b": "Describe cómo un sistema de software se divide en componentes y muestra las dependencias entre ellos.",
@@ -830,7 +830,7 @@
    "de": null,
    "texto": "literal",
    "q": "Observe el siguiente diagrama:\n[[img:OEP2017_b3_p07.png]]\nEl diagrama recoge la estructura de clases de un patrón de diseño que se ha considerado adecuado implementar en el nuevo sistema, este patrón permite proporcionar un representante que se encargue de controlar el acceso a un objeto, y se denomina:",
-   "ctx": "Supuesto 2017: revisión de una aplicación existente; el diagrama muestra un CLIENTE que usa ELEMENTO (Petición()); de ELEMENTO heredan ELEMENTO REAL y APODERADO, y la Petición() del APODERADO llama a ElementoReal->Petición().",
+   "ctx": "El nuevo Organismo al que pertenece, está revisando una aplicación desarrollada hace varios años para introducir nuevas funcionalidades. Como técnico de informática se le solicitará que ayude en la valoración de los esfuerzos para la inclusión de estas nuevas funcionalidades. Se mostrarán a continuación partes de esta aplicación antigua para que analice la funcionalidad de la misma.\n- El sistema antiguo usaba la versión 6 de Java, pero el nuevo sistema se desarrollará con la versión Java 8.\n- Hay partes de la aplicación desarrolladas en otros lenguajes diferentes a Java como puede ser: PHP, C++, C#, etc.\n- La aplicación antigua dispone de una parte web, el nuevo sistema dispondrá también de una aplicación para dispositivos móviles.\nSe recuperan unos diagramas de la base de datos relacional antigua, las claves primarias están en negrita:\n[[img:OEP2017_b3_modelo.png]]\n",
    "op": {
     "a": "Patrón Memento.",
     "b": "Patrón Bridge.",
@@ -857,7 +857,7 @@
    "de": null,
    "texto": "literal",
    "q": "Se desea probar una herramienta generadora de código para la implementación del nuevo proyecto. La herramienta que nos permite generar código Java, C# o Visual Basic.NET a partir de un diagrama UML es:",
-   "ctx": null,
+   "ctx": "El nuevo Organismo al que pertenece, está revisando una aplicación desarrollada hace varios años para introducir nuevas funcionalidades. Como técnico de informática se le solicitará que ayude en la valoración de los esfuerzos para la inclusión de estas nuevas funcionalidades. Se mostrarán a continuación partes de esta aplicación antigua para que analice la funcionalidad de la misma.\n- El sistema antiguo usaba la versión 6 de Java, pero el nuevo sistema se desarrollará con la versión Java 8.\n- Hay partes de la aplicación desarrolladas en otros lenguajes diferentes a Java como puede ser: PHP, C++, C#, etc.\n- La aplicación antigua dispone de una parte web, el nuevo sistema dispondrá también de una aplicación para dispositivos móviles.\nSe recuperan unos diagramas de la base de datos relacional antigua, las claves primarias están en negrita:\n[[img:OEP2017_b3_modelo.png]]\n",
    "op": {
     "a": "Hunting",
     "b": "Altova Umodel",
@@ -884,7 +884,7 @@
    "de": null,
    "texto": "literal",
    "q": "A la hora de modelar la nueva aplicación se ha utilizado UML 2.5, señale entre los siguientes, el que es un diagrama de interacción:",
-   "ctx": null,
+   "ctx": "El nuevo Organismo al que pertenece, está revisando una aplicación desarrollada hace varios años para introducir nuevas funcionalidades. Como técnico de informática se le solicitará que ayude en la valoración de los esfuerzos para la inclusión de estas nuevas funcionalidades. Se mostrarán a continuación partes de esta aplicación antigua para que analice la funcionalidad de la misma.\n- El sistema antiguo usaba la versión 6 de Java, pero el nuevo sistema se desarrollará con la versión Java 8.\n- Hay partes de la aplicación desarrolladas en otros lenguajes diferentes a Java como puede ser: PHP, C++, C#, etc.\n- La aplicación antigua dispone de una parte web, el nuevo sistema dispondrá también de una aplicación para dispositivos móviles.\nSe recuperan unos diagramas de la base de datos relacional antigua, las claves primarias están en negrita:\n[[img:OEP2017_b3_modelo.png]]\n",
    "op": {
     "a": "Diagrama de Estructura.",
     "b": "Diagrama de Tiempos.",
@@ -911,7 +911,7 @@
    "de": null,
    "texto": "literal",
    "q": "El diagrama anterior representa una parte del nuevo sistema que deberá desarrollarse en JAVA. En ella se muestra un diagrama UML de:",
-   "ctx": "El diagrama muestra dos cajas con el icono de componente (rectángulo con dos pequeños rectángulos en el lateral), «peticion.java» y «GestorPeticion.java», unidas por una dependencia discontinua hacia una interfaz en forma de piruleta.",
+   "ctx": "El nuevo Organismo al que pertenece, está revisando una aplicación desarrollada hace varios años para introducir nuevas funcionalidades. Como técnico de informática se le solicitará que ayude en la valoración de los esfuerzos para la inclusión de estas nuevas funcionalidades. Se mostrarán a continuación partes de esta aplicación antigua para que analice la funcionalidad de la misma.\n- El sistema antiguo usaba la versión 6 de Java, pero el nuevo sistema se desarrollará con la versión Java 8.\n- Hay partes de la aplicación desarrolladas en otros lenguajes diferentes a Java como puede ser: PHP, C++, C#, etc.\n- La aplicación antigua dispone de una parte web, el nuevo sistema dispondrá también de una aplicación para dispositivos móviles.\nSe recuperan unos diagramas de la base de datos relacional antigua, las claves primarias están en negrita:\n[[img:OEP2017_b3_modelo.png]]\nPREGUNTAS 27-27: Diagrama UML:\n[[img:OEP2017_b3_uml.png]]",
    "op": {
     "a": "Despliegue",
     "b": "Componentes",
@@ -1243,7 +1243,7 @@
     "d": "Unity."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**Singleton** garantiza que una clase tenga **una única instancia** y un punto de acceso global (constructor privado + `getInstance()`).\n\n- «Factory» a secas no es GoF (existen Factory Method y Abstract Factory) y no limita instancias.\n- *Delegate* y *Unity* no son patrones GoF (Unity es un motor de juegos y un contenedor IoC de .NET).",
@@ -1270,7 +1270,7 @@
     "d": "Smalltalk."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**Smalltalk** es un lenguaje OO **puro** (todo es un objeto).\n\n- Standard Pascal y GW-Basic son procedimentales.\n- PL/SQL es procedimental (extensión de SQL de Oracle), aunque admita tipos objeto.",
@@ -1297,7 +1297,7 @@
     "d": "La herencia entre dos clases puede ser múltiple y todo lenguaje orientado a objetos debe ofrecer esta posibilidad."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Es falsa la que dice que **todo lenguaje OO debe** ofrecer herencia múltiple: Java y C# solo tienen herencia simple de clases.\n\nLas demás son ciertas: la subclase hereda atributos y métodos, puede añadir otros y modificar (sobrescribir) los heredados, y la herencia múltiple existe (C++, Python) aunque no todos la ofrecen.",
@@ -1324,7 +1324,7 @@
     "d": "La sobrecarga es un tipo de polimorfismo dinámico, ya que el compilador no puede resolver el método a referenciar en tiempo de compilación."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**Sobrecarga**: varios métodos con el mismo nombre y **parámetros distintos en número y/o tipo**.\n\n- Mismo nombre y mismos parámetros no compila (sería el mismo método).\n- La opción de «parámetros de idéntico tipo pero distinto nombre» tampoco: el nombre del parámetro no forma parte de la firma.\n- La sobrecarga se resuelve en **compilación** (polimorfismo estático); la dinámica es la sobrescritura.",
@@ -1351,7 +1351,7 @@
     "d": "Diagrama de Clases, Diagrama de Objetos, Diagrama de Paquetes, Diagrama de Despliegue, Diagrama de Perfil."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Estructura en UML 2.5: clases, objetos, paquetes, componentes, estructura compuesta, despliegue y **perfiles**. La lista clases-objetos-paquetes-despliegue-perfil es la única sin intrusos.\n\nLas otras meten un diagrama de comportamiento: **actividad**, **secuencia** o **casos de uso**.",
@@ -1378,7 +1378,7 @@
     "d": "Una clase se representa por un círculo dividido en tres zonas por líneas horizontales."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Una clase se representa con un **rectángulo** (no un círculo) dividido en tres compartimentos: nombre, atributos y operaciones.\n\nLo demás es cierto: el diagrama de clases recoge clases y asociaciones, la clase define atributos y operaciones, y los objetos son instancias de las clases.",
@@ -1405,7 +1405,7 @@
     "d": "Función."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Un **objeto** es la abstracción de un dato (estado) junto con su comportamiento (métodos).\n\n- *Encapsulación*: el mecanismo de agrupar y proteger, no la entidad.\n- *Método*: solo el comportamiento.\n- *Función*: concepto procedimental, sin estado asociado.",
@@ -1432,7 +1432,7 @@
     "d": "Facade"
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**Bridge**: desacopla una abstracción de su implementación para que **ambas varíen independientemente** (se diseña desde el principio).\n\n- *Proxy*: sustituto que controla el acceso.\n- *Adapter*: hace compatible una interfaz existente (se aplica a posteriori).\n- *Facade*: interfaz simplificada de un subsistema.",
@@ -1459,7 +1459,7 @@
     "d": "El controlador gestiona todos los accesos a la información con la cual opera el sistema."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "En MVC el acceso a la información lo gestiona el **modelo**, no el controlador. El controlador recibe las acciones del usuario, invoca al modelo y elige la vista.\n\nLo demás es cierto: separa negocio e interfaz, mejora reutilización y flexibilidad, y lo usan muchos frameworks (Jakarta EE, ASP.NET MVC, Spring MVC).",
@@ -1478,7 +1478,7 @@
    "de": null,
    "texto": "literal",
    "q": "En lenguaje C#, se le pide implementar un procedimiento dentro de una clase y hacer que sólo se pueda acceder al mismo por la propia clase contenedora o por cualquiera de las clases derivadas, para ello deberá utilizar el modificador de acceso:",
-   "ctx": "Supuesto 2015: aplicación de reservas de un museo con partes en Java y en C#.",
+   "ctx": "Usted trabaja como analista programador en un Museo de Ciencia vinculado a un organismo público y le asignan la construcción de un sistema de información para gestionar las reservas que hacen los grupos escolares en determinadas actividades que se organizan en el Museo. La arquitectura de la aplicación será un modelo en tres capas siguiendo el patrón MVC y se utilizará la siguiente tecnología para su desarrollo:\n- Java EE 7\n- IDE NetBeans 8.1\n- Servidor GlassFish Server 4.1.\n- Motor de Base de Datos PostgreSQL 9.5\nEl modelo de datos de la aplicación se resume en:\n[[img:OEP2015_b3_modelo.png]]\nA modo de resumen:\n- Espacios: son las diferentes salas del Museo donde se organizan actividades, en una sala se pueden impartir diferentes actividades.\n- Actividades: Son las diferentes actividades que se organizan en los espacios del Museo y pueden ser reservadas por grupos escolares (clientes). La mayoría de veces son organizadas por alguna entidad externa. Una entidad externa puede estar organizando varias actividades en un determinado momento. Las actividades pueden tener una o varias sesiones sobre las que se realizan las reservas.\n- Entidades Externas: son empresas externas al Museo y se encargan de organizar actividades para los grupos escolares.\n- Clientes: representan todos los grupos escolares que hacen reservas en alguna sesión de alguna actividad.\n- Reservas: Los clientes reservan las actividades en una sesión. Nunca existe solapamiento de reservas.\n",
    "op": {
     "a": "public",
     "b": "private",
@@ -1505,7 +1505,7 @@
    "de": null,
    "texto": "literal",
    "q": "En una determinada clase de C# se le pide declarar un campo y que todos los objetos creados de la clase compartan una única copia de dicho campo, para ello habrá que hacer uso en su declaración del modificador de visibilidad:",
-   "ctx": "Supuesto 2015: aplicación de reservas de un museo con partes en Java y en C#.",
+   "ctx": "Usted trabaja como analista programador en un Museo de Ciencia vinculado a un organismo público y le asignan la construcción de un sistema de información para gestionar las reservas que hacen los grupos escolares en determinadas actividades que se organizan en el Museo. La arquitectura de la aplicación será un modelo en tres capas siguiendo el patrón MVC y se utilizará la siguiente tecnología para su desarrollo:\n- Java EE 7\n- IDE NetBeans 8.1\n- Servidor GlassFish Server 4.1.\n- Motor de Base de Datos PostgreSQL 9.5\nEl modelo de datos de la aplicación se resume en:\n[[img:OEP2015_b3_modelo.png]]\nA modo de resumen:\n- Espacios: son las diferentes salas del Museo donde se organizan actividades, en una sala se pueden impartir diferentes actividades.\n- Actividades: Son las diferentes actividades que se organizan en los espacios del Museo y pueden ser reservadas por grupos escolares (clientes). La mayoría de veces son organizadas por alguna entidad externa. Una entidad externa puede estar organizando varias actividades en un determinado momento. Las actividades pueden tener una o varias sesiones sobre las que se realizan las reservas.\n- Entidades Externas: son empresas externas al Museo y se encargan de organizar actividades para los grupos escolares.\n- Clientes: representan todos los grupos escolares que hacen reservas en alguna sesión de alguna actividad.\n- Reservas: Los clientes reservan las actividades en una sesión. Nunca existe solapamiento de reservas.\n",
    "op": {
     "a": "protected",
     "b": "internal",

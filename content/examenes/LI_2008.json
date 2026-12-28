@@ -1,13 +1,13 @@
 {
  "id": "LI_2008",
  "anio": 2008,
- "convocatoria": "OEP 2008 · dos ejercicios",
+ "convocatoria": "OEP 2008 · ejercicio único, dos partes",
  "fuente_clave": "oficial",
  "formato": "antiguo",
- "nota_formato": "Formato antiguo: el primer ejercicio tenía los bloques I-II comunes más el III o el IV a elegir; aquí va con el III.",
+ "nota_formato": "Archivo de la vía III. Dos partes de 90 y 120 minutos. Sin baremo verificado en la aplicación.",
  "fuente": {
-  "cuestionario": "INAP: cuestionarios TAI-L1 2008 (primer ejercicio) y TAI-L2 2008 (segundo ejercicio)",
-  "plantilla": "INAP: plantilla definitiva",
+  "cuestionario": "https://www.inap.es/es/documents/10136/1695444/PrimeraparteTAILI2008.pdf/63b5cd36-adbb-3ee2-ec1f-3c420920588a · https://www.inap.es/es/documents/10136/1695444/SegundaparteTAILI2008.pdf/28cba337-c56c-8d2f-b496-4e94c0da210b",
+  "plantilla": "https://www.inap.es/es/documents/10136/1695444/PlantilladefinitivaTAILI2008.pdf/afc54752-7d12-3874-f0aa-721c9450aa56",
   "version_plantilla": "definitiva"
  },
  "partes": {
@@ -192,7 +192,7 @@
      "ok": "b",
      "anulada": false,
      "tema": 28,
-     "obsoleta": false,
+     "obsoleta": true,
      "csv": 137,
      "sim": 0.5
     },
@@ -332,7 +332,7 @@
      "ok": "d",
      "anulada": false,
      "tema": 32,
-     "obsoleta": false,
+     "obsoleta": true,
      "csv": 135,
      "sim": 0.5
     },

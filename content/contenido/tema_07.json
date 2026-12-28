@@ -1,0 +1,292 @@
+{
+ "tema": 7,
+ "preguntas": [
+  {
+   "id": "t7-h-001",
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-86",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 86
+   },
+   "texto": "literal",
+   "epigrafe": "Derechos y garantías",
+   "q": "Proceder a la recogida de datos de carácter personal sin recabar el consentimiento expreso de las personas afectadas, en los casos en que éste sea exigible, se considera falta:",
+   "op": {
+    "a": "Leve.",
+    "b": "Grave.",
+    "c": "Muy grave.",
+    "d": "No aparece tipificado como falta en la Ley Orgánica de Protección de Datos."
+   },
+   "ok": "b",
+   "anulada": false,
+   "obsoleta": true,
+   "clave": "oficial",
+   "explicacion": "Solo archivo. La clasificación correspondía al régimen sancionador de la anterior Ley Orgánica 15/1999. Para hechos actuales se debe consultar el RGPD y la LO 3/2018."
+  },
+  {
+   "id": "t7-h-002",
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-14",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 14
+   },
+   "texto": "literal",
+   "epigrafe": "Derechos y garantías",
+   "q": "En relación con la revocación del consentimiento en el Reglamento (UE) 2016/679, relativo a protección de datos y a la libre circulación de estos datos, RGPD:",
+   "op": {
+    "a": "El consentimiento será más difícil de revocar que de dar.",
+    "b": "Revocar el consentimiento será más difícil de darlo.",
+    "c": "El consentimiento solo se podrá revocar por norma de rango de Ley.",
+    "d": "Será tan fácil de revocar el consentimiento como de darlo."
+   },
+   "ok": "d",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El artículo 7.3 RGPD exige que retirar el consentimiento sea tan sencillo como prestarlo. La retirada respeta la licitud del tratamiento anterior realizado con ese consentimiento."
+  },
+  {
+   "id": "t7-h-003",
+   "tipo": "historica",
+   "ref": "LI2022-ej1-13",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 13
+   },
+   "texto": "literal",
+   "epigrafe": "Derechos digitales",
+   "q": "Indique según el título X de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, ¿cuál de los siguientes NO es un derecho digital?",
+   "op": {
+    "a": "Derecho al testamento digital.",
+    "b": "Derecho al olvido en servicios de redes sociales y servicios equivalentes.",
+    "c": "Derecho a la desconexión digital en el ámbito laboral.",
+    "d": "Derecho a la igualdad y a la no discriminación en el entorno digital."
+   },
+   "ok": "d",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La pregunta exige el nombre específico de un derecho del título X. El art. 79 extiende a Internet los derechos constitucionales, incluida la igualdad, sin crear con esa denominación un derecho autónomo en el listado."
+  },
+  {
+   "id": "t7-h-004",
+   "tipo": "historica",
+   "ref": "LI2022-ej1-14",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 14
+   },
+   "texto": "literal",
+   "epigrafe": "Derechos y garantías",
+   "q": "Según establece el artículo 34 de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, los responsables y encargados de tratamiento comunicarán a la Agencia Española de Protección de Datos, las designaciones, nombramientos y ceses de los delegados de protección de datos en el plazo de:",
+   "op": {
+    "a": "10 días.",
+    "b": "15 días.",
+    "c": "1 mes.",
+    "d": "3 meses."
+   },
+   "ok": "a",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El art. 34.3 de la LO 3/2018 fija diez días para comunicar designaciones, nombramientos y ceses a la autoridad de control. Evita confundir este plazo con el de las brechas de seguridad."
+  },
+  {
+   "id": "t7-h-005",
+   "tipo": "historica",
+   "ref": "LI2024-ej1-15",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 15
+   },
+   "texto": "literal",
+   "epigrafe": "Principios y legitimación",
+   "q": "¿Qué principio relativo al tratamiento de datos personales definido en el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE (Reglamento general de protección de datos) se refiere a que los datos serán adecuados, pertinentes y limitados a lo necesario en relación con los fines para los que son tratados?",
+   "op": {
+    "a": "Limitación de la finalidad.",
+    "b": "Exactitud.",
+    "c": "Minimización de datos.",
+    "d": "Adecuación de datos."
+   },
+   "ok": "c",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El art. 5.1.c RGPD limita cantidad y pertinencia a la finalidad. Limitar el tiempo de conservación es otro principio."
+  },
+  {
+   "id": "t7-h-006",
+   "tipo": "historica",
+   "ref": "LI2025-ej1-15",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 15
+   },
+   "texto": "literal",
+   "epigrafe": "Derechos digitales",
+   "q": "De conformidad con el artículo 96 de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, ¿a qué hace referencia el derecho al testamento digital?",
+   "op": {
+    "a": "A la transmisión automática de activos financieros digitales de personas fallecidas.",
+    "b": "Al acceso a contenidos gestionados por prestadores de servicios de la sociedad de la información sobre personas fallecidas.",
+    "c": "A la herencia de dispositivos digitales físicos del fallecido.",
+    "d": "A la supresión automática y obligatoria de los datos personales del fallecido."
+   },
+   "ok": "b",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El art. 96 de la LO 3/2018 regula los contenidos digitales de personas fallecidas. La legitimación y las instrucciones del fallecido determinan el acceso, destino o supresión."
+  },
+  {
+   "id": "t7-h-007",
+   "tipo": "historica",
+   "ref": "LI2025-ej1-16",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 16
+   },
+   "texto": "literal",
+   "epigrafe": "Derechos digitales",
+   "q": "Según el artículo 79 de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, indique cuándo son aplicables los derechos y libertades consagrados en la Constitución y en los Tratados y Convenios Internacionales:",
+   "op": {
+    "a": "Solo son aplicables fuera de Internet.",
+    "b": "Son aplicables en Internet únicamente cuando exista tratamiento de datos personales.",
+    "c": "Son plenamente aplicables en Internet, con la colaboración de los prestadores de servicios de la sociedad de la información.",
+    "d": "Se aplican en Internet solo si así lo establece un desarrollo reglamentario posterior."
+   },
+   "ok": "c",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El art. 79 de la LO 3/2018 extiende a Internet las garantías constitucionales y convencionales. La prestación por medios digitales no reduce su alcance."
+  },
+  {
+   "id": "t7-h-008",
+   "tipo": "historica",
+   "ref": "LI2025ext-ej1-14",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 14,
+    "conv": "extraordinaria"
+   },
+   "texto": "literal",
+   "epigrafe": "Derechos digitales",
+   "q": "Señale la respuesta correcta respecto a la garantía de los derechos digitales reflejada en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales:",
+   "op": {
+    "a": "La garantía efectiva del derecho de acceso a Internet atenderá la realidad específica de los entornos digitales.",
+    "b": "El empleador podrá acceder a los contenidos derivados del uso de medios digitales, tanto personales como facilitados a los trabajadores, a los solos efectos de controlar el cumplimiento de las obligaciones laborales o estatutarias y de garantizar la integridad de dichos dispositivos.",
+    "c": "Los trabajadores y los empleados públicos tendrán derecho a la desconexión digital a fin de garantizar, fuera del tiempo de trabajo legal o convencionalmente establecido, el respeto de su tiempo de descanso, permisos y vacaciones, así como de su intimidad personal y familiar.",
+    "d": "El ejercicio del derecho al olvido en las búsquedas de internet impedirá el acceso a la información publicada en el sitio web a través de la utilización de búsqueda del nombre de quien ejerciera el derecho, así como de cualquier otro criterio de búsqueda."
+   },
+   "ok": "c",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La desconexión del art. 88 protege a trabajadores y empleados públicos fuera de su jornada y comprende intimidad, descansos, permisos y vacaciones."
+  },
+  {
+   "id": "t7-n-001",
+   "tipo": "nueva",
+   "ref": null,
+   "epigrafe": "Principios y legitimación",
+   "q": "Un formulario pide información ajena al trámite. ¿Qué principio cuestionas primero?",
+   "op": {
+    "a": "Portabilidad",
+    "b": "Interoperabilidad",
+    "c": "Publicidad activa",
+    "d": "Minimización"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "explicacion": "El artículo 5.1.c exige adecuación, pertinencia y limitación a lo necesario.",
+   "dificultad": 2
+  },
+  {
+   "id": "t7-n-002",
+   "tipo": "nueva",
+   "ref": null,
+   "epigrafe": "Derechos y garantías",
+   "q": "¿Qué plazo adicional permite el RGPD en una solicitud compleja de ejercicio de derechos si se informa dentro del primer mes?",
+   "op": {
+    "a": "Dos meses",
+    "b": "72 horas",
+    "c": "Un año",
+    "d": "Diez días hábiles"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "explicacion": "La prórroga del artículo 12 es de otros dos meses, distinta del plazo de notificación de brechas.",
+   "dificultad": 2
+  },
+  {
+   "id": "t7-n-003",
+   "tipo": "nueva",
+   "ref": null,
+   "epigrafe": "Derechos digitales",
+   "q": "¿Dónde se regula específicamente la desconexión digital en el ámbito laboral?",
+   "op": {
+    "a": "Artículo 88 de la LO 3/2018",
+    "b": "Artículo 99 CE",
+    "c": "Artículo 5 del RGPD",
+    "d": "Artículo 14 de la Ley 39/2015"
+   },
+   "ok": "a",
+   "clave": "practica",
+   "explicacion": "La LO 3/2018 desarrolla esa garantía en el título X, también para empleados públicos.",
+   "dificultad": 2
+  },
+  {
+   "id": "t7-n-004",
+   "tipo": "nueva",
+   "ref": null,
+   "epigrafe": "Reglamento europeo de IA",
+   "q": "Una organización utiliza profesionalmente bajo su autoridad un sistema de IA adquirido, sin modificarlo ni comercializarlo. ¿Qué papel describe ese uso?",
+   "op": {
+    "a": "Organismo notificado",
+    "b": "Representante autorizado",
+    "c": "Responsable del despliegue",
+    "d": "Importador necesariamente"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "explicacion": "El artículo 3 identifica al responsable del despliegue por el uso bajo su autoridad.",
+   "dificultad": 2
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "t7-tar-001",
+   "anverso": "Un formulario pide información ajena al trámite. ¿Qué principio cuestionas primero?",
+   "reverso": "Minimización. El artículo 5.1.c exige adecuación, pertinencia y limitación a lo necesario.",
+   "epigrafe": "Principios y legitimación"
+  },
+  {
+   "id": "t7-tar-002",
+   "anverso": "¿Qué plazo adicional permite el RGPD en una solicitud compleja de ejercicio de derechos si se informa dentro del primer mes?",
+   "reverso": "Dos meses. La prórroga del artículo 12 es de otros dos meses, distinta del plazo de notificación de brechas.",
+   "epigrafe": "Derechos y garantías"
+  },
+  {
+   "id": "t7-tar-003",
+   "anverso": "¿Dónde se regula específicamente la desconexión digital en el ámbito laboral?",
+   "reverso": "Artículo 88 de la LO 3/2018. La LO 3/2018 desarrolla esa garantía en el título X, también para empleados públicos.",
+   "epigrafe": "Derechos digitales"
+  },
+  {
+   "id": "t7-tar-004",
+   "anverso": "Una organización utiliza profesionalmente bajo su autoridad un sistema de IA adquirido, sin modificarlo ni comercializarlo. ¿Qué papel describe ese uso?",
+   "reverso": "Responsable del despliegue. El artículo 3 identifica al responsable del despliegue por el uso bajo su autoridad.",
+   "epigrafe": "Reglamento europeo de IA"
+  }
+ ]
+}

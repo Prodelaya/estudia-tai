@@ -185,3 +185,20 @@ test('las horas del dispositivo se corrigen con su desfase: un reloj atrasado no
   const r = db.prepare('SELECT ts FROM respuestas').get() as { ts: number };
   assert.ok(Math.abs(r.ts - (ahora - 60_000)) < 5000);
 });
+
+test('un original y su copia comparten primera respuesta y racha sin editar la exportación', async () => {
+  const { app, cookie, db } = await montar();
+  try {
+    const ids = ['P2027_1-ej1-01', 'LI2007-ej1-ej1-04'];
+    const r = await app.inject({method:'POST', url:'/api/respuestas', headers:{cookie}, payload:{
+      items: ids.map((pregunta_id, i) => ({pregunta_id, tema:1, elegida:i?'b':'a', acierto:!!i, ts:1000+i}))
+    }});
+    assert.equal(r.statusCode, 200);
+    const p = await app.inject({method:'GET', url:'/api/progreso', headers:{cookie}});
+    assert.equal(p.statusCode, 200);
+    const xs=p.json().preguntas;
+    assert.equal(xs.length,1);
+    assert.deepEqual([xs[0].pregunta_id,xs[0].vistas,xs[0].primera,xs[0].ultima], [ids[1],2,0,1]);
+    assert.equal(db.prepare('SELECT DISTINCT pregunta_id FROM respuestas').all().length,2);
+  } finally { await app.close(); db.close(); }
+});

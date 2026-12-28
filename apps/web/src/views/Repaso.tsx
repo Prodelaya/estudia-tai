@@ -36,7 +36,7 @@ export function Repaso() {
   const [cola, setCola] = useState<{ preguntas: PreguntaVista[]; tarjetas: (Tarjeta & { tema: number })[] } | null>(null);
   if (!carga) return <p className="note">Preparando el repaso…</p>;
 
-  const pendientes = colaRepaso(carga, porPregunta, NOMBRE_PARTE);
+  const pendientes = carga.fallos ? [] : colaRepaso(carga, porPregunta, NOMBRE_PARTE);
   const vencidas: (Tarjeta & { tema: number })[] = [];
   for (const c of carga.contenidos) {
     for (const t of c.tarjetas) { const s = porTarjeta.get(t.id); if (s && s.vence <= hoy()) vencidas.push({ ...t, tema: c.tema }); }

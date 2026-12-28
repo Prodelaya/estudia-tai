@@ -1,0 +1,373 @@
+{
+ "tema": 4,
+ "boe": "I.4",
+ "titulo": "TREBEP, transparencia y ODS",
+ "leccion": "content/lecciones/tema_04.md",
+ "banco": "content/contenido/tema_04.json",
+ "indice": [
+  [
+   5,
+   "Quién trabaja para la Administración"
+  ],
+  [
+   20,
+   "Derechos, deberes y representación"
+  ],
+  [
+   37,
+   "Acceso, carrera y provisión"
+  ],
+  [
+   54,
+   "Situaciones administrativas"
+  ],
+  [
+   70,
+   "Compatibilidad y disciplina"
+  ],
+  [
+   84,
+   "Ley 19/2013 de transparencia"
+  ],
+  [
+   99,
+   "Agenda 2030"
+  ],
+  [
+   117,
+   "Caso resuelto · Solicitud y reclamación"
+  ]
+ ],
+ "apartados": [
+  {
+   "nombre": "Quién trabaja para la Administración",
+   "historicas": [
+    [
+     "t4-rev-h-001",
+     30,
+     "LI2007-ej1-ej1-21",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t4-rev-h-002",
+     57,
+     "LI2016-ej1-I-II-10",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t4-rev-h-003",
+     84,
+     "LI2017-ej1-ej1-10",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t4-rev-n-001",
+     622,
+     "nueva"
+    ],
+    [
+     "t4-rev-n-002",
+     645,
+     "nueva"
+    ],
+    [
+     "t4-rev-n-003",
+     668,
+     "nueva"
+    ],
+    [
+     "t4-rev-n-004",
+     691,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  },
+  {
+   "nombre": "Derechos, deberes y representación",
+   "historicas": [
+    [
+     "t4-rev-h-004",
+     111,
+     "LI2007-ej1-ej1-22",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t4-rev-h-005",
+     138,
+     "LI2017-ej1-ej1-09",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t4-rev-h-006",
+     165,
+     "LI2007-ej1-ej1-23",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t4-rev-h-008",
+     219,
+     "LI2007-ej1-ej1-25",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t4-rev-n-005",
+     714,
+     "nueva"
+    ],
+    [
+     "t4-rev-n-006",
+     737,
+     "nueva"
+    ],
+    [
+     "t4-rev-n-007",
+     760,
+     "nueva"
+    ],
+    [
+     "t4-rev-n-008",
+     783,
+     "nueva"
+    ],
+    [
+     "t4-rev-n-009",
+     806,
+     "nueva"
+    ]
+   ],
+   "archivo": [
+    [
+     "t4-rev-h-007",
+     192,
+     "obsoleta"
+    ]
+   ]
+  },
+  {
+   "nombre": "Acceso, carrera y provisión",
+   "historicas": [
+    [
+     "t4-rev-h-009",
+     246,
+     "LI2025-ej1-08",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t4-rev-n-010",
+     829,
+     "nueva"
+    ],
+    [
+     "t4-rev-n-011",
+     852,
+     "nueva"
+    ],
+    [
+     "t4-rev-n-012",
+     875,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  },
+  {
+   "nombre": "Compatibilidad y disciplina",
+   "historicas": [
+    [
+     "t4-rev-h-010",
+     273,
+     "LI2022-ej1-08",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t4-rev-h-011",
+     301,
+     "LI2025ext-ej1-09",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t4-rev-n-015",
+     944,
+     "nueva"
+    ],
+    [
+     "t4-rev-n-016",
+     967,
+     "nueva"
+    ],
+    [
+     "t4-rev-n-017",
+     990,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  },
+  {
+   "nombre": "Ley 19/2013 de transparencia",
+   "historicas": [
+    [
+     "t4-rev-h-012",
+     328,
+     "LI2024-ej1-12",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t4-rev-h-013",
+     356,
+     "LI2025ext-ej1-08",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t4-rev-h-014",
+     383,
+     "LI2022-ej1-06",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t4-rev-h-015",
+     410,
+     "LI2016-ej1-I-II-08",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t4-rev-h-016",
+     437,
+     "LI2025-ej1-09",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t4-rev-h-017",
+     464,
+     null,
+     "oficial",
+     "literal"
+    ],
+    [
+     "t4-rev-h-018",
+     491,
+     "LI2016-ej1-I-II-07",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t4-rev-n-018",
+     1013,
+     "nueva"
+    ],
+    [
+     "t4-rev-n-019",
+     1036,
+     "nueva"
+    ],
+    [
+     "t4-rev-n-020",
+     1059,
+     "nueva"
+    ],
+    [
+     "t4-rev-n-021",
+     1082,
+     "nueva"
+    ],
+    [
+     "t4-rev-n-022",
+     1105,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  },
+  {
+   "nombre": "Agenda 2030",
+   "historicas": [
+    [
+     "t4-rev-h-019",
+     518,
+     "LI2025-ej1-07",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t4-rev-h-020",
+     545,
+     null,
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t4-rev-n-023",
+     1128,
+     "nueva"
+    ],
+    [
+     "t4-rev-n-024",
+     1151,
+     "nueva"
+    ],
+    [
+     "t4-rev-n-025",
+     1174,
+     "nueva"
+    ]
+   ],
+   "archivo": [
+    [
+     "t4-rev-h-021",
+     572,
+     "obsoleta"
+    ],
+    [
+     "t4-rev-h-022",
+     599,
+     "obsoleta"
+    ]
+   ]
+  },
+  {
+   "nombre": "Situaciones administrativas",
+   "historicas": [],
+   "practica": [
+    [
+     "t4-rev-n-013",
+     898,
+     "nueva"
+    ],
+    [
+     "t4-rev-n-014",
+     921,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  }
+ ]
+}

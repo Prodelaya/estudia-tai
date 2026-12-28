@@ -1,0 +1,161 @@
+{
+ "tema": 9,
+ "boe": "I.9",
+ "titulo": "Sedes, canales y servicios comunes de administración electrónica",
+ "leccion": "content/lecciones/tema_09.md",
+ "banco": "content/contenido/tema_09.json",
+ "indice": [
+  [
+   5,
+   "Sede, portal y canales"
+  ],
+  [
+   13,
+   "Identificación y firma"
+  ],
+  [
+   21,
+   "Intercambio y notificación"
+  ],
+  [
+   29,
+   "Fuentes y consulta"
+  ]
+ ],
+ "apartados": [
+  {
+   "nombre": "Sede, portal y canales",
+   "historicas": [
+    [
+     "t9-h-001",
+     5,
+     "LI2015-ej1-I-II-20",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t9-h-002",
+     29,
+     "LI2016-ej1-I-II-18",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t9-h-008",
+     174,
+     "LI2024-ej1-11",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t9-h-009",
+     198,
+     "LI2024-ej1-17",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t9-h-012",
+     270,
+     "LI2025ext-ej1-15",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t9-h-013",
+     295,
+     "LI2025ext-ej1-17",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t9-n-001",
+     345,
+     "nueva"
+    ]
+   ],
+   "archivo": [
+    [
+     "t9-h-004",
+     77,
+     "obsoleta"
+    ],
+    [
+     "t9-h-005",
+     102,
+     "obsoleta"
+    ]
+   ]
+  },
+  {
+   "nombre": "Identificación y firma",
+   "historicas": [
+    [
+     "t9-h-003",
+     53,
+     "LI2016-ej1-I-II-20",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t9-h-006",
+     126,
+     "LI2017-ej1-ej1-17",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t9-h-010",
+     222,
+     "LI2024-ej1-18",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t9-n-002",
+     362,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  },
+  {
+   "nombre": "Intercambio y notificación",
+   "historicas": [
+    [
+     "t9-h-007",
+     150,
+     "LI2022-ej1-18",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t9-h-011",
+     246,
+     "LI2025-ej1-21",
+     "oficial",
+     "literal"
+    ],
+    [
+     "t9-h-014",
+     320,
+     "LI2025ext-ej1-19",
+     "oficial",
+     "literal"
+    ]
+   ],
+   "practica": [
+    [
+     "t9-n-003",
+     379,
+     "nueva"
+    ]
+   ],
+   "archivo": []
+  }
+ ]
+}

@@ -1,0 +1,462 @@
+{
+ "tema": 5,
+ "preguntas": [
+  {
+   "id": "t5-h-001",
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-13",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 13
+   },
+   "texto": "literal",
+   "epigrafe": "Igualdad efectiva",
+   "q": "En la IV Conferencia Mundial para la mujer, celebrada en Pekín, se estableció:",
+   "op": {
+    "a": "El primer Decenio de la Mujer.",
+    "b": "La Declaración sobre mujer y desarrollo.",
+    "c": "La Convención Internacional para la Igualdad de trato y discriminación.",
+    "d": "La Plataforma de Acción."
+   },
+   "ok": "d",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La IV Conferencia Mundial sobre la Mujer tuvo lugar en Pekín en 1995. Asocia esa fecha con la Declaración y la Plataforma de Acción."
+  },
+  {
+   "id": "t5-h-002",
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-14",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 14
+   },
+   "texto": "literal",
+   "epigrafe": "Igualdad efectiva",
+   "q": "Señale la afirmación correcta. La Ley Orgánica 3/2007, de 22 de marzo, para la Igualdad efectiva de Mujeres y Hombres establece que:",
+   "op": {
+    "a": "Es discriminación indirecta por razón de sexo todo trato desfavorable a las mujeres relacionado con la maternidad.",
+    "b": "El acoso sexual se define como cualquier comportamiento realizado en función del sexo de una persona, con el propósito o efecto de atentar contra su dignidad.",
+    "c": "La persona acosada es la única legitimada en los litigios sobre acoso sexual.",
+    "d": "En los procedimientos en los que las alegaciones se fundamenten en actuaciones discriminatorias por razón de sexo, corresponde a la parte actora probar la existencia de la discriminación."
+   },
+   "ok": "c",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El artículo 12.3 de la LO 3/2007 contiene una regla específica de legitimación en litigios por acoso sexual o por razón de sexo. Distingue esta regla del régimen general de tutela."
+  },
+  {
+   "id": "t5-h-003",
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-15",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 15
+   },
+   "texto": "literal",
+   "epigrafe": "Igualdad efectiva",
+   "q": "¿Cuál de los siguientes no es un criterio general de actuación de los poderes públicos, de los establecidos por la citada Ley Orgánica 3/2007, de 22 de marzo?:",
+   "op": {
+    "a": "La protección de la maternidad.",
+    "b": "La implantación de un lenguaje no sexista en el ámbito administrativo.",
+    "c": "El fomento de la corresponsabilidad en las labores domésticas.",
+    "d": "La paridad en la designación de altos cargos en la Administración General del Estado."
+   },
+   "ok": "d",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La pregunta está en negativo. El art. 14 de la LO 3/2007 utiliza la idea de participación equilibrada. Exigir paridad exacta en toda designación cambia el alcance del precepto."
+  },
+  {
+   "id": "t5-h-004",
+   "tipo": "historica",
+   "ref": "LI2008-ej1-I-II-08",
+   "origen": {
+    "anio": 2008,
+    "parte": "ej1",
+    "n": 8
+   },
+   "texto": "literal",
+   "epigrafe": "Violencia de género",
+   "q": "De acuerdo con la Ley de Medidas de Protección Integral contra la Violencia de Género, señale quién participará en el Consejo Escolar del Estado:",
+   "op": {
+    "a": "El Observatorio Estatal de Violencia sobre la Mujer.",
+    "b": "El Instituto de la Mujer.",
+    "c": "La Secretaría General de Políticas de Igualdad.",
+    "d": "La Delegación Especial del Gobierno contra la Violencia de Género."
+   },
+   "ok": "b",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La pregunta utiliza la denominación de la época de la LO 1/2004. El art. 8 conecta la participación en el Consejo Escolar con la promoción educativa de la igualdad."
+  },
+  {
+   "id": "t5-h-005",
+   "tipo": "historica",
+   "ref": "LI2015-ej1-I-II-09",
+   "origen": {
+    "anio": 2015,
+    "parte": "ej1",
+    "n": 9
+   },
+   "texto": "literal",
+   "epigrafe": "Discapacidad y dependencia",
+   "q": "Entre las prestaciones de la acción protectora que menciona el artículo 8.1 del Real Decreto Legislativo 1/2013 por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, se encuentran:",
+   "op": {
+    "a": "el subsidio mínimo.",
+    "b": "la asistencia social y prestación farmacológica.",
+    "c": "el subsidio profesional y compensación por gastos de transporte.",
+    "d": "la recuperación profesional."
+   },
+   "ok": "d",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La recuperación profesional se incluye entre las prestaciones del sistema especial para personas con discapacidad. Es una actuación de apoyo a la inclusión laboral."
+  },
+  {
+   "id": "t5-h-006",
+   "tipo": "historica",
+   "ref": "LI2016-ej1-I-II-12",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1",
+    "n": 12
+   },
+   "texto": "literal",
+   "epigrafe": "Igualdad efectiva",
+   "q": "En cuanto a la Ley Orgánica 3/2007 (para la igualdad efectiva de mujeres y hombres) y el apartado referente a la Sociedad de la Información, se indica que:",
+   "op": {
+    "a": "El Gobierno promoverá sólo los contenidos web creados por mujeres en el ámbito de la Sociedad de la Información.",
+    "b": "Todos los programas públicos de desarrollo de la Sociedad de la Información incorporarán la efectiva consideración del principio de igualdad de oportunidades entre mujeres y hombres en su diseño y ejecución.",
+    "c": "En los proyectos del ámbito de las tecnologías de la información y la comunicación sufragados total o parcialmente con dinero privado, se garantizará que su lenguaje y contenidos sean no sexistas.",
+    "d": "Dicha Ley Orgánica no hace mención a la Sociedad de la Información."
+   },
+   "ok": "b",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El artículo 28 de la LO 3/2007 exige incorporar el principio de igualdad de oportunidades al diseño y la ejecución de programas públicos de sociedad de la información."
+  },
+  {
+   "id": "t5-h-007",
+   "tipo": "historica",
+   "ref": "LI2016-ej1-I-II-13",
+   "origen": {
+    "anio": 2016,
+    "parte": "ej1",
+    "n": 13
+   },
+   "texto": "literal",
+   "epigrafe": "Violencia de género",
+   "q": "Según la Ley 1/2004, de Medidas de Protección Integral contra la Violencia de Género, la Comisión contra la Violencia de Género del Consejo Interterritorial del Sistema Nacional de Salud estará compuesta por representantes:",
+   "op": {
+    "a": "de todas las provincias.",
+    "b": "de todas las Comunidades Autónomas con competencia en la materia.",
+    "c": "de ámbitos educativos, culturales y/o políticos con competencia en la materia.",
+    "d": "de víctimas de Violencia de Género."
+   },
+   "ok": "b",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El Consejo Interterritorial coordina servicios sanitarios de los distintos territorios. El art. 15 de la LO 1/2004 incluye la representación autonómica competente en la comisión."
+  },
+  {
+   "id": "t5-h-008",
+   "tipo": "historica",
+   "ref": "LI2017-ej1-ej1-12",
+   "origen": {
+    "anio": 2017,
+    "parte": "ej1",
+    "n": 12
+   },
+   "texto": "literal",
+   "epigrafe": "Violencia de género",
+   "q": "Según el art. 63 de la Ley Orgánica 1/2004, de Medidas de Protección Integral contra la Violencia de Género, referido a la protección de datos y las limitaciones a la publicidad, en las actuaciones y procedimientos relacionados con la violencia de género se protegerá la intimidad de las víctimas:",
+   "op": {
+    "a": "En especial, sus datos de género y religiosos.",
+    "b": "Los datos asociados a su actividad social.",
+    "c": "En especial, sus datos personales, los de sus descendientes y los de cualquier otra persona que esté bajo su guarda o custodia.",
+    "d": "Todos los referidos a su actividad profesional."
+   },
+   "ok": "c",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El art. 63 de la LO 1/2004 exige especial protección de los datos personales de la víctima, sus descendientes y las personas bajo su guarda o custodia."
+  },
+  {
+   "id": "t5-h-009",
+   "tipo": "historica",
+   "ref": "LI2022-ej1-09",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 9
+   },
+   "texto": "literal",
+   "epigrafe": "Discapacidad y dependencia",
+   "q": "De acuerdo con el artículo 30 de la Ley 39/2006, de 14 de diciembre, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia, el grado de dependencia será revisable:",
+   "op": {
+    "a": "A instancia del interesado.",
+    "b": "A instancia de los representantes del interesado.",
+    "c": "De oficio por las Administraciones Públicas competentes.",
+    "d": "Todas las respuestas anteriores son correctas."
+   },
+   "ok": "d",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El art. 30 de la Ley 39/2006 permite la solicitud por la persona interesada o sus representantes y la revisión de oficio. Las vías se acumulan en la última opción."
+  },
+  {
+   "id": "t5-h-010",
+   "tipo": "historica",
+   "ref": "LI2022-ej1-10",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 10
+   },
+   "texto": "literal",
+   "epigrafe": "Igualdad efectiva",
+   "q": "Conforme el artículo 49 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, para impulsar la adopción voluntaria de planes de igualdad, el Gobierno establecerá:",
+   "op": {
+    "a": "Medidas de acción positiva, especialmente dirigidas a las pequeñas y las medianas empresas.",
+    "b": "Medidas de fomento, especialmente dirigidas a las empresas de 50 o más trabajadores.",
+    "c": "Medidas de fomento, especialmente dirigidas a las pequeñas y las medianas empresas.",
+    "d": "Medidas de acción positiva, dirigidas a cualquier empresa, sea de capital público o privado."
+   },
+   "ok": "c",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La pregunta se refiere a adopción voluntaria. El art. 49 de la LO 3/2007 dirige especialmente las medidas de fomento a las pequeñas y medianas empresas."
+  },
+  {
+   "id": "t5-h-011",
+   "tipo": "historica",
+   "ref": "LI2025-ej1-10",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 10
+   },
+   "texto": "literal",
+   "epigrafe": "Violencia de género",
+   "q": "De conformidad con el artículo 4 de la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género, indique cuál de las siguientes opciones es correcta en relación con los principios y valores del sistema educativo:",
+   "op": {
+    "a": "La Educación Infantil contribuirá a desarrollar en el alumnado su capacidad para adquirir habilidades en la resolución pacífica de conflictos y para comprender y respetar la igualdad entre sexos.",
+    "b": "La Educación Primaria contribuirá a desarrollar en el alumnado la capacidad para relacionarse con los demás de forma pacífica y para conocer, valorar y respetar la igualdad de oportunidades de hombres y mujeres.",
+    "c": "La Educación Secundaria Obligatoria contribuirá a desarrollar en el alumnado la capacidad para consolidar su madurez personal, social y moral, que les permita actuar de forma responsable y autónoma y para analizar y valorar críticamente las desigualdades de sexo y fomentar la igualdad real y efectiva entre hombres y mujeres.",
+    "d": "Las Universidades incluirán y fomentarán en todos los ámbitos académicos la formación, docencia e investigación en igualdad de género y no discriminación de forma transversal."
+   },
+   "ok": "d",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La LO 1/2004 extiende a la educación universitaria la formación, docencia e investigación en igualdad y no discriminación, con carácter transversal."
+  },
+  {
+   "id": "t5-h-012",
+   "tipo": "historica",
+   "ref": "LI2025-ej1-11",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 11
+   },
+   "texto": "literal",
+   "epigrafe": "Discapacidad y dependencia",
+   "q": "De conformidad con el artículo 4.2 del Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, a los efectos de esta ley, ¿cuál es el grado minimo reconocido a partir del cual se tiene la consideración de persona con discapacidad?",
+   "op": {
+    "a": "30 por ciento.",
+    "b": "33 por ciento.",
+    "c": "35 por ciento.",
+    "d": "38 por ciento."
+   },
+   "ok": "b",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El umbral de reconocimiento administrativo del art. 4 del texto refundido aprobado por RDL 1/2013 es inclusivo. Se alcanza con el propio 33 %."
+  },
+  {
+   "id": "t5-h-013",
+   "tipo": "historica",
+   "ref": "LI2025-ej1-R03",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 3,
+    "reserva": true
+   },
+   "texto": "literal",
+   "epigrafe": "Discapacidad y dependencia",
+   "q": "De conformidad con el artículo 79 de la Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI, ¿cuál de las siguientes infracciones se califica como grave?",
+   "op": {
+    "a": "La obstrucción o negativa absoluta a la actuación de los servicios de inspección correspondientes en el cumplimiento de los mandatos establecidos en esta ley.",
+    "b": "El acoso discriminatorio, cuando no constituya infracción penal, por razón de orientación e identidad sexual, expresión de género o características sexuales.",
+    "c": "La elaboración, utilización o difusión en centros educativos de libros de texto y materiales didácticos que presenten a las personas como superiores o inferiores en dignidad humana en función de su orientación e identidad sexual, expresión de género o características sexuales.",
+    "d": "La victimización secundaria, entendida como el incumplimiento por parte de las Administraciones públicas de las obligaciones de atención previstas en esta ley que den lugar a un nuevo daño psicológico para la víctima."
+   },
+   "ok": "a",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El artículo 79.3 de la Ley 4/2023 clasifica la obstrucción o negativa absoluta a la inspección entre las infracciones graves. Atención al adjetivo «absoluta»."
+  },
+  {
+   "id": "t5-h-014",
+   "tipo": "historica",
+   "ref": "LI2025ext-ej1-10",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 10,
+    "conv": "extraordinaria"
+   },
+   "texto": "literal",
+   "epigrafe": "Igualdad efectiva",
+   "q": "Según establece el artículo 9 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, cualquier trato adverso o efecto negativo que se produzca en una persona como consecuencia de la presentación por su parte de queja, reclamación, denuncia, demanda o recurso, de cualquier tipo, destinados a impedir su discriminación y a exigir el cumplimiento efectivo del principio de igualdad de trato entre mujeres y hombres, se considerará:",
+   "op": {
+    "a": "Discriminación directa.",
+    "b": "Discriminación indirecta.",
+    "c": "Discriminación por razón de sexo.",
+    "d": "Discriminación por actuación administrativa."
+   },
+   "ok": "c",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El art. 9 de la LO 3/2007 protege frente a represalias por reclamar igualdad. La protección alcanza también la queja previa a un proceso judicial."
+  },
+  {
+   "id": "t5-h-015",
+   "tipo": "historica",
+   "ref": "LI2025ext-ej1-11",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 11,
+    "conv": "extraordinaria"
+   },
+   "texto": "literal",
+   "epigrafe": "Igualdad efectiva",
+   "q": "Según establece el artículo 49 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, para impulsar la adopción voluntaria de planes de igualdad el Gobierno establecerá:",
+   "op": {
+    "a": "Medidas de fomento, especialmente dirigidas a las medianas y las grandes empresas, que incluirán el apoyo técnico necesario.",
+    "b": "Medidas de fomento, especialmente dirigidas a las empresas de 50 o más trabajadores, que incluirán el apoyo técnico necesario.",
+    "c": "Medidas de fomento, especialmente dirigidas a las pequeñas y las medianas empresas, que incluirán el apoyo técnico necesario.",
+    "d": "Medidas de acción positiva, dirigidas a cualquier empresa, sea de capital público o privado, que incluirán el apoyo técnico necesario."
+   },
+   "ok": "c",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El fomento voluntario previsto en el art. 49 de la LO 3/2007 incluye apoyo dirigido especialmente a pymes. Es distinto del umbral de plantilla que hace obligatorio un plan."
+  },
+  {
+   "id": "t5-n-001",
+   "tipo": "nueva",
+   "ref": null,
+   "epigrafe": "Igualdad efectiva",
+   "q": "Tras denunciar una desigualdad salarial por sexo, una persona sufre represalias por la denuncia. ¿Qué garantía se vulnera?",
+   "op": {
+    "a": "Portabilidad",
+    "b": "Inamovilidad judicial",
+    "c": "Indemnidad",
+    "d": "Neutralidad tecnológica"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "explicacion": "El artículo 9 de la LO 3/2007 incluye ese trato adverso en la discriminación por razón de sexo.",
+   "dificultad": 2
+  },
+  {
+   "id": "t5-n-002",
+   "tipo": "nueva",
+   "ref": null,
+   "epigrafe": "Violencia de género",
+   "q": "¿Es imprescindible haber convivido para que una relación análoga quede comprendida en el artículo 1 de la LO 1/2004?",
+   "op": {
+    "a": "Solo si hay descendencia común",
+    "b": "Sí, salvo matrimonio religioso",
+    "c": "No, puede faltar convivencia",
+    "d": "Sí, al menos un año"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "explicacion": "La relación análoga de afectividad puede existir sin domicilio compartido.",
+   "dificultad": 2
+  },
+  {
+   "id": "t5-n-003",
+   "tipo": "nueva",
+   "ref": null,
+   "epigrafe": "Igualdad de trato y personas LGTBI",
+   "q": "Se excluye a alguien por su relación con una persona de un colectivo protegido. ¿Qué figura encaja?",
+   "op": {
+    "a": "Acción positiva",
+    "b": "Ajuste razonable",
+    "c": "Discriminación por asociación",
+    "d": "Discriminación por error"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "explicacion": "El motivo reside en el vínculo. El error exige una atribución equivocada.",
+   "dificultad": 2
+  },
+  {
+   "id": "t5-n-004",
+   "tipo": "nueva",
+   "ref": null,
+   "epigrafe": "Discapacidad y dependencia",
+   "q": "Una adaptación necesaria para una persona concreta que no supone carga indebida es un…",
+   "op": {
+    "a": "Indicador demográfico",
+    "b": "Baremo de dependencia",
+    "c": "Plan de empleo",
+    "d": "Ajuste razonable"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "explicacion": "Se individualiza la medida. El diseño universal opera desde la concepción del servicio.",
+   "dificultad": 2
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "t5-tar-001",
+   "anverso": "Tras denunciar una desigualdad salarial por sexo, una persona sufre represalias por la denuncia. ¿Qué garantía se vulnera?",
+   "reverso": "Indemnidad. El artículo 9 de la LO 3/2007 incluye ese trato adverso en la discriminación por razón de sexo.",
+   "epigrafe": "Igualdad efectiva"
+  },
+  {
+   "id": "t5-tar-002",
+   "anverso": "¿Es imprescindible haber convivido para que una relación análoga quede comprendida en el artículo 1 de la LO 1/2004?",
+   "reverso": "No, puede faltar convivencia. La relación análoga de afectividad puede existir sin domicilio compartido.",
+   "epigrafe": "Violencia de género"
+  },
+  {
+   "id": "t5-tar-003",
+   "anverso": "Se excluye a alguien por su relación con una persona de un colectivo protegido. ¿Qué figura encaja?",
+   "reverso": "Discriminación por asociación. El motivo reside en el vínculo. El error exige una atribución equivocada.",
+   "epigrafe": "Igualdad de trato y personas LGTBI"
+  },
+  {
+   "id": "t5-tar-004",
+   "anverso": "Una adaptación necesaria para una persona concreta que no supone carga indebida es un…",
+   "reverso": "Ajuste razonable. Se individualiza la medida. El diseño universal opera desde la concepción del servicio.",
+   "epigrafe": "Discapacidad y dependencia"
+  }
+ ]
+}

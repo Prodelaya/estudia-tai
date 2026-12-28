@@ -102,7 +102,7 @@
     "d": "Número de referencia del alta y fecha de alta en el Registro."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**B** · Periodo de vigencia de los trámites objeto de apoderamiento.\n\nSe registra la vigencia del poder. La duración de cada trámite es otra cosa. Cabe prorrogar antes de su vencimiento.",
@@ -130,7 +130,7 @@
     "d": "Deberá ser plenamente interoperable con la Plataforma de Intermediación de Datos (PID) a los efectos de comprobar la validez de las habilitaciones de los funcionarios habilitados."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**A** · Deberá ser plenamente interoperable con los registros u otros sistemas equivalentes que se creen por las comunidades autónomas y las entidades locales a los efectos de comprobar la validez de las habilitaciones de los funcionarios habilitados.\n\nLos registros de funcionarios habilitados y sus sistemas equivalentes deben poder interoperar entre Administraciones.",
@@ -375,7 +375,7 @@
     "d": "Protección de dispositivos portátiles."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**C** · Protección frente a código dañino.\n\nLa referencia op.exp.6 es de explotación dentro del marco operacional. El nombre no determina la familia.",
@@ -537,7 +537,7 @@
     "d": "Mantendrá un portal web informativo con toda la documentación relativa a la Plataforma."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**B** es la afirmación incorrecta: la plataforma no almacena información personal derivada de las transacciones de intercambio (NTI, III.1.3.b). La trazabilidad documenta la operación, sin guardar una copia de su contenido.",
@@ -646,7 +646,7 @@
     "d": "150 ppp para imágenes en color, y 200 ppp para imágenes en blanco y negro o escala de grises."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**A** · 200 ppp para imágenes en blanco y negro, y 200 ppp para imágenes en color o escala de grises.\n\nEl mínimo es igual para blanco y negro, grises y color. Para elegir formatos se usa otra NTI, el catálogo. En la reserva extraordinaria, BMP era el excluido de la categoría indicada.",
@@ -675,7 +675,7 @@
     "d": "BMP."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**D** · BMP.\n\nLa plantilla provisional marca BMP. Se pregunta por una categoría concreta del Catálogo de Estándares, no por si BMP puede representar imágenes.",

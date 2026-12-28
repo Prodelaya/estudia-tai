@@ -4528,7 +4528,7 @@
     "d": "Protocolo de control para comunicación multimedia."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** **H.245** es el *Control protocol for multimedia communication* de la ITU-T: dentro de H.323 negocia capacidades (códecs), abre y cierra los canales lógicos de medios y controla la llamada una vez establecida.\n\n- a) \"Sistemas de comunicación multimedia basados en paquetes\" es el título de **H.323**.\n- b) Señalización de llamada y paquetización de medios es **H.225.0**.\n- c) Es un distractor redactado al estilo de otras recomendaciones H.\n\nRecuerda la familia H.323: H.225 (señalización y RAS), H.245 (control) y RTP/RTCP (medios).",
@@ -4579,7 +4579,7 @@
     "d": "Las características de redes Bluetooth de largo alcance."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b)** **IEEE 802.3** define las capas física y MAC (método de acceso CSMA/CD y medios de transmisión) de **Ethernet**, incluido PoE.\n\n- a) Wi-Fi es 802.11.\n- c) La seguridad de redes móviles no es de IEEE 802 (es del 3GPP).\n- d) Bluetooth es corto alcance (802.15.1), no \"de largo alcance\".",
@@ -4630,7 +4630,7 @@
     "d": "Admite velocidades de datos de hasta 40 Gbps."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d) 40 Gbps.** **QSFP+** (*Quad Small Form-factor Pluggable Plus*) agrupa **4 canales de 10 Gbps** para formar 40 Gigabit Ethernet (40GBASE-SR4, LR4).\n\nTransceptores habituales: **SFP** 1 Gbps, **SFP+** 10 Gbps, **SFP28** 25 Gbps, **QSFP+** 40 Gbps, **QSFP28** 100 Gbps (4 × 25), QSFP-DD 400 Gbps.\n\n- b) 100 Gbps es QSFP28.\n- a) y c) No corresponden a QSFP+.",
@@ -4681,7 +4681,7 @@
     "d": "Es un protocolo de enrutado entre sistemas autónomos."
    },
    "ok": "a",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**a)** **VPLS** (*Virtual Private LAN Service*) es un servicio VPN de **nivel 2** sobre MPLS que une sedes Ethernet dispersas como si estuvieran en la **misma LAN (mismo dominio de difusión)**.\n\n- b) Reenviar por etiquetas es la definición de **MPLS** en sí.\n- c) Seguridad en la capa IP es **IPsec**.\n- d) El enrutamiento entre sistemas autónomos es **BGP**.",
@@ -4733,7 +4733,7 @@
     "d": "Utiliza una secuencia de bits (chips) de modo que permite que diferentes señales compartan una misma banda de frecuencia."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**d)** **CDMA** (*Code Division Multiple Access*) asigna a cada usuario un **código** (secuencia de *chips*) ortogonal, de modo que **varias señales comparten la misma banda** a la vez y el receptor separa la suya con su código. Es la base de W-CDMA (UMTS).\n\n- a) Subportadoras ortogonales es **OFDM/OFDMA**.\n- b) Las bandas de guarda entre ranuras son propias de FDMA/TDMA.\n- c) Escuchar el medio antes de transmitir es **CSMA**.",
@@ -4785,7 +4785,7 @@
     "d": "802.11be"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "**b) 802.11ax** = Wi-Fi 6 (Wi-Fi 6E si usa 6 GHz).\n\n- a) \"802.11an\" no existe (se mezclan 802.11a y 802.11n).\n- c) 802.11ac = Wi-Fi 5.\n- d) 802.11be = Wi-Fi 7.",

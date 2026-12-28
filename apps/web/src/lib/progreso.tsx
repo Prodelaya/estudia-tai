@@ -182,8 +182,8 @@ export function ProveedorProgreso({ children }: { children: ReactNode }) {
   // Las escrituras son optimistas: se pinta al momento y se manda al servidor en segundo plano.
   const registrar = useCallback((lista: Respuesta[], origen: string, modo: Modo, idLote?: string, ts?: number) => {
     const ahora = ts ?? Date.now();
-    const items: ItemRespuesta[] = lista.filter(r => r.q.ok).map(({ q, elegida }) => ({
-      pregunta_id: q.id, tema: q.tema, elegida, acierto: elegida === q.ok, origen, modo, ts: ahora,
+    const items: ItemRespuesta[] = lista.filter(r => r.q.ok && !r.q.obsoleta && !r.q.anulada).map(({ q, elegida }) => ({
+      pregunta_id: q.identidad ?? q.id, tema: q.tema, elegida, acierto: elegida === q.ok, origen, modo, ts: ahora,
       cliente_id: idLote ? `${idLote}:${q.id}` : nuevoId(),
     }));
     if (!items.length) return;

@@ -211,7 +211,7 @@
     "d": "La instrucción que se está ejecutando."
    },
    "ok": "d",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "El **registro de instrucción (IR)** guarda la **instrucción que se está ejecutando**, ya traída de memoria, para que la unidad de control la decodifique (d).\n\n- a) La CPU ejecuta código máquina, no lenguaje C.\n- b) La carga inicial del sistema es tarea del firmware (BIOS/UEFI) y del cargador de arranque.\n- c) Las microinstrucciones las genera la propia unidad de control microprogramada, no el kernel.",
@@ -238,7 +238,7 @@
     "d": "Registros."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Una ALU recibe **operandos** (los datos sobre los que opera) y un código de operación, y devuelve un resultado e indicadores (b).\n\n- a) y d) El acumulador y los registros son **lugares** donde están los operandos, no el tipo de dato.\n- c) Las interrupciones son señales de control que atiende la UC.",
@@ -265,7 +265,7 @@
     "d": "16 bytes."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Un **nibble** son **4 bits**. Por tanto 4 nibbles = 16 bits = **2 bytes** (c).\n\n- a) 4 bits es un solo nibble.\n- b) 12 bits serían 3 nibbles.\n- d) 16 bytes confunde bits con bytes.",
@@ -292,7 +292,7 @@
     "d": "Exabyte, Zettabyte, Yottabyte, Petabyte."
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "El orden de los prefijos es kilo, mega, giga, tera, **peta, exa, zetta, yotta** (b). Cada paso multiplica por 1.000 (o por 1.024 en binario).\n\n- a) Pone yotta antes que zetta.\n- c) Pone exa antes que peta.\n- d) Coloca el petabyte, el menor, al final.",
@@ -319,7 +319,7 @@
     "d": "2.048 MB"
    },
    "ok": "b",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "Con la convención binaria del examen: 1 GB = 1.024 MB y 1.024 KB = 1 MB. Total: **1.025 MB** (b).\n\n- a) Es una cifra sin sentido (mezcla los dígitos).\n- c) 0,5 TB son unos 512 GB.\n- d) 2.048 MB serían dos discos de 1 GB.",
@@ -835,7 +835,7 @@
     "d": "Obtener la dirección de memoria de la instrucción previamente leída."
    },
    "ok": "c",
-   "clave": "oficial-provisional",
+   "clave": "oficial",
    "anulada": false,
    "obsoleta": false,
    "explicacion": "El **registro de instrucción (IR)** almacena la instrucción que se está ejecutando, para que la unidad de control la decodifique (c).\n\n- a) La dirección de la **siguiente** instrucción está en el **contador de programa**.\n- b) y d) Ningún registro «obtiene» direcciones: las direcciones se guardan en el PC o en el MAR.",

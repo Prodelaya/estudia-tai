@@ -1,0 +1,294 @@
+{
+ "tema": 33,
+ "preguntas": [
+  {
+   "id": "t33-h-001",
+   "tipo": "historica",
+   "ref": "LI2007-ej1-ej1-92",
+   "origen": {
+    "anio": 2007,
+    "parte": "ej1",
+    "n": 92
+   },
+   "texto": "literal",
+   "epigrafe": "Conmutación, VLAN y redundancia",
+   "q": "En referencia a los dispositivos utilizados en la interconexión, se define hub como:",
+   "op": {
+    "a": "Un dispositivo utilizado para concentrar y organizar el cableado en una red de área local.",
+    "b": "Tipo de dispositivo utilizado para enlazar LAN’s separadas y proveer un filtrado de paquetes entre ellas.",
+    "c": "Un programa o dispositivo de comunicaciones que transfiere datos entre redes que tienen funciones similares pero implantaciones diferentes.",
+    "d": "Un nodo en una red informática que sirve de punto de acceso a otra red."
+   },
+   "ok": "a",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "Un concentrador repite señales a los demás puertos en la capa física. Un conmutador aprende direcciones MAC y toma decisiones de reenvío en la capa de enlace."
+  },
+  {
+   "id": "t33-h-002",
+   "tipo": "historica",
+   "ref": "LI2022-ej1-79",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 79
+   },
+   "texto": "literal",
+   "epigrafe": "Ethernet y acceso al medio",
+   "q": "¿Qué significa CSMA/CD?",
+   "op": {
+    "a": "Acceso múltiple por servicio de portadora y múltiples colisiones.",
+    "b": "Acceso múltiple con detección de portadora y detección de colisiones.",
+    "c": "Acceso único con múltiples colisiones y detección de portadora.",
+    "d": "Acceso único de múltiples portadoras y detección de colisiones."
+   },
+   "ok": "b",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "Carrier Sense Multiple Access with Collision Detection describe Ethernet compartida en semidúplex. En enlaces conmutados de dúplex completo desaparece esa contienda."
+  },
+  {
+   "id": "t33-h-003",
+   "tipo": "historica",
+   "ref": "LI2022-ej1-R01",
+   "origen": {
+    "anio": 2022,
+    "parte": "ej1",
+    "n": 1,
+    "reserva": true
+   },
+   "texto": "literal",
+   "epigrafe": "Topologías y transmisión",
+   "q": "¿A qué se corresponden las siglas de Red SOHO?",
+   "op": {
+    "a": "Small Own, Home Own.",
+    "b": "Small Office, Home Own.",
+    "c": "Small Office, Home Office.",
+    "d": "Small Office, House Office."
+   },
+   "ok": "c",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "SOHO identifica entornos de pequeña oficina o despacho doméstico. La expresión describe la escala de la red."
+  },
+  {
+   "id": "t33-h-004",
+   "tipo": "historica",
+   "ref": "LI2024-ej1-57",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 57
+   },
+   "texto": "literal",
+   "epigrafe": "Ethernet y acceso al medio",
+   "q": "¿Cuánta carga útil puede almacenar un jumboframe?",
+   "op": {
+    "a": "7.000 bytes.",
+    "b": "1.500 bytes.",
+    "c": "9.000 bytes.",
+    "d": "10.000 bytes."
+   },
+   "ok": "c",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La plantilla adopta la convención habitual de 9000 bytes de carga útil. El soporte real y el tamaño máximo dependen del equipo y de la configuración del trayecto."
+  },
+  {
+   "id": "t33-h-005",
+   "tipo": "historica",
+   "ref": "LI2024-ej1-59",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 59
+   },
+   "texto": "literal",
+   "epigrafe": "Topologías y transmisión",
+   "q": "¿Qué topología de red consiste en conectar todos los nodos directamente a un nodo central?",
+   "op": {
+    "a": "Estrella.",
+    "b": "Anillo.",
+    "c": "Bus.",
+    "d": "Árbol."
+   },
+   "ok": "a",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "Cada nodo tiene un enlace propio hacia el punto central. Un fallo del elemento central puede afectar a toda la estrella."
+  },
+  {
+   "id": "t33-h-006",
+   "tipo": "historica",
+   "ref": "LI2024-ej1-65",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 65
+   },
+   "texto": "literal",
+   "epigrafe": "Ethernet y acceso al medio",
+   "q": "Indique la respuesta INCORRECTA respecto a PoE (Power over Ethernet):",
+   "op": {
+    "a": "Power over Ethernet (PoE) es una tecnología que permite que los conmutadores de red transmitan energía y datos a través de un cable Ethernet simultáneamente.",
+    "b": "Existen dos tipos: PoE activo y PoE pasivo.",
+    "c": "PoE pasivo no se adhiere a ningún estándar IEEE.",
+    "d": "El último estándar de PoE activo es el IEEE 802.3at."
+   },
+   "ok": "d",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "El enunciado pide localizar la afirmación incorrecta. IEEE 802.3bt es posterior a 802.3at y amplía la alimentación mediante los cuatro pares."
+  },
+  {
+   "id": "t33-h-007",
+   "tipo": "historica",
+   "ref": "LI2024-ej1-R03",
+   "origen": {
+    "anio": 2024,
+    "parte": "ej1",
+    "n": 3,
+    "reserva": true
+   },
+   "texto": "literal",
+   "epigrafe": "Conmutación, VLAN y redundancia",
+   "q": "El protocolo de IEEE para Rapid Spanning Tree Protocol es:",
+   "op": {
+    "a": "802.1w.",
+    "b": "802.1Q.",
+    "c": "802.1D.",
+    "d": "802.1aq."
+   },
+   "ok": "a",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "La enmienda 802.1w introdujo Rapid Spanning Tree. La pista es la convergencia más rápida respecto de STP clásico."
+  },
+  {
+   "id": "t33-h-008",
+   "tipo": "historica",
+   "ref": "LI2025-ej1-79",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 79
+   },
+   "texto": "literal",
+   "epigrafe": "Topologías y transmisión",
+   "q": "¿Cuál es una función de los terminadores en una topología física de bus?",
+   "op": {
+    "a": "Amplificar la señal para que llegue a los nodos más lejanos.",
+    "b": "Absorber la energía de la señal al final de la transmisión y evitar interferencias causadas por la reflexión de la señal.",
+    "c": "Asignar automáticamente direcciones IP a los nodos.",
+    "d": "Cifrar el tráfico para que no sea interceptado."
+   },
+   "ok": "b",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "En un medio compartido con extremos, los terminadores adaptan la impedancia y limitan reflexiones de la señal."
+  },
+  {
+   "id": "t33-h-009",
+   "tipo": "historica",
+   "ref": "LI2025-ej1-80",
+   "origen": {
+    "anio": 2025,
+    "parte": "ej1",
+    "n": 80
+   },
+   "texto": "literal",
+   "epigrafe": "Conmutación, VLAN y redundancia",
+   "q": "El estándar IEEE 802.1Q es un estándar internacional para el etiquetado de VLANs (Virtual LANs) en redes Ethernet. ¿Qué campo de la cabecera 802.1Q (VLAN) permite definir 8 niveles de prioridad de tráfico (Class of Service)?",
+   "op": {
+    "a": "VID (VLAN ID).",
+    "b": "CFI (Canonical Format Indicator).",
+    "c": "PCP (Priority Code Point).",
+    "d": "TPID (Tag Protocol Identifier)."
+   },
+   "ok": "c",
+   "anulada": false,
+   "obsoleta": false,
+   "clave": "oficial",
+   "explicacion": "En una etiqueta 802.1Q, el campo PCP ocupa tres bits. Sus ocho combinaciones permiten marcar prioridades del 0 al 7."
+  },
+  {
+   "id": "t33-n-001",
+   "tipo": "nueva",
+   "ref": null,
+   "epigrafe": "Topologías y transmisión",
+   "q": "¿Cuántos enlaces bidireccionales requiere una malla completa de seis nodos?",
+   "op": {
+    "a": "6",
+    "b": "12",
+    "c": "30",
+    "d": "15"
+   },
+   "ok": "d",
+   "clave": "practica",
+   "explicacion": "Cada nodo enlaza con otros cinco. Se divide entre dos para contar una sola vez cada pareja.",
+   "dificultad": 2
+  },
+  {
+   "id": "t33-n-002",
+   "tipo": "nueva",
+   "ref": null,
+   "epigrafe": "Ethernet y acceso al medio",
+   "q": "¿En qué caso se usa CSMA/CD como mecanismo de acceso?",
+   "op": {
+    "a": "Anillo con testigo",
+    "b": "Enlace Ethernet dúplex completo",
+    "c": "Ethernet compartida semidúplex",
+    "d": "Wi-Fi con CSMA/CA"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "explicacion": "La detección de colisiones corresponde al medio Ethernet compartido con semidúplex.",
+   "dificultad": 2
+  },
+  {
+   "id": "t33-n-003",
+   "tipo": "nueva",
+   "ref": null,
+   "epigrafe": "Conmutación, VLAN y redundancia",
+   "q": "¿Qué estándar permite identificar la VLAN de una trama etiquetada en un enlace troncal?",
+   "op": {
+    "a": "IEEE 802.1X",
+    "b": "IEEE 802.3af",
+    "c": "IEEE 802.1Q",
+    "d": "IEEE 802.11ax"
+   },
+   "ok": "c",
+   "clave": "practica",
+   "explicacion": "802.1Q trata puentes y VLAN. 802.1X se ocupa del control de acceso basado en puerto.",
+   "dificultad": 2
+  }
+ ],
+ "tarjetas": [
+  {
+   "id": "t33-tar-001",
+   "anverso": "¿Cuántos enlaces bidireccionales requiere una malla completa de seis nodos?",
+   "reverso": "15. Cada nodo enlaza con otros cinco. Se divide entre dos para contar una sola vez cada pareja.",
+   "epigrafe": "Topologías y transmisión"
+  },
+  {
+   "id": "t33-tar-002",
+   "anverso": "¿En qué caso se usa CSMA/CD como mecanismo de acceso?",
+   "reverso": "Ethernet compartida semidúplex. La detección de colisiones corresponde al medio Ethernet compartido con semidúplex.",
+   "epigrafe": "Ethernet y acceso al medio"
+  },
+  {
+   "id": "t33-tar-003",
+   "anverso": "¿Qué estándar permite identificar la VLAN de una trama etiquetada en un enlace troncal?",
+   "reverso": "IEEE 802.1Q. 802.1Q trata puentes y VLAN. 802.1X se ocupa del control de acceso basado en puerto.",
+   "epigrafe": "Conmutación, VLAN y redundancia"
+  }
+ ]
+}

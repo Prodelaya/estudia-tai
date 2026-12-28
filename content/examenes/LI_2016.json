@@ -292,7 +292,7 @@
      "ok": "b",
      "anulada": false,
      "tema": 6,
-     "obsoleta": false,
+     "obsoleta": true,
      "csv": null,
      "sim": 0
     },
@@ -353,7 +353,7 @@
      "ok": "c",
      "anulada": false,
      "tema": 6,
-     "obsoleta": false,
+     "obsoleta": true,
      "csv": 16,
      "sim": 1.0
     },
@@ -393,7 +393,7 @@
      "ok": "b",
      "anulada": false,
      "tema": 8,
-     "obsoleta": false,
+     "obsoleta": true,
      "csv": null,
      "sim": 0
     },
@@ -1813,7 +1813,7 @@
      "ok": "c",
      "anulada": false,
      "tema": 21,
-     "obsoleta": false,
+     "obsoleta": true,
      "csv": 91,
      "sim": 0.67
     },
@@ -2053,7 +2053,7 @@
      "ok": "a",
      "anulada": false,
      "tema": 9,
-     "obsoleta": false,
+     "obsoleta": true,
      "csv": 50,
      "sim": 1.0
     },

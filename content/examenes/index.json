@@ -12,7 +12,7 @@
  {
   "id": "LI_2008",
   "anio": 2008,
-  "convocatoria": "OEP 2008 · dos ejercicios",
+  "convocatoria": "OEP 2008 · ejercicio único, dos partes",
   "fuente_clave": "oficial",
   "partes": [
    "ej1",
@@ -22,7 +22,7 @@
  {
   "id": "LI_2015",
   "anio": 2015,
-  "convocatoria": "OEP 2015 · dos ejercicios",
+  "convocatoria": "OEP 2015 · primer ejercicio definitivo, segundo provisional",
   "fuente_clave": "oficial-provisional",
   "partes": [
    "ej1",
@@ -43,7 +43,7 @@
  {
   "id": "LI_2017",
   "anio": 2017,
-  "convocatoria": "OEP 2017 · dos ejercicios",
+  "convocatoria": "OEP 2017 · test oficial, supuesto resuelto por IA",
   "fuente_clave": "oficial",
   "partes": [
    "ej1",
@@ -87,7 +87,7 @@
   "id": "LI_2025ext",
   "anio": 2025,
   "convocatoria": "OEP 2025 · ejercicio extraordinario",
-  "fuente_clave": "oficial-provisional",
+  "fuente_clave": "oficial",
   "partes": [
    "ej1",
    "b3",
@@ -129,6 +129,26 @@
   "anio": 2027,
   "convocatoria": "Práctica con el formato de la convocatoria de 2026 · no es un examen oficial",
   "fuente_clave": "claude",
+  "partes": [
+   "ej1",
+   "b23"
+  ]
+ },
+ {
+  "id": "Control_1",
+  "anio": 2027,
+  "convocatoria": "Control de práctica 1 · Inscripción en cursos · no oficial",
+  "fuente_clave": "practica",
+  "partes": [
+   "ej1",
+   "b23"
+  ]
+ },
+ {
+  "id": "Control_2",
+  "anio": 2027,
+  "convocatoria": "Control de práctica 2 · Archivo digital · no oficial",
+  "fuente_clave": "practica",
   "partes": [
    "ej1",
    "b23"

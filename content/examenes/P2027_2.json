@@ -4,7 +4,7 @@
  "convocatoria": "Práctica con el formato de la convocatoria de 2026 · no es un examen oficial",
  "fuente_clave": "claude",
  "formato": "2027",
- "nota_formato": "Simulacro de práctica. Test: 80 + 5 preguntas de exámenes anteriores y adaptaciones a la normativa vigente, repartidas según el peso estimado de cada tema con el programa de 2026 (las del tema 34, nuevo, son de Claude). Supuesto: caso nuevo escrito por Claude con preguntas de los bloques II y III; el BOE no fija el reparto entre bloques.",
+ "nota_formato": "Práctica mixta con preguntas reutilizadas y ejercicios propios. El reparto II + III es una hipótesis didáctica.",
  "partes": {
   "ej1": {
    "titulo": "Primera parte (test)",
@@ -121,7 +121,7 @@
      "anulada": false,
      "tema": 3,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-09",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 9.*"
     },
@@ -215,7 +215,7 @@
      "anulada": false,
      "tema": 6,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-14",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 14.*"
     },
@@ -424,7 +424,7 @@
      "anulada": false,
      "tema": 12,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-24",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 24.*\n\nLa **cola** es FIFO: se inserta por el final y se extrae por el frente. Se puede implementar con un array circular (estática) o con una **lista enlazada (dinámica)**.\n\n- a) LIFO es la pila.\n- b) Insertar y eliminar por ambos extremos es la **bicola** (deque).\n- c) Dos enlaces por nodo describe una **lista doblemente enlazada**."
     },
@@ -443,7 +443,7 @@
      "anulada": false,
      "tema": 12,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-I-II-33",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 33.*\n\n**.swf** era el formato de animaciones de **Adobe Flash** (sin soporte desde diciembre de 2020): no sirve para exportar ni importar datos.\n\nCSV y XML son formatos de intercambio de datos. **.pfx** (PKCS#12) es un almacén de certificado con clave privada que también se exporta e importa, por eso el tribunal no lo eligió."
     },
@@ -690,7 +690,7 @@
      "anulada": false,
      "tema": 15,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-31",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 31.*\n\n**b)** En Métrica v3, la **cardinalidad** \"representa la participación en la relación de cada una de las entidades afectadas\": mínimo y máximo, como (0,n) o (1,1).\n\n- c) El **tipo de correspondencia** es el número **máximo** de ocurrencias (1:1, 1:N, N:M).\n- a) y d) Atributo y dominio no describen la participación en una relación."
     },
@@ -709,7 +709,7 @@
      "anulada": false,
      "tema": 16,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-III-17",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 67.*\n\nCada llamada recursiva crea en la pila un **registro de activación** con los **argumentos**, las **variables locales** y la **dirección de retorno**. El «número de orden de la iteración» no se guarda: la recursión no lleva un contador de vueltas."
     },
@@ -823,7 +823,7 @@
      "anulada": false,
      "tema": 18,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-42",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 42.*\n\nLa incorrecta describe el **Decorator** (añadir responsabilidades a objetos concretos de forma dinámica y transparente).\n\nEl **Composite** sí es estructural, compone objetos en **árboles parte-todo**, construye objetos complejos a partir de otros más simples y similares, y permite tratar igual hojas y compuestos gracias a una interfaz común."
     },
@@ -861,7 +861,7 @@
      "anulada": false,
      "tema": 18,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-40",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 40.*\n\nLa **generalización** es la herencia en UML: la subclase hereda propiedades, comportamiento y relaciones de la superclase y puede añadir los suyos.\n\n- «Conjunto de enlaces entre instancias» define la **asociación**.\n- «Todo/parte» o «tiene un» es **agregación o composición**.\n- Se dibuja con **línea continua** y **triángulo hueco** junto a la superclase; la línea discontinua es realización y no hay ningún rectángulo."
     },
@@ -918,7 +918,7 @@
      "anulada": false,
      "tema": 20,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-III-43",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 93.*\n\n**c)** Cliente fino y servidor grueso puede implantarse en un **único equipo**: las capas y los roles cliente/servidor son **lógicos**, no exigen máquinas distintas.\n\n- a) y b) No hacen falta 2 o 3 equipos.\n- d) En cliente fino el cliente **solo** presenta; los datos y la lógica están en el servidor."
     },
@@ -937,7 +937,7 @@
      "anulada": false,
      "tema": 20,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-III-38",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 88.*\n\n**a) SAML** (*Security Assertion Markup Language*, OASIS): formato XML para intercambiar **aserciones** de autenticación y autorización. Se usa en servicios web (como token de WS-Security) y en inicio de sesión único (SSO).\n\nLas otras no son estándares de seguridad: WSDL describe el servicio, SOAP es el protocolo de mensajería y UDDI el registro."
     },
@@ -975,7 +975,7 @@
      "anulada": false,
      "tema": 21,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2015-ej1-III-45",
      "nota_clave": "*Pregunta real: OEP 2015, n.º 95.*\n\n**d)** `!==` es la desigualdad estricta: cierto si difieren en valor **o** en tipo. `!=` compara con conversión de tipo (`\"9\" != 9` es falso). `<>` y `<=>` no existen en JavaScript."
     },
@@ -1013,7 +1013,7 @@
      "anulada": false,
      "tema": 22,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-52",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 52.*\n\n**d)** **ATAG** (*Authoring Tool Accessibility Guidelines*): normas para que las **herramientas de autor** (CMS, editores) sean accesibles (parte A) y ayuden a generar contenido accesible (parte B).\n\n- a) Es WCAG.\n- b) Es WAI-ARIA.\n- c) Es UAAG (agentes de usuario)."
     },
@@ -1184,7 +1184,7 @@
      "anulada": false,
      "tema": 25,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-60",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 60.*"
     },
@@ -1203,7 +1203,7 @@
      "anulada": false,
      "tema": 26,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-63",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 63.*"
     },
@@ -1279,7 +1279,7 @@
      "anulada": false,
      "tema": 28,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-78",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 78.*\n\n**c) Vishing** (*voice phishing*): suplantar a una entidad legítima mediante **llamadas telefónicas**.\n\n- a) Pharming: redirigir a una web falsa manipulando DNS o el fichero hosts.\n- b) Smishing: phishing por **SMS**.\n- d) Whaling: phishing dirigido a **altos cargos**."
     },
@@ -1355,7 +1355,7 @@
      "anulada": false,
      "tema": 29,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-66",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 66.*\n\n**a)** IEEE **802.11** es la familia de normas de **redes de área local inalámbricas (WLAN)**, comercializadas como Wi-Fi.\n\n- b) Las redes metropolitanas son 802.6 (DQDB, obsoleta) y la inalámbrica metropolitana 802.16 (WiMAX).\n- c) Las redes integradas de voz y datos remiten a RDSI (ITU-T), no a IEEE 802.\n- d) La seguridad de red en IEEE está en 802.1X (autenticación) y 802.1AE (MACsec); la seguridad Wi-Fi es la enmienda 802.11i, pero la norma 802.11 en sí es de WLAN."
     },
@@ -1374,7 +1374,7 @@
      "anulada": false,
      "tema": 30,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-58",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 58.*\n\n**c)** **ARP** (RFC 826) obtiene la dirección física (MAC) a partir de la lógica (IP), con una petición broadcast y una respuesta unicast. a) RARP hace lo contrario (de MAC a IP, hoy sustituido por DHCP); b) y d) NAT y PAT traducen direcciones IP y puertos, no resuelven MAC."
     },
@@ -1393,7 +1393,7 @@
      "anulada": false,
      "tema": 30,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-72",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 72.*\n\n**b)** La norma vigente del modelo de referencia OSI es la **ISO/IEC 7498-1:1994** (equivalente a la UIT-T X.200). a) olvida la capa de **enlace de datos** (son 7 capas); c) describe la capa de **red** (encaminamiento, reenvío y direccionamiento), no la de transporte; d) las subcapas **MAC y LLC** son de la capa de **enlace**, no de sesión."
     },
@@ -1469,7 +1469,7 @@
      "anulada": false,
      "tema": 31,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-76",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 76.*"
     },
@@ -1526,7 +1526,7 @@
      "anulada": false,
      "tema": 33,
      "obsoleta": false,
-     "clave": "oficial-provisional",
+     "clave": "oficial",
      "de": "LI2024-ej1-65",
      "nota_clave": "*Pregunta real: OEP 2024, n.º 65.*"
     },
